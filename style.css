@@ -15,3 +15,28 @@
 .top-story-lead h3{font-size:21px}
 @media(max-width:900px){.top-stories-grid{grid-template-columns:repeat(2,1fr)}.top-story-lead{grid-column:1/-1}.top-story-lead .top-story-image{height:220px}}
 @media(max-width:650px){.global-top{padding-top:58px;padding-bottom:55px}.top-stories-grid{grid-template-columns:1fr}.top-story-lead{grid-column:auto}.top-story-image,.top-story-lead .top-story-image{height:190px}.top-stories-note{display:none}}
+
+/* WLM Intelligence Desk */
+.intelligence{background:#f7f6f2;padding-top:82px;padding-bottom:88px}
+.intel-layout{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;align-items:stretch}
+.intel-signals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.signal-card{background:#fff;border:1px solid #e5e2da;padding:20px 18px;display:flex;flex-direction:column;min-height:250px}
+.signal-top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:15px;border-bottom:1px solid #eceae4}
+.signal-number{font:700 11px Manrope,sans-serif;color:#b18a50;letter-spacing:1px}
+.signal-count{font-size:9px;color:#8a969c}
+.signal-card h3{font:700 17px/1.35 Manrope,sans-serif;color:var(--navy);margin:18px 0 10px}
+.signal-card p{font-size:11px;line-height:1.7;color:#74818a;margin:0 0 16px}
+.signal-examples{margin-top:auto;display:grid;gap:8px}
+.signal-examples a{font-size:10px;line-height:1.45;color:#98723b;font-weight:600}
+.market-pulse{background:var(--navy);color:#fff;padding:25px 25px 20px}
+.pulse-heading .eyebrow{font-size:9px}
+.pulse-heading h3{font:700 24px/1.2 Manrope,sans-serif;margin:15px 0 24px}
+.pulse-row{display:grid;grid-template-columns:90px 1fr 22px;align-items:center;gap:10px;margin:15px 0;font-size:10px;color:#d0d9df}
+.pulse-row b{text-align:right;color:var(--gold);font:700 11px Manrope,sans-serif}
+.pulse-track{height:5px;background:#30485a;display:block;overflow:hidden}
+.pulse-fill{height:100%;background:var(--gold);display:block}
+.pulse-summary{border-top:1px solid #3a5060;margin-top:23px;padding-top:14px;color:var(--gold2);font-size:10px;letter-spacing:.5px}
+.pulse-note{font-size:9px;line-height:1.6;color:#9baab4;margin:15px 0 0}
+.pulse-empty{font-size:11px;color:#b9c5cc}
+@media(max-width:1000px){.intel-layout{grid-template-columns:1fr}.intel-signals{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:650px){.intelligence{padding-top:60px;padding-bottom:65px}.intel-signals{grid-template-columns:1fr}.signal-card{min-height:0}.market-pulse{padding:22px 18px}.pulse-row{grid-template-columns:82px 1fr 20px}}
