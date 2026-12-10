@@ -11,12 +11,15 @@ import feedparser
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "news.json"
 FEEDS = [
-    ("FreightWaves", "https://www.freightwaves.com/feed"),
-    ("Splash247", "https://splash247.com/feed/"),
-    ("Air Cargo News", "https://www.aircargonews.net/feed/"),
-    ("Supply Chain Dive", "https://www.supplychaindive.com/feeds/news/"),
-    ("ET Infra", "https://infra.economictimes.indiatimes.com/rss/ports-shipping"),
-    ("RailFreight", "https://www.railfreight.com/feed/"),
+    ("FreightWaves", "https://www.freightwaves.com/feed", None),
+    ("Splash247", "https://splash247.com/feed/", None),
+    ("Air Cargo News", "https://www.aircargonews.net/feed/", "Aviation"),
+    ("Supply Chain Dive", "https://www.supplychaindive.com/feeds/news/", "Supply Chain"),
+    ("ET Infra · Ports & Shipping", "https://infra.economictimes.indiatimes.com/rss/ports-shipping", "Shipping"),
+    ("ET Infra · Railways", "https://infra.economictimes.indiatimes.com/rss/railways", "Rail"),
+    ("ET Infra · Roads & Highways", "https://infra.economictimes.indiatimes.com/rss/roads-highways", "Road"),
+    ("ET Infra · Aviation", "https://infra.economictimes.indiatimes.com/rss/aviation", "Aviation"),
+    ("RailFreight", "https://www.railfreight.com/feed/", "Rail"),
 ]
 RULES = [
     ("Aviation", r"air cargo|air freight|aviation|airport|airline"),
@@ -30,7 +33,9 @@ def plain(value):
     value = re.sub(r"<[^>]+>", " ", value or "")
     return re.sub(r"\s+", " ", html.unescape(value)).strip()
 
-def category(text):
+def category(text, preferred=None):
+    if preferred:
+        return preferred
     for label, pattern in RULES:
         if re.search(pattern, text, re.I):
             return label
@@ -48,7 +53,7 @@ def image_for(entry):
 
 def main():
     collected, seen = [], set()
-    for source, url in FEEDS:
+    for source, url, preferred_category in FEEDS:
         try:
             feed = feedparser.parse(url)
             for item in feed.entries[:35]:
@@ -60,7 +65,7 @@ def main():
                 summary = plain(item.get("summary", item.get("description", "")))
                 parsed = item.get("published_parsed") or item.get("updated_parsed")
                 collected.append({
-                    "category": category(title + " " + summary),
+                    "category": category(title + " " + summary, preferred_category),
                     "title": title[:180],
                     "description": (summary or "Read the original report from the publisher.")[:260],
                     "source": source,
