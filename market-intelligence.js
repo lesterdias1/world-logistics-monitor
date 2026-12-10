@@ -160,3 +160,69 @@ async function loadExternalMarketData(){
  }
 }
 loadExternalMarketData();
+
+/* Global maritime disruption tracker: editorial monitoring, not live security alerts */
+async function loadDisruptionTracker(){
+ const mapEl=$("disruptionMap"),listEl=$("chokepointList"),newsEl=$("disruptionNews"),countEl=$("disruptionCount");
+ if(!mapEl||!listEl||!newsEl)return;
+ const locations=[
+  {id:"suez",name:"Suez Canal & Red Sea",region:"Egypt · Red Sea corridor",lat:29.9,lng:32.55,terms:/suez|red sea|bab.?el.?mandeb|houthi/i,context:"A key Asia–Europe corridor. Rerouting around the Cape of Good Hope can lengthen voyages and increase fuel use."},
+  {id:"hormuz",name:"Strait of Hormuz",region:"Persian Gulf · Gulf of Oman",lat:26.56,lng:56.25,terms:/hormuz|persian gulf|gulf of oman/i,context:"A strategic energy and commodity chokepoint connecting the Persian Gulf with global shipping routes."},
+  {id:"panama",name:"Panama Canal",region:"Panama · Central America",lat:9.08,lng:-79.68,terms:/panama canal|panama waterway/i,context:"A major shortcut between the Atlantic and Pacific. Water availability and transit restrictions can affect capacity."},
+  {id:"blacksea",name:"Black Sea",region:"Eastern Europe",lat:43.2,lng:34.5,terms:/black sea|ukraine.*grain|grain.*ukraine|odesa|odessa/i,context:"Important for grain, agricultural commodities and regional industrial trade."},
+  {id:"cape",name:"Cape of Good Hope",region:"South Africa · Southern Africa",lat:-34.35,lng:18.5,terms:/cape of good hope|cape route|around africa|africa rerout/i,context:"An alternative route for vessels avoiding the Red Sea and Suez Canal, adding distance to some voyages."}
+ ];
+ const matchFor=loc=>state.articles.filter(a=>loc.terms.test([a.title,a.description,a.source].join(" "))).sort((a,b)=>new Date(b.date||0)-new Date(a.date||0));
+ function safeUrl(url){return typeof url==="string"&&/^https?:\/\//i.test(url)?url:"#"}
+ function renderList(){
+  listEl.innerHTML="";
+  locations.forEach(loc=>{
+   const matches=matchFor(loc),card=document.createElement("article");card.className="chokepoint-card";
+   const top=document.createElement("div");top.className="chokepoint-card-top";
+   const region=document.createElement("span");region.textContent=loc.region;
+   const status=document.createElement("span");status.className="monitoring-label";status.textContent="MONITORED";
+   top.append(region,status);
+   const title=document.createElement("h3");title.textContent=loc.name;
+   const desc=document.createElement("p");desc.textContent=loc.context;
+   const coverage=document.createElement("div");coverage.className="chokepoint-coverage";coverage.textContent=matches.length?matches.length+" related WLM report"+(matches.length===1?"":"s"):"No matching report in current feed";
+   card.append(top,title,desc,coverage);
+   if(matches[0]){const a=document.createElement("a");a.href=safeUrl(matches[0].url);a.target="_blank";a.rel="noopener noreferrer";a.className="chokepoint-latest";a.textContent="Latest: "+matches[0].title+" ↗";card.append(a)}
+   listEl.append(card);
+  });
+ }
+ function renderNews(){
+  newsEl.innerHTML="";
+  const relevant=[];
+  locations.forEach(loc=>matchFor(loc).slice(0,3).forEach(a=>relevant.push({loc,a})));
+  const seen=new Set(),unique=relevant.filter(x=>{const key=x.a.url||x.a.title;if(seen.has(key))return false;seen.add(key);return true}).sort((a,b)=>new Date(b.a.date||0)-new Date(a.a.date||0)).slice(0,8);
+  if(countEl)countEl.textContent=unique.length+" matched reports";
+  if(!unique.length){newsEl.innerHTML='<div class="loading-card">No route-specific reports matched the current WLM news feed. This does not mean the routes are disruption-free.</div>';return}
+  unique.forEach(({loc,a})=>{
+   const card=document.createElement("article");card.className="disruption-news-card";
+   const meta=document.createElement("div");meta.className="disruption-news-meta";
+   const route=document.createElement("span");route.textContent=loc.name;
+   const date=document.createElement("span");date.textContent=a.date||"Recent";
+   meta.append(route,date);
+   const title=document.createElement("h4");title.textContent=a.title;
+   const desc=document.createElement("p");desc.textContent=a.description||"Open the publisher report for details.";
+   const foot=document.createElement("div");foot.className="disruption-news-foot";
+   const source=document.createElement("span");source.textContent=a.source||"Publisher";
+   const link=document.createElement("a");link.href=safeUrl(a.url);link.target="_blank";link.rel="noopener noreferrer";link.textContent="Read source ↗";
+   foot.append(source,link);card.append(meta,title,desc,foot);newsEl.append(card);
+  });
+ }
+ renderList();renderNews();
+ if(!window.L||!window.L.map){mapEl.innerHTML='<div class="loading-card">The map library could not be loaded. Route summaries remain available beside it.</div>';return}
+ const map=L.map(mapEl,{scrollWheelZoom:false,worldCopyJump:true}).setView([19,15],2);
+ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom:8}).addTo(map);
+ locations.forEach(loc=>{
+  const matches=matchFor(loc);
+  const marker=L.circleMarker([loc.lat,loc.lng],{radius:8,color:"#9b783f",weight:2,fillColor:"#d8b16b",fillOpacity:.9}).addTo(map);
+  const popup=document.createElement("div");
+  const title=document.createElement("strong");title.textContent=loc.name;
+  const desc=document.createElement("p");desc.textContent=loc.context;
+  const stateLabel=document.createElement("small");stateLabel.textContent=matches.length?matches.length+" related WLM reports":"No matching WLM reports";
+  popup.append(title,desc,stateLabel);marker.bindPopup(popup);
+ });
+}
+loadDisruptionTracker();
