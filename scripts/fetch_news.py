@@ -11,7 +11,9 @@ import feedparser
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "news.json"
 FEEDS = [
-    ("FreightWaves", "https://www.freightwaves.com/feed", None),
+    ("FreightWaves", "http://feeds.feedburner.com/Freightwaves", None),
+    ("The Loadstar", "https://theloadstar.com/feed/", None),
+    ("gCaptain", "https://gcaptain.com/feed/", "Shipping"),
     ("Splash247", "https://splash247.com/feed/", None),
     ("Air Cargo News", "https://www.aircargonews.net/feed/", "Aviation"),
     ("Supply Chain Dive", "https://www.supplychaindive.com/feeds/news/", "Supply Chain"),
@@ -77,15 +79,25 @@ def main():
         except Exception as exc:
             print(f"Feed failed: {source}: {exc}")
 
+    # Keep the front page genuinely international and avoid one high-volume publisher
+    # crowding out every other newsroom. ET Infra is retained as one regional source.
     collected.sort(key=lambda article: article["_sort"], reverse=True)
+    balanced, publisher_counts = [], {}
     for article in collected:
+        publisher = article["source"].split(" · ")[0]
+        limit = 12 if publisher == "ET Infra" else 10
+        if publisher_counts.get(publisher, 0) >= limit:
+            continue
+        publisher_counts[publisher] = publisher_counts.get(publisher, 0) + 1
         article.pop("_sort", None)
+        balanced.append(article)
+    collected = balanced
 
     if not collected and OUTPUT.exists():
         print("No feeds responded; keeping previous news.json unchanged.")
         return
 
-    payload = {"updated_at": datetime.now(timezone.utc).isoformat(), "articles": collected[:60]}
+    payload = {"updated_at": datetime.now(timezone.utc).isoformat(), "articles": collected[:80]}
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {len(payload['articles'])} articles to {OUTPUT}")
 
