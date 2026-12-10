@@ -80,3 +80,27 @@
 .leaflet-popup-content p{margin:6px 0}
 @media(max-width:850px){.disruption-layout{grid-template-columns:1fr}#disruptionMap{height:380px}.chokepoint-list{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.disruption-section{padding-top:58px;padding-bottom:60px}.chokepoint-list,.disruption-news-grid{grid-template-columns:1fr}.disruption-news-head{display:block}#disruptionMap{height:320px}}
+
+/* WLM incident verification desk */
+.verification-desk{background:#fff;border:1px solid #e4e0d7;padding:23px;margin:28px 0 25px}
+.verification-heading{display:flex;justify-content:space-between;align-items:start;gap:18px}
+.verification-heading h3{font:700 22px Manrope,sans-serif;color:var(--navy);margin:8px 0 5px}
+.verification-heading p{font-size:11px;line-height:1.7;color:#738087;max-width:620px;margin:0}
+.verification-policy{font-size:9px;letter-spacing:1px;font-weight:700;color:#967443;border:1px solid #e6dac5;padding:8px 10px;white-space:nowrap}
+.verification-levels{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin:19px 0}
+.verification-levels article{background:#f7f5f0;padding:14px;display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+.verification-levels b{font:700 13px Manrope,sans-serif;color:var(--navy)}
+.verification-levels p{font-size:10px;line-height:1.6;color:#77848a;margin:0}
+.verification-pill,.incident-status{display:inline-block;font-size:8px;line-height:1.4;font-weight:700;letter-spacing:.6px;padding:5px 7px;border-radius:2px}
+.reported{color:#886b3c;background:#f2eadb}
+.corroborated{color:#496879;background:#e7eff2}
+.official{color:#37634f;background:#e6f0e9}
+.verification-sources{display:flex;flex-wrap:wrap;align-items:center;gap:9px 16px;border-top:1px solid #eeece6;padding-top:14px;font-size:9px}
+.verification-sources b{width:100%;font-size:10px;color:#56636a}
+.verification-sources a{color:#8b6937;font-weight:600}
+.verification-footnote{font-size:9px;line-height:1.7;color:#8b969a;margin:13px 0 0}
+.incident-status{margin-top:8px;white-space:normal;letter-spacing:.2px}
+.status-reported{background:#f2eadb;color:#886b3c}
+.status-corroborated{background:#e7eff2;color:#496879}
+.status-official{background:#e6f0e9;color:#37634f}
+@media(max-width:650px){.verification-heading{display:block}.verification-policy{display:inline-block;margin-top:12px}.verification-levels{grid-template-columns:1fr}.verification-desk{padding:16px}}
