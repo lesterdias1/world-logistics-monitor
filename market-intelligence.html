@@ -27,17 +27,28 @@
       <p>Track the developments shaping freight networks, trade routes and supply chains — with source-linked reporting and transparent coverage signals.</p>
       <div class="mi-hero-meta"><span><i class="live-dot"></i> NEWS FEED CONNECTED</span><span id="miUpdated">Checking latest update…</span></div>
     </div></section>
-    <section class="mi-disclaimer"><div class="wrap"><b>READ THIS DASHBOARD CORRECTLY</b><span>WLM currently tracks publisher headlines and coverage patterns. It does not yet provide verified live freight rates, market indices, port congestion measurements or forecasts. Story counts below measure news coverage, not market performance.</span></div></section>
+    <section class="mi-disclaimer"><div class="wrap"><b>READ THIS DASHBOARD CORRECTLY</b><span>WLM combines publisher reporting with selected third-party port-activity and freight-benchmark datasets. These are historical or periodically updated indicators—not live vessel positions, port queue measurements, shipment quotes or forecasts. Story counts below measure news coverage, not market performance.</span></div></section>
     <section class="section mi-overview"><div class="wrap">
       <div class="section-head"><div><div class="eyebrow dark"><i></i> GLOBAL MARKET WATCH</div><h2>Where the industry <em>is moving.</em></h2><p>Coverage snapshots across six major logistics themes.</p></div><span class="top-stories-note">LIVE FROM PUBLISHER FEEDS<br>REFRESHED AUTOMATICALLY</span></div>
       <div class="mi-metrics" id="marketMetrics"><div class="loading-card">Loading coverage signals…</div></div>
     </div></section>
     <section class="section data-live" id="live-data">
       <div class="wrap">
-        <div class="section-head"><div><div class="eyebrow dark"><i></i> VERIFIED EXTERNAL DATA</div><h2>Market data <em>monitor.</em></h2><p>Independent maritime activity, lane and rate-movement datasets from LinerIndex.</p></div><span class="top-stories-note">THIRD-PARTY DATA<br>SEE SOURCE & FRESHNESS</span></div>
-        <div class="data-source-note"><b>Important:</b> These are published derived indicators, not live freight quotes. Coverage and update times vary by dataset. Air freight pricing and bunker fuel pricing are not included in this first integration.</div>
-        <div class="live-data-grid" id="liveDataGrid"><div class="loading-card">Connecting to market data sources…</div></div>
-        <div class="data-refresh" id="dataRefresh">Checking source availability…</div>
+        <div class="section-head"><div><div class="eyebrow dark"><i></i> GLOBAL PORT & LANE INTELLIGENCE</div><h2>Explore the <em>shipping network.</em></h2><p>Compare major ports and container trade lanes using published activity and freight benchmarks.</p></div><span class="top-stories-note">GLOBAL COVERAGE<br>DATES SHOWN WITH EACH INDICATOR</span></div>
+        <div class="data-source-note"><b>How to read this:</b> Port calls measure vessel activity, not waiting time or congestion. Freight benchmarks are market indices, not quotes for your shipment. Data periods differ by source and are shown on each panel.</div>
+        <div class="intelligence-controls">
+          <label>Choose a major port<select id="portSelect" aria-label="Choose a major port"><option value="">Loading ports…</option></select></label>
+          <label>Choose a shipping lane<select id="laneSelect" aria-label="Choose a shipping lane"><option value="">Loading trade lanes…</option></select></label>
+        </div>
+        <div class="intelligence-panels">
+          <article class="intelligence-panel" id="portPanel"><div class="panel-kicker">PORT ACTIVITY</div><div class="loading-card">Loading port activity…</div></article>
+          <article class="intelligence-panel" id="lanePanel"><div class="panel-kicker">CONTAINER FREIGHT BENCHMARK</div><div class="loading-card">Loading trade lane data…</div></article>
+        </div>
+        <div class="market-table-wrap">
+          <div class="table-heading"><div><div class="eyebrow dark"><i></i> MARKET MOVEMENTS</div><h3>Largest weekly freight-rate changes</h3><p>Selected published container benchmark movements.</p></div><span class="table-source">Source: Freightos Baltic Index (FBX)</span></div>
+          <div id="rateMovesTable" class="market-table"><div class="loading-card">Loading rate movements…</div></div>
+        </div>
+        <div class="data-refresh" id="dataRefresh">Checking source dates…</div>
       </div>
     </section>
     <section class="mi-themes"><div class="wrap">
