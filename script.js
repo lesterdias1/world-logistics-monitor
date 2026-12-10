@@ -1,108 +1,18 @@
-
-const articles = [
-    {
-        category: "Shipping",
-        title: "Global Maritime Trade: Understanding the Changing Shipping Landscape",
-        description: "Explore the trends, challenges and developments shaping international maritime transportation.",
-        date: "Demo Article"
-    },
-    {
-        category: "Aviation",
-        title: "Air Cargo: The Growing Importance of Global Air Freight",
-        description: "Discover how air cargo connects international markets and supports modern supply chains.",
-        date: "Demo Article"
-    },
-    {
-        category: "Road",
-        title: "Road Freight: The Backbone of Regional Transportation",
-        description: "An introduction to the role of road transportation in global logistics networks.",
-        date: "Demo Article"
-    },
-    {
-        category: "Rail",
-        title: "Rail Logistics: Connecting Markets Across Continents",
-        description: "Learn about the opportunities and challenges of modern railway freight.",
-        date: "Demo Article"
-    },
-    {
-        category: "Supply Chain",
-        title: "Supply Chain Management in a Connected World",
-        description: "Understand the importance of visibility, planning and coordination in supply chains.",
-        date: "Demo Article"
-    },
-    {
-        category: "Shipping",
-        title: "Container Shipping: How Global Trade Moves",
-        description: "Explore the role of container transportation in international commerce.",
-        date: "Demo Article"
-    }
-];
-
-const newsContainer = document.getElementById("newsContainer");
-const searchInput = document.getElementById("searchInput");
-const categoryButtons = document.querySelectorAll(".category-btn");
-const noResults = document.getElementById("noResults");
-
-let selectedCategory = "All";
-
-function displayNews() {
-    const searchTerm = searchInput.value.toLowerCase();
-
-    const filteredArticles = articles.filter(article => {
-        const matchesCategory =
-            selectedCategory === "All" ||
-            article.category === selectedCategory;
-
-        const matchesSearch =
-            article.title.toLowerCase().includes(searchTerm) ||
-            article.description.toLowerCase().includes(searchTerm) ||
-            article.category.toLowerCase().includes(searchTerm);
-
-        return matchesCategory && matchesSearch;
-    });
-
-    newsContainer.innerHTML = "";
-
-    filteredArticles.forEach(article => {
-        const card = document.createElement("article");
-        card.className = "news-card";
-
-        const category = document.createElement("span");
-        category.className = "news-category";
-        category.textContent = article.category;
-
-        const title = document.createElement("h3");
-        title.textContent = article.title;
-
-        const description = document.createElement("p");
-        description.textContent = article.description;
-
-        const date = document.createElement("div");
-        date.className = "news-date";
-        date.textContent = article.date;
-
-        card.append(category, title, description, date);
-        newsContainer.appendChild(card);
-    });
-
-    noResults.hidden = filteredArticles.length > 0;
-}
-
-categoryButtons.forEach(button => {
-    button.addEventListener("click", () => {
-        categoryButtons.forEach(btn =>
-            btn.classList.remove("active")
-        );
-
-        button.classList.add("active");
-        selectedCategory = button.dataset.category;
-
-        displayNews();
-    });
-});
-
-searchInput.addEventListener("input", displayNews);
-
-displayNews();
-
-console.log("World Logistics Monitor is running!");
+const state={articles:[],category:"All",query:""};
+const container=document.getElementById("newsContainer"),empty=document.getElementById("noResults"),status=document.getElementById("feedStatus");
+const fallback=[
+{category:"Shipping",title:"Global maritime trade continues to reshape shipping networks",description:"Follow the latest developments in ports, vessel operations and international maritime trade.",source:"WLM briefing",date:"Latest coverage",url:"https://www.freightwaves.com/",image:"https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=900&q=80"},
+{category:"Aviation",title:"Air cargo keeps global supply chains connected",description:"News and analysis on air freight capacity, airport operations and the aviation logistics market.",source:"WLM briefing",date:"Latest coverage",url:"https://www.aircargonews.net/",image:"https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=80"},
+{category:"Road",title:"Road freight remains central to regional distribution",description:"Track road transportation, fleet operations and the networks that connect businesses to customers.",source:"WLM briefing",date:"Latest coverage",url:"https://www.freightwaves.com/",image:"https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=900&q=80"},
+{category:"Rail",title:"Rail logistics and the future of freight corridors",description:"Developments in rail freight, intermodal transport and cross-border connectivity.",source:"WLM briefing",date:"Latest coverage",url:"https://www.railfreight.com/",image:"https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=900&q=80"},
+{category:"Supply Chain",title:"Building more resilient global supply chains",description:"Explore the technology, planning and operational decisions shaping modern supply networks.",source:"WLM briefing",date:"Latest coverage",url:"https://www.supplychaindive.com/",image:"https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80"},
+{category:"Shipping",title:"Ports and container networks: the pulse of global trade",description:"Understand the infrastructure and market forces behind the movement of containerised goods.",source:"WLM briefing",date:"Latest coverage",url:"https://splash247.com/",image:"https://images.unsplash.com/photo-1578575437130-527046d7eacd?auto=format&fit=crop&w=900&q=80"}];
+function safeImage(url){return typeof url==="string"&&/^https:\/\//i.test(url)?url:"https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=900&q=80"}
+function render(){const list=state.articles.filter(a=>(state.category==="All"||a.category===state.category)&&[a.title,a.description,a.category,a.source].join(" ").toLowerCase().includes(state.query));container.innerHTML="";empty.hidden=list.length!==0;if(!list.length)return;list.slice(0,36).forEach(a=>{const card=document.createElement("article");card.className="news-card";const image=document.createElement("div");image.className="card-image";const img=document.createElement("img");img.loading="lazy";img.alt="";img.src=safeImage(a.image);img.onerror=()=>{img.src=safeImage("")};image.append(img);const body=document.createElement("div");body.className="card-body";const meta=document.createElement("div");meta.className="card-meta";const tag=document.createElement("span");tag.className="tag";tag.textContent=a.category||"Logistics";const date=document.createElement("span");date.className="date";date.textContent=a.date||"";meta.append(tag,date);const title=document.createElement("h3");title.textContent=a.title;const desc=document.createElement("p");desc.textContent=a.description||"Read the latest update from the original publisher.";const foot=document.createElement("div");foot.className="card-foot";const source=document.createElement("span");source.className="source";source.textContent=a.source||"Industry source";const link=document.createElement("a");link.className="read-link";link.href=a.url||"#";link.target="_blank";link.rel="noopener noreferrer";link.textContent="Read source ↗";foot.append(source,link);body.append(meta,title,desc,foot);card.append(image,body);container.append(card)})}
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;state.category=b.dataset.category;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x===b));render()});
+document.getElementById("searchInput").addEventListener("input",e=>{state.query=e.target.value.trim().toLowerCase();render()});
+document.querySelectorAll(".sector-grid a").forEach(a=>a.addEventListener("click",()=>{state.category=a.dataset.sector;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x.dataset.category===state.category));setTimeout(render,0)}));
+const menu=document.getElementById("menuToggle"),nav=document.getElementById("mainNav");menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open))});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
+document.getElementById("year").textContent=new Date().getFullYear();document.getElementById("todayLabel").textContent=new Intl.DateTimeFormat("en",{dateStyle:"full"}).format(new Date()).toUpperCase();
+async function loadNews(){try{const res=await fetch("news.json?ts="+Date.now(),{cache:"no-store"});if(!res.ok)throw new Error("Feed not ready");const data=await res.json();if(!Array.isArray(data.articles)||!data.articles.length)throw new Error("No articles yet");state.articles=data.articles;status.textContent="Updated "+(data.updated_at?new Date(data.updated_at).toLocaleString():"recently")}catch(err){state.articles=fallback;status.textContent="Preview coverage · automated feed pending"}render()}
+loadNews();
