@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-10T12:44:24.004155+00:00",
+  "updated_at": "2026-12-10T13:02:59.467492+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "BGP seismic vessel back at work offshore Uruguay",
+      "description": "US energy major Chevron has kicked off the second season of its 3D seismic acquisition campaign offshore Uruguay, according to its licence partner Sintana Energy. The survey is being carried out by French geoscience specialist Viridien using the BGP Prospector",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/bgp-seismic-vessel-back-at-work-offshore-uruguay/",
+      "image": "https://splash247.com/wp-content/uploads/2026/03/MarineTraffic-Barend-J-V-Rensburg-BGP-Prospector.jpg"
+    },
     {
       "category": "Supply Chain",
       "title": "René Kofod-Olsen steps down as V.Group CEO",
@@ -9,6 +18,15 @@
       "date": "10 Dec 2026",
       "url": "https://splash247.com/rene-kofod-olsen-steps-down-as-v-group-ceo/",
       "image": "https://splash247.com/wp-content/uploads/2026/12/Rene-Kofod-Olsen.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Airbus plans to expand beyond H125 fuselage production in India to win Light Multirole Helicopters’ bid",
+      "description": "Indian military through the Light Multirole Helicopters (LMRH) procurement programme is planning to meet the requirement of a new-generation of light utility helicopters which can replace the Cheetah and Chetak choppers which had entered in the services in the",
+      "source": "ET Infra · Aviation",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/airbus-plans-to-expand-beyond-h125-fuselage-production-in-india-to-win-light-multirole-helicopters-bid/136623696",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-123225/136623696.cms"
     },
     {
       "category": "Shipping",
@@ -183,15 +201,6 @@
     },
     {
       "category": "Shipping",
-      "title": "d’Amico fixes tanker pair on bumper rates",
-      "description": "Italian product tanker owner d’Amico International Shipping (DIS) has capitalised on the strong freight market to secure fresh period employment for two MR2 tankers. The Milan-listed owner said its Irish operating arm, d’Amico Tankers, had fixed one vessel for",
-      "source": "Splash247",
-      "date": "10 Dec 2026",
-      "url": "https://splash247.com/damico-fixes-tanker-pair-on-bumper-rates/",
-      "image": "https://splash247.com/wp-content/uploads/2021/10/damico.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "Transnet cyberattack – when ports invoke force majeure, who’s left holding the cargo?",
       "description": "In a nutshell: South Africa’s twin port disruptions expose a risk 3PLs struggle to price, control, and increasingly cannot ignore. Transnet Port Terminals declared force majeure on December 6 after a cyberattack disrupted operations at five South African conta",
       "source": "The Loadstar",
@@ -234,15 +243,6 @@
       "date": "10 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-extends-traffic-power-blocks-for-csmt-redevelopment/136615091",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-216888/136615091.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "Mysuru MP reviews airport projects, prioritises runway expansion",
-      "description": "Mysore MP Yaduveer Wadiyar chaired a meeting to review ongoing infrastructure works and future projects for Mysuru Airport. The committee discussed enhancing air connectivity and improving various airport facilities to accommodate larger aircraft.",
-      "source": "ET Infra · Aviation",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/aviation/mysuru-mp-reviews-airport-projects-prioritises-runway-expansion/136612256",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-1641794/136612256.cms"
     },
     {
       "category": "Shipping",
