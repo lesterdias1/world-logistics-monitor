@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-10T22:26:32.249463+00:00",
+  "updated_at": "2026-12-10T23:52:07.601356+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "Nuclear verdict for TQL; says it was hit by double-brokering",
+      "description": "Brokerage giant TQL is the target of what is being seen as the second-biggest nuclear verdict against a broker since the Supreme Court’s Montgomery decision. In New Mexico Wednesday, a jury in Santa Fe County’s First Judicial District Court handed down a total",
+      "source": "FreightWaves",
+      "date": "10 Dec 2026",
+      "url": "https://www.freightwaves.com/news/nuclear-verdict-for-tql-says-it-was-hit-by-double-brokering",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/tql-buildling.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Supply Chain",
       "title": "PepsiCo puts food, beverage supply chain combination on ice",
@@ -9,6 +18,15 @@
       "date": "10 Dec 2026",
       "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
       "image": "https://imgproxy.divecdn.com/N50QGSnseZOQrXRvREJbolwO5PsAeNlvCAnT0edFWbI/g:nowe:0:92/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4Njc4OTc5LmpwZw==.webp"
+    },
+    {
+      "category": "Road",
+      "title": "Texas-based carrier with 71 trucks, 66 drivers shuts down",
+      "description": "Alabama-based TransChem USA, a chemical and liquid bulk carrier with 71 trucks and 66 drivers listed in federal records, has ceased operations. The post Texas-based carrier with 71 trucks, 66 drivers shuts down appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "10 Dec 2026",
+      "url": "https://www.freightwaves.com/news/texas-based-carrier-with-71-trucks-66-drivers-shuts-down",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/1TransChem_USA_2026.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -110,15 +128,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-62j8ttMdE_s.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Supply Chain",
-      "title": "December Freight Peak Is Here & Rates Are Moving Up!",
-      "description": "Spot rates are up 14% even as diesel falls 13% — a clear sign this freight market move is being driven by capacity, not fuel. In this freight market update, we break down rising tender rejections, stronger contract rates, higher accepted volumes and why Decemb",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/december-freight-peak-is-here-rates-are-moving-up",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-9P6gSkiSd64.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Shipping",
       "title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
       "description": "The global oil and gas industry gained an estimated $1 trillion cash-flow windfall in 2026 as the Middle East conflict drove up prices, while disruptions to Gulf exports exposed the...",
@@ -144,15 +153,6 @@
       "date": "10 Dec 2026",
       "url": "https://theloadstar.com/bloomberg-its-never-mattered-more-that-gold-cant-be-hacked/",
       "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Factory reshoring push draws $64M to metals supplier Nox",
-      "description": "Investors are funding the supply chain behind U.S. reindustrialization. Nox Metals raised $64 million to expand a business that cuts and ships metal to American manufacturers The post Factory reshoring push draws $64M to metals supplier Nox appeared first on F",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/nox-metals-64m-series-a-khosla-reindustrialization",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/Nox-Metals-image-of-a-factory-floor.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Supply Chain",
