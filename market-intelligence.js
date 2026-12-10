@@ -68,80 +68,94 @@ async function load(){
 }
 load();
 
-/* Human-readable market data cards with clear source attribution */
+/* Interactive global port and shipping lane intelligence */
 async function loadExternalMarketData(){
- const root=$("liveDataGrid"),stamp=$("dataRefresh");
- if(!root||!stamp)return;
- const specs={
-  lmi:{title:"Maritime activity",meaning:"An activity index based on observed vessel activity. It is an indicator, not a measure of port waiting time or freight prices.",source:"LinerIndex · derived maritime activity dataset",url:"https://linerindex.com/",note:"The available USA series currently ends 31 Dec 2024. Treat it as historical context, not a live reading."},
-  rate_moves:{title:"Container freight rate movements",meaning:"Week-on-week changes in published container freight benchmarks across selected trade lanes.",source:"Freightos Baltic Index (FBX), delivered through LinerIndex",url:"https://terminal.freightos.com/",note:"FBX is a benchmark index, not a quote for an individual shipment. Data access and reuse are subject to Freightos terms."},
-  lanes:{title:"Global shipping lanes",meaning:"Selected trade-lane benchmark rates and recent movements. Transit observations are separate from schedule reliability.",source:"Freightos Baltic Index (FBX) via LinerIndex",url:"https://terminal.freightos.com/",note:"Schedule reliability is under review by the data provider and is intentionally not displayed."},
-  overview:{title:"Global port activity",meaning:"Vessel calls and activity across ports, aggregated over the latest available 12-month window.",source:"IMF PortWatch · maritime trade activity data, accessed through LinerIndex",url:"https://portwatch.imf.org/",note:"Port calls indicate maritime activity; they do not directly measure queue length, berth waiting time or congestion."},
-  freshness:{title:"When was the data updated?",meaning:"The most recent observation date reported by each underlying dataset.",source:"Dataset freshness information supplied by LinerIndex",url:"https://linerindex.com/",note:"A recent collection check does not mean every underlying dataset contains recent observations."}
- };
+ const portSelect=$("portSelect"),laneSelect=$("laneSelect"),portPanel=$("portPanel"),lanePanel=$("lanePanel"),movesEl=$("rateMovesTable"),stamp=$("dataRefresh");
+ if(!portSelect||!laneSelect||!portPanel||!lanePanel)return;
  const fmt=n=>Number(n).toLocaleString("en-US",{maximumFractionDigits:1});
- const row=(label,value)=>[label,String(value)];
- function addRows(body,rows){
-  rows.filter(x=>x[1]!==undefined&&x[1]!==null&&x[1]!=="").forEach(([label,value])=>{
-   const r=document.createElement("div");r.className="data-value-row";
-   const l=document.createElement("span");l.textContent=label;
-   const v=document.createElement("b");v.textContent=value;
-   r.append(l,v);body.append(r);
+ const safe=(v,fallback="Not available")=>v===null||v===undefined||v===""?fallback:v;
+ const addStat=(parent,label,value,sub="")=>{
+  const box=document.createElement("div");box.className="intel-stat";
+  const l=document.createElement("span");l.textContent=label;
+  const v=document.createElement("b");v.textContent=value;
+  box.append(l,v);
+  if(sub){const s=document.createElement("small");s.textContent=sub;box.append(s)}
+  parent.append(box);
+ };
+ const addNote=(parent,text)=>{const p=document.createElement("p");p.className="intel-note";p.textContent=text;parent.append(p)};
+ const portName=p=>p.name+(p.country_name?", "+p.country_name:"");
+ let portRows=[],laneRows=[],moveRows=[];
+ function renderPort(){
+  const p=portRows.find(x=>String(x.port_id)===portSelect.value)||portRows[0];
+  portPanel.innerHTML='<div class="panel-kicker">PORT ACTIVITY · LAST 12 MONTHS</div>';
+  if(!p){addNote(portPanel,"Port activity data is not currently available.");return}
+  const title=document.createElement("h3");title.className="intel-title";title.textContent=portName(p);portPanel.append(title);
+  const period=document.createElement("div");period.className="intel-period";period.textContent="Reporting period: "+(p.window?.from||"")+(p.window?.to?" to "+p.window.to:"");portPanel.append(period);
+  const grid=document.createElement("div");grid.className="intel-stat-grid";
+  addStat(grid,"Vessel calls",fmt(p.calls_12m),"over the reported 12-month period");
+  addStat(grid,"Change vs previous year",(p.change_pct>0?"+":"")+fmt(p.change_pct)+"%","compared with previous 12 months");
+  addStat(grid,"Previous 12 months",fmt(p.calls_prev_12m),"vessel calls");
+  portPanel.append(grid);
+  addNote(portPanel,"What this means: vessel calls show how many ship visits were recorded. A rise or fall in calls does not, by itself, prove congestion or shorter waiting times.");
+  const source=document.createElement("div");source.className="intel-source";source.textContent="Data origin: IMF PortWatch · accessed through LinerIndex. Port activity data is periodically updated, not a live feed.";
+  portPanel.append(source);
+ }
+ function renderLane(){
+  const lane=laneRows.find(x=>String(x.trade_lane)===laneSelect.value)||laneRows[0];
+  lanePanel.innerHTML='<div class="panel-kicker">CONTAINER FREIGHT BENCHMARK</div>';
+  if(!lane){addNote(lanePanel,"Trade-lane benchmark data is not currently available.");return}
+  const title=document.createElement("h3");title.className="intel-title";title.textContent=safe(lane.fbx_name,lane.trade_lane);lanePanel.append(title);
+  const period=document.createElement("div");period.className="intel-period";period.textContent="Benchmark date: "+safe(lane.rate_date);lanePanel.append(period);
+  const grid=document.createElement("div");grid.className="intel-stat-grid";
+  addStat(grid,"Benchmark rate",lane.rate_usd===null||lane.rate_usd===undefined?"Not available":"US$"+fmt(lane.rate_usd),"per 40-foot container (FEU), as reported");
+  addStat(grid,"Weekly movement",safe(lane.rate_change),"published change");
+  addStat(grid,"Observed transits",lane.n_transits_ais===undefined?"Not available":fmt(lane.n_transits_ais),"AIS observations in this dataset");
+  if(lane.avg_transit_time_h!==undefined&&lane.avg_transit_time_h!==null)addStat(grid,"Average observed transit",fmt(lane.avg_transit_time_h/24)+" days","based on observed transits; not a schedule promise");
+  lanePanel.append(grid);
+  addNote(lanePanel,"This is a benchmark index, not a carrier quotation or the price any particular shipper will pay. Transit observations are not schedule-reliability scores.");
+  const source=document.createElement("div");source.className="intel-source";source.textContent="Data origin: Freightos Baltic Index (FBX), accessed through LinerIndex. Reproduction of public FBX data requires full credit and a link to Freightos Terminal.";
+  lanePanel.append(source);
+ }
+ function renderMoves(){
+  movesEl.innerHTML="";
+  if(!moveRows.length){movesEl.textContent="No rate-movement data is currently available.";return}
+  const table=document.createElement("table");table.className="rate-table";
+  const thead=document.createElement("thead"),tr=document.createElement("tr");
+  ["Trade lane","Benchmark rate","Weekly change","Data date"].forEach(x=>{const th=document.createElement("th");th.textContent=x;tr.append(th)});
+  thead.append(tr);table.append(thead);
+  const tbody=document.createElement("tbody");
+  moveRows.slice(0,10).forEach(item=>{
+   const r=document.createElement("tr");
+   [safe(item.name||item.lane),item.latest_usd===undefined?"Not available":"US$"+fmt(item.latest_usd),safe(item.pct_change)=== "Not available"?"Not available":(item.pct_change>0?"+":"")+fmt(item.pct_change)+"%",safe(item.latest_date)].forEach(v=>{const td=document.createElement("td");td.textContent=v;r.append(td)});
+   tbody.append(r);
   });
+  table.append(tbody);movesEl.append(table);
  }
- function rowsFor(item){
-  const d=item.data||{};
-  if(item.id==="lmi"){
-   const latest=d.latest||{};
-   return [row("Geographic coverage",d.geo||"Not specified"),row("Index value",latest.lmi??"Unavailable"),row("Year-on-year change",d.yoy===undefined?"Unavailable":fmt(d.yoy)+"%"),row("Observation date",latest.date||"Unavailable"),row("Vessels in port",latest.n_vessels_inport===undefined?null:fmt(latest.n_vessels_inport))];
-  }
-  if(item.id==="rate_moves"){
-   const entries=Array.isArray(d.data)?d.data.slice(0,4):[];
-   return entries.map(x=>row(x.name||x.lane||"Trade lane",(x.latest_usd!==undefined?"$"+fmt(x.latest_usd)+" / FEU · ":"")+(x.pct_change!==undefined?fmt(x.pct_change)+"%":"Rate movement")));
-  }
-  if(item.id==="lanes"){
-   return (Array.isArray(d.data)?d.data.slice(0,5):[]).map(x=>row(x.fbx_name||x.trade_lane,(x.rate_usd!==undefined?"$"+fmt(x.rate_usd)+" / FEU":"Rate unavailable")+(x.rate_change?" · "+x.rate_change:"")));
-  }
-  if(item.id==="overview"){
-   const t=d.totals||{},top=Array.isArray(d.ranking)?d.ranking.slice(0,4):[];
-   return [row("Ports with activity data",fmt(t.ports_with_12m_activity||0)),row("Vessel calls (12 months)",fmt(t.calls_12m||0)),...top.map(x=>row(x.name+" · "+x.country_name,fmt(x.calls_12m)+" calls"))];
-  }
-  if(item.id==="freshness"){
-   const s=d.sources||{};
-   return [row("Container rate benchmark",s.fbx?.last_rate_date||"Not reported"),row("Port activity · latest complete month",s.portwatch?.last_complete_month||"Not reported"),row("Port activity · last data date",s.portwatch?.last_data_date||"Not reported"),row("Maritime activity · USA",s.lmi?.USA||"Not reported"),row("Maritime activity · Europe",s.lmi?.EUR||"Not reported"),row("Port calls · last observed departure",s.own_port_calls?.last_departure||"Not reported")];
-  }
-  return [];
- }
- root.innerHTML='<div class="loading-card">Loading the latest collected market data…</div>';
  try{
   const response=await fetch("market-data.json?ts="+Date.now(),{cache:"no-store"});
   if(!response.ok)throw new Error("Market data file returned HTTP "+response.status);
   const payload=await response.json(),datasets=Array.isArray(payload.datasets)?payload.datasets:[];
-  root.innerHTML="";
-  datasets.forEach(item=>{
-   const s=specs[item.id]||{title:item.name||"Market data",meaning:item.description||"",source:"Data provider",url:"https://linerindex.com/",note:""};
-   const card=document.createElement("article");card.className="live-data-card";
-   const title=document.createElement("h3");title.textContent=s.title;
-   const desc=document.createElement("p");desc.className="data-desc";desc.textContent=s.meaning;
-   const body=document.createElement("div");body.className="live-data-values";
-   if(item.status==="available"){
-    addRows(body,rowsFor(item));
-    if(!body.children.length){const state=document.createElement("div");state.className="data-state";state.textContent="The source responded, but no usable observations were supplied.";body.append(state)}
-   }else{
-    const state=document.createElement("div");state.className="data-state";state.textContent="Currently unavailable"+(item.http_status?" (source response "+item.http_status+")":"")+". No value has been estimated.";body.append(state);
-   }
-   const note=document.createElement("p");note.className="data-desc data-method-note";note.textContent=s.note;
-   const provenance=document.createElement("div");provenance.className="data-provenance";provenance.textContent="Data origin: "+s.source;
-   const foot=document.createElement("div");foot.className="data-card-foot";
-   const source=document.createElement("span");source.textContent="Source & methodology";
-   const link=document.createElement("a");link.href=s.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Visit original source ↗";foot.append(source,link);
-   card.append(title,desc,body,note,provenance,foot);root.append(card);
-  });
+  const get=id=>datasets.find(d=>d.id===id&&d.status==="available")?.data;
+  const overview=get("overview"),lanes=get("lanes"),moves=get("rate_moves"),fresh=get("freshness");
+  portRows=Array.isArray(overview?.ranking)?overview.ranking.filter(p=>p.name&&p.calls_12m!==undefined):[];
+  laneRows=Array.isArray(lanes?.data)?lanes.data.filter(x=>x.fbx_name||x.trade_lane):[];
+  moveRows=Array.isArray(moves?.data)?moves.data:[];
+  portSelect.innerHTML="";portRows.forEach(p=>{const o=document.createElement("option");o.value=p.port_id;o.textContent=portName(p);portSelect.append(o)});
+  laneSelect.innerHTML="";laneRows.forEach(l=>{const o=document.createElement("option");o.value=l.trade_lane;o.textContent=l.fbx_name||l.trade_lane;laneSelect.append(o)});
+  if(!portRows.length){portSelect.innerHTML='<option value="">No port data available</option>'}
+  if(!laneRows.length){laneSelect.innerHTML='<option value="">No lane data available</option>'}
+  portSelect.addEventListener("change",renderPort);laneSelect.addEventListener("change",renderLane);
+  renderPort();renderLane();renderMoves();
   const available=datasets.filter(d=>d.status==="available").length;
+  const sources=fresh?.sources||{};
+  const portDate=sources.portwatch?.last_complete_month||"not reported";
+  const rateDate=sources.fbx?.last_rate_date||"not reported";
   const checked=payload.updated_at?new Date(payload.updated_at).toLocaleString():"timestamp unavailable";
-  stamp.textContent=available+" of "+datasets.length+" datasets responded · collected "+checked+" · observation dates vary by dataset";
+  stamp.textContent=available+" of "+datasets.length+" data feeds responded · port activity through "+portDate+" · freight benchmark date "+rateDate+" · collected "+checked;
  }catch(error){
-  root.innerHTML='<div class="loading-card">Market data is temporarily unavailable. The dashboard will retry after the next scheduled collection.</div>';
+  portPanel.innerHTML='<div class="panel-kicker">PORT ACTIVITY</div><p class="intel-note">Port intelligence is temporarily unavailable. Please check again after the next scheduled update.</p>';
+  lanePanel.innerHTML='<div class="panel-kicker">SHIPPING LANE</div><p class="intel-note">Lane intelligence is temporarily unavailable. Please check again after the next scheduled update.</p>';
+  movesEl.textContent="Market movement data could not be loaded.";
   stamp.textContent="Could not load the market data file: "+error.message;
  }
 }
