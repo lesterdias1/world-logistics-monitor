@@ -12,7 +12,7 @@ const intelSignals=document.getElementById("intelSignals"),coveragePulse=documen
 const signalTopics=[
  {title:"Trade routes & disruption",terms:/route|canal|arctic|red sea|suez|panama|rerout|geopolit|sanction|port congestion|disruption/i,copy:"Watch for changes to corridors, transit patterns and the reliability of key trade lanes."},
  {title:"Capacity & freight markets",terms:/capacity|rate|freight market|charter|spot market|demand|oversupply|fleet|tonnage|container volume/i,copy:"Capacity, demand and fleet deployment remain useful indicators of pressure across freight networks."},
- {title:"Technology & automation",terms:/artificial intelligence|\\bAI\\b|automation|digital|platform|robot|software|data|cyber/i,copy:"Technology coverage points to ongoing efforts to improve visibility, planning and operating efficiency."},
+ {title:"Technology & automation",terms:/artificial intelligence|\bAI\b|automation|digital|platform|robot|software|data|cyber/i,copy:"Technology coverage points to ongoing efforts to improve visibility, planning and operating efficiency."},
  {title:"Infrastructure & investment",terms:/investment|terminal|infrastructure|railway|airport|expansion|newbuild|shipyard|warehouse|corridor/i,copy:"Infrastructure decisions can shape network capacity and connectivity well beyond a single market."}
 ];
 function renderIntelligence(){
