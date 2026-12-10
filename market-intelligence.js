@@ -68,45 +68,47 @@ async function load(){
 }
 load();
 
-/* Public derived logistics indicators — LinerIndex API */
+/* Server-collected external market indicators — market-data.json */
 async function loadExternalMarketData(){
- const root=document.getElementById("liveDataGrid"),stamp=document.getElementById("dataRefresh");
+ const root=$("liveDataGrid"),stamp=$("dataRefresh");
  if(!root||!stamp)return;
- const datasets=[
-  {name:"Maritime activity index",path:"/api/v1/lmi",desc:"LinerIndex Maritime Activity Index. Derived activity indicator."},
-  {name:"Global rate movements",path:"/api/v1/rate-moves",desc:"Largest reported week-on-week freight rate moves by lane."},
-  {name:"Global trade lanes",path:"/api/v1/lanes",desc:"Published trade-lane index and transit information where available."},
-  {name:"Port activity overview",path:"/api/v1/overview",desc:"Market overview, featured ports and activity summary."},
-  {name:"Data freshness",path:"/api/v1/freshness",desc:"Latest available data date by source."}
- ];
- const base="https://linerindex.com";
+ const names={lmi:"Maritime activity index",rate_moves:"Freight-rate movements",lanes:"Global trade lanes",overview:"Port activity overview",freshness:"Source freshness"};
  function flatten(value,out=[],prefix=""){
-  if(out.length>=8||value===null||value===undefined)return out;
-  if(Array.isArray(value)){value.slice(0,5).forEach((v,i)=>flatten(v,out,prefix?prefix+" "+(i+1):"Item "+(i+1)));return out}
-  if(typeof value==="object"){Object.entries(value).slice(0,12).forEach(([k,v])=>{if(v===null||v===undefined||typeof v==="object")flatten(v,out,prefix?prefix+" · "+k:k);else out.push([prefix?prefix+" · "+k:k,String(v).slice(0,120)])});return out}
-  out.push([prefix||"Value",String(value).slice(0,120)]);return out;
+  if(out.length>=7||value===null||value===undefined)return out;
+  if(Array.isArray(value)){value.slice(0,4).forEach((v,i)=>flatten(v,out,prefix?prefix+" "+(i+1):"Item "+(i+1)));return out}
+  if(typeof value==="object"){Object.entries(value).slice(0,10).forEach(([k,v])=>{if(v===null||v===undefined)return;if(typeof v==="object")flatten(v,out,prefix?prefix+" · "+k:k);else out.push([prefix?prefix+" · "+k:k,String(v).slice(0,100)])});return out}
+  out.push([prefix||"Value",String(value).slice(0,100)]);return out;
  }
- root.innerHTML="";
- let successes=0;
- await Promise.all(datasets.map(async item=>{
-  const card=document.createElement("article");card.className="live-data-card";
-  const title=document.createElement("h3");title.textContent=item.name;
-  const desc=document.createElement("p");desc.className="data-desc";desc.textContent=item.desc;
-  const body=document.createElement("div");body.className="live-data-values";body.innerHTML='<div class="data-state">Connecting…</div>';
-  const foot=document.createElement("div");foot.className="data-card-foot";
-  const source=document.createElement("span");source.textContent="Source: LinerIndex";
-  const link=document.createElement("a");link.href=base+item.path;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Open source ↗";foot.append(source,link);
-  card.append(title,desc,body,foot);root.append(card);
-  try{
-   const response=await fetch(base+item.path,{headers:{Accept:"application/json"},cache:"no-store"});
-   if(!response.ok)throw new Error("HTTP "+response.status);
-   const data=await response.json();const rows=flatten(data);
-   body.innerHTML="";
-   if(!rows.length){body.innerHTML='<div class="data-state">Source responded, but no displayable values were returned.</div>'}
-   rows.forEach(([label,value])=>{const row=document.createElement("div");row.className="data-value-row";const l=document.createElement("span");l.textContent=label;const v=document.createElement("b");v.textContent=value;row.append(l,v);body.append(row)});
-   successes++;
-  }catch(error){body.innerHTML='<div class="data-state">Data not available in this browser session. Open the source link to check availability. No values have been estimated.</div>'}
- }));
- stamp.textContent=successes+" of "+datasets.length+" external data endpoints responded · checked "+new Date().toLocaleString();
+ root.innerHTML='<div class="loading-card">Loading the latest collected market data…</div>';
+ try{
+  const response=await fetch("market-data.json?ts="+Date.now(),{cache:"no-store"});
+  if(!response.ok)throw new Error("Market data file returned HTTP "+response.status);
+  const payload=await response.json();
+  const datasets=Array.isArray(payload.datasets)?payload.datasets:[];
+  root.innerHTML="";
+  datasets.forEach(item=>{
+   const card=document.createElement("article");card.className="live-data-card";
+   const title=document.createElement("h3");title.textContent=names[item.id]||item.name||"Market dataset";
+   const desc=document.createElement("p");desc.className="data-desc";desc.textContent=item.description||"External market indicator.";
+   const body=document.createElement("div");body.className="live-data-values";
+   if(item.status==="available"){
+    const rows=flatten(item.data);
+    if(rows.length){rows.forEach(([label,value])=>{const row=document.createElement("div");row.className="data-value-row";const l=document.createElement("span");l.textContent=label;const v=document.createElement("b");v.textContent=value;row.append(l,v);body.append(row)})}
+    else body.textContent="Provider responded, but returned no displayable values.";
+   }else{
+    const state=document.createElement("div");state.className="data-state";state.textContent=item.message||("Dataset unavailable"+(item.http_status?" (HTTP "+item.http_status+")":"")+". No value has been estimated.");body.append(state);
+   }
+   const foot=document.createElement("div");foot.className="data-card-foot";
+   const source=document.createElement("span");source.textContent="Source: "+(item.source||"LinerIndex");
+   const link=document.createElement("a");link.href="https://linerindex.com"+(item.path||"");link.target="_blank";link.rel="noopener noreferrer";link.textContent="Source details ↗";foot.append(source,link);
+   card.append(title,desc,body,foot);root.append(card);
+  });
+  const available=datasets.filter(d=>d.status==="available").length;
+  const checked=payload.updated_at?new Date(payload.updated_at).toLocaleString():"timestamp unavailable";
+  stamp.textContent=available+" of "+datasets.length+" datasets available · last server check "+checked;
+ }catch(error){
+  root.innerHTML='<div class="loading-card">Market data is temporarily unavailable. The dashboard will retry after the next scheduled collection.</div>';
+  stamp.textContent="Could not load market-data.json: "+error.message;
+ }
 }
 loadExternalMarketData();
