@@ -1,4 +1,545 @@
 {
-  "updated_at": null,
-  "articles": []
+  "updated_at": "2026-12-10T12:37:29.849268+00:00",
+  "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "René Kofod-Olsen steps down as V.Group CEO",
+      "description": "René Kofod-Olsen is stepping down as chief executive of V.Group after six years at the helm of one of the world’s largest ship managers. Petter Traaholt has been appointed interim CEO with immediate effect, with the board set to launch a search for a permanent",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/rene-kofod-olsen-steps-down-as-v-group-ceo/",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Rene-Kofod-Olsen.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Hunter Group kicks off move to Oslo main board",
+      "description": "Norwegian maritime investment company Hunter Group has kicked off the process of moving to Oslo’s main stock market following a bumper year in the VLCC sector and its recent expansion into offshore accommodation. The Morten Astrup-backed company said its board",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/hunter-group-kicks-off-move-to-oslo-main-board/",
+      "image": "https://splash247.com/wp-content/uploads/2026/04/Hunter-Group.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "TGS expands Namibia exploration push with new seismic campaign",
+      "description": "Norwegian seismic specialist TGS has launched a new multi-client 3D seismic survey offshore Namibia in partnership with the country’s national oil company NAMCOR, targeting approximately 10,500 sq km in the Walvis Basin. The survey is being carried out by the ",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/tgs-expands-namibia-exploration-push-with-new-seismic-campaign/",
+      "image": "https://splash247.com/wp-content/uploads/2022/11/Ramform-Hyperion.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "James Fisher chairman Angus Cockburn to step down",
+      "description": "British tanker owner and marine services group James Fisher and Sons is reportedly seeking a new chairman, with Angus Cockburn set to step down after six years in the role. Cockburn is due to leave the board of the London-listed company in May next year, havin",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/james-fisher-chairman-angus-cockburn-to-step-down/",
+      "image": "https://splash247.com/wp-content/uploads/2025/02/Clyde-Fisher-James-Fisher.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "German offshore wind developers warn over rescue infrastructure costs",
+      "description": "Germany’s offshore wind industry association BWO has called for removing controversial provisions covering the financing of offshore rescue infrastructure from the country’s proposed offshore wind legislation. A legal assessment commissioned by the association",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/german-offshore-wind-developers-warn-over-rescue-infrastructure-costs/",
+      "image": "https://splash247.com/wp-content/uploads/2022/02/germany-offshore-wind.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Kerala revises land locations for Vizhinjam port-led industrialisation",
+      "description": "The Kerala government's recent decision to revise the land acquisition for the Vizhinjam International Seaport now targets 230 acres in Vizhinjam, Kollayil, and Neyyattinkara.",
+      "source": "ET Infra",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-revises-land-locations-for-vizhinjam-port-led-industrialisation/136619753",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-135654/136619753.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Dutch investor commits $43m to maritime decarbonisation fund",
+      "description": "Dutch development finance institution Invest International has committed €40m ($43.4m) to Eurazeo’s Sustainable Maritime Infrastructure Fund II (ESMI II), supporting investment in lower-emission vessels and maritime infrastructure across Europe. The specialist",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/dutch-investor-commits-43m-to-maritime-decarbonisation-fund/",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Longship-vessel.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Ernst Russ locks in financing for Chinese tanker newbuilds",
+      "description": "German shipowner Ernst Russ has secured 10-year financing from DekaBank for four chemical and product tanker newbuildings in China, underpinning its expansion beyond the containership sector. The Hamburg-based owner disclosed on Wednesday that it had signed lo",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/ernst-russ-locks-in-financing-for-chinese-tanker-newbuilds/",
+      "image": "https://splash247.com/wp-content/uploads/2026/04/Ernst-Russ-tanker.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Belgium sets date for relaunch of 700MW offshore wind tender",
+      "description": "Belgium is set to relaunch the tender for the first offshore wind development within its Princess Elisabeth zone on December 21 following an overhaul of the project’s regulatory and commercial framework. Federal energy minister Mathieu Bihet announced the date",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/belgium-sets-date-for-relaunch-of-700mw-offshore-wind-tender/",
+      "image": "https://splash247.com/wp-content/uploads/2025/10/Hai-Long-offshore-wind-IOG-Wind.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Where the cold chain really breaks",
+      "description": "The maritime industry’s focus on temperature control at sea risks overlooking the far more vulnerable handovers ashore. Aity Ritesh Raj from Mindlabs Cloud explains. When a container of frozen seafood arrives soft at a buyer’s warehouse, the blame usually goes",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/where-the-cold-chain-really-breaks/",
+      "image": "https://splash247.com/wp-content/uploads/2020/11/MSC-reefers.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "d’Amico fixes tanker pair on bumper rates",
+      "description": "Italian product tanker owner d’Amico International Shipping (DIS) has capitalised on the strong freight market to secure fresh period employment for two MR2 tankers. The Milan-listed owner said its Irish operating arm, d’Amico Tankers, had fixed one vessel for",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/damico-fixes-tanker-pair-on-bumper-rates/",
+      "image": "https://splash247.com/wp-content/uploads/2021/10/damico.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Broker transparency: FMCSA goals shift from rate disclosure to fraud",
+      "description": "It is going to be back to the comment window on the issue of broker transparency, as the latest proposal on the issue from the Federal Motor Carrier Safety Administration (FMCSA) is seeking a new round of input on changes that in some instances would be extrem",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/broker-transparency-fmcsa-goals-shift-from-rate-disclosure-to-fraud",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/55530618214_b26634bd7e_o.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Surprise surcharges hit 77% of small international shippers, Ship4wd finds",
+      "description": "Unexpected shipping fees reached 77.4% of 500 U.S. small and midsize businesses surveyed by Ship4wd, and 92.6% said disruptions affected them in the past year. The post Surprise surcharges hit 77% of small international shippers, Ship4wd finds appeared first o",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/ship4wd-survey-surprise-shipping-surcharges",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/Transportation_Gall_1-876.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "LA-Long Beach port security workers vote Thursday on union contract that averted strike",
+      "description": "About 250 ILWU Local 26 security watchmen vote Dec. 10 on a tentative contract with port employers. The post LA-Long Beach port security workers vote Thursday on union contract that averted strike appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/la-long-beach-port-security-workers-vote-thursday-on-union-contract-that-averted-strike",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/LAporttruckgate.jpeg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Geodis acquires Deret Group’s core logistics business in France",
+      "description": "French logistics specialist Geodis has acquired the key logistics assets of competitor Deret Group. The post Geodis acquires Deret Group’s core logistics business in France appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/geodis-acquires-deret-groups-core-logistics-business-in-france",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/Geodis-MA_1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Logistics warehouse demand to surge in 2027 on power, automation needs",
+      "description": "Prologis projects strong global logistics demand next year, with warehouse rents growing the fastest in heavily populated urban areas in the U.S. and Europe. The post Logistics warehouse demand to surge in 2027 on power, automation needs appeared first on Frei",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/logistics-warehouse-demand-to-surge-in-2027-on-power-automation-needs",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/a-warehouse-with-closed-loading-dock-doors.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "FMCSA Proposes New Broker Transparency Rules Focused on Cargo Theft and Fraud",
+      "description": "(The views expressed here are solely those of the author and do not necessarily represent the views of FreightWaves or its affiliates.) The Federal Motor Carrier Safety Administration (FMCSA) is moving forward with updated rules aimed at making freight broker ",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/fmcsa-proposes-new-broker-transparency-rules-focused-on-cargo-theft-and-fraud",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2024/07/22/Truck-brokers-credit-JAFW.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Port of Los Angeles container dwell hits 29.7% at 9+ days as rail backlog builds",
+      "description": "Nearly three in 10 import containers at the Port of Los Angeles have sat nine days or longer, with rail-bound cargo at both LA and Long Beach showing the most strain. The post Port of Los Angeles container dwell hits 29.7% at 9+ days as rail backlog builds app",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/port-of-los-angeles-container-dwell-hits-29-7-at-9-days-as-rail-backlog-builds",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/LongBeachjtrainsandShips.jpeg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Transpacific ocean rates could rebound as Lunar New Year nears",
+      "description": "Due to the holiday’s early start in 2027, shippers will have less time to build critical buffer stock, potentially leading to demand and rate increases.",
+      "source": "Supply Chain Dive",
+      "date": "09 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/",
+      "image": "https://imgproxy.divecdn.com/gtAyCD2cnnBb1FbjaQa2T5kdaZw_y6vaR334lG2Q5MQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwNTY4NjE1LmpwZw==.webp"
+    },
+    {
+      "category": "Road",
+      "title": "Flatbed operator settles with EEOC over female hiring practices",
+      "description": "A case against a trucking company with operations in Kentucky that goes back more than four years regarding the hiring of female applicants as flatbed truck drivers has come to an end with an out-of-court settlement. The Equal Employment Opportunity Commission",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/flatbed-operator-settles-with-eeoc-over-female-hiring-practices",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/female-driver.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Carriers move planners’ tribal knowledge into AI software",
+      "description": "Planners at Market Express can now cover a colleague's board at lunch because Optym Truckload stores driver preferences that once lived only in one planner's head, James Trendell said. The post Carriers move planners’ tribal knowledge into AI software appeared",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/market-express-fraley-schilling-ai-load-planning",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/FW_T14-12.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Korean Air takes smorgasbord approach to freighter fleet",
+      "description": "Korean Air is the latest customer for the all-new 777-300 converted freighter from AerCap and Israel Aerospace Industries. The post Korean Air takes smorgasbord approach to freighter fleet appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/korean-air-takes-smorgasbord-approach-to-freighter-fleet",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/Korean-777P2F_1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "JSW Infra ventures into dredging; floats JV with Dutch giant Boskalis",
+      "description": "The JV will start business by acquiring a Trailing Suction Hopper Dredger named ‘Beachway’ for up to €24.5 million for strengthening the Company’s marine capabilities and supporting the development of its growing portfolio of port projects across India and als",
+      "source": "ET Infra",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/jsw-infra-ventures-into-dredging-floats-jv-with-dutch-giant-boskalis/136597311",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-941278/136597311.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Judge lets shipper pursue Trinity Logistics over $178K copper theft",
+      "description": "A Minnesota judge dismissed the negligence claim but left open whether Trinity accepted responsibility for transporting 44,000 pounds of copper. The post Judge lets shipper pursue Trinity Logistics over $178K copper theft appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/judge-lets-shipper-pursue-trinity-logistics-over-178k-copper-theft",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/trinity-headquarters-native-1200x628-1.webp?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "San Pedro Bay ports launch new truck voucher program",
+      "description": "The incentive replaces a similar framework and reduces the costs of battery-electric and hydrogen fuel cell vehicles.",
+      "source": "Supply Chain Dive",
+      "date": "09 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/",
+      "image": "https://imgproxy.divecdn.com/VnaWpfwSIzqdih5cLrTwB4czYgop7fFI99_l-0AmqnM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwMjM5NDcwX1BxV3VPY0ouanBn.webp"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Old Dominion Freight Line adds specialized time-sensitive freight service",
+      "description": "The new offering, OD Critical, caters to customers’ unique needs as the industry works to aid data center development.",
+      "source": "Supply Chain Dive",
+      "date": "09 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876697/",
+      "image": "https://imgproxy.divecdn.com/AmBLulS2zFr3ngj41I6b9duHNUaJlXeO3ybr9KRH8MA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDUzMTE5NTU4LmpwZw==.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
+      "description": "Industry groups are urging the agency to delay the Jan. 5 implementation date for new restrictions on foreign importers.",
+      "source": "Supply Chain Dive",
+      "date": "09 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
+      "image": "https://imgproxy.divecdn.com/iZzsMSi2CvccIqEWaK_b0w0iAixszaGr1muCSO_ULHQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzAxNjU0NjA5XzEuanBn.webp"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Carrier1’s Driive: Better Days for Drivers. Better Outcomes for Fleets.",
+      "description": "Carrier1 Founder and CEO Travis Rhyan explains how Driive puts the driver’s day, not the load, at the center of fleet technology, delivering value to both drivers and the carriers they drive for. The post Carrier1’s Driive: Better Days for Drivers. Better Outc",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/carrier1s-driive-better-days-for-drivers-better-outcomes-for-fleets",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/image1.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "THE CAPACITY PURGE",
+      "description": "Which lanes lose trucks next? How federal enforcement is removing truckload capacity, how much has already left, and which regions face the tightest 2027 EXECUTIVE SUMMARYFederal enforcement is now the biggest force on truckload supply. The non-domiciled CDL r",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/the-capacity-purge",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/03/SONAR_Capacity_Purge_Featured_Image.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "JSW Infra wins ₹1,500 crore bid to develop Ramayapatnam Port in Andhra Pradesh",
+      "description": "Ramayapatnam Port is envisaged as a large, multi-cargo, all-weather deep-water port with a planned capacity of about 138.5 million tonnes per annum.",
+      "source": "ET Infra",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/jsw-infra-wins-1500-crore-bid-to-develop-ramayapatnam-port-in-andhra-pradesh/136591759",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-110000/136591759.cms"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "American Outdoor Brands prices tariffs into new products",
+      "description": "The strategy reduces cost pressure on suppliers and gives the outdoor products maker more sourcing flexibility, CEO Brian Murphy said.",
+      "source": "Supply Chain Dive",
+      "date": "09 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/",
+      "image": "https://imgproxy.divecdn.com/iYGbQMCLHUUitgXaIEXP2XofcC8ISshLak49uEOUS_k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BT0JCdWJiYUtuaWZlLmpwZw==.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "STB slates January environmental review meetings for Union Pacific-Norfolk Southern rail merger",
+      "description": "The Surface Transportation Board has started an environmental review of the proposed Union Pacific–Norfolk Southern merger, scheduling 14 public meetings in January. The post STB slates January environmental review meetings for Union Pacific-Norfolk Southern r",
+      "source": "FreightWaves",
+      "date": "09 Dec 2026",
+      "url": "https://www.freightwaves.com/news/stb-slates-january-environmental-review-meetings-for-union-pacific-norfolk-southern-rail-merger",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/union-pacific-train-snowy-mountains.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Cabinet approves Sagarmala 2.0 with ₹8,873 crore outlay",
+      "description": "The 10-year scheme from FY27 to FY36 aims to add 160 MTPA of port capacity, develop five port-linked industrial clusters and strengthen coastal and island infrastructure.",
+      "source": "ET Infra",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/cabinet-approves-sagarmala-2-0-with-8873-crore-outlay/136589840",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1636786/136589840.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Essar Ports set to win ₹5,881 crore greenfield multimodal logistics hub at Dadri",
+      "description": "Essar Ports placed the highest Minimum Guaranteed Revenue Share of ₹2,401 crore to emerge the successful bidder for the biggest multimodal logistics hub in the country, outbidding bigger rivals such as Adani Ports and JSW Infra.",
+      "source": "ET Infra",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/essar-ports-set-to-win-5881-crore-greenfield-multimodal-logistics-hub-at-dadri/136578557",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-276672/136578557.cms"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "FMCSA rejects HOS request, decision awaits on PAMT ask",
+      "description": "One carrier has been denied a request for an exemption from the Federal Motor Carrier Safety Administration (FMCSA) on an Hours of Service-related petition, while another on issues of training drivers for their CDL recently had its comment period closed. The N",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/fmca-rejects-hos-request-decision-awaits-on-pamt-ask",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/pam-2.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Aviation",
+      "title": "Air cargo executive de Bruijn resurfaces at ATSG",
+      "description": "Air Transport Services Group has named Kirsten de Bruijn to lead commercial strategy. She has experience at several major cargo carriers, but her stint at WestJet didn’t end in success. The post Air cargo executive de Bruijn resurfaces at ATSG appeared first o",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/air-cargo-executive-de-bruijn-resurfaces-at-atsg",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/ati-side-view.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Transfix adds AI tool that turns emailed tenders into shipment drafts for brokers",
+      "description": "Transfix has launched Smart Build, an artificial intelligence tool that converts incoming freight tenders into prefilled shipment drafts, aiming to reduce manual data entry for freight brokers. The New York-based freight tech company announced Tuesday, Dec. 1,",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/transfix-adds-ai-tool-that-turns-emailed-tenders-into-shipment-drafts-for-brokers",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/07/Smart_Build_Review_Draft_Shipment.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "SONAR Pricing Power Index Rises to 79 as Rail Volume Surges",
+      "description": "Rail volume climbed to 37,058 loaded containers, its second-highest reading in its history and within 0.2% of the all-time daily high of 37,117 set on November 25. The spot-to-contract spread narrowed to near breakeven, and spot rates climbed to their highest ",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/sonar-pricing-power-index-rises-to-79-as-rail-volume-surges",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/10/13/SONAR-PPI-Header-1200x628-1.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
+      "description": "Trans-Pacific container prices retreat but remain high for the year ahead of expected early Lunar New Year demand. The post Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lunar-new-year-rush",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/werknemer-portofoon-containerschip-havenbedrijf-rotterdam-eric-bakker-juni-2020.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "DoorDash and Wing to bring drone delivery to 7 additional cities",
+      "description": "DoorDash is layering drone service onto its existing delivery infrastructure and plans to expand its reach through a bigger partnership with Wing. The post DoorDash and Wing to bring drone delivery to 7 additional cities appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/doordash-and-wing-to-bring-drone-delivery-to-7-additional-cities",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/DoorDash-drone-delivery-and-Wing_1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Port Watchmen, Driverless Trucks, and the Economics of Labor Supply",
+      "description": "In late October 2026, roughly 250 security guards — “watchmen,” in the union’s own term — at six marine terminals across the Ports of Los Angeles and Long Beach authorized a strike. FreightWaves reported that the watchmen, members of Local 26 of the Internatio",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/port-watchmen-driverless-trucks-and-the-economics-of-labor-supply",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/Featured-image-1200×630@1x.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Protection Means More Than Stopping Theft",
+      "description": "Fleet cameras have long been sold on safety, but the risks fleets face reach well beyond the road. Lytx’s Brendon Hill explains why protection is an umbrella, and why AI is what makes visibility protective The post Protection Means More Than Stopping Theft app",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/protection-means-more-than-stopping-theft",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/2612-400-0399-Non-SEO-Blog-Article-FreightWaves-Protection-Means-More-Than-Stopping-Theft-Hero.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Wabtec launches Forgeworks, targets customers as co-investors in rail innovation platform",
+      "description": "Wabtec's new Forgeworks brand pairs its Advanced Technology Group with customers who co-invest in new products. The post Wabtec launches Forgeworks, targets customers as co-investors in rail innovation platform appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/wabtec-launches-forgeworks-targets-customers-as-co-investors-in-rail-innovation-platform",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/Wabtec_Forgeworks_Pathfinder_600x400.jpg-copy.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Record November as Port of Savannah container throughput jumps 13.6%",
+      "description": "The Port of Savannah handled record container volume in November as Georgia Ports advances major terminal and infrastructure projects. The post Record November as Port of Savannah container throughput jumps 13.6% appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/record-november-as-port-of-savannah-container-throughput-jumps-13-6",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/Screenshot-2026-12-08-at-3.06.52-PM.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Dollar General’s SKU cuts hit 1,600",
+      "description": "The retailer continues its efforts to slash inventory levels and has begun store-specific initiatives to further cut its assortment.",
+      "source": "Supply Chain Dive",
+      "date": "08 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/",
+      "image": "https://imgproxy.divecdn.com/qEIHUgy3xIN-w5KS11wbF89AnOPl9naaq1NR3HhQoA8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTY5NDg2NTM1LmpwZw==.webp"
+    },
+    {
+      "category": "Road",
+      "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
+      "description": "Motive's 2027 outlook found transportation leaders save 11.8 hours a week with AI, the most of any industry, while trailing on field uses like driver safety. The post Trucking leaders save 11.8 hours weekly with AI, Motive survey finds appeared first on Freigh",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/motive-2027-fleet-outlook-ai-survey",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/FW_T15-551.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "FMCSA data woes cloud picture of US trucking capacity",
+      "description": "Questions surrounding the Federal Motor Carrier Safety Administration's registration modernization efforts are complicating efforts to assess trucking capacity and carrier safety. The post FMCSA data woes cloud picture of US trucking capacity appeared first on",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/fmcsa-data-woes-cloud-picture-of-us-trucking-capacity",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/10FMCSA_Motus1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard",
+      "description": "At an I-25 checkpoint in New Mexico, Estrada told an agent he was traveling alone. When he opened the sleeper curtain, the agent could see people inside, according to a federal affidavit. The post Trucker faces up to 10 years after Border Patrol finds 31 migra",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/trucker-faces-up-to-10-years-after-border-patrol-finds-31-migrants-aboard",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/trucks-at-night-1200x628-1.webp?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Diesel prices continue to fall, Chevron’s Wirth doubts ‘new normal’",
+      "description": "The price of ultra low sulfur diesel in commodity markets has fallen 12 of the last 16 trading days, the price of global crude benchmark Brent dropped almost $5.50/barrel in the three days through Monday, but it remains challenging to find an outside voice who",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/diesel-prices-continue-to-fall-chevrons-wirth-doubts-new-normal",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/EIA-Fuel-Template-46.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "The Road to Autonomy presses truck developers on driverless runs",
+      "description": "Truck counts don't matter to Grayson Brulte. The Road to Autonomy founder wants developers to report what share of their runs are driver-out, as robotaxi firms do. The post The Road to Autonomy presses truck developers on driverless runs appeared first on Frei",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/the-road-to-autonomy-driverless-truck-disclosure",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/FW_GAL_T8-718.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "NMFTA evaluates potential mixed-freight rule update",
+      "description": "The association rejected previous dockets following industry feedback, but another review could prompt a decision this December.",
+      "source": "Supply Chain Dive",
+      "date": "08 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/",
+      "image": "https://imgproxy.divecdn.com/stwzN6EQXGCKWPJRzXAJk1PG26G2xGu5g8kTCvL04YA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTUwNjI4MzQ3LmpwZw==.webp"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "5 trends shaping today’s restaurant supply chains",
+      "description": "As freight costs rise and consumer demand changes, restaurant supply chain leaders are prioritizing supplier relationships and collaboration, among other strategies.",
+      "source": "Supply Chain Dive",
+      "date": "08 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/",
+      "image": "https://imgproxy.divecdn.com/Q1D3FGZro_ydlgyFAoDSGMYft5pMgMJtekM_0327FQU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9idXJnZXItc21hbGwuanBn.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "Amazon Shipping to raise rates, surcharges in 2027",
+      "description": "The parcel carrier's upcoming cost increases will land Jan. 5 and feature some similarities to planned hikes from FedEx and UPS, according to pricing experts.",
+      "source": "Supply Chain Dive",
+      "date": "08 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/",
+      "image": "https://imgproxy.divecdn.com/AggeVpVvv92r0nEm9ZVZ2K1If1XyaklYqWJZFthkcdU/g:nowe:0:102/c:1280:723/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMjc0Ny5qcGVn.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "NaBFID and Union Bank of India lend ₹3,166 crore to construct Kakinada Gateway Port",
+      "description": "The Kakinada Gateway Port is expected to start commercial operations in September 2028.",
+      "source": "ET Infra",
+      "date": "08 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/nabfid-and-union-bank-of-india-lend-3166-crore-to-construct-kakinada-gateway-port/136563907",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-4513699/136563907.cms"
+    },
+    {
+      "category": "Road",
+      "title": "Seasonal Freight Capacity: Produce, Imports, and Peak Shipping Months",
+      "description": "What ships when, where it ships from, and what it does to truck capacity A month-by-month guide for shippers built on three years of SONAR tender data (2023–2025), read against the tighter capacity of late 2026 EXECUTIVE SUMMARYEvery freight year runs on the s",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/seasonal-freight-capacity-produce-imports-and-peak-shipping-months",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/03/SONAR_Seasonality_Featured_Image.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Postal services rely more on parcel business even as growth slows",
+      "description": "E-commerce parcel delivery has overtaken mail as the core money-maker at most global postal services, but in 2025 growth slowed down for parcel revenue and volumes, a new report finds. The post Postal services rely more on parcel business even as growth slows ",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/postal-services-rely-more-on-parcel-business-even-as-growth-slows",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/Siuntu-centras-prepared.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Fixing the Yard Management Bottleneck",
+      "description": "Yard management can make or break carrier efficiency. Hear why experts say priority should follow business impact rather than first-come, first-served rules. Gordon Food Service is overhauling its yard and dock management systems to move away from static, pape",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/fixing-the-yard-management-bottleneck",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/07/fwtv-KNwbpeibynw.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Spot Rates vs Tender Rejections: The Gap Explained",
+      "description": "For most of 2026, van spot rates and tender rejections moved in tandem. That correlation has officially broken down as we head into the final stretch of the year. Zach Strickland’s latest analysis shows shippers increasingly leaning on spot markets as a first ",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/spot-rates-vs-tender-rejections-the-gap-explained",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/SONAR-Update-Thumbnail-December-7th.webp?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "The Golden Age of Freight Brokerage is Dead",
+      "description": "The golden age of freight brokerage startups is over. Over the last 20 years, we saw the birth of modern freight brokerages scaling rapidly to billion-dollar revenues. Today, out of 25,000 brokers, only 850 hit $35M+ in gross revenue. Thom Albrecht joins Freig",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/the-golden-age-of-freight-brokerage-is-dead",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/07/fwtv-LeQjZmF4Sd4.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "AI agents move warehouse inventory without human sign-off",
+      "description": "The MIT and Mecalux survey of 1,967 warehouse executives shows how much authority AI agents already hold over stock, data, and task order, most less than a year into their current stage. The post AI agents move warehouse inventory without human sign-off appear",
+      "source": "FreightWaves",
+      "date": "08 Dec 2026",
+      "url": "https://www.freightwaves.com/news/mit-mecalux-ai-agents-warehouse-inventory",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/07/FW_GAL_T3-699.jpg?w=300&h=300&crop=1"
+    }
+  ]
 }
