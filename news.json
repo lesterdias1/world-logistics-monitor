@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T12:37:29.849268+00:00",
+  "updated_at": "2026-12-10T12:42:08.879455+00:00",
   "articles": [
     {
       "category": "Supply Chain",
@@ -9,6 +9,15 @@
       "date": "10 Dec 2026",
       "url": "https://splash247.com/rene-kofod-olsen-steps-down-as-v-group-ceo/",
       "image": "https://splash247.com/wp-content/uploads/2026/12/Rene-Kofod-Olsen.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Airbus plans to expand beyond H125 fuselage production in India to win Light Multirole Helicopters’ bid",
+      "description": "Indian military through the Light Multirole Helicopters (LMRH) procurement programme is planning to meet the requirement of a new-generation of light utility helicopters which can replace the Cheetah and Chetak choppers which had entered in the services in the",
+      "source": "ET Infra · Aviation",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/airbus-plans-to-expand-beyond-h125-fuselage-production-in-india-to-win-light-multirole-helicopters-bid/136623696",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-123225/136623696.cms"
     },
     {
       "category": "Shipping",
@@ -27,6 +36,15 @@
       "date": "10 Dec 2026",
       "url": "https://splash247.com/tgs-expands-namibia-exploration-push-with-new-seismic-campaign/",
       "image": "https://splash247.com/wp-content/uploads/2022/11/Ramform-Hyperion.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "RVNL signs MoU with BEL to explore opportunities in rail electronics, power systems and AI",
+      "description": "The proposed partnership will cover railways and metro rail electronics, power electronics, electric propulsion systems, train control and management system software, IT, cybersecurity and AI-based projects.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/rvnl-signs-mou-with-bel-to-explore-opportunities-in-rail-electronics-power-systems-and-ai/136621318",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-887341/136621318.cms"
     },
     {
       "category": "Shipping",
@@ -50,7 +68,7 @@
       "category": "Shipping",
       "title": "Kerala revises land locations for Vizhinjam port-led industrialisation",
       "description": "The Kerala government's recent decision to revise the land acquisition for the Vizhinjam International Seaport now targets 230 acres in Vizhinjam, Kollayil, and Neyyattinkara.",
-      "source": "ET Infra",
+      "source": "ET Infra · Ports & Shipping",
       "date": "10 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-revises-land-locations-for-vizhinjam-port-led-industrialisation/136619753",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-135654/136619753.cms"
@@ -74,6 +92,42 @@
       "image": "https://splash247.com/wp-content/uploads/2026/04/Ernst-Russ-tanker.jpg"
     },
     {
+      "category": "Rail",
+      "title": "Indian Railways to extend PNG to 1.5 lakh homes in first phase; ₹200 cr earmarked for rollout",
+      "description": "The Indian Railways is taking a significant step towards sustainability by planning to supply piped natural gas to 1.52 lakh households across 29 divisions.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/railways-to-extend-png-to-1-5-lakh-homes-in-first-phase-200-cr-earmarked-for-rollout/136618986",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-331916/136618986.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "South Western Railway to add 90 more ATVM facilitators to meet ticketing demand",
+      "description": "The facilitators will issue unreserved or general tickets through ATVM machines on a recharge bonus basis for a period of two years, which can be extended by another year.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-western-railway-to-add-90-more-atvm-facilitators-to-meet-ticketing-demand/136615044",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-564039/136615044.cms"
+    },
+    {
+      "category": "Road",
+      "title": "MLFF implementation on NHs to add ₹15,000 crore to NHAI's kitty: Gadkari",
+      "description": "The Union Minister of Road Transport and Highways has revealed the launch of a multi-lane free flow tolling system, which is projected to raise an impressive ₹15,000 crore in annual revenue for the NHAI.",
+      "source": "ET Infra · Roads & Highways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/mlff-implementation-on-nhs-to-add-15000-crore-to-nhais-kitty-gadkari/136618581",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-60630/136618581.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Ahilyanagar-Beed-Parli Vaijnath railway project to complete by Jan 2027 for direct Mumbai connectivity",
+      "description": "Chhatrapati Sambhajinagar has set a completion target of January 2027 for its rail project, as highlighted by Deputy Chief Minister Sunetra Pawar. The focus is on swiftly finalizing the link from Sirsala to Parli.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/ahilyanagar-beed-parli-vaijnath-railway-project-to-complete-by-jan-2027-for-direct-mumbai-connectivity/136618302",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-573880/136618302.cms"
+    },
+    {
       "category": "Supply Chain",
       "title": "Belgium sets date for relaunch of 700MW offshore wind tender",
       "description": "Belgium is set to relaunch the tender for the first offshore wind development within its Princess Elisabeth zone on December 21 following an overhaul of the project’s regulatory and commercial framework. Federal energy minister Mathieu Bihet announced the date",
@@ -81,6 +135,15 @@
       "date": "10 Dec 2026",
       "url": "https://splash247.com/belgium-sets-date-for-relaunch-of-700mw-offshore-wind-tender/",
       "image": "https://splash247.com/wp-content/uploads/2025/10/Hai-Long-offshore-wind-IOG-Wind.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "South Coast Railway targets 150 MT freight loading by FY30, ₹1.25 lakh cr projects underway",
+      "description": "SCoR General Manager Sandeep Mathur highlighted the station redevelopment works under way at five key stations - Visakhapatnam, Vijayawada, Tirupati, Nellore and Rajahmundry.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-coast-railway-targets-150-mt-freight-loading-by-fy30-1-25-lakh-cr-projects-underway/136615068",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-369168/136615068.cms"
     },
     {
       "category": "Shipping",
@@ -99,6 +162,87 @@
       "date": "10 Dec 2026",
       "url": "https://splash247.com/damico-fixes-tanker-pair-on-bumper-rates/",
       "image": "https://splash247.com/wp-content/uploads/2021/10/damico.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "SpiceJet extends flight cancellations till December 17 amid deepening crisis: Sources",
+      "description": "Crisis-hit SpiceJet has extended the cancellation of its scheduled flights until December 17. The airline previously suspended services from December 5 to 10 and is now only operating chartered flights.",
+      "source": "ET Infra · Aviation",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/spicejet-extends-flight-cancellations-till-december-17-amid-deepening-crisis-sources/136617399",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-82492/136617399.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Northern Railway's Jammu division cuts freight rates by up to 23.92% on 7 J&K routes",
+      "description": "The rate rationalisation covers the transportation of cement, gypsum, POP and minerals, with the maximum reduction of ₹717 per tonne on the Shaheed Captain Tushar Mahajan-ICD Birganj route, a railway spokesman said.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railways-jammu-division-cuts-freight-rates-by-up-to-23-92-on-7-jk-routes/136615082",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-206726/136615082.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "DGCA probes SpiceJet's six operational aircraft, asks airline to halt new bookings",
+      "description": "India’s Directorate General of Civil Aviation is investigating SpiceJet's maintenance practices and has restricted new bookings. The airline has suspended scheduled flights to stabilize operations due to financial challenges and rising fuel costs.",
+      "source": "ET Infra · Aviation",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/dgca-probes-spicejets-six-operational-aircraft-asks-airline-to-halt-new-bookings/136615401",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-134380/136615401.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Central Railway extends traffic, power blocks for CSMT redevelopment",
+      "description": "The existing block, which was scheduled to end on December 16, has been extended till January 15, while a fresh block on Washing Line No. 8 will continue till December 28, starting December 8, Central Railway's Chief Public Relations Officer Swapnil Nila said.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-extends-traffic-power-blocks-for-csmt-redevelopment/136615091",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-216888/136615091.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "Mysuru MP reviews airport projects, prioritises runway expansion",
+      "description": "Mysore MP Yaduveer Wadiyar chaired a meeting to review ongoing infrastructure works and future projects for Mysuru Airport. The committee discussed enhancing air connectivity and improving various airport facilities to accommodate larger aircraft.",
+      "source": "ET Infra · Aviation",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/mysuru-mp-reviews-airport-projects-prioritises-runway-expansion/136612256",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1641794/136612256.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "SpiceJet shares suspended on BSE over regulatory non-compliance",
+      "description": "The action follows the airline's failure to comply with financial reporting requirements for the March and June 2026 quarters, amid mounting losses, an auditor exit and operational challenges.",
+      "source": "ET Infra · Aviation",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/spicejet-shares-suspended-on-bse-over-regulatory-non-compliance/136612173",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-204722/136612173.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "Indian-origin businessman expresses interest in investing in SpiceJet",
+      "description": "SpiceJet has paused its flight operations while it seeks out potential investors to ensure financial stability. The Directorate General of Civil Aviation is conducting an audit on six aircraft in the fleet.",
+      "source": "ET Infra · Aviation",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/indian-origin-businessman-expresses-interest-in-investing-in-spicejet/136609695",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-108105/136609695.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "New Zealand warns Airbus operators of faulty fire switches on over 13,000 aircraft affecting engine safety",
+      "description": "New Zealand's aviation safety investigators have issued a crucial warning about faulty fire pushbutton switches in Airbus planes. These defective switches pose a serious risk of uncommanded engine shutdowns while airborne.",
+      "source": "ET Infra · Aviation",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/new-zealand-warns-airbus-operators-of-faulty-fire-switches-on-over-13000-aircraft-affecting-engine-safety/136609673",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-35718/136609673.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "System failure disrupts over 100 domestic flights in Japan",
+      "description": "A technical glitch with a global airline ticketing system caused major chaos at airports all over Japan, affecting over 100 domestic flights.",
+      "source": "ET Infra · Aviation",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/system-failure-disrupts-over-100-domestic-flights-in-japan/136609538",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1529258/136609538.cms"
     },
     {
       "category": "Supply Chain",
@@ -203,7 +347,7 @@
       "category": "Shipping",
       "title": "JSW Infra ventures into dredging; floats JV with Dutch giant Boskalis",
       "description": "The JV will start business by acquiring a Trailing Suction Hopper Dredger named ‘Beachway’ for up to €24.5 million for strengthening the Company’s marine capabilities and supporting the development of its growing portfolio of port projects across India and als",
-      "source": "ET Infra",
+      "source": "ET Infra · Ports & Shipping",
       "date": "09 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/jsw-infra-ventures-into-dredging-floats-jv-with-dutch-giant-boskalis/136597311",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-941278/136597311.cms"
@@ -218,7 +362,7 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/trinity-headquarters-native-1200x628-1.webp?w=300&h=300&crop=1"
     },
     {
-      "category": "Road",
+      "category": "Supply Chain",
       "title": "San Pedro Bay ports launch new truck voucher program",
       "description": "The incentive replaces a similar framework and reduces the costs of battery-electric and hydrogen fuel cell vehicles.",
       "source": "Supply Chain Dive",
@@ -236,13 +380,22 @@
       "image": "https://imgproxy.divecdn.com/AmBLulS2zFr3ngj41I6b9duHNUaJlXeO3ybr9KRH8MA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDUzMTE5NTU4LmpwZw==.webp"
     },
     {
-      "category": "Shipping",
+      "category": "Supply Chain",
       "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
       "description": "Industry groups are urging the agency to delay the Jan. 5 implementation date for new restrictions on foreign importers.",
       "source": "Supply Chain Dive",
       "date": "09 Dec 2026",
       "url": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
       "image": "https://imgproxy.divecdn.com/iZzsMSi2CvccIqEWaK_b0w0iAixszaGr1muCSO_ULHQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzAxNjU0NjA5XzEuanBn.webp"
+    },
+    {
+      "category": "Road",
+      "title": "Karamana-Kaliyikkavila road second phase to get sanction soon: Keralam CM",
+      "description": "The conflicting proposals had held up a final decision, Chief minister V D Satheesan said, adding that the project could move forward with administrative sanctions and subsequent procedures as soon as the issue was settled.",
+      "source": "ET Infra · Roads & Highways",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/karamana-kaliyikkavila-road-second-phase-to-get-sanction-soon-keralam-cm/136595657",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-4683274/136595657.cms"
     },
     {
       "category": "Supply Chain",
@@ -263,10 +416,64 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/03/SONAR_Capacity_Purge_Featured_Image.png?w=300&h=300&crop=1"
     },
     {
+      "category": "Rail",
+      "title": "Kalupur bullet train station takes shape with kite-inspired facade",
+      "description": "The 38,000 m2 facility, being constructed above Western Railway platform Nos. 10, 11 and 12, will allow passengers to interchange between bullet trains, regular trains and the Metro through dedicated connections.",
+      "source": "ET Infra · Railways",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/kalupur-bullet-train-station-takes-shape-with-kite-inspired-facade/136595413",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1044692/136595413.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Central Railway proposes 18 special train trips on Nagpur-Mumbai, Pune routes for winter rush",
+      "description": "The Lokmanya Tilak Terminus (LTT)-Nagpur bi-weekly superfast special (01089) will depart from LTT at 9.45pm on December 24, 27 and 31 and reach Nagpur at 12.10pm the following day.",
+      "source": "ET Infra · Railways",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-proposes-18-special-train-trips-on-nagpur-mumbai-pune-routes-for-winter-rush/136594924",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-275332/136594924.cms"
+    },
+    {
+      "category": "Road",
+      "title": "Construction sector revenue likely to grow 9-11% in FY27 on stronger execution: ICRA",
+      "description": "Non-road projects are driving the recovery, while diversified contractors are better placed to sustain growth; operating margins are expected to remain range-bound at 10.3-10.8 per cent.",
+      "source": "ET Infra · Roads & Highways",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/construction-sector-revenue-likely-to-grow-9-11-in-fy27-on-stronger-execution-icra/136594676",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-2078459/136594676.cms"
+    },
+    {
+      "category": "Road",
+      "title": "Govt proposes to allow institutional investors to bid for highway projects under HAM model",
+      "description": "The Ministry of Road Transport and Highways is proposing changes to the bidding process for highway projects.",
+      "source": "ET Infra · Roads & Highways",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/govt-proposes-to-allow-institutional-investors-to-bid-for-highway-projects-under-ham-model/136594833",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-98465/136594833.cms"
+    },
+    {
+      "category": "Road",
+      "title": "NHAI plans ₹51.84 crore revamp of bridges on Edappally-Aroor NH 66 corridor",
+      "description": "The National Highways Authority of India is set to launch an extensive project aimed at enhancing the bridges along the Edappally-Vyttila-Aroor corridor.",
+      "source": "ET Infra · Roads & Highways",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/nhai-plans-51-84-crore-revamp-of-bridges-on-edappally-aroor-nh-66-corridor/136594429",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-2838030/136594429.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Cabinet okays ₹5,451 crore railway multitracking project across West Bengal, Jharkhand",
+      "description": "The 59 km project includes two additional railway lines between Gumani and Malda Town and a new bridge across the Ganga.",
+      "source": "ET Infra · Railways",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/cabinet-okays-5451-crore-railway-multitracking-project-across-west-bengal-jharkhand/136593975",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-4447835/136593975.cms"
+    },
+    {
       "category": "Shipping",
       "title": "JSW Infra wins ₹1,500 crore bid to develop Ramayapatnam Port in Andhra Pradesh",
       "description": "Ramayapatnam Port is envisaged as a large, multi-cargo, all-weather deep-water port with a planned capacity of about 138.5 million tonnes per annum.",
-      "source": "ET Infra",
+      "source": "ET Infra · Ports & Shipping",
       "date": "09 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/jsw-infra-wins-1500-crore-bid-to-develop-ramayapatnam-port-in-andhra-pradesh/136591759",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-110000/136591759.cms"
@@ -281,6 +488,15 @@
       "image": "https://imgproxy.divecdn.com/iYGbQMCLHUUitgXaIEXP2XofcC8ISshLak49uEOUS_k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BT0JCdWJiYUtuaWZlLmpwZw==.webp"
     },
     {
+      "category": "Rail",
+      "title": "Jammu railway division earns ₹14.03 crore from scrap disposal since September",
+      "description": "The division generated ₹14,02,95,692 from the disposal of scrap, while 3,431.32 metric tonnes of scrap and six unserviceable vehicles were disposed of during the current financial year from April to December, officials said.",
+      "source": "ET Infra · Railways",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/jammu-railway-division-earns-14-03-crore-from-scrap-disposal-since-september/136590587",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-187464/136590587.cms"
+    },
+    {
       "category": "Shipping",
       "title": "STB slates January environmental review meetings for Union Pacific-Norfolk Southern rail merger",
       "description": "The Surface Transportation Board has started an environmental review of the proposed Union Pacific–Norfolk Southern merger, scheduling 14 public meetings in January. The post STB slates January environmental review meetings for Union Pacific-Norfolk Southern r",
@@ -293,253 +509,37 @@
       "category": "Shipping",
       "title": "Cabinet approves Sagarmala 2.0 with ₹8,873 crore outlay",
       "description": "The 10-year scheme from FY27 to FY36 aims to add 160 MTPA of port capacity, develop five port-linked industrial clusters and strengthen coastal and island infrastructure.",
-      "source": "ET Infra",
+      "source": "ET Infra · Ports & Shipping",
       "date": "09 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/cabinet-approves-sagarmala-2-0-with-8873-crore-outlay/136589840",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-1636786/136589840.cms"
     },
     {
-      "category": "Shipping",
-      "title": "Essar Ports set to win ₹5,881 crore greenfield multimodal logistics hub at Dadri",
-      "description": "Essar Ports placed the highest Minimum Guaranteed Revenue Share of ₹2,401 crore to emerge the successful bidder for the biggest multimodal logistics hub in the country, outbidding bigger rivals such as Adani Ports and JSW Infra.",
-      "source": "ET Infra",
+      "category": "Aviation",
+      "title": "India to require 3,480 new aircraft, 1.6 lakh aviation professionals by 2045: Airbus",
+      "description": "The aircraft manufacturer projects 8.2% annual growth in India's air traffic over the next 20 years, with fleet expansion, 200 additional airports and rising demand for aviation services expected to drive the sector's growth.",
+      "source": "ET Infra · Aviation",
       "date": "09 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/essar-ports-set-to-win-5881-crore-greenfield-multimodal-logistics-hub-at-dadri/136578557",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-276672/136578557.cms"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "FMCSA rejects HOS request, decision awaits on PAMT ask",
-      "description": "One carrier has been denied a request for an exemption from the Federal Motor Carrier Safety Administration (FMCSA) on an Hours of Service-related petition, while another on issues of training drivers for their CDL recently had its comment period closed. The N",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/fmca-rejects-hos-request-decision-awaits-on-pamt-ask",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/pam-2.jpg?w=300&h=300&crop=1"
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/india-to-require-3480-new-aircraft-1-6-lakh-aviation-professionals-by-2045-airbus/136589835",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-450108/136589835.cms"
     },
     {
       "category": "Aviation",
-      "title": "Air cargo executive de Bruijn resurfaces at ATSG",
-      "description": "Air Transport Services Group has named Kirsten de Bruijn to lead commercial strategy. She has experience at several major cargo carriers, but her stint at WestJet didn’t end in success. The post Air cargo executive de Bruijn resurfaces at ATSG appeared first o",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/air-cargo-executive-de-bruijn-resurfaces-at-atsg",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/ati-side-view.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Transfix adds AI tool that turns emailed tenders into shipment drafts for brokers",
-      "description": "Transfix has launched Smart Build, an artificial intelligence tool that converts incoming freight tenders into prefilled shipment drafts, aiming to reduce manual data entry for freight brokers. The New York-based freight tech company announced Tuesday, Dec. 1,",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/transfix-adds-ai-tool-that-turns-emailed-tenders-into-shipment-drafts-for-brokers",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/07/Smart_Build_Review_Draft_Shipment.png?w=300&h=300&crop=1"
+      "title": "More airports, fewer wings: Inside India’s aviation squeeze amid SpiceJet crisis",
+      "description": "Even as India more than doubled its airports to 166 since 2014, most of the domestic flyers are now left with just IndiGo and Tata Group-run airlines.",
+      "source": "ET Infra · Aviation",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/more-airports-fewer-wings-inside-indias-aviation-squeeze-amid-spicejet-crisis/freeform/136554315/",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-120653/136554315.cms"
     },
     {
       "category": "Road",
-      "title": "SONAR Pricing Power Index Rises to 79 as Rail Volume Surges",
-      "description": "Rail volume climbed to 37,058 loaded containers, its second-highest reading in its history and within 0.2% of the all-time daily high of 37,117 set on November 25. The spot-to-contract spread narrowed to near breakeven, and spot rates climbed to their highest ",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/sonar-pricing-power-index-rises-to-79-as-rail-volume-surges",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/10/13/SONAR-PPI-Header-1200x628-1.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
-      "description": "Trans-Pacific container prices retreat but remain high for the year ahead of expected early Lunar New Year demand. The post Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lunar-new-year-rush",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/werknemer-portofoon-containerschip-havenbedrijf-rotterdam-eric-bakker-juni-2020.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "DoorDash and Wing to bring drone delivery to 7 additional cities",
-      "description": "DoorDash is layering drone service onto its existing delivery infrastructure and plans to expand its reach through a bigger partnership with Wing. The post DoorDash and Wing to bring drone delivery to 7 additional cities appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/doordash-and-wing-to-bring-drone-delivery-to-7-additional-cities",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/DoorDash-drone-delivery-and-Wing_1.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "Port Watchmen, Driverless Trucks, and the Economics of Labor Supply",
-      "description": "In late October 2026, roughly 250 security guards — “watchmen,” in the union’s own term — at six marine terminals across the Ports of Los Angeles and Long Beach authorized a strike. FreightWaves reported that the watchmen, members of Local 26 of the Internatio",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/port-watchmen-driverless-trucks-and-the-economics-of-labor-supply",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/Featured-image-1200×630@1x.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Protection Means More Than Stopping Theft",
-      "description": "Fleet cameras have long been sold on safety, but the risks fleets face reach well beyond the road. Lytx’s Brendon Hill explains why protection is an umbrella, and why AI is what makes visibility protective The post Protection Means More Than Stopping Theft app",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/protection-means-more-than-stopping-theft",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/2612-400-0399-Non-SEO-Blog-Article-FreightWaves-Protection-Means-More-Than-Stopping-Theft-Hero.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Wabtec launches Forgeworks, targets customers as co-investors in rail innovation platform",
-      "description": "Wabtec's new Forgeworks brand pairs its Advanced Technology Group with customers who co-invest in new products. The post Wabtec launches Forgeworks, targets customers as co-investors in rail innovation platform appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/wabtec-launches-forgeworks-targets-customers-as-co-investors-in-rail-innovation-platform",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/Wabtec_Forgeworks_Pathfinder_600x400.jpg-copy.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Record November as Port of Savannah container throughput jumps 13.6%",
-      "description": "The Port of Savannah handled record container volume in November as Georgia Ports advances major terminal and infrastructure projects. The post Record November as Port of Savannah container throughput jumps 13.6% appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/record-november-as-port-of-savannah-container-throughput-jumps-13-6",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/Screenshot-2026-12-08-at-3.06.52-PM.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Dollar General’s SKU cuts hit 1,600",
-      "description": "The retailer continues its efforts to slash inventory levels and has begun store-specific initiatives to further cut its assortment.",
-      "source": "Supply Chain Dive",
-      "date": "08 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/",
-      "image": "https://imgproxy.divecdn.com/qEIHUgy3xIN-w5KS11wbF89AnOPl9naaq1NR3HhQoA8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTY5NDg2NTM1LmpwZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
-      "description": "Motive's 2027 outlook found transportation leaders save 11.8 hours a week with AI, the most of any industry, while trailing on field uses like driver safety. The post Trucking leaders save 11.8 hours weekly with AI, Motive survey finds appeared first on Freigh",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/motive-2027-fleet-outlook-ai-survey",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/FW_T15-551.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "FMCSA data woes cloud picture of US trucking capacity",
-      "description": "Questions surrounding the Federal Motor Carrier Safety Administration's registration modernization efforts are complicating efforts to assess trucking capacity and carrier safety. The post FMCSA data woes cloud picture of US trucking capacity appeared first on",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/fmcsa-data-woes-cloud-picture-of-us-trucking-capacity",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/10FMCSA_Motus1.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard",
-      "description": "At an I-25 checkpoint in New Mexico, Estrada told an agent he was traveling alone. When he opened the sleeper curtain, the agent could see people inside, according to a federal affidavit. The post Trucker faces up to 10 years after Border Patrol finds 31 migra",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/trucker-faces-up-to-10-years-after-border-patrol-finds-31-migrants-aboard",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/trucks-at-night-1200x628-1.webp?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Diesel prices continue to fall, Chevron’s Wirth doubts ‘new normal’",
-      "description": "The price of ultra low sulfur diesel in commodity markets has fallen 12 of the last 16 trading days, the price of global crude benchmark Brent dropped almost $5.50/barrel in the three days through Monday, but it remains challenging to find an outside voice who",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/diesel-prices-continue-to-fall-chevrons-wirth-doubts-new-normal",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/EIA-Fuel-Template-46.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "The Road to Autonomy presses truck developers on driverless runs",
-      "description": "Truck counts don't matter to Grayson Brulte. The Road to Autonomy founder wants developers to report what share of their runs are driver-out, as robotaxi firms do. The post The Road to Autonomy presses truck developers on driverless runs appeared first on Frei",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/the-road-to-autonomy-driverless-truck-disclosure",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/FW_GAL_T8-718.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "NMFTA evaluates potential mixed-freight rule update",
-      "description": "The association rejected previous dockets following industry feedback, but another review could prompt a decision this December.",
-      "source": "Supply Chain Dive",
-      "date": "08 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/",
-      "image": "https://imgproxy.divecdn.com/stwzN6EQXGCKWPJRzXAJk1PG26G2xGu5g8kTCvL04YA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTUwNjI4MzQ3LmpwZw==.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "5 trends shaping today’s restaurant supply chains",
-      "description": "As freight costs rise and consumer demand changes, restaurant supply chain leaders are prioritizing supplier relationships and collaboration, among other strategies.",
-      "source": "Supply Chain Dive",
-      "date": "08 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/",
-      "image": "https://imgproxy.divecdn.com/Q1D3FGZro_ydlgyFAoDSGMYft5pMgMJtekM_0327FQU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9idXJnZXItc21hbGwuanBn.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "Amazon Shipping to raise rates, surcharges in 2027",
-      "description": "The parcel carrier's upcoming cost increases will land Jan. 5 and feature some similarities to planned hikes from FedEx and UPS, according to pricing experts.",
-      "source": "Supply Chain Dive",
-      "date": "08 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/",
-      "image": "https://imgproxy.divecdn.com/AggeVpVvv92r0nEm9ZVZ2K1If1XyaklYqWJZFthkcdU/g:nowe:0:102/c:1280:723/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMjc0Ny5qcGVn.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "NaBFID and Union Bank of India lend ₹3,166 crore to construct Kakinada Gateway Port",
-      "description": "The Kakinada Gateway Port is expected to start commercial operations in September 2028.",
-      "source": "ET Infra",
-      "date": "08 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/nabfid-and-union-bank-of-india-lend-3166-crore-to-construct-kakinada-gateway-port/136563907",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-4513699/136563907.cms"
-    },
-    {
-      "category": "Road",
-      "title": "Seasonal Freight Capacity: Produce, Imports, and Peak Shipping Months",
-      "description": "What ships when, where it ships from, and what it does to truck capacity A month-by-month guide for shippers built on three years of SONAR tender data (2023–2025), read against the tighter capacity of late 2026 EXECUTIVE SUMMARYEvery freight year runs on the s",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/seasonal-freight-capacity-produce-imports-and-peak-shipping-months",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/03/SONAR_Seasonality_Featured_Image.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Postal services rely more on parcel business even as growth slows",
-      "description": "E-commerce parcel delivery has overtaken mail as the core money-maker at most global postal services, but in 2025 growth slowed down for parcel revenue and volumes, a new report finds. The post Postal services rely more on parcel business even as growth slows ",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/postal-services-rely-more-on-parcel-business-even-as-growth-slows",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/Siuntu-centras-prepared.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Fixing the Yard Management Bottleneck",
-      "description": "Yard management can make or break carrier efficiency. Hear why experts say priority should follow business impact rather than first-come, first-served rules. Gordon Food Service is overhauling its yard and dock management systems to move away from static, pape",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/fixing-the-yard-management-bottleneck",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/07/fwtv-KNwbpeibynw.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Spot Rates vs Tender Rejections: The Gap Explained",
-      "description": "For most of 2026, van spot rates and tender rejections moved in tandem. That correlation has officially broken down as we head into the final stretch of the year. Zach Strickland’s latest analysis shows shippers increasingly leaning on spot markets as a first ",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/spot-rates-vs-tender-rejections-the-gap-explained",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/08/SONAR-Update-Thumbnail-December-7th.webp?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "The Golden Age of Freight Brokerage is Dead",
-      "description": "The golden age of freight brokerage startups is over. Over the last 20 years, we saw the birth of modern freight brokerages scaling rapidly to billion-dollar revenues. Today, out of 25,000 brokers, only 850 hit $35M+ in gross revenue. Thom Albrecht joins Freig",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/the-golden-age-of-freight-brokerage-is-dead",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/07/fwtv-LeQjZmF4Sd4.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "AI agents move warehouse inventory without human sign-off",
-      "description": "The MIT and Mecalux survey of 1,967 warehouse executives shows how much authority AI agents already hold over stock, data, and task order, most less than a year into their current stage. The post AI agents move warehouse inventory without human sign-off appear",
-      "source": "FreightWaves",
-      "date": "08 Dec 2026",
-      "url": "https://www.freightwaves.com/news/mit-mecalux-ai-agents-warehouse-inventory",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/07/FW_GAL_T3-699.jpg?w=300&h=300&crop=1"
+      "title": "High-traffic national highway toll plazas to get priority for barrierless tolling",
+      "description": "National highway toll plazas that experience high traffic delays will soon implement barrierless tolling for efficiency. Two toll plazas in Bengaluru, Bangalore Electronic City and Attibele, will receive this priority initiative.",
+      "source": "ET Infra · Roads & Highways",
+      "date": "09 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/high-traffic-national-highway-toll-plazas-to-get-priority-for-barrierless-tolling/136584657",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-151570/136584657.cms"
     }
   ]
 }
