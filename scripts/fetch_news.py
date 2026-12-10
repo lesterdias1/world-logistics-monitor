@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Collect logistics headlines from publisher RSS/Atom feeds into news.json."""
-import json, re, html
+import json, re, html\nfrom calendar import timegm
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -65,7 +65,7 @@ def main():
                 })
         except Exception as exc:
             print(f"Feed failed: {source}: {exc}")
-    collected.sort(key=lambda a: a["date"], reverse=True)
+    collected.sort(key=lambda a: a["_sort"], reverse=True)\n    for article in collected: article.pop("_sort", None)
     if not collected and OUTPUT.exists():
         print("No feeds responded; keeping previous news.json unchanged.")
         return
