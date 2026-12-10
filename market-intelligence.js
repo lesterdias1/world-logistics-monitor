@@ -64,7 +64,7 @@ async function load(){
   $("miUpdated").textContent=updated&&!Number.isNaN(updated.valueOf())?"Feed updated "+updated.toLocaleString():"Feed timestamp unavailable";
   $("miFeedStatus").textContent=state.articles.length+" stories · "+new Set(state.articles.map(a=>a.source).filter(Boolean)).size+" publishers";
  }catch(error){state.articles=[];$("miUpdated").textContent="News feed unavailable";$("miFeedStatus").textContent="Could not load news.json"}
- renderMetrics();renderThemes();renderArticles();
+ renderMetrics();renderThemes();renderArticles();document.dispatchEvent(new Event("wlm-news-loaded"));
 }
 load();
 
@@ -211,7 +211,7 @@ async function loadDisruptionTracker(){
    foot.append(source,link);card.append(meta,title,desc,foot);newsEl.append(card);
   });
  }
- renderList();renderNews();
+ renderList();renderNews();document.addEventListener("wlm-news-loaded",()=>{renderList();renderNews()});
  if(!window.L||!window.L.map){mapEl.innerHTML='<div class="loading-card">The map library could not be loaded. Route summaries remain available beside it.</div>';return}
  const map=L.map(mapEl,{scrollWheelZoom:false,worldCopyJump:true}).setView([19,15],2);
  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom:8}).addTo(map);
