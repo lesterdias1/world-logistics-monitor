@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-10T13:24:03.993671+00:00",
+  "updated_at": "2026-12-10T14:40:34.517437+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Six transportation firms file for bankruptcy as year-end nears",
+      "description": "Six transportation and logistics companies with a combined reported fleet of more than 100 trucks have filed for Chapter 11 bankruptcy protection in the opening days of December. The post Six transportation firms file for bankruptcy as year-end nears appeared ",
+      "source": "FreightWaves",
+      "date": "10 Dec 2026",
+      "url": "https://www.freightwaves.com/news/six-transportation-firms-file-for-bankruptcy-as-year-end-nears",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/2Foster-Cavniness_truck2.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Shipping",
       "title": "BGP seismic vessel back at work offshore Uruguay",
@@ -20,6 +29,15 @@
       "image": "https://splash247.com/wp-content/uploads/2026/12/Rene-Kofod-Olsen.jpg"
     },
     {
+      "category": "Shipping",
+      "title": "Arctic Transit Shipping on Russia’s Northern Sea Route Doubles as Container Shipping Expands",
+      "description": "Cargo volumes transported through Russia's Northern Sea Route (NSR) nearly doubled in 2026, while container shipping made a significant step forward with the first publicly announced seasonal Asia-Europe schedules and a growing number of international voyages.",
+      "source": "gCaptain",
+      "date": "10 Dec 2026",
+      "url": "https://gcaptain.com/arctic-transit-shipping-on-russias-northern-sea-route-doubles-as-container-shipping-expands/",
+      "image": ""
+    },
+    {
       "category": "Aviation",
       "title": "Airbus plans to expand beyond H125 fuselage production in India to win Light Multirole Helicopters’ bid",
       "description": "Indian military through the Light Multirole Helicopters (LMRH) procurement programme is planning to meet the requirement of a new-generation of light utility helicopters which can replace the Cheetah and Chetak choppers which had entered in the services in the",
@@ -27,6 +45,15 @@
       "date": "10 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/aviation/airbus-plans-to-expand-beyond-h125-fuselage-production-in-india-to-win-light-multirole-helicopters-bid/136623696",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-123225/136623696.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
+      "description": "More tankers planning to pick up oil just outside the Strait of Hormuz are staying away from the area, a sign that an uptick in attacks on ships may be rattling owners and disrupting the shuttle trade.",
+      "source": "gCaptain",
+      "date": "10 Dec 2026",
+      "url": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -425,24 +452,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/FW_T14-12.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "CENTCOM Says 4,500 Ships Have Transited Hormuz Under U.S. Military Protection",
-      "description": "U.S. Central Command (CENTCOM) says approximately 4,500 commercial vessels have transited the Strait of Hormuz under American military protection in recent months, including tankers transporting more than two billion barrels...",
-      "source": "gCaptain",
-      "date": "09 Dec 2026",
-      "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Korean Air takes smorgasbord approach to freighter fleet",
-      "description": "Korean Air is the latest customer for the all-new 777-300 converted freighter from AerCap and Israel Aerospace Industries. The post Korean Air takes smorgasbord approach to freighter fleet appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "09 Dec 2026",
-      "url": "https://www.freightwaves.com/news/korean-air-takes-smorgasbord-approach-to-freighter-fleet",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/Korean-777P2F_1.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Supply Chain",
       "title": "Busy US project sector has little room to absorb legislation windfall",
       "description": "Permitting legislation signed into law by President Trump on 3 December charts a faster route for large infrastructure development projects, like data centres and power plants – but the logistics sector has its hands full with energy and data centre jobs. The ",
@@ -504,15 +513,6 @@
       "date": "09 Dec 2026",
       "url": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/",
       "image": "https://imgproxy.divecdn.com/iYGbQMCLHUUitgXaIEXP2XofcC8ISshLak49uEOUS_k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BT0JCdWJiYUtuaWZlLmpwZw==.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "Yamal LNG Delivers 200th Cargo to EU as Import Ban Approaches",
-      "description": "Russia’s Yamal LNG project delivered its 200th cargo to the European Union this year on Tuesday, as a final wave of shipments heads toward European terminals ahead of the bloc’s January 1 ban on Russian LNG imports under existing long-term contracts.",
-      "source": "gCaptain",
-      "date": "09 Dec 2026",
-      "url": "https://gcaptain.com/yamal-lng-delivers-200th-cargo-to-eu-as-import-ban-approaches/",
-      "image": ""
     },
     {
       "category": "Supply Chain",
