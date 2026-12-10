@@ -8,6 +8,46 @@ const fallback=[
 {category:"Supply Chain",title:"Building more resilient global supply chains",description:"Explore the technology, planning and operational decisions shaping modern supply networks.",source:"WLM briefing",date:"Latest coverage",url:"https://www.supplychaindive.com/",image:"https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80"},
 {category:"Shipping",title:"Ports and container networks: the pulse of global trade",description:"Understand the infrastructure and market forces behind the movement of containerised goods.",source:"WLM briefing",date:"Latest coverage",url:"https://splash247.com/",image:"https://images.unsplash.com/photo-1578575437130-527046d7eacd?auto=format&fit=crop&w=900&q=80"}];
 function safeImage(url){return typeof url==="string"&&/^https:\/\//i.test(url)?url:"https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=900&q=80"}
+const intelSignals=document.getElementById("intelSignals"),coveragePulse=document.getElementById("coveragePulse");
+const signalTopics=[
+ {title:"Trade routes & disruption",terms:/route|canal|arctic|red sea|suez|panama|rerout|geopolit|sanction|port congestion|disruption/i,copy:"Watch for changes to corridors, transit patterns and the reliability of key trade lanes."},
+ {title:"Capacity & freight markets",terms:/capacity|rate|freight market|charter|spot market|demand|oversupply|fleet|tonnage|container volume/i,copy:"Capacity, demand and fleet deployment remain useful indicators of pressure across freight networks."},
+ {title:"Technology & automation",terms:/artificial intelligence|\\bAI\\b|automation|digital|platform|robot|software|data|cyber/i,copy:"Technology coverage points to ongoing efforts to improve visibility, planning and operating efficiency."},
+ {title:"Infrastructure & investment",terms:/investment|terminal|infrastructure|railway|airport|expansion|newbuild|shipyard|warehouse|corridor/i,copy:"Infrastructure decisions can shape network capacity and connectivity well beyond a single market."}
+];
+function renderIntelligence(){
+ if(!intelSignals||!coveragePulse)return;
+ const articles=state.articles;
+ const matches=signalTopics.map(t=>({...t,count:articles.filter(a=>t.terms.test([a.title,a.description].join(" "))).length,examples:articles.filter(a=>t.terms.test([a.title,a.description].join(" "))).slice(0,2)})).sort((a,b)=>b.count-a.count);
+ intelSignals.innerHTML="";
+ const active=matches.filter(x=>x.count>0).slice(0,3);
+ if(!active.length){intelSignals.innerHTML='<div class="loading-card">Signals will appear as relevant stories enter the feed.</div>'}
+ active.forEach((item,i)=>{
+  const card=document.createElement("article");card.className="signal-card";
+  const top=document.createElement("div");top.className="signal-top";
+  const number=document.createElement("span");number.className="signal-number";number.textContent=String(i+1).padStart(2,"0");
+  const count=document.createElement("span");count.className="signal-count";count.textContent=item.count+" "+(item.count===1?"story":"stories")+" in feed";
+  top.append(number,count);
+  const title=document.createElement("h3");title.textContent=item.title;
+  const copy=document.createElement("p");copy.textContent=item.copy;
+  const refs=document.createElement("div");refs.className="signal-examples";
+  item.examples.forEach(a=>{const link=document.createElement("a");link.href=a.url||"#";link.target="_blank";link.rel="noopener noreferrer";link.textContent=a.title+" ↗";refs.append(link)});
+  card.append(top,title,copy,refs);intelSignals.append(card);
+ });
+ const sectors=["Shipping","Aviation","Road","Rail","Supply Chain"];
+ const counts=sectors.map(name=>({name,count:articles.filter(a=>a.category===name).length})).sort((a,b)=>b.count-a.count);
+ coveragePulse.innerHTML="";
+ counts.forEach(item=>{
+  const row=document.createElement("div");row.className="pulse-row";
+  const label=document.createElement("span");label.textContent=item.name;
+  const track=document.createElement("span");track.className="pulse-track";
+  const fill=document.createElement("span");fill.className="pulse-fill";fill.style.width=(articles.length?Math.max(3,item.count/articles.length*100):0)+"%";track.append(fill);
+  const value=document.createElement("b");value.textContent=item.count;
+  row.append(label,track,value);coveragePulse.append(row);
+ });
+ const sources=new Set(articles.map(a=>a.source).filter(Boolean)).size;
+ const footer=document.createElement("div");footer.className="pulse-summary";footer.textContent=articles.length+" stories · "+sources+" publishers";coveragePulse.append(footer);
+}
 function renderTopStories(){
   if(!topStories)return;
   const international=state.articles.filter(a=>!String(a.source||"").startsWith("ET Infra"));
@@ -43,5 +83,5 @@ document.getElementById("searchInput").addEventListener("input",e=>{state.query=
 document.querySelectorAll(".sector-grid a").forEach(a=>a.addEventListener("click",()=>{state.category=a.dataset.sector;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x.dataset.category===state.category));setTimeout(render,0)}));
 const menu=document.getElementById("menuToggle"),nav=document.getElementById("mainNav");menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open))});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
 document.getElementById("year").textContent=new Date().getFullYear();document.getElementById("todayLabel").textContent=new Intl.DateTimeFormat("en",{dateStyle:"full"}).format(new Date()).toUpperCase();
-async function loadNews(){try{const res=await fetch("news.json?ts="+Date.now(),{cache:"no-store"});if(!res.ok)throw new Error("Feed not ready");const data=await res.json();if(!Array.isArray(data.articles)||!data.articles.length)throw new Error("No articles yet");state.articles=data.articles;status.textContent="Updated "+(data.updated_at?new Date(data.updated_at).toLocaleString():"recently")}catch(err){state.articles=fallback;status.textContent="Preview coverage · automated feed pending"}renderTopStories();render()}
+async function loadNews(){try{const res=await fetch("news.json?ts="+Date.now(),{cache:"no-store"});if(!res.ok)throw new Error("Feed not ready");const data=await res.json();if(!Array.isArray(data.articles)||!data.articles.length)throw new Error("No articles yet");state.articles=data.articles;status.textContent="Updated "+(data.updated_at?new Date(data.updated_at).toLocaleString():"recently")}catch(err){state.articles=fallback;status.textContent="Preview coverage · automated feed pending"}renderTopStories();renderIntelligence();render()}
 loadNews();
