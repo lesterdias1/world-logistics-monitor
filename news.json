@@ -1,23 +1,41 @@
 {
-  "updated_at": "2026-12-10T18:12:12.647772+00:00",
+  "updated_at": "2026-12-10T19:40:10.255315+00:00",
   "articles": [
     {
-      "category": "Shipping",
-      "title": "OOCL splashes $1.7bn on boxship dozen",
-      "description": "Hong Kong liner Orient Overseas Container Line (OOCL) has returned to China’s Hudong-Zhonghua Shipbuilding with a $1.686bn order for 12 containerships, while separately lining up long-term charters for another four newbuilds. Parent group COSCO Shipping Holdin",
-      "source": "Splash247",
+      "category": "Supply Chain",
+      "title": "Bloomberg: It’s never mattered more that gold can’t be hacked",
+      "description": "Bloomberg‘s Simon White writes: Demand for physical gold is rising as encryption-breaking technology advances at an accelerating rate. That places precious metals and other real assets in a unique position to outperform cyber-vulnerable assets such as stocks, ",
+      "source": "The Loadstar",
       "date": "10 Dec 2026",
-      "url": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
-      "image": "https://splash247.com/wp-content/uploads/2022/08/Cosco-and-OOCL.jpg"
+      "url": "https://theloadstar.com/bloomberg-its-never-mattered-more-that-gold-cant-be-hacked/",
+      "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Contships firms up major Chinese feeder order",
-      "description": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hube",
-      "source": "Splash247",
+      "category": "Supply Chain",
+      "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
+      "description": "Companies such as Procter & Gamble and Estée Lauder are protecting margins with closer supplier ties, simpler packaging and fixed-price freight.",
+      "source": "Supply Chain Dive",
       "date": "10 Dec 2026",
-      "url": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Contships-newbuild-order.jpg"
+      "url": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/",
+      "image": "https://imgproxy.divecdn.com/UozY_eCADjsKzA2FWraV1dTbpaLQmsQZvf5UeJSidpc/g:nowe:194:0/c:2718:1535/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTk3ODM5MDkyLmpwZw==.webp"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Amazon testing last-mile delivery robots in Texas",
+      "description": "Amazon continues to invest heavily in technology, including last-mile delivery robots. The post Amazon testing last-mile delivery robots in Texas appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "10 Dec 2026",
+      "url": "https://www.freightwaves.com/news/amazon-testing-last-mile-delivery-robots-in-texas",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/Amazon-delivery-robot_1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "East Coast Warehouse & Distribution grows to 14 locations, adds 5M SF after acquiring trucker P. Judge, port warehouser",
+      "description": "Temperature-controlled 3PL East Coast Warehouse & Distribution has acquired regional trucking and warehouse assets. The post East Coast Warehouse & Distribution grows to 14 locations, adds 5M SF after acquiring trucker P. Judge, port warehouser appeared first ",
+      "source": "FreightWaves",
+      "date": "10 Dec 2026",
+      "url": "https://www.freightwaves.com/news/east-coast-warehouse-distribution-grows-to-14-locations-adds-5m-sf-after-acquiring-trucker-p-judge-port-warehouser",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/Screenshot-2026-12-10-at-1.37.35-PM.png?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -27,6 +45,15 @@
       "date": "10 Dec 2026",
       "url": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
       "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "FERIER Cargo plans efficiency-focused cargo terminal off Warsaw Airport",
+      "description": "Polish aviation logistics provider FERIER Cargo plans to open a new 8,000 sq m cargo terminal near Warsaw Chopin Airport in spring next year. The facility will comprise 3,000 sq m dedicated to air cargo handling and 5,000 sq m for warehousing and third-party l",
+      "source": "Air Cargo News",
+      "date": "10 Dec 2026",
+      "url": "https://www.aircargonews.net/cargo-airport/2026/12/ferier-cargo-plans-efficiency-focused-cargo-terminal-off-warsaw-airport/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/01/12390_shane_hoggatt_shutterstock_1836506026_471892-480x320.jpg"
     },
     {
       "category": "Shipping",
@@ -165,24 +192,6 @@
     },
     {
       "category": "Shipping",
-      "title": "BGP seismic vessel back at work offshore Uruguay",
-      "description": "US energy major Chevron has kicked off the second season of its 3D seismic acquisition campaign offshore Uruguay, according to its licence partner Sintana Energy. The survey is being carried out by French geoscience specialist Viridien using the BGP Prospector",
-      "source": "Splash247",
-      "date": "10 Dec 2026",
-      "url": "https://splash247.com/bgp-seismic-vessel-back-at-work-offshore-uruguay/",
-      "image": "https://splash247.com/wp-content/uploads/2026/03/MarineTraffic-Barend-J-V-Rensburg-BGP-Prospector.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "René Kofod-Olsen steps down as V.Group CEO",
-      "description": "René Kofod-Olsen is stepping down as chief executive of V.Group after six years at the helm of one of the world’s largest ship managers. Petter Traaholt has been appointed interim CEO with immediate effect, with the board set to launch a search for a permanent",
-      "source": "Splash247",
-      "date": "10 Dec 2026",
-      "url": "https://splash247.com/rene-kofod-olsen-steps-down-as-v-group-ceo/",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Rene-Kofod-Olsen.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "Arctic Transit Shipping on Russia’s Northern Sea Route Doubles as Container Shipping Expands",
       "description": "Cargo volumes transported through Russia's Northern Sea Route (NSR) nearly doubled in 2026, while container shipping made a significant step forward with the first publicly announced seasonal Asia-Europe schedules and a growing number of international voyages.",
       "source": "gCaptain",
@@ -200,6 +209,15 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-123225/136623696.cms"
     },
     {
+      "category": "Aviation",
+      "title": "Astral Aviation adds Nairobi-Muscat freighter service",
+      "description": "Kenyan cargo airline Astral Aviation has begun operating a new freighter service from Nairobi to Muscat, Oman to help support perishables trade. The inaugural freighter service delivered perishables to Oman, including meat, flowers, fruits and vegetables, said",
+      "source": "Air Cargo News",
+      "date": "10 Dec 2026",
+      "url": "https://www.aircargonews.net/freighter-operator/2026/12/astral-aviation-adds-nairobi-muscat-freighter-service/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/07/Astral-Aviation-767-300-freighter-Photo-Astral-Aviation-480x321.jpg"
+    },
+    {
       "category": "Shipping",
       "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
       "description": "More tankers planning to pick up oil just outside the Strait of Hormuz are staying away from the area, a sign that an uptick in attacks on ships may be rattling owners and disrupting the shuttle trade.",
@@ -209,18 +227,9 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Hunter Group kicks off move to Oslo main board",
-      "description": "Norwegian maritime investment company Hunter Group has kicked off the process of moving to Oslo’s main stock market following a bumper year in the VLCC sector and its recent expansion into offshore accommodation. The Morten Astrup-backed company said its board",
-      "source": "Splash247",
-      "date": "10 Dec 2026",
-      "url": "https://splash247.com/hunter-group-kicks-off-move-to-oslo-main-board/",
-      "image": "https://splash247.com/wp-content/uploads/2026/04/Hunter-Group.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Funding squeeze could see forwarders and carriers snap up AI start-ups",
-      "description": "“100% growth for an AI company is not fast enough to get investors’ attention.” Jett McCandless has a case in point. The project44 founder and CEO says one logistics AI start-up he backed was growing 100% year on year, yet can’t get a term sheet and could run ",
+      "description": "“100% growth for an AI company is not fast enough to get investors’ attention.” Jett McCandless has a case in point. The co-founder & CEO of project44 & LSP44 says one logistics AI start-up he backed was growing 100% year on year, yet can’t get a term sheet an",
       "source": "The Loadstar",
       "date": "10 Dec 2026",
       "url": "https://theloadstar.com/funding-squeeze-could-see-forwarders-and-carriers-snap-up-ai-start-ups/",
@@ -234,15 +243,6 @@
       "date": "10 Dec 2026",
       "url": "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/",
       "image": "https://imgproxy.divecdn.com/n8jMxhAkje_q8v5nSKTVGu9UMB_YIXvL6YzZxEke36U/g:nowe:0:534/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMDg5NC5qcGc=.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "TGS expands Namibia exploration push with new seismic campaign",
-      "description": "Norwegian seismic specialist TGS has launched a new multi-client 3D seismic survey offshore Namibia in partnership with the country’s national oil company NAMCOR, targeting approximately 10,500 sq km in the Walvis Basin. The survey is being carried out by the ",
-      "source": "Splash247",
-      "date": "10 Dec 2026",
-      "url": "https://splash247.com/tgs-expands-namibia-exploration-push-with-new-seismic-campaign/",
-      "image": "https://splash247.com/wp-content/uploads/2022/11/Ramform-Hyperion.jpg"
     },
     {
       "category": "Shipping",
@@ -263,6 +263,15 @@
       "image": ""
     },
     {
+      "category": "Aviation",
+      "title": "New freighter service launched to Cayman Brac",
+      "description": "Cayman Airways has launched a temporary direct freighter service between Miami and the island of Cayman Brac to test demand for potential longer term cargo operations. The new weekly flight will operate on Fridays using a Convair 5800 freighter with a capacity",
+      "source": "Air Cargo News",
+      "date": "10 Dec 2026",
+      "url": "https://www.aircargonews.net/airlines/2026/12/new-freighter-service-launched-to-cayman-brac/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Cayman-Air-Markus-Mainka-Shutterstock.com-shutterstock_1439162291-480x294.jpg"
+    },
+    {
       "category": "Shipping",
       "title": "Kandla switch puts India-Africa shipping carrier partnership in doubt",
       "description": "A vessel-sharing agreement (VSA) dispute seems to be brewing between two shipping lines on the India-Africa trade, industry insider sources have revealed. Last week, Hapag-Lloyd announced a port call change for its Middle East-India-Africa Express (MIAX)servic",
@@ -281,22 +290,13 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-887341/136621318.cms"
     },
     {
-      "category": "Shipping",
-      "title": "James Fisher chairman Angus Cockburn to step down",
-      "description": "British tanker owner and marine services group James Fisher and Sons is reportedly seeking a new chairman, with Angus Cockburn set to step down after six years in the role. Cockburn is due to leave the board of the London-listed company in May next year, havin",
-      "source": "Splash247",
+      "category": "Aviation",
+      "title": "Record high for AI-related air cargo volumes",
+      "description": "AI-related air cargo shipments were up 62% year on year in October and Vietnam-US is now the fastest growing AI trade lane. This is according to the latest data insight from aviation and logistics strategy consulting firm Aevean. Maarten Wormer, head of consul",
+      "source": "Air Cargo News",
       "date": "10 Dec 2026",
-      "url": "https://splash247.com/james-fisher-chairman-angus-cockburn-to-step-down/",
-      "image": "https://splash247.com/wp-content/uploads/2025/02/Clyde-Fisher-James-Fisher.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "German offshore wind developers warn over rescue infrastructure costs",
-      "description": "Germany’s offshore wind industry association BWO has called for removing controversial provisions covering the financing of offshore rescue infrastructure from the country’s proposed offshore wind legislation. A legal assessment commissioned by the association",
-      "source": "Splash247",
-      "date": "10 Dec 2026",
-      "url": "https://splash247.com/german-offshore-wind-developers-warn-over-rescue-infrastructure-costs/",
-      "image": "https://splash247.com/wp-content/uploads/2022/02/germany-offshore-wind.jpg"
+      "url": "https://www.aircargonews.net/data/2026/12/record-high-for-ai-related-air-cargo-volumes/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/02/AI-technology-Photo-Panya7-Shutterstock_2698821401-edited-480x270.jpg"
     },
     {
       "category": "Shipping",
@@ -308,22 +308,22 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-135654/136619753.cms"
     },
     {
-      "category": "Shipping",
-      "title": "Dutch investor commits $43m to maritime decarbonisation fund",
-      "description": "Dutch development finance institution Invest International has committed €40m ($43.4m) to Eurazeo’s Sustainable Maritime Infrastructure Fund II (ESMI II), supporting investment in lower-emission vessels and maritime infrastructure across Europe. The specialist",
-      "source": "Splash247",
+      "category": "Rail",
+      "title": "New step in Dutch-German rail cooperation: automatic train handover at border",
+      "description": "Traffic controllers at the Dutch and German rail infrastructure managers ProRail and DB InfraGO no longer have to hand trains over to each other by…",
+      "source": "RailFreight",
       "date": "10 Dec 2026",
-      "url": "https://splash247.com/dutch-investor-commits-43m-to-maritime-decarbonisation-fund/",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Longship-vessel.jpg"
+      "url": "https://www.railfreight.com/railfreight/2026/12/10/treinoverdracht-tussen-prorail-en-db-infrago-voortaan-automatisch/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2024/09/Betuweroute-bij-Zevenaar-Rob-Dammers-CC-2048x1333-1-480x312.jpeg"
     },
     {
-      "category": "Shipping",
-      "title": "Ernst Russ locks in financing for Chinese tanker newbuilds",
-      "description": "German shipowner Ernst Russ has secured 10-year financing from DekaBank for four chemical and product tanker newbuildings in China, underpinning its expansion beyond the containership sector. The Hamburg-based owner disclosed on Wednesday that it had signed lo",
-      "source": "Splash247",
+      "category": "Aviation",
+      "title": "Ex-United Cargo head Jan Krems joins ClearJet board of directors",
+      "description": "Parcel delivery firm ClearJet has added Jan Krems, the former president of United Cargo, to its board of directors. Krems joins the company, which utilises belly capacity on US domestic flights, as an independent director after leaving his position at United C",
+      "source": "Air Cargo News",
       "date": "10 Dec 2026",
-      "url": "https://splash247.com/ernst-russ-locks-in-financing-for-chinese-tanker-newbuilds/",
-      "image": "https://splash247.com/wp-content/uploads/2026/04/Ernst-Russ-tanker.jpg"
+      "url": "https://www.aircargonews.net/people/2026/12/ex-united-cargo-head-jan-krems-joins-clearjet-board-of-directors/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/ClearJet-Jan-Krems-Headshot-480x348.jpg"
     },
     {
       "category": "Rail",
@@ -333,6 +333,15 @@
       "date": "10 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/railways-to-extend-png-to-1-5-lakh-homes-in-first-phase-200-cr-earmarked-for-rollout/136618986",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-331916/136618986.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Romania’s zero-emission locomotive aid distorts market, lessors and operators warn",
+      "description": "The Association of European Rail Rolling Stock Lessors (AERRL) and the European Rail Freight Association (ERFA) want the European Commission to step in against Romania’s…",
+      "source": "RailFreight",
+      "date": "10 Dec 2026",
+      "url": "https://www.railfreight.com/railfreight/2026/12/10/romanias-zero-emission-locomotive-aid-distorts-market-lessors-and-operators-warn/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/12/shutterstock_2145890343-480x320.jpg"
     },
     {
       "category": "Rail",
@@ -363,6 +372,15 @@
     },
     {
       "category": "Rail",
+      "title": "SBB Cargo orders 35 electric-battery shunting locos from Stadler",
+      "description": "Swiss freight operator SBB Cargo signed a deal with Stadler for 35 electric-battery shunting locomotives, with options for 20 more, as the latest stage in…",
+      "source": "RailFreight",
+      "date": "10 Dec 2026",
+      "url": "https://www.railfreight.com/business/2026/12/10/sbb-cargo-orders-electric-battery-shunting-locos-as-part-of-standardisation-strategy/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/12/2026_1209_SBB-Cargo-signing-ceremony_EUROC-CAB_DSC08251-480x320.jpg"
+    },
+    {
+      "category": "Rail",
       "title": "South Coast Railway targets 150 MT freight loading by FY30, ₹1.25 lakh cr projects underway",
       "description": "SCoR General Manager Sandeep Mathur highlighted the station redevelopment works under way at five key stations - Visakhapatnam, Vijayawada, Tirupati, Nellore and Rajahmundry.",
       "source": "ET Infra · Railways",
@@ -389,6 +407,24 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-82492/136617399.cms"
     },
     {
+      "category": "Aviation",
+      "title": "IATA defends DAWB changes following forwarder criticism",
+      "description": "IATA has defended its Direct Air Waybill (DAWB) framework revision following criticism, stating the DAWB had been misunderstood and is not intended to make freight forwarders liable for cargo shipments. The revised DAWB framework, which came into effect on 1 J",
+      "source": "Air Cargo News",
+      "date": "10 Dec 2026",
+      "url": "https://www.aircargonews.net/freight-forwarder/2026/12/iata-defends-dawb-changes-following-forwarder-criticism/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/01/12400_copyrightcvrstudioshutterstock2583290749resizedforweb_99107-480x298.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Restructuring is coming for RheinCargo’s rail freight business",
+      "description": "The German rail freight and port company RheinCargo will be broken up. Its shareholders HGK and NDH plan to take back the port and real…",
+      "source": "RailFreight",
+      "date": "10 Dec 2026",
+      "url": "https://www.railfreight.com/railfreight/2026/12/10/restructuring-is-coming-for-rheincargos-rail-freight-business/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/12/330-RheinCargo_Sggnss80_XL_Puetz_1_2000-480x329.jpg"
+    },
+    {
       "category": "Rail",
       "title": "Northern Railway's Jammu division cuts freight rates by up to 23.92% on 7 J&K routes",
       "description": "The rate rationalisation covers the transportation of cement, gypsum, POP and minerals, with the maximum reduction of ₹717 per tonne on the Shaheed Captain Tushar Mahajan-ICD Birganj route, a railway spokesman said.",
@@ -396,6 +432,15 @@
       "date": "10 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railways-jammu-division-cuts-freight-rates-by-up-to-23-92-on-7-jk-routes/136615082",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-206726/136615082.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Trackwork Limited to expand London Gateway railway",
+      "description": "Trackwork Limited has been selected by DP World to undertake a £31 million (€37.1m) expansion of the rail infrastructure at London Gateway. The contract covers…",
+      "source": "RailFreight",
+      "date": "10 Dec 2026",
+      "url": "https://www.railfreight.com/intermodal/2026/12/10/trackwork-limited-to-expand-london-gateway-railway/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2024/08/London-Gateway-2024-Photo-credit-DP-World-480x320.jpeg"
     },
     {
       "category": "Aviation",
@@ -435,24 +480,6 @@
     },
     {
       "category": "Shipping",
-      "title": "Surprise surcharges hit 77% of small international shippers, Ship4wd finds",
-      "description": "Unexpected shipping fees reached 77.4% of 500 U.S. small and midsize businesses surveyed by Ship4wd, and 92.6% said disruptions affected them in the past year. The post Surprise surcharges hit 77% of small international shippers, Ship4wd finds appeared first o",
-      "source": "FreightWaves",
-      "date": "09 Dec 2026",
-      "url": "https://www.freightwaves.com/news/ship4wd-survey-surprise-shipping-surcharges",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/Transportation_Gall_1-876.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "LA-Long Beach port security workers vote Thursday on union contract that averted strike",
-      "description": "About 250 ILWU Local 26 security watchmen vote Dec. 10 on a tentative contract with port employers. The post LA-Long Beach port security workers vote Thursday on union contract that averted strike appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "09 Dec 2026",
-      "url": "https://www.freightwaves.com/news/la-long-beach-port-security-workers-vote-thursday-on-union-contract-that-averted-strike",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/LAporttruckgate.jpeg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
       "title": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
       "description": "U.S.-based terminal operator SSA Marine has surpassed 3 million twenty-foot equivalent units (TEUs) in annual container throughput at its Manzanillo International Terminal (MIT) in Colón, Panama, setting a new record...",
       "source": "gCaptain",
@@ -488,6 +515,33 @@
       "image": "https://imgproxy.divecdn.com/gtAyCD2cnnBb1FbjaQa2T5kdaZw_y6vaR334lG2Q5MQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwNTY4NjE1LmpwZw==.webp"
     },
     {
+      "category": "Aviation",
+      "title": "Air cargo market needs to adapt as special cargo tonnages grow",
+      "description": "Airlines and other air cargo stakeholders need to be adaptable to ensure they can cater for growing demand for specialised air cargo shipments, IATA communicated at its end-of-year air cargo media briefing. From January to August this year, special cargo tonna",
+      "source": "Air Cargo News",
+      "date": "09 Dec 2026",
+      "url": "https://www.aircargonews.net/airlines/2026/12/specialised-air-cargo-is-increasing-and-industry-needs-to-adapt/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/07/shutterstock_2229147117-1-480x270.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "IATA: Pace of SAF production growth needs to improve",
+      "description": "SAF production is not growing at a fast enough rate for the aviation industry to meet its emissions reduction ambitions, according to IATA. The airline association said that SAF production is expected to reach 3.2m tonnes next year. While this is an improvemen",
+      "source": "Air Cargo News",
+      "date": "09 Dec 2026",
+      "url": "https://www.aircargonews.net/sustainability/2026/12/iata-pace-of-saf-production-growth-needs-to-improve/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/07/DHL-SAF-Source-DHL-480x320.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Chaos looms for freight as DB InfraGO fails on 2027 construction timetable",
+      "description": "Four days before Germany’s timetable change on 13 December, thousands of freight and passenger trains still have no construction timetable. The infrastructure manager DB InfraGO…",
+      "source": "RailFreight",
+      "date": "09 Dec 2026",
+      "url": "https://www.railfreight.com/railfreight/2026/12/09/chaos-looms-for-freight-as-db-infrago-fails-on-2027-construction-timetable/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/01/29090876307_325b139cb3_k-480x270.jpg"
+    },
+    {
       "category": "Supply Chain",
       "title": "Busy US project sector has little room to absorb legislation windfall",
       "description": "Permitting legislation signed into law by President Trump on 3 December charts a faster route for large infrastructure development projects, like data centres and power plants – but the logistics sector has its hands full with energy and data centre jobs. The ",
@@ -504,6 +558,15 @@
       "date": "09 Dec 2026",
       "url": "https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/",
       "image": "https://imgproxy.divecdn.com/VnaWpfwSIzqdih5cLrTwB4czYgop7fFI99_l-0AmqnM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwMjM5NDcwX1BxV3VPY0ouanBn.webp"
+    },
+    {
+      "category": "Rail",
+      "title": "LTG Cargo moves into defence production",
+      "description": "The Lithuanian rail freight operator LTG Cargo will help assemble up to 100 CV90 MkIV tracked infantry fighting vehicles in Lithuania. It signed an agreement…",
+      "source": "RailFreight",
+      "date": "09 Dec 2026",
+      "url": "https://www.railfreight.com/railfreight/2026/12/09/ltg-cargo-moves-into-defence-production/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/12/LTG-Cargo-BAE-Systems-75-480x320.jpeg"
     },
     {
       "category": "Supply Chain",
@@ -524,13 +587,22 @@
       "image": "https://imgproxy.divecdn.com/iZzsMSi2CvccIqEWaK_b0w0iAixszaGr1muCSO_ULHQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzAxNjU0NjA5XzEuanBn.webp"
     },
     {
-      "category": "Shipping",
-      "title": "Carriers pour in capacity as Asia-Europe container trade increases",
-      "description": "During a year of surprisingly strong volume growth, capacity deployed on the Asia-Europe ocean trades – comprising Asia-North Europe and Asia-Mediterranean services – has risen by 10.5% year on year. According to new data released by Alphaliner today, total ca",
-      "source": "The Loadstar",
+      "category": "Aviation",
+      "title": "AERION’s Mail & More partners with Aegean Airlines",
+      "description": "AERION’s Mail & More and Aegean Airlines have entered a three-year partnership to strengthen the airline’s international mail and parcel operations, expand its global customer reach and accelerate the development of new business opportunities across its networ",
+      "source": "Air Cargo News",
       "date": "09 Dec 2026",
-      "url": "https://theloadstar.com/carriers-pour-in-capacity-as-asia-europe-container-trade-increases/",
-      "image": ""
+      "url": "https://www.aircargonews.net/editorial/2026/12/ecs-groups-mail-more-partners-with-aegean-airlines/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/AEGEAN-Airlines-Photo-AEGEAN-Airlines-480x284.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "IATA to add CEIV Dangerous Goods programme",
+      "description": "IATA is in the process of adding a new standard for the shipment of dangerous goods following the success of its lithium battery certification. Speaking today at the IATA Cargo Media Day, Ben Firkins, head of cargo safety and dangerous goods, said that the air",
+      "source": "Air Cargo News",
+      "date": "09 Dec 2026",
+      "url": "https://www.aircargonews.net/airlines/2026/12/iata-to-add-ceiv-dangerous-goods-programme/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/01/12340_shane_hoggatt_shutterstock_1836506026_471892-480x320.jpg"
     },
     {
       "category": "Supply Chain",
@@ -542,6 +614,33 @@
       "image": "https://imgproxy.divecdn.com/iYGbQMCLHUUitgXaIEXP2XofcC8ISshLak49uEOUS_k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BT0JCdWJiYUtuaWZlLmpwZw==.webp"
     },
     {
+      "category": "Rail",
+      "title": "EVG reacts to DB Cargo’s pay freeze proposal: ‘Are you kidding me?’",
+      "description": "German rail union EVG has hit back at reports that Deutsche Bahn could let DB Cargo go insolvent if staff refuse to give up pay…",
+      "source": "RailFreight",
+      "date": "09 Dec 2026",
+      "url": "https://www.railfreight.com/business/2026/12/09/evg-reacts-to-db-cargos-pay-freeze-proposal-are-you-kidding-me/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2025/07/DB-Cargo-train-480x320.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Asia–Europe rail freight hit by border bans in both directions",
+      "description": "Rail freight between Central Asia and Belarus (through Russia and to Europe) is facing restrictions in both directions. Russia is refusing all freight from eight…",
+      "source": "RailFreight",
+      "date": "09 Dec 2026",
+      "url": "https://www.railfreight.com/railfreight/2026/12/09/asia-europe-rail-freight-hit-by-border-bans-in-both-directions/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2024/04/Belarus-freight-train--480x341.jpeg"
+    },
+    {
+      "category": "Rail",
+      "title": "‘Logistics for Europe Forum’ highlights challenges facing rail freight",
+      "description": "European freight forwarding association CLECAT and the European Shippers’ Council (ESC) recently held the ‘Logistics for Europe Forum’ in Brussels. It discussed what European transport…",
+      "source": "RailFreight",
+      "date": "09 Dec 2026",
+      "url": "https://www.railfreight.com/policy/2026/12/09/logistics-for-europe-forum-highlights-challenges-facing-rail-freight/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/12/Image-LinkedIn-©-European-Shippers-Council-480x360.jpeg"
+    },
+    {
       "category": "Supply Chain",
       "title": "Dollar General’s SKU cuts hit 1,600",
       "description": "The retailer continues its efforts to slash inventory levels and has begun store-specific initiatives to further cut its assortment.",
@@ -549,15 +648,6 @@
       "date": "08 Dec 2026",
       "url": "https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/",
       "image": "https://imgproxy.divecdn.com/qEIHUgy3xIN-w5KS11wbF89AnOPl9naaq1NR3HhQoA8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTY5NDg2NTM1LmpwZw==.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "NMFTA evaluates potential mixed-freight rule update",
-      "description": "The association rejected previous dockets following industry feedback, but another review could prompt a decision this December.",
-      "source": "Supply Chain Dive",
-      "date": "08 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/",
-      "image": "https://imgproxy.divecdn.com/stwzN6EQXGCKWPJRzXAJk1PG26G2xGu5g8kTCvL04YA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTUwNjI4MzQ3LmpwZw==.webp"
     }
   ]
 }
