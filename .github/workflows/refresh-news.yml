@@ -1,4 +1,4 @@
-name: Refresh logistics news
+name: Refresh logistics news and market data
 on:
   schedule:
     - cron: "17,47 * * * *"
@@ -6,7 +6,8 @@ on:
   push:
     branches: [main]
     paths:
-      - "scripts/**"\n      - "market-intelligence.js"
+      - "scripts/**"
+      - "market-intelligence.js"
       - ".github/workflows/refresh-news.yml"
 permissions:
   contents: write
@@ -29,10 +30,12 @@ jobs:
         run: pip install feedparser
       - name: Collect latest headlines
         run: python scripts/fetch_news.py
-      - name: Commit updated feed
+      - name: Collect external market indicators
+        run: python scripts/fetch_market_data.py
+      - name: Commit updated feeds
         run: |
-          if git diff --quiet -- news.json; then
-            echo "No news changes to publish."
+          if git diff --quiet -- news.json market-data.json; then
+            echo "No feed changes to publish."
             exit 0
           fi
           git config user.name "github-actions[bot]"
