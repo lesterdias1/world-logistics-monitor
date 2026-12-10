@@ -13,3 +13,6 @@ FreightWaves, Splash247, Air Cargo News, Supply Chain Dive, ET Infra and RailFre
 
 ## Deployment
 Enable GitHub Pages for the `main` branch, root folder. The workflow updates the data file on `main`; the static site reads it on each page load.
+
+## Editorial methodology
+The public methodology and editorial standards page is available at `methodology.html`. It explains news collection, incident-review levels, market-data limitations, corrections and human review requirements.
