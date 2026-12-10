@@ -4,84 +4,314 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>World Logistics Monitor | Global Logistics News</title>
+
+    <meta name="description" content="World Logistics Monitor delivers global logistics news, shipping intelligence, supply chain insights and industry analysis.">
+
+    <title>World Logistics Monitor | Global Logistics News & Intelligence</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <nav class="navbar">
-        <div class="logo">WLM<span>.</span></div>
-        <div class="nav-links">
-            <a href="#">Home</a>
-            <a href="#news">Latest News</a>
-            <a href="#categories">Categories</a>
-            <a href="#about">About</a>
-        </div>
-    </nav>
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
 
-    <header class="hero">
-        <p class="eyebrow">GLOBAL LOGISTICS INTELLIGENCE</p>
-        <h1>World Logistics Monitor</h1>
-        <p>Tracking the movements that keep the world connected.</p>
-        <div class="hero-buttons">
-            <a href="#news" class="primary-btn">Explore Latest News</a>
+        <div class="brand">
+            <a href="#" class="logo">
+                WORLD LOGISTICS MONITOR<span>.</span>
+            </a>
+            <p>GLOBAL LOGISTICS. CONNECTED INSIGHTS.</p>
         </div>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#news">News</a>
+            <a href="#intelligence">Intelligence</a>
+            <a href="#insights">Insights</a>
+            <a href="#about">About</a>
+        </nav>
+
     </header>
 
-    <section class="breaking">
-        <strong>WLM UPDATE</strong>
-        <span>Welcome to your global logistics news destination.</span>
-    </section>
 
-    <main class="container">
+    <!-- BREAKING NEWS STRIP -->
+    <div class="news-ticker">
+        <span class="ticker-label">WLM BRIEFING</span>
+        <span>Connecting global trade, transportation and supply chain intelligence.</span>
+    </div>
 
-        <section id="categories">
-            <h2>Explore Industries</h2>
-            <div class="categories">
-                <button class="category-btn active" data-category="All">All</button>
-                <button class="category-btn" data-category="Shipping">Shipping</button>
-                <button class="category-btn" data-category="Aviation">Aviation</button>
-                <button class="category-btn" data-category="Road">Road</button>
-                <button class="category-btn" data-category="Rail">Rail</button>
-                <button class="category-btn" data-category="Supply Chain">Supply Chain</button>
-            </div>
-        </section>
 
-        <section id="news" class="news-section">
-            <div class="section-heading">
-                <div>
-                    <p class="eyebrow">STAY INFORMED</p>
-                    <h2>Latest Logistics News</h2>
+    <!-- MAIN HERO SECTION -->
+    <main>
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">YOUR GLOBAL LOGISTICS INFORMATION HUB</span>
+
+                <h1>World Logistics Monitor</h1>
+
+                <p>
+                    Tracking global trade, transportation,
+                    supply chains and the forces shaping
+                    the future of logistics.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#news" class="gold-button">Explore Latest News</a>
+                    <a href="#intelligence" class="outline-button">
+                        Explore Intelligence
+                    </a>
                 </div>
-                <input
-                    type="text"
-                    id="searchInput"
-                    placeholder="Search news..."
-                    aria-label="Search news"
-                >
+
             </div>
 
-            <div id="newsContainer" class="news-grid"></div>
-            <p id="noResults" hidden>No matching articles found.</p>
+            <div class="hero-highlight">
+                <span>OUR COVERAGE</span>
+                <h2>One Industry. A Connected World.</h2>
+                <p>
+                    Shipping · Aviation · Road · Rail · Supply Chain
+                </p>
+            </div>
+
         </section>
 
-        <section id="about" class="about">
+
+        <!-- INDUSTRY CATEGORIES -->
+        <section id="categories" class="section container">
+
+            <div class="section-heading">
+                <span class="eyebrow">INDUSTRY COVERAGE</span>
+                <h2>Explore Logistics Sectors</h2>
+                <p>Follow the industries moving the global economy.</p>
+            </div>
+
+            <div class="industry-grid">
+
+                <a href="#news" class="industry-card">
+                    <span>01</span>
+                    <h3>Shipping</h3>
+                    <p>Maritime trade and ports</p>
+                </a>
+
+                <a href="#news" class="industry-card">
+                    <span>02</span>
+                    <h3>Aviation</h3>
+                    <p>Air cargo and aviation</p>
+                </a>
+
+                <a href="#news" class="industry-card">
+                    <span>03</span>
+                    <h3>Road Freight</h3>
+                    <p>Road transportation</p>
+                </a>
+
+                <a href="#news" class="industry-card">
+                    <span>04</span>
+                    <h3>Rail</h3>
+                    <p>Railway logistics</p>
+                </a>
+
+                <a href="#news" class="industry-card">
+                    <span>05</span>
+                    <h3>Supply Chain</h3>
+                    <p>Global supply networks</p>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- LATEST NEWS -->
+        <section id="news" class="section news-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">THE LATEST DEVELOPMENTS</span>
+                    <h2>Global Logistics News</h2>
+                    <p>News and developments across the logistics industry.</p>
+                </div>
+
+                <div class="news-controls">
+
+                    <div class="categories">
+                        <button class="category-btn active"
+                            data-category="All">All</button>
+
+                        <button class="category-btn"
+                            data-category="Shipping">Shipping</button>
+
+                        <button class="category-btn"
+                            data-category="Aviation">Aviation</button>
+
+                        <button class="category-btn"
+                            data-category="Road">Road</button>
+
+                        <button class="category-btn"
+                            data-category="Rail">Rail</button>
+
+                        <button class="category-btn"
+                            data-category="Supply Chain">Supply Chain</button>
+                    </div>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search logistics news..."
+                        aria-label="Search logistics news"
+                    >
+
+                </div>
+
+                <div id="newsContainer" class="news-grid"></div>
+
+                <p id="noResults" hidden>
+                    No matching articles found.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOGISTICS INTELLIGENCE -->
+        <section id="intelligence" class="section container">
+
+            <div class="section-heading">
+                <span class="eyebrow">DATA. TRENDS. PERSPECTIVES.</span>
+                <h2>Logistics Intelligence</h2>
+                <p>
+                    Understand the numbers, developments and trends
+                    influencing global logistics.
+                </p>
+            </div>
+
+            <div class="intelligence-grid">
+
+                <article class="intelligence-card">
+                    <div class="intel-number">01</div>
+                    <h3>Global Trade</h3>
+                    <p>
+                        Explore international trade developments
+                        and market movements.
+                    </p>
+                    <span>TRADE INTELLIGENCE</span>
+                </article>
+
+                <article class="intelligence-card">
+                    <div class="intel-number">02</div>
+                    <h3>Freight Markets</h3>
+                    <p>
+                        Understand freight market trends,
+                        transportation and capacity.
+                    </p>
+                    <span>MARKET INTELLIGENCE</span>
+                </article>
+
+                <article class="intelligence-card">
+                    <div class="intel-number">03</div>
+                    <h3>Supply Chain Trends</h3>
+                    <p>
+                        Discover developments in technology,
+                        procurement and supply networks.
+                    </p>
+                    <span>INDUSTRY INTELLIGENCE</span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREMIUM INSIGHTS -->
+        <section id="insights" class="section insights-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">BEYOND THE HEADLINES</span>
+                    <h2>Insights & Analysis</h2>
+                    <p>
+                        Deeper perspectives on the future
+                        of global logistics.
+                    </p>
+                </div>
+
+                <div class="insights-feature">
+
+                    <div class="feature-label">
+                        WLM FEATURED COVERAGE
+                    </div>
+
+                    <h2>
+                        Understanding the Forces
+                        Reshaping Global Supply Chains
+                    </h2>
+
+                    <p>
+                        Explore the challenges, opportunities
+                        and innovations transforming the
+                        international logistics landscape.
+                    </p>
+
+                    <a href="#about" class="gold-button">
+                        Explore Our Coverage
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section id="about" class="section container about-section">
+
+            <span class="eyebrow">ABOUT WLM</span>
+
             <h2>Connecting the World Through Logistics</h2>
+
             <p>
-                World Logistics Monitor brings together industry insights,
-                transportation developments and supply chain updates
-                from across the globe.
+                World Logistics Monitor is an independent
+                digital publication concept dedicated to
+                global logistics news, industry intelligence
+                and supply chain insights.
+
+                Our goal is to make the complex world of
+                logistics easier to understand.
             </p>
+
         </section>
 
     </main>
 
-    <footer>
-        <h2>WORLD LOGISTICS MONITOR</h2>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <h2>WORLD LOGISTICS MONITOR<span>.</span></h2>
+
         <p>Global Logistics. Connected Insights.</p>
-        <p>© 2026 World Logistics Monitor. All rights reserved.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#news">News</a>
+            <a href="#intelligence">Intelligence</a>
+            <a href="#insights">Insights</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 World Logistics Monitor. All rights reserved.
+        </p>
+
     </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>
