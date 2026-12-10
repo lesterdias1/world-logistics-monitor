@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Logistics Monitor | Global Logistics News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">WLM<span>.</span></div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#news">Latest News</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <p class="eyebrow">GLOBAL LOGISTICS INTELLIGENCE</p>
+        <h1>World Logistics Monitor</h1>
+        <p>Tracking the movements that keep the world connected.</p>
+        <div class="hero-buttons">
+            <a href="#news" class="primary-btn">Explore Latest News</a>
+        </div>
+    </header>
+
+    <section class="breaking">
+        <strong>WLM UPDATE</strong>
+        <span>Welcome to your global logistics news destination.</span>
+    </section>
+
+    <main class="container">
+
+        <section id="categories">
+            <h2>Explore Industries</h2>
+            <div class="categories">
+                <button class="category-btn active" data-category="All">All</button>
+                <button class="category-btn" data-category="Shipping">Shipping</button>
+                <button class="category-btn" data-category="Aviation">Aviation</button>
+                <button class="category-btn" data-category="Road">Road</button>
+                <button class="category-btn" data-category="Rail">Rail</button>
+                <button class="category-btn" data-category="Supply Chain">Supply Chain</button>
+            </div>
+        </section>
+
+        <section id="news" class="news-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">STAY INFORMED</p>
+                    <h2>Latest Logistics News</h2>
+                </div>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search news..."
+                    aria-label="Search news"
+                >
+            </div>
+
+            <div id="newsContainer" class="news-grid"></div>
+            <p id="noResults" hidden>No matching articles found.</p>
+        </section>
+
+        <section id="about" class="about">
+            <h2>Connecting the World Through Logistics</h2>
+            <p>
+                World Logistics Monitor brings together industry insights,
+                transportation developments and supply chain updates
+                from across the globe.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>WORLD LOGISTICS MONITOR</h2>
+        <p>Global Logistics. Connected Insights.</p>
+        <p>© 2026 World Logistics Monitor. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
