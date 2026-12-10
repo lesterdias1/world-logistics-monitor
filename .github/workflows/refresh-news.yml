@@ -6,7 +6,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "scripts/**"
+      - "scripts/**"\n      - "market-intelligence.js"
       - ".github/workflows/refresh-news.yml"
 permissions:
   contents: write
@@ -37,6 +37,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news.json
-          git commit -m "chore: refresh logistics news feed"
+          git add news.json market-data.json
+          git commit -m "chore: refresh logistics news and market data"
           git push
