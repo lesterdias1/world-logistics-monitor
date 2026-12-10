@@ -15,3 +15,7 @@
 .data-refresh{margin-top:15px;font-size:9px;color:#89949a}
 .data-state{font-size:11px;color:#8b969c;padding:10px 0}
 @media(max-width:650px){.live-data-grid{grid-template-columns:1fr}.data-live{padding-top:58px;padding-bottom:60px}}
+
+.data-method-note{margin-top:12px!important;padding-top:10px;border-top:1px solid #eeede9;line-height:1.65!important}
+.data-provenance{font-size:10px;line-height:1.6;color:#665a48;background:#f4f0e8;padding:9px 11px;margin-top:10px}
+.data-card-foot{align-items:center}
