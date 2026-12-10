@@ -67,3 +67,46 @@ async function load(){
  renderMetrics();renderThemes();renderArticles();
 }
 load();
+
+/* Public derived logistics indicators — LinerIndex API */
+async function loadExternalMarketData(){
+ const root=document.getElementById("liveDataGrid"),stamp=document.getElementById("dataRefresh");
+ if(!root||!stamp)return;
+ const datasets=[
+  {name:"Maritime activity index",path:"/api/v1/lmi",desc:"LinerIndex Maritime Activity Index. Derived activity indicator."},
+  {name:"Global rate movements",path:"/api/v1/rate-moves",desc:"Largest reported week-on-week freight rate moves by lane."},
+  {name:"Global trade lanes",path:"/api/v1/lanes",desc:"Published trade-lane index and transit information where available."},
+  {name:"Port activity overview",path:"/api/v1/overview",desc:"Market overview, featured ports and activity summary."},
+  {name:"Data freshness",path:"/api/v1/freshness",desc:"Latest available data date by source."}
+ ];
+ const base="https://linerindex.com";
+ function flatten(value,out=[],prefix=""){
+  if(out.length>=8||value===null||value===undefined)return out;
+  if(Array.isArray(value)){value.slice(0,5).forEach((v,i)=>flatten(v,out,prefix?prefix+" "+(i+1):"Item "+(i+1)));return out}
+  if(typeof value==="object"){Object.entries(value).slice(0,12).forEach(([k,v])=>{if(v===null||v===undefined||typeof v==="object")flatten(v,out,prefix?prefix+" · "+k:k);else out.push([prefix?prefix+" · "+k:k,String(v).slice(0,120)])});return out}
+  out.push([prefix||"Value",String(value).slice(0,120)]);return out;
+ }
+ root.innerHTML="";
+ let successes=0;
+ await Promise.all(datasets.map(async item=>{
+  const card=document.createElement("article");card.className="live-data-card";
+  const title=document.createElement("h3");title.textContent=item.name;
+  const desc=document.createElement("p");desc.className="data-desc";desc.textContent=item.desc;
+  const body=document.createElement("div");body.className="live-data-values";body.innerHTML='<div class="data-state">Connecting…</div>';
+  const foot=document.createElement("div");foot.className="data-card-foot";
+  const source=document.createElement("span");source.textContent="Source: LinerIndex";
+  const link=document.createElement("a");link.href=base+item.path;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Open source ↗";foot.append(source,link);
+  card.append(title,desc,body,foot);root.append(card);
+  try{
+   const response=await fetch(base+item.path,{headers:{Accept:"application/json"},cache:"no-store"});
+   if(!response.ok)throw new Error("HTTP "+response.status);
+   const data=await response.json();const rows=flatten(data);
+   body.innerHTML="";
+   if(!rows.length){body.innerHTML='<div class="data-state">Source responded, but no displayable values were returned.</div>'}
+   rows.forEach(([label,value])=>{const row=document.createElement("div");row.className="data-value-row";const l=document.createElement("span");l.textContent=label;const v=document.createElement("b");v.textContent=value;row.append(l,v);body.append(row)});
+   successes++;
+  }catch(error){body.innerHTML='<div class="data-state">Data not available in this browser session. Open the source link to check availability. No values have been estimated.</div>'}
+ }));
+ stamp.textContent=successes+" of "+datasets.length+" external data endpoints responded · checked "+new Date().toLocaleString();
+}
+loadExternalMarketData();
