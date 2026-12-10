@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#081b2b">
+  <meta name="description" content="World Logistics Monitor Market Intelligence — global logistics developments, trade routes, freight markets and supply chain signals.">
+  <title>Market Intelligence | World Logistics Monitor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="market-intelligence.css">
+</head>
+<body>
+  <div class="topline"><div class="wrap top-inner"><span>INDEPENDENT LOGISTICS & SUPPLY CHAIN INTELLIGENCE</span><span id="todayLabel">GLOBAL COVERAGE · MARKET INTELLIGENCE</span></div></div>
+  <header class="header"><div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="World Logistics Monitor home"><span class="brand-mark">W<span>·</span>L<span>·</span>M</span><span class="brand-copy"><b>WORLD LOGISTICS</b><small>MONITOR</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav"><a href="index.html#latest">Latest News</a><a href="index.html#sectors">Sectors</a><a class="nav-current" href="market-intelligence.html">Market Intelligence</a><a href="index.html#about">About WLM</a></nav>
+    <a class="nav-cta" href="index.html#latest">Explore the Briefing <span>↗</span></a>
+  </div></header>
+  <main>
+    <section class="mi-hero"><div class="wrap mi-hero-inner">
+      <div class="eyebrow"><i></i> THE WLM INTELLIGENCE DESK</div>
+      <h1>Market intelligence.<br><em>Beyond the headlines.</em></h1>
+      <p>Track the developments shaping freight networks, trade routes and supply chains — with source-linked reporting and transparent coverage signals.</p>
+      <div class="mi-hero-meta"><span><i class="live-dot"></i> NEWS FEED CONNECTED</span><span id="miUpdated">Checking latest update…</span></div>
+    </div></section>
+    <section class="mi-disclaimer"><div class="wrap"><b>READ THIS DASHBOARD CORRECTLY</b><span>WLM currently tracks publisher headlines and coverage patterns. It does not yet provide verified live freight rates, market indices, port congestion measurements or forecasts. Story counts below measure news coverage, not market performance.</span></div></section>
+    <section class="section mi-overview"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow dark"><i></i> GLOBAL MARKET WATCH</div><h2>Where the industry <em>is moving.</em></h2><p>Coverage snapshots across six major logistics themes.</p></div><span class="top-stories-note">LIVE FROM PUBLISHER FEEDS<br>REFRESHED AUTOMATICALLY</span></div>
+      <div class="mi-metrics" id="marketMetrics"><div class="loading-card">Loading coverage signals…</div></div>
+    </div></section>
+    <section class="mi-themes"><div class="wrap">
+      <div class="section-head light"><div><div class="eyebrow"><i></i> THEMES TO WATCH</div><h2>Signals across the <em>network.</em></h2><p>Recent reporting grouped by the operational issue it discusses.</p></div></div>
+      <div class="mi-theme-grid" id="themeGrid"><div class="loading-card">Analysing latest headlines…</div></div>
+    </div></section>
+    <section class="section mi-latest"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow dark"><i></i> SOURCE-LED BRIEFING</div><h2>Latest market <em>coverage.</em></h2><p>Open the original publisher report for the full story.</p></div><div class="feed-meta"><span class="live-dot"></span><span id="miFeedStatus">Loading…</span></div></div>
+      <div class="mi-controls"><div class="filters" id="miFilters"><button class="filter active" data-filter="All">All themes</button><button class="filter" data-filter="Shipping">Shipping</button><button class="filter" data-filter="Aviation">Air cargo</button><button class="filter" data-filter="Road">Road</button><button class="filter" data-filter="Rail">Rail</button><button class="filter" data-filter="Supply Chain">Supply chain</button></div><label class="search"><span>⌕</span><input id="miSearch" type="search" placeholder="Search market coverage…" aria-label="Search market coverage"></label></div>
+      <div class="mi-articles" id="miArticles"><div class="loading-card">Gathering latest reports…</div></div>
+      <div class="empty" id="miEmpty" hidden>No coverage matches these filters.</div>
+    </div></section>
+    <section class="mi-method"><div class="wrap mi-method-grid"><div><div class="eyebrow"><i></i> OUR METHOD</div><h2>Evidence first.<br><em>Context always.</em></h2></div><div><p>WLM groups published logistics news into practical themes so readers can spot topics gaining attention across the industry.</p><p>Coverage signals are generated from article headlines and summaries. They are editorial navigation aids, not a substitute for primary market data or professional analysis.</p><a href="index.html" class="text-link">Return to the WLM homepage <span>→</span></a></div></div></section>
+  </main>
+  <footer><div class="wrap footer-main"><a class="brand footer-brand" href="index.html"><span class="brand-mark">W<span>·</span>L<span>·</span>M</span><span class="brand-copy"><b>WORLD LOGISTICS</b><small>MONITOR</small></span></a><p>Global logistics. Connected insights.</p><a href="#" class="back-top">BACK TO TOP ↑</a></div><div class="wrap footer-bottom"><span>© <span id="year"></span> WORLD LOGISTICS MONITOR</span><span>Stories remain the property of their respective publishers.</span></div></footer>
+  <script src="market-intelligence.js"></script>
+</body>
+</html>
