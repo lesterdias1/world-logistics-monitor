@@ -190,6 +190,27 @@ async function loadDisruptionTracker(){
    listEl.append(card);
   });
  }
+
+ function verificationStatus(article,location){
+  const official=["ukmto.org","imo.org","maritime.dot.gov","pancanal.com","dgma.gov.in","recaap.org","icc-ccs.org"];
+  let host="";
+  try{host=new URL(article.url).hostname.replace(/^www\\./,"")}catch(e){}
+  if(official.some(domain=>host===domain||host.endsWith("."+domain)))return {label:"Primary source",className:"status-official"};
+  const words=t=>new Set((t||"").toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\\s+/).filter(w=>w.length>3&&!["shipping","report","says","supply","chain","global","update"].includes(w)));
+  const base=words(article.title),time=Date.parse(article.date||"");
+  const peers=state.articles.filter(other=>{
+   if(other.url===article.url||!location.terms.test([other.title,other.description].join(" ")))return false;
+   let otherHost="";try{otherHost=new URL(other.url).hostname.replace(/^www\\./,"")}catch(e){}
+   if(!otherHost||otherHost===host)return false;
+   const otherTime=Date.parse(other.date||"");
+   if(Number.isFinite(time)&&Number.isFinite(otherTime)&&Math.abs(time-otherTime)>7*86400000)return false;
+   const candidate=words(other.title);let common=0;base.forEach(w=>{if(candidate.has(w))common++});
+   return common>=Math.min(2,Math.max(1,Math.ceil(Math.min(base.size,candidate.size)*.25)));
+  });
+  const domains=new Set(peers.map(x=>{try{return new URL(x.url).hostname.replace(/^www\\./,"")}catch(e){return x.source}}));
+  if(domains.size>=1)return {label:"Corroborated coverage · "+(domains.size+1)+" publishers",className:"status-corroborated"};
+  return {label:"Reported · single publisher",className:"status-reported"};
+ }
  function renderNews(){
   newsEl.innerHTML="";
   const relevant=[];
@@ -203,6 +224,9 @@ async function loadDisruptionTracker(){
    const route=document.createElement("span");route.textContent=loc.name;
    const date=document.createElement("span");date.textContent=a.date||"Recent";
    meta.append(route,date);
+   const status=verificationStatus(a,loc);
+   const badge=document.createElement("span");badge.className="incident-status "+status.className;badge.textContent=status.label;
+   meta.append(badge);
    const title=document.createElement("h4");title.textContent=a.title;
    const desc=document.createElement("p");desc.textContent=a.description||"Open the publisher report for details.";
    const foot=document.createElement("div");foot.className="disruption-news-foot";
