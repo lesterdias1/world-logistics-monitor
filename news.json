@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-10T20:55:36.120372+00:00",
+  "updated_at": "2026-12-10T22:26:32.249463+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "PepsiCo puts food, beverage supply chain combination on ice",
+      "description": "North America CEO Ram Krishnan said the complexity and resource strain of a unified distribution model pilot across the two units in Texas outweighed the benefits.",
+      "source": "Supply Chain Dive",
+      "date": "10 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
+      "image": "https://imgproxy.divecdn.com/N50QGSnseZOQrXRvREJbolwO5PsAeNlvCAnT0edFWbI/g:nowe:0:92/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4Njc4OTc5LmpwZw==.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
+      "description": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S....",
+      "source": "gCaptain",
+      "date": "10 Dec 2026",
+      "url": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "UN Leaders Urge Protection for Seafarers Facing Attacks—and Job Retaliation",
+      "description": "Three senior United Nations officials have called for stronger protection of merchant seafarers as attacks on shipping kill and injure crews and leave thousands stranded far from home. In a joint...",
+      "source": "gCaptain",
+      "date": "10 Dec 2026",
+      "url": "https://gcaptain.com/un-leaders-urge-protection-for-seafarers-facing-attacks-and-job-retaliation/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Who pays for shipping’s cocaine problem?",
+      "description": "Governments are investing heavily in port security while shipowners shoulder mounting prevention costs, yet the industry has little visibility of the overall financial burden. Alex Byelyavtsev reports. 1,789,772 kg. That is the volume of illicit substances rec",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/who-pays-for-shippings-cocaine-problem/",
+      "image": "https://splash247.com/wp-content/uploads/2026/05/cocaine-found-aboard-Aquatravesia.jpg"
+    },
     {
       "category": "Road",
       "title": "Diesel Down $1 in 5 Weeks: Why Oil Could Snap Back",
@@ -129,6 +165,33 @@
     },
     {
       "category": "Shipping",
+      "title": "Navigator and Milaha line up world-first ammonia shipping pool",
+      "description": "New York-listed Navigator Gas and Qatar’s Milaha are joining forces to build up a fleet of ammonia carriers through secondhand acquisitions and newbuilding orders. The two shipowners have signed a non-binding term sheet for a 50:50 joint venture targeting the ",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/navigator-and-milaha-line-up-world-first-ammonia-shipping-pool/",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Navigator-Gas-Ammonia.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "OOCL splashes $1.7bn on boxship dozen",
+      "description": "Hong Kong liner Orient Overseas Container Line (OOCL) has returned to China’s Hudong-Zhonghua Shipbuilding with a $1.686bn order for 12 containerships, while separately lining up long-term charters for another four newbuilds. Parent group COSCO Shipping Holdin",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
+      "image": "https://splash247.com/wp-content/uploads/2022/08/Cosco-and-OOCL.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Contships firms up major Chinese feeder order",
+      "description": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hube",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Contships-newbuild-order.jpg"
+    },
+    {
+      "category": "Shipping",
       "title": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
       "description": "US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people familiar with the talks.",
       "source": "gCaptain",
@@ -210,12 +273,21 @@
     },
     {
       "category": "Shipping",
-      "title": "Arctic Transit Shipping on Russia’s Northern Sea Route Doubles as Container Shipping Expands",
-      "description": "Cargo volumes transported through Russia's Northern Sea Route (NSR) nearly doubled in 2026, while container shipping made a significant step forward with the first publicly announced seasonal Asia-Europe schedules and a growing number of international voyages.",
-      "source": "gCaptain",
+      "title": "BGP seismic vessel back at work offshore Uruguay",
+      "description": "US energy major Chevron has kicked off the second season of its 3D seismic acquisition campaign offshore Uruguay, according to its licence partner Sintana Energy. The survey is being carried out by French geoscience specialist Viridien using the BGP Prospector",
+      "source": "Splash247",
       "date": "10 Dec 2026",
-      "url": "https://gcaptain.com/arctic-transit-shipping-on-russias-northern-sea-route-doubles-as-container-shipping-expands/",
-      "image": ""
+      "url": "https://splash247.com/bgp-seismic-vessel-back-at-work-offshore-uruguay/",
+      "image": "https://splash247.com/wp-content/uploads/2026/03/MarineTraffic-Barend-J-V-Rensburg-BGP-Prospector.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "René Kofod-Olsen steps down as V.Group CEO",
+      "description": "René Kofod-Olsen is stepping down as chief executive of V.Group after six years at the helm of one of the world’s largest ship managers. Petter Traaholt has been appointed interim CEO with immediate effect, with the board set to launch a search for a permanent",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/rene-kofod-olsen-steps-down-as-v-group-ceo/",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Rene-Kofod-Olsen.jpg"
     },
     {
       "category": "Aviation",
@@ -228,12 +300,12 @@
     },
     {
       "category": "Shipping",
-      "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
-      "description": "More tankers planning to pick up oil just outside the Strait of Hormuz are staying away from the area, a sign that an uptick in attacks on ships may be rattling owners and disrupting the shuttle trade.",
-      "source": "gCaptain",
+      "title": "Hunter Group kicks off move to Oslo main board",
+      "description": "Norwegian maritime investment company Hunter Group has kicked off the process of moving to Oslo’s main stock market following a bumper year in the VLCC sector and its recent expansion into offshore accommodation. The Morten Astrup-backed company said its board",
+      "source": "Splash247",
       "date": "10 Dec 2026",
-      "url": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/",
-      "image": ""
+      "url": "https://splash247.com/hunter-group-kicks-off-move-to-oslo-main-board/",
+      "image": "https://splash247.com/wp-content/uploads/2026/04/Hunter-Group.jpg"
     },
     {
       "category": "Supply Chain",
@@ -252,6 +324,15 @@
       "date": "10 Dec 2026",
       "url": "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/",
       "image": "https://imgproxy.divecdn.com/n8jMxhAkje_q8v5nSKTVGu9UMB_YIXvL6YzZxEke36U/g:nowe:0:534/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMDg5NC5qcGc=.webp"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "TGS expands Namibia exploration push with new seismic campaign",
+      "description": "Norwegian seismic specialist TGS has launched a new multi-client 3D seismic survey offshore Namibia in partnership with the country’s national oil company NAMCOR, targeting approximately 10,500 sq km in the Walvis Basin. The survey is being carried out by the ",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/tgs-expands-namibia-exploration-push-with-new-seismic-campaign/",
+      "image": "https://splash247.com/wp-content/uploads/2022/11/Ramform-Hyperion.jpg"
     },
     {
       "category": "Shipping",
@@ -288,6 +369,24 @@
       "date": "10 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/rvnl-signs-mou-with-bel-to-explore-opportunities-in-rail-electronics-power-systems-and-ai/136621318",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-887341/136621318.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "James Fisher chairman Angus Cockburn to step down",
+      "description": "British tanker owner and marine services group James Fisher and Sons is reportedly seeking a new chairman, with Angus Cockburn set to step down after six years in the role. Cockburn is due to leave the board of the London-listed company in May next year, havin",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/james-fisher-chairman-angus-cockburn-to-step-down/",
+      "image": "https://splash247.com/wp-content/uploads/2025/02/Clyde-Fisher-James-Fisher.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "German offshore wind developers warn over rescue infrastructure costs",
+      "description": "Germany’s offshore wind industry association BWO has called for removing controversial provisions covering the financing of offshore rescue infrastructure from the country’s proposed offshore wind legislation. A legal assessment commissioned by the association",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/german-offshore-wind-developers-warn-over-rescue-infrastructure-costs/",
+      "image": "https://splash247.com/wp-content/uploads/2022/02/germany-offshore-wind.jpg"
     },
     {
       "category": "Shipping",
@@ -459,15 +558,6 @@
       "date": "09 Dec 2026",
       "url": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/",
       "image": "https://imgproxy.divecdn.com/iYGbQMCLHUUitgXaIEXP2XofcC8ISshLak49uEOUS_k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BT0JCdWJiYUtuaWZlLmpwZw==.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Dollar General’s SKU cuts hit 1,600",
-      "description": "The retailer continues its efforts to slash inventory levels and has begun store-specific initiatives to further cut its assortment.",
-      "source": "Supply Chain Dive",
-      "date": "08 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/",
-      "image": "https://imgproxy.divecdn.com/qEIHUgy3xIN-w5KS11wbF89AnOPl9naaq1NR3HhQoA8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTY5NDg2NTM1LmpwZw==.webp"
     }
   ]
 }
