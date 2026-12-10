@@ -1,6 +1,114 @@
 {
-  "updated_at": "2026-12-10T16:19:18.446527+00:00",
+  "updated_at": "2026-12-10T18:12:12.647772+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "OOCL splashes $1.7bn on boxship dozen",
+      "description": "Hong Kong liner Orient Overseas Container Line (OOCL) has returned to China’s Hudong-Zhonghua Shipbuilding with a $1.686bn order for 12 containerships, while separately lining up long-term charters for another four newbuilds. Parent group COSCO Shipping Holdin",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
+      "image": "https://splash247.com/wp-content/uploads/2022/08/Cosco-and-OOCL.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Contships firms up major Chinese feeder order",
+      "description": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hube",
+      "source": "Splash247",
+      "date": "10 Dec 2026",
+      "url": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Contships-newbuild-order.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
+      "description": "US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people familiar with the talks.",
+      "source": "gCaptain",
+      "date": "10 Dec 2026",
+      "url": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea",
+      "description": "NATO allies Estonia and Finland signaled diverging views of Ukraine conducting drone strikes against Russian ships in the neutral waters of the Baltic Sea as tensions with the Kremlin have risen.",
+      "source": "gCaptain",
+      "date": "10 Dec 2026",
+      "url": "https://gcaptain.com/nato-allies-at-odds-over-ukraine-drone-strikes-in-baltic-sea/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
+      "description": "A growing number of oil tankers are carrying out vital ship-to-ship cargo transfers away from the United Arab Emirates port of Fujairah, a sign that recent attacks on vessels there may be pressuring a key workaround for getting Middle East supplies to the glob",
+      "source": "gCaptain",
+      "date": "10 Dec 2026",
+      "url": "https://gcaptain.com/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
+      "description": "A record-breaking El Niño could squeeze Panama Canal capacity and disrupt shipping elsewhere as drought lowers river levels and heavy rainfall threatens ports, the International Transport Forum warned Thursday. The...",
+      "source": "gCaptain",
+      "date": "10 Dec 2026",
+      "url": "https://gcaptain.com/record-el-nino-puts-panama-canal-capacity-at-risk-into-2027/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
+      "description": "A record-breaking El Niño could leave ships carrying less cargo through drought-hit waterways while heavy rain and storm surges disrupt ports elsewhere, the International Transport Forum warned Thursday. The disruptions...",
+      "source": "gCaptain",
+      "date": "10 Dec 2026",
+      "url": "https://gcaptain.com/record-el-nino-threatens-shipping-capacity-and-port-operations-into-2027/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Maersk reflags ships in U.S. ahead of January port fee deadline",
+      "description": "Maersk reflags vessels calling East Coast ports as U.S. port fees are set to resume. The post Maersk reflags ships in U.S. ahead of January port fee deadline appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "10 Dec 2026",
+      "url": "https://www.freightwaves.com/news/maersk-reflags-ships-in-u-s-ahead-of-january-port-fee-deadline",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/TangierMaersk.jpeg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "NYC delivery bill allows 3rd-party operators, raises independent contractor status question",
+      "description": "The revised Delivery Protection Act in New York City is likely to open up an entire new front of litigation regarding the age-old question in transportation: when is an independent contractor truly independent? Gone from the original legislation that was targe",
+      "source": "FreightWaves",
+      "date": "10 Dec 2026",
+      "url": "https://www.freightwaves.com/news/nyc-delivery-bill-allows-3rd-party-operators-raises-independent-contractor-status-question",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/amazon-truck-.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "UK Investigators Call for Workboat Alarm Rule After Sleeping Watchkeeper Grounding",
+      "description": "A 90-decibel alarm sounded in the wheelhouse of the British guard vessel Resolute, but the chief officer slept through it and the system had no way to alert the crew below....",
+      "source": "gCaptain",
+      "date": "10 Dec 2026",
+      "url": "https://gcaptain.com/uk-investigators-call-for-workboat-alarm-rule-after-sleeping-watchkeeper-grounding/",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Indiana trooper finds $1.5M in suspected cocaine during truck inspection",
+      "description": "A commercial vehicle inspection along Interstate 70 uncovered 110 pounds of suspected cocaine. The discovery marks another multimillion-dollar narcotics case involving commercial transportation in Putnam County, Indiana. The post Indiana trooper finds $1.5M in",
+      "source": "FreightWaves",
+      "date": "10 Dec 2026",
+      "url": "https://www.freightwaves.com/news/indiana-trooper-finds-1-5m-in-suspected-cocaine-during-truck-inspection",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/indiana-cocaine-seizure-1200x628-1.webp?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Australia Post says 5.3M personal records exposed in cyberattack",
+      "description": "Australia Post said customer data was exposed in a cyber attack. The post Australia Post says 5.3M personal records exposed in cyberattack appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "10 Dec 2026",
+      "url": "https://www.freightwaves.com/news/australia-post-says-5-3m-personal-records-exposed-in-cyberattack",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/AusPost-cyber_1-prepared.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Supply Chain",
       "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
@@ -27,6 +135,15 @@
       "date": "10 Dec 2026",
       "url": "https://theloadstar.com/cma-cgm-wins-25-year-concession-to-operate-brazils-fortaleza-port/",
       "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Retailers raise cargo import forecast, December to be busiest on record",
+      "description": "The National Retail Federation has raised its import forecast and now expects record volumes for November and December and a stronger start to 2027. The post Retailers raise cargo import forecast, December to be busiest on record appeared first on FreightWaves",
+      "source": "FreightWaves",
+      "date": "10 Dec 2026",
+      "url": "https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/onlineshoppernrf.jpeg?w=300&h=300&crop=1"
     },
     {
       "category": "Supply Chain",
@@ -245,15 +362,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-573880/136618302.cms"
     },
     {
-      "category": "Supply Chain",
-      "title": "Belgium sets date for relaunch of 700MW offshore wind tender",
-      "description": "Belgium is set to relaunch the tender for the first offshore wind development within its Princess Elisabeth zone on December 21 following an overhaul of the project’s regulatory and commercial framework. Federal energy minister Mathieu Bihet announced the date",
-      "source": "Splash247",
-      "date": "10 Dec 2026",
-      "url": "https://splash247.com/belgium-sets-date-for-relaunch-of-700mw-offshore-wind-tender/",
-      "image": "https://splash247.com/wp-content/uploads/2025/10/Hai-Long-offshore-wind-IOG-Wind.jpg"
-    },
-    {
       "category": "Rail",
       "title": "South Coast Railway targets 150 MT freight loading by FY30, ₹1.25 lakh cr projects underway",
       "description": "SCoR General Manager Sandeep Mathur highlighted the station redevelopment works under way at five key stations - Visakhapatnam, Vijayawada, Tirupati, Nellore and Rajahmundry.",
@@ -261,15 +369,6 @@
       "date": "10 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/south-coast-railway-targets-150-mt-freight-loading-by-fy30-1-25-lakh-cr-projects-underway/136615068",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-369168/136615068.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "Where the cold chain really breaks",
-      "description": "The maritime industry’s focus on temperature control at sea risks overlooking the far more vulnerable handovers ashore. Aity Ritesh Raj from Mindlabs Cloud explains. When a container of frozen seafood arrives soft at a buyer’s warehouse, the blame usually goes",
-      "source": "Splash247",
-      "date": "10 Dec 2026",
-      "url": "https://splash247.com/where-the-cold-chain-really-breaks/",
-      "image": "https://splash247.com/wp-content/uploads/2020/11/MSC-reefers.jpg"
     },
     {
       "category": "Shipping",
@@ -353,24 +452,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/LAporttruckgate.jpeg?w=300&h=300&crop=1"
     },
     {
-      "category": "Supply Chain",
-      "title": "Geodis acquires Deret Group’s core logistics business in France",
-      "description": "French logistics specialist Geodis has acquired the key logistics assets of competitor Deret Group. The post Geodis acquires Deret Group’s core logistics business in France appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "09 Dec 2026",
-      "url": "https://www.freightwaves.com/news/geodis-acquires-deret-groups-core-logistics-business-in-france",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/Geodis-MA_1.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Logistics warehouse demand to surge in 2027 on power, automation needs",
-      "description": "Prologis projects strong global logistics demand next year, with warehouse rents growing the fastest in heavily populated urban areas in the U.S. and Europe. The post Logistics warehouse demand to surge in 2027 on power, automation needs appeared first on Frei",
-      "source": "FreightWaves",
-      "date": "09 Dec 2026",
-      "url": "https://www.freightwaves.com/news/logistics-warehouse-demand-to-surge-in-2027-on-power-automation-needs",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/a-warehouse-with-closed-loading-dock-doors.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Shipping",
       "title": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
       "description": "U.S.-based terminal operator SSA Marine has surpassed 3 million twenty-foot equivalent units (TEUs) in annual container throughput at its Manzanillo International Terminal (MIT) in Colón, Panama, setting a new record...",
@@ -386,51 +467,6 @@
       "source": "gCaptain",
       "date": "09 Dec 2026",
       "url": "https://gcaptain.com/canadas-lng-boom-could-bring-more-than-1200-annual-tanker-transits-to-northern-bc/",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "FMCSA Proposes New Broker Transparency Rules Focused on Cargo Theft and Fraud",
-      "description": "(The views expressed here are solely those of the author and do not necessarily represent the views of FreightWaves or its affiliates.) The Federal Motor Carrier Safety Administration (FMCSA) is moving forward with updated rules aimed at making freight broker ",
-      "source": "FreightWaves",
-      "date": "09 Dec 2026",
-      "url": "https://www.freightwaves.com/news/fmcsa-proposes-new-broker-transparency-rules-focused-on-cargo-theft-and-fraud",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2024/07/22/Truck-brokers-credit-JAFW.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Port of Los Angeles container dwell hits 29.7% at 9+ days as rail backlog builds",
-      "description": "Nearly three in 10 import containers at the Port of Los Angeles have sat nine days or longer, with rail-bound cargo at both LA and Long Beach showing the most strain. The post Port of Los Angeles container dwell hits 29.7% at 9+ days as rail backlog builds app",
-      "source": "FreightWaves",
-      "date": "09 Dec 2026",
-      "url": "https://www.freightwaves.com/news/port-of-los-angeles-container-dwell-hits-29-7-at-9-days-as-rail-backlog-builds",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/LongBeachjtrainsandShips.jpeg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "COSCO Shipping Names Giant 24,168-TEU Methanol Dual-Fuel Containership",
-      "description": "COSCO Shipping has named its first 24,168-TEU methanol dual-fuel containership, marking a significant step in the deployment of alternative fuels aboard the world’s largest class of container vessels. The COSCO SHIPPING...",
-      "source": "gCaptain",
-      "date": "09 Dec 2026",
-      "url": "https://gcaptain.com/cosco-shipping-names-giant-24168-teu-methanol-dual-fuel-containership/",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Sweden Releases Suspected Shadow Fleet Tanker After Seven-Month Detention",
-      "description": "Swedish authorities have cleared the suspected Russian shadow fleet tanker Jin Hui to leave the country more than seven months after it was detained in the Baltic Sea on suspicion of sailing...",
-      "source": "gCaptain",
-      "date": "09 Dec 2026",
-      "url": "https://gcaptain.com/sweden-releases-suspected-shadow-fleet-tanker-after-seven-month-detention/",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London",
-      "description": "Shams, who has acquired British citizenship, helped design a critical part of Iran’s multibillion-dollar oil sanctions-evasion machine, the global web of hundreds of expatriate Iranians, known as trustees, a Reuters investigation of the network has found.",
-      "source": "gCaptain",
-      "date": "09 Dec 2026",
-      "url": "https://gcaptain.com/irans-sanctions-busting-oil-trader-is-off-death-row-and-back-in-business-in-london/",
       "image": ""
     },
     {
@@ -450,42 +486,6 @@
       "date": "09 Dec 2026",
       "url": "https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/",
       "image": "https://imgproxy.divecdn.com/gtAyCD2cnnBb1FbjaQa2T5kdaZw_y6vaR334lG2Q5MQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwNTY4NjE1LmpwZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Flatbed operator settles with EEOC over female hiring practices",
-      "description": "A case against a trucking company with operations in Kentucky that goes back more than four years regarding the hiring of female applicants as flatbed truck drivers has come to an end with an out-of-court settlement. The Equal Employment Opportunity Commission",
-      "source": "FreightWaves",
-      "date": "09 Dec 2026",
-      "url": "https://www.freightwaves.com/news/flatbed-operator-settles-with-eeoc-over-female-hiring-practices",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/09/female-driver.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "NTSB Zeroes In on Steering Gear Component in Mississippi River Cruise Ship Collision",
-      "description": "Federal investigators are examining an electrical component in the steering gear control system of the asphalt tanker Atlantic Asphalt following last month’s collision with a docked river cruise ship on the Mississippi...",
-      "source": "gCaptain",
-      "date": "09 Dec 2026",
-      "url": "https://gcaptain.com/ntsb-zeroes-in-on-steering-gear-component-in-mississippi-river-cruise-ship-collision/",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "UK Awards £121 Million to Advance Nearly 100 Clean Shipping Projects",
-      "description": "The UK government has announced £121 million in new funding for maritime decarbonization projects, backing technologies ranging from wind-powered tankers and electric offshore support vessels to carbon capture systems for...",
-      "source": "gCaptain",
-      "date": "09 Dec 2026",
-      "url": "https://gcaptain.com/uk-awards-121-million-to-advance-nearly-100-clean-shipping-projects/",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "U.S. Container Imports Smash Record as Fresh Tariff Threat Extends Peak Shipping Season",
-      "description": "U.S. container imports surged to an all-time monthly high in October and are expected to remain unusually strong into early 2027 as retailers race to bring in merchandise ahead of...",
-      "source": "gCaptain",
-      "date": "09 Dec 2026",
-      "url": "https://gcaptain.com/u-s-container-imports-smash-record-as-fresh-tariff-threat-extends-peak-shipping-season/",
-      "image": ""
     },
     {
       "category": "Supply Chain",
