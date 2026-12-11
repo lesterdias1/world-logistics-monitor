@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-11T11:44:27.507934+00:00",
+  "updated_at": "2026-12-11T13:00:40.464347+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
+      "description": "Container spot rates on the main east-west trades travelled in opposite directions this week, with Asia-Europe trades continuing the gains from last week, and Transpacific prices edging downwards. This week’s World Container Index (WCI) by Drewry recorded rate",
+      "source": "The Loadstar",
+      "date": "11 Dec 2026",
+      "url": "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Carriers in line to develop new Panama Canal transhipment terminals",
+      "description": "All three of the world’s largest container lines have qualified to compete for concessions to develop two new transhipment terminals on either side of the Panama Canal, which are expected to add 6m teu of annual capacity. Through CMA Terminals, APM Terminals, ",
+      "source": "The Loadstar",
+      "date": "11 Dec 2026",
+      "url": "https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals/",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Transnet eyes CapeTown port back online Monday, as trucker anger grows",
+      "description": "Harbour carriers at the port of Cape Town are waiting up to three days to access cargo in the stack, following last weekend’s cyber-attack on Transnet’s Navis N4 operating system – just as a heatwave grips the city with temperatures exceeding 40°C. Transnet Po",
+      "source": "The Loadstar",
+      "date": "11 Dec 2026",
+      "url": "https://theloadstar.com/transnet-eyes-capetown-port-back-online-monday-as-trucker-anger-grows/",
+      "image": ""
+    },
     {
       "category": "Aviation",
       "title": "Demand the greatest threat to airlines serving Asia-Europe in 2027",
@@ -9,6 +36,15 @@
       "date": "11 Dec 2026",
       "url": "https://theloadstar.com/demand-the-greatest-threat-to-airlines-serving-asia-europe-in-2027/",
       "image": ""
+    },
+    {
+      "category": "Rail",
+      "title": "IRFC becomes India's 15th Maharatna CPSE, first under Railways Ministry",
+      "description": "The railway financing arm achieved the status in 21 months of securing Navratna recognition, marking the fastest progression to Maharatna since the category was created in 2010.",
+      "source": "ET Infra · Railways",
+      "date": "11 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/irfc-becomes-indias-15th-maharatna-cpse-first-under-railways-ministry/136653232",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-219521/136653232.cms"
     },
     {
       "category": "Shipping",
@@ -45,6 +81,15 @@
       "date": "11 Dec 2026",
       "url": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/",
       "image": "https://splash247.com/wp-content/uploads/2024/08/China-Vista-CMT.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
+      "description": "Energy exports from the Persian Gulf are expected to rise this month despite escalating attacks on tankers, as shipowners adapt to persistent threats, according to Goldman Sachs Group Inc.",
+      "source": "gCaptain",
+      "date": "11 Dec 2026",
+      "url": "https://gcaptain.com/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says/",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -407,15 +452,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "UK Investigators Call for Workboat Alarm Rule After Sleeping Watchkeeper Grounding",
-      "description": "A 90-decibel alarm sounded in the wheelhouse of the British guard vessel Resolute, but the chief officer slept through it and the system had no way to alert the crew below....",
-      "source": "gCaptain",
-      "date": "10 Dec 2026",
-      "url": "https://gcaptain.com/uk-investigators-call-for-workboat-alarm-rule-after-sleeping-watchkeeper-grounding/",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
       "description": "Robust economic growth and labor market stability gave the central bank leeway to raise the federal funds rate for the second time in three months.",
@@ -470,33 +506,6 @@
       "image": "https://imgproxy.divecdn.com/n8jMxhAkje_q8v5nSKTVGu9UMB_YIXvL6YzZxEke36U/g:nowe:0:534/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMDg5NC5qcGc=.webp"
     },
     {
-      "category": "Shipping",
-      "title": "Arctic box ship transits soar as Asia-Europe sailings expand",
-      "description": "Container trade through the Northern Sea Route (NSR) saw significant growth during the summer-autumn navigation season, with 53% more box ships using the Arctic passage than last year. According to the Centre for High North Logistics, 23 voyages were completed",
-      "source": "The Loadstar",
-      "date": "10 Dec 2026",
-      "url": "https://theloadstar.com/arctic-box-ship-transits-soar-as-asia-europe-sailings-expand/",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Prepare for air cargo volatility, as black swans become grey swans",
-      "description": "Airfreight rates could fall 5% to 10% next year as capacity growth outstrips demand, but shippers have been warned against budgeting for lower transport costs as supply-side shocks become increasingly common. On a Flexport webinar yesterday, analysts from Xene",
-      "source": "The Loadstar",
-      "date": "10 Dec 2026",
-      "url": "https://theloadstar.com/prepare-for-air-cargo-volatility-as-black-swans-become-grey-swans/",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Kandla switch puts India-Africa shipping carrier partnership in doubt",
-      "description": "A vessel-sharing agreement (VSA) dispute seems to be brewing between two shipping lines on the India-Africa trade, industry insider sources have revealed. Last week, Hapag-Lloyd announced a port call change for its Middle East-India-Africa Express (MIAX)servic",
-      "source": "The Loadstar",
-      "date": "10 Dec 2026",
-      "url": "https://theloadstar.com/kandla-switch-puts-india-africa-shipping-carrier-partnership-in-doubt/",
-      "image": ""
-    },
-    {
       "category": "Rail",
       "title": "RVNL signs MoU with BEL to explore opportunities in rail electronics, power systems and AI",
       "description": "The proposed partnership will cover railways and metro rail electronics, power electronics, electric propulsion systems, train control and management system software, IT, cybersecurity and AI-based projects.",
@@ -504,15 +513,6 @@
       "date": "10 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/rvnl-signs-mou-with-bel-to-explore-opportunities-in-rail-electronics-power-systems-and-ai/136621318",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-887341/136621318.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "Kerala revises land locations for Vizhinjam port-led industrialisation",
-      "description": "The Kerala government's recent decision to revise the land acquisition for the Vizhinjam International Seaport now targets 230 acres in Vizhinjam, Kollayil, and Neyyattinkara.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-revises-land-locations-for-vizhinjam-port-led-industrialisation/136619753",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-135654/136619753.cms"
     },
     {
       "category": "Supply Chain",
