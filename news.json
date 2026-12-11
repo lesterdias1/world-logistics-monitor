@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-11T16:42:23.559296+00:00",
+  "updated_at": "2026-12-11T18:07:37.879439+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "BMW to pay almost $24M for tariff evasion allegations",
+      "description": "The auto manufacturer allegedly skipped Section 301 duties by misidentifying the country of origin for roof rails used for its X7 SUV, according to the DOJ.",
+      "source": "Supply Chain Dive",
+      "date": "11 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
+      "image": "https://imgproxy.divecdn.com/xD7arNclJ4VvPW0QtAnq8vMoCzBvnpb-ZZftIqgqvYc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9QOTA2Mjg4NzdfaGlnaFJlc19ibXcteDctaW4tYXNzZW1ibHktYi5qcGc=.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "Norway Maps Huge Seabed Copper Resources, but Mining Questions Remain",
+      "description": "Norway’s continental shelf could hold an estimated 141.5 million metric tons of copper in seabed sulfide deposits, according to a new government assessment that strengthens the geological case for deep-sea...",
+      "source": "gCaptain",
+      "date": "11 Dec 2026",
+      "url": "https://gcaptain.com/norway-maps-huge-seabed-copper-resources-but-mining-questions-remain/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "World Oil Market to See Smaller Surplus in 2027",
+      "description": "The world oil market is likely to see a smaller surplus in 2027 than previously thought, the International Energy Agency said on Friday, cutting its forecast by more than a third as the Iran war and Ukraine conflict hamper the supply outlook while demand expan",
+      "source": "gCaptain",
+      "date": "11 Dec 2026",
+      "url": "https://gcaptain.com/world-oil-market-to-see-smaller-surplus-in-2027/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails",
+      "description": "Mitsui O.S.K. Lines has taken delivery of Harmony Winds, the world’s first bulk carrier equipped with both a Wind Challenger hard sail and rotor sails, combining two wind propulsion technologies expected...",
+      "source": "gCaptain",
+      "date": "11 Dec 2026",
+      "url": "https://gcaptain.com/mol-takes-delivery-of-first-bulker-combining-hard-sail-and-rotor-sails/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "LA–Long Beach Port Watchmen Ratify Four-Year Labor Deal",
+      "description": "Members of ILWU Local 26 have ratified a new four-year labor agreement covering approximately 250 watchmen at the Ports of Los Angeles and Long Beach, concluding negotiations that raised the...",
+      "source": "gCaptain",
+      "date": "11 Dec 2026",
+      "url": "https://gcaptain.com/la-long-beach-port-watchmen-ratify-four-year-labor-deal/",
+      "image": ""
+    },
     {
       "category": "Shipping",
       "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
@@ -443,15 +488,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Record November Puts Port of Long Beach on Track for First 10 Million-TEU Year",
-      "description": "The Port of Long Beach expects to handle more than 10 million twenty-foot equivalent units this year for the first time. Rising imports and a surge in empty containers drove...",
-      "source": "gCaptain",
-      "date": "10 Dec 2026",
-      "url": "https://gcaptain.com/record-november-puts-port-of-long-beach-on-track-for-first-10-million-teu-year/",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "Bloomberg: It’s never mattered more that gold can’t be hacked",
       "description": "Bloomberg‘s Simon White writes: Demand for physical gold is rising as encryption-breaking technology advances at an accelerating rate. That places precious metals and other real assets in a unique position to outperform cyber-vulnerable assets such as stocks, ",
@@ -468,33 +504,6 @@
       "date": "10 Dec 2026",
       "url": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/",
       "image": "https://imgproxy.divecdn.com/UozY_eCADjsKzA2FWraV1dTbpaLQmsQZvf5UeJSidpc/g:nowe:194:0/c:2718:1535/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTk3ODM5MDkyLmpwZw==.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
-      "description": "US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people familiar with the talks.",
-      "source": "gCaptain",
-      "date": "10 Dec 2026",
-      "url": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say/",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea",
-      "description": "NATO allies Estonia and Finland signaled diverging views of Ukraine conducting drone strikes against Russian ships in the neutral waters of the Baltic Sea as tensions with the Kremlin have risen.",
-      "source": "gCaptain",
-      "date": "10 Dec 2026",
-      "url": "https://gcaptain.com/nato-allies-at-odds-over-ukraine-drone-strikes-in-baltic-sea/",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
-      "description": "A growing number of oil tankers are carrying out vital ship-to-ship cargo transfers away from the United Arab Emirates port of Fujairah, a sign that recent attacks on vessels there may be pressuring a key workaround for getting Middle East supplies to the glob",
-      "source": "gCaptain",
-      "date": "10 Dec 2026",
-      "url": "https://gcaptain.com/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount/",
-      "image": ""
     },
     {
       "category": "Supply Chain",
@@ -549,15 +558,6 @@
       "date": "09 Dec 2026",
       "url": "https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/",
       "image": "https://imgproxy.divecdn.com/VnaWpfwSIzqdih5cLrTwB4czYgop7fFI99_l-0AmqnM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwMjM5NDcwX1BxV3VPY0ouanBn.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Old Dominion Freight Line adds specialized time-sensitive freight service",
-      "description": "The new offering, OD Critical, caters to customers’ unique needs as the industry works to aid data center development.",
-      "source": "Supply Chain Dive",
-      "date": "09 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876697/",
-      "image": "https://imgproxy.divecdn.com/AmBLulS2zFr3ngj41I6b9duHNUaJlXeO3ybr9KRH8MA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDUzMTE5NTU4LmpwZw==.webp"
     }
   ]
 }
