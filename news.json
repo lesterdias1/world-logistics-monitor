@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-11T22:17:10.152820+00:00",
+  "updated_at": "2026-12-11T23:42:56.971942+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
+      "description": "The Federal Motor Carrier Safety Administration (FMCSA), for the second time in four weeks, has seen one knock-on effect of its tighter regulations for non-domiciled CDLs overturned by an appellate court. Much as the Second Circuit Court of Appeals did last mo",
+      "source": "FreightWaves",
+      "date": "11 Dec 2026",
+      "url": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/california-ferry-street.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests",
+      "description": "The Surface Transportation Board accepted dozens of responsive applications seeking conditions on the proposed Union Pacific–Norfolk Southern rail merger. The post Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests appeare",
+      "source": "FreightWaves",
+      "date": "11 Dec 2026",
+      "url": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/09/22/UP8898ns_lassen.jpeg?w=300&h=300&crop=1"
+    },
     {
       "category": "Supply Chain",
       "title": "Gofo restricts heavier package entry amid peak season volume surge",
@@ -453,30 +471,12 @@
     },
     {
       "category": "Supply Chain",
-      "title": "Nuclear verdict for TQL; says it was hit by double-brokering",
-      "description": "Brokerage giant TQL is the target of what is being seen as the second-biggest nuclear verdict against a broker since the Supreme Court’s Montgomery decision. In New Mexico Wednesday, a jury in Santa Fe County’s First Judicial District Court handed down a total",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/nuclear-verdict-for-tql-says-it-was-hit-by-double-brokering",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/tql-buildling.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
       "title": "PepsiCo puts food, beverage supply chain combination on ice",
       "description": "North America CEO Ram Krishnan said the complexity and resource strain of a unified distribution model pilot in Texas outweighed the benefits.",
       "source": "Supply Chain Dive",
       "date": "10 Dec 2026",
       "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
       "image": "https://imgproxy.divecdn.com/N50QGSnseZOQrXRvREJbolwO5PsAeNlvCAnT0edFWbI/g:nowe:0:92/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4Njc4OTc5LmpwZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Texas-based carrier with 71 trucks, 66 drivers shuts down",
-      "description": "Alabama-based TransChem USA, a chemical and liquid bulk carrier with 71 trucks and 66 drivers listed in federal records, has ceased operations. The post Texas-based carrier with 71 trucks, 66 drivers shuts down appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/texas-based-carrier-with-71-trucks-66-drivers-shuts-down",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/1TransChem_USA_2026.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
