@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-11T19:36:41.286384+00:00",
+  "updated_at": "2026-12-11T20:52:34.035192+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "Gofo restricts heavier package entry amid peak season volume surge",
+      "description": "Shippers should \"make every effort to route\" affected parcels to other carriers during the holiday stretch, per a customer communication.",
+      "source": "Supply Chain Dive",
+      "date": "11 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
+      "image": "https://imgproxy.divecdn.com/X73Ueb9eW2HuVeZx9xkJURZu6rwqAQ9a4mdnsd_smkE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAzMjM0NzI2LmpwZw==.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "DHL discloses system hacked by outside party",
+      "description": "DHL Group is the latest logistics company to report a cyber incident. The post DHL discloses system hacked by outside party appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "11 Dec 2026",
+      "url": "https://www.freightwaves.com/news/dhl-discloses-system-hacked-by-outside-party",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/DHL-cyber_1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
+      "description": "Oil tankers resumed loading crude at Egypt’s Sidi Kerir oil terminal on the Mediterranean, a key port for shipments of Saudi crude to Europe and the Americas that’s been idle since the end of November.",
+      "source": "gCaptain",
+      "date": "11 Dec 2026",
+      "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/",
+      "image": ""
+    },
     {
       "category": "Supply Chain",
       "title": "BMW to pay almost $24M for tariff evasion allegations",
@@ -12,7 +39,7 @@
     },
     {
       "category": "Shipping",
-      "title": "Norway Maps Huge Seabed Copper Resources, but Mining Questions Remain",
+      "title": "Norway Maps Huge Seabed Copper Resources, But Mining Questions Remain",
       "description": "Norway’s continental shelf could hold an estimated 141.5 million metric tons of copper in seabed sulfide deposits, according to a new government assessment that strengthens the geological case for deep-sea...",
       "source": "gCaptain",
       "date": "11 Dec 2026",
@@ -120,8 +147,8 @@
     },
     {
       "category": "Shipping",
-      "title": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay",
-      "description": "ILWU Local 26 members ratify a new contract with the Pacific Maritime Association, which closes a dispute that threatened cargo at the nation's busiest port complex. The post ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K",
+      "title": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports",
+      "description": "ILWU Local 26 members ratify a new contract with the Pacific Maritime Association, which closes a dispute that threatened cargo at the nation's busiest port complex. The post ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports appeared first on F",
       "source": "FreightWaves",
       "date": "11 Dec 2026",
       "url": "https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay",
@@ -453,7 +480,7 @@
     },
     {
       "category": "Shipping",
-      "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
+      "title": "Carnival Agrees to $10.1 Million Settlement Over Illegal Cruise Ship Discharges",
       "description": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S....",
       "source": "gCaptain",
       "date": "10 Dec 2026",
@@ -467,24 +494,6 @@
       "source": "gCaptain",
       "date": "10 Dec 2026",
       "url": "https://gcaptain.com/un-leaders-urge-protection-for-seafarers-facing-attacks-and-job-retaliation/",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Diesel Down $1 in 5 Weeks: Why Oil Could Snap Back",
-      "description": "Diesel prices are down about $1 in five weeks, but the oil market risk hasn’t disappeared. John Kingston breaks down the latest EIA diesel move, why sub-$5 diesel is spreading, and what the Strait of Hormuz and China demand could mean next for trucking costs. ",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/diesel-down-1-in-5-weeks-why-oil-could-snap-back",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-Us6LMABxU2U.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
-      "description": "The global oil and gas industry gained an estimated $1 trillion cash-flow windfall in 2026 as the Middle East conflict drove up prices, while disruptions to Gulf exports exposed the...",
-      "source": "gCaptain",
-      "date": "10 Dec 2026",
-      "url": "https://gcaptain.com/oil-and-gas-reaps-1-trillion-windfall-as-gulf-disruption-forces-supply-route-rethink/",
       "image": ""
     },
     {
@@ -549,15 +558,6 @@
       "date": "09 Dec 2026",
       "url": "https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/",
       "image": "https://imgproxy.divecdn.com/gtAyCD2cnnBb1FbjaQa2T5kdaZw_y6vaR334lG2Q5MQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwNTY4NjE1LmpwZw==.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "San Pedro Bay ports launch new truck voucher program",
-      "description": "The incentive replaces a similar framework and reduces the costs of battery-electric and hydrogen fuel cell vehicles.",
-      "source": "Supply Chain Dive",
-      "date": "09 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/",
-      "image": "https://imgproxy.divecdn.com/VnaWpfwSIzqdih5cLrTwB4czYgop7fFI99_l-0AmqnM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwMjM5NDcwX1BxV3VPY0ouanBn.webp"
     }
   ]
 }
