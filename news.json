@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-11T13:00:40.464347+00:00",
+  "updated_at": "2026-12-11T14:55:54.348227+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay",
+      "description": "ILWU Local 26 members ratify a new contract with the Pacific Maritime Association, which closes a dispute that threatened cargo at the nation's busiest port complex. The post ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K",
+      "source": "FreightWaves",
+      "date": "11 Dec 2026",
+      "url": "https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/Screenshot-2026-12-11-at-9.11.31-AM.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "TL recovery to hold through 2027 despite muted demand, blue wave",
+      "description": "Driven by further supply contraction due to ongoing regulatory enforcement, truckload contract rates are set to rise by double digits again next year, according to equity analysts. The post TL recovery to hold through 2027 despite muted demand, blue wave appea",
+      "source": "FreightWaves",
+      "date": "11 Dec 2026",
+      "url": "https://www.freightwaves.com/news/tl-recovery-to-hold-through-2027-despite-muted-demand-blue-wave",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/a-blue-Swift-Transportation-sleeper-cab-with-a-Swift-trailer-pulling-into-a-truckstop.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "FUEL SURCHARGE WHIPLASH",
+      "description": "What record diesel volatility and mismatched fuel schedules are doing to broker margins When the scale you bill and the scale you pay don’t match, every weekly DOE print moves your margin. EXECUTIVE SUMMARY2026 is the most volatile year since the DOE diesel se",
+      "source": "FreightWaves",
+      "date": "11 Dec 2026",
+      "url": "https://www.freightwaves.com/news/fuel-surcharge-whiplash",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/04/SONAR-Sitrep-Fuel-Surcharge-Whiplash-Featured.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Aviation",
+      "title": "Saint-Gobain India, Bengaluru Airport City tie up to set up sustainable urbanism centre",
+      "description": "The proposed CityLabs centre will focus on acoustic testing, construction solutions and building performance simulations using artificial intelligence, digital twins and immersive technologies.",
+      "source": "ET Infra · Aviation",
+      "date": "11 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/saint-gobain-india-bengaluru-airport-city-tie-up-to-set-up-sustainable-urbanism-centre/136657725",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-2622291/136657725.cms"
+    },
+    {
+      "category": "Road",
+      "title": "NHAI undertakes safety overhaul of accident-prone Danua Valley stretch on NH-19",
+      "description": "Fatalities rose by 262.5 per cent on the stretch, which is being equipped with automated speed monitoring systems, improved lighting, crash barriers, and advanced warning devices to curb recurring fatal accidents.",
+      "source": "ET Infra · Roads & Highways",
+      "date": "11 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/nhai-undertakes-safety-overhaul-of-accident-prone-danua-valley-stretch-on-nh-19/136649699",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-239406/136649699.cms"
+    },
+    {
+      "category": "Road",
+      "title": "Madras HC asks IIT Madras experts to inspect Pudukottai four-lane road",
+      "description": "The petitioner stated that the adequacy of warning boards, barricades, traffic diversions, reflective signs, caution lights, and other traffic-control arrangements at the work site is completely lacking, particularly at locations where construction activities ",
+      "source": "ET Infra · Roads & Highways",
+      "date": "11 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/madras-hc-asks-iit-madras-experts-to-inspect-pudukottai-four-lane-road/136649633",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1211294/136649633.cms"
+    },
     {
       "category": "Shipping",
       "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
@@ -18,6 +72,15 @@
       "date": "11 Dec 2026",
       "url": "https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals/",
       "image": ""
+    },
+    {
+      "category": "Rail",
+      "title": "Bhusawal-Nagpur Express timetable issued, train to run thrice a week",
+      "description": "This service effectively restores a long-missed direct link that was disrupted when the earlier Dadadham Express (22111/22112) was suspended during the COVID-19 pandemic.",
+      "source": "ET Infra · Railways",
+      "date": "11 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/bhusawal-nagpur-express-timetable-issued-train-to-run-thrice-a-week/136649558",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-331916/136649558.cms"
     },
     {
       "category": "Road",
@@ -209,15 +272,6 @@
       "image": "https://splash247.com/wp-content/uploads/2026/06/Strait-of-Hormuz-2.jpeg"
     },
     {
-      "category": "Aviation",
-      "title": "Govt to meet IATA, foreign airlines over Mumbai airport slot dispute",
-      "description": "On December 21, the ministry of civil aviation will meet with IATA and representatives of 12 foreign airlines. This meeting aims to address the denial of their historical flight slots at Mumbai airport.",
-      "source": "ET Infra · Aviation",
-      "date": "11 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/aviation/govt-to-meet-iata-foreign-airlines-over-mumbai-airport-slot-dispute/136645218",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-19462/136645218.cms"
-    },
-    {
       "category": "Shipping",
       "title": "South Africa’s smelter crisis fuels record chrome ore trades",
       "description": "South Africa’s struggling ferrochrome industry is proving a boon for dry bulk shipping, with chrome ore exports hitting record levels and kamsarmaxes and ultramaxes emerging as the chief beneficiaries. Combined shipments from South African and Mozambican ports",
@@ -234,15 +288,6 @@
       "date": "11 Dec 2026",
       "url": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
       "image": "https://splash247.com/wp-content/uploads/2026/12/Contships-newbuild-order.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "BMC completes 75% of cable-stayed flyover near Mahalaxmi station, set to open by March 2027",
-      "description": "The Brihanmumbai Municipal Corporation is progressing towards completing its first cable-stayed flyover by the Mahalaxmi railway station.",
-      "source": "ET Infra · Roads & Highways",
-      "date": "11 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/bmc-completes-75-of-cable-stayed-flyover-near-mahalaxmi-station-set-to-open-by-march-2027/136642938",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-467182/136642938.cms"
     },
     {
       "category": "Shipping",
@@ -342,33 +387,6 @@
       "date": "10 Dec 2026",
       "url": "https://www.freightwaves.com/news/minimal-bot-autonomous-delivery-vehicle",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/Minimal-Bot-autonomous-delivery-vehicle.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "U.S. Rail Traffic Surges: The Best November Ever",
-      "description": "U.S. rail traffic and intermodal volumes surged to record-breaking levels this November, driven by heavy gains in carload commodities and industrial steel shipments. Bill Stephens, editor of Trains Magazine, breaks down the latest Association of American Railr",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/u-s-rail-traffic-surges-the-best-november-ever",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-3p4pVZirS4M.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "106,500 Trucks Gone: What FMCSA Data Misses",
-      "description": "106,500 fewer tractors. That’s what active truck capacity data is showing — and it’s not because freight demand is booming. In this breakdown, we look at why FMCSA records and active market capacity don’t always match, what Sonar is showing on tractor and flee",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/106500-trucks-gone-what-fmcsa-data-misses",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-x5O34MXaWKM.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "J.B. Hunt’s New AI Fixes Freight Invoicing",
-      "description": "J.B. Hunt and Groundtruth have launched an AI platform designed to check freight invoices against contracts, rates, and shipment records before they go out. CEO Alex Rustioni joins FreightWaves Today to break down how the technology works, the challenges of au",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/j-b-hunts-new-ai-fixes-freight-invoicing",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-62j8ttMdE_s.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -479,15 +497,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "Airbus plans to expand beyond H125 fuselage production in India to win Light Multirole Helicopters’ bid",
-      "description": "Indian military through the Light Multirole Helicopters (LMRH) procurement programme is planning to meet the requirement of a new-generation of light utility helicopters which can replace the Cheetah and Chetak choppers which had entered in the services in the",
-      "source": "ET Infra · Aviation",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/aviation/airbus-plans-to-expand-beyond-h125-fuselage-production-in-india-to-win-light-multirole-helicopters-bid/136623696",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-123225/136623696.cms"
-    },
-    {
       "category": "Supply Chain",
       "title": "Funding squeeze could see forwarders and carriers snap up AI start-ups",
       "description": "“100% growth for an AI company is not fast enough to get investors’ attention.” Jett McCandless has a case in point. The co-founder & CEO of project44 & LSP44 says one logistics AI start-up he backed was growing 100% year on year, yet can’t get a term sheet an",
@@ -504,15 +513,6 @@
       "date": "10 Dec 2026",
       "url": "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/",
       "image": "https://imgproxy.divecdn.com/n8jMxhAkje_q8v5nSKTVGu9UMB_YIXvL6YzZxEke36U/g:nowe:0:534/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMDg5NC5qcGc=.webp"
-    },
-    {
-      "category": "Rail",
-      "title": "RVNL signs MoU with BEL to explore opportunities in rail electronics, power systems and AI",
-      "description": "The proposed partnership will cover railways and metro rail electronics, power electronics, electric propulsion systems, train control and management system software, IT, cybersecurity and AI-based projects.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/rvnl-signs-mou-with-bel-to-explore-opportunities-in-rail-electronics-power-systems-and-ai/136621318",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-887341/136621318.cms"
     },
     {
       "category": "Supply Chain",
