@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-11T14:55:54.348227+00:00",
+  "updated_at": "2026-12-11T16:42:23.559296+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
+      "description": "Cross-border B2C logistics companies are combining to gain better economics and expand their geographic footprint in a competitive market, as Global-e’s latest acquisition shows. The post Passport Global to acquire UK e-commerce shipper with parent company hel",
+      "source": "FreightWaves",
+      "date": "11 Dec 2026",
+      "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/Screenshot-2026-12-11-070117.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "US-Mexico trade surges 33% to record $103.7B in October",
+      "description": "Mexico ranked as the United States' top trading partner in October, with bilateral commerce topping $103 billion. The post US-Mexico trade surges 33% to record $103.7B in October appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "11 Dec 2026",
+      "url": "https://www.freightwaves.com/news/us-mexico-trade-surges-33-to-record-103-7b-in-october",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/17Mexico_trade_OCT2026.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Global container volumes hit record 17.89M TEUs in October, up 5.5% for the year",
+      "description": "Global container liftings reached 17.89 million TEUs in October, a new monthly record, while ocean rates remain highly elevated. The post Global container volumes hit record 17.89M TEUs in October, up 5.5% for the year appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "11 Dec 2026",
+      "url": "https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/MideastShipcentcom.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "OOCL Lines Up 27 New Ships in Major Fleet Expansion",
+      "description": "OOCL announced plans Friday to add 27 containerships through newbuilding orders and long-term charters, representing approximately 240,600 TEU of combined capacity, with deliveries spanning 2028 to 2030. The carrier signed...",
+      "source": "gCaptain",
+      "date": "11 Dec 2026",
+      "url": "https://gcaptain.com/oocl-lines-up-27-new-ships-in-major-fleet-expansion/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "MSC, Maersk and CMA CGM Shortlisted for Panama Canal’s $2.6 Billion Port Expansion",
+      "description": "The Panama Canal Authority (ACP) has shortlisted terminal operators backed by three of the world’s largest container shipping companies to develop and operate two new container transshipment terminals at opposite...",
+      "source": "gCaptain",
+      "date": "11 Dec 2026",
+      "url": "https://gcaptain.com/msc-maersk-and-cma-cgm-shortlisted-for-panama-canals-2-6-billion-port-expansion/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
+      "description": "Elevated retail predictions, tariffs, and a shorter window for pre-Chinese New Year shipping all point to continuing pressure on a strained US intermodal system, auguring more congestion at gateways and rail hubs. The port complex of Los Angeles and Long Beach",
+      "source": "The Loadstar",
+      "date": "11 Dec 2026",
+      "url": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Amazon expands coverage of same-day delivery with fresh groceries",
+      "description": "The company has added hundreds of new markets to the service over the past year alongside a dedicated “Grocery” tab to its Amazon Shopping app and website.",
+      "source": "Supply Chain Dive",
+      "date": "11 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Rail volumes climb 7.7% in Week 48, led by double-digit intermodal growth",
+      "description": "U.S. rail traffic rose 7.7% year over year for the latest week, powered by higher intermodal units and carloads. The post Rail volumes climb 7.7% in Week 48, led by double-digit intermodal growth appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "11 Dec 2026",
+      "url": "https://www.freightwaves.com/news/rail-volumes-climb-7-7-in-week-48-led-by-double-digit-intermodal-growth",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/11/09/BNSFtraingrain.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Shipping",
       "title": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay",
@@ -81,6 +153,15 @@
       "date": "11 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/bhusawal-nagpur-express-timetable-issued-train-to-run-thrice-a-week/136649558",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-331916/136649558.cms"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
+      "description": "The apparel brand faced a shipment backlog and higher labor costs while deploying the warehouse management system, CEO Charlie Cole said.",
+      "source": "Supply Chain Dive",
+      "date": "11 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/",
+      "image": "https://imgproxy.divecdn.com/zJ_u-G9byA-Zjr9y8FTGkSpTq9OcZeScOHV2ENqx3lk/g:nowe:0:84/c:797:450/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjItMDktMTJfMy4yNS40MF9QTS5wbmc=.webp"
     },
     {
       "category": "Road",
@@ -310,7 +391,7 @@
     {
       "category": "Supply Chain",
       "title": "PepsiCo puts food, beverage supply chain combination on ice",
-      "description": "North America CEO Ram Krishnan said the complexity and resource strain of a unified distribution model pilot across the two units in Texas outweighed the benefits.",
+      "description": "North America CEO Ram Krishnan said the complexity and resource strain of a unified distribution model pilot in Texas outweighed the benefits.",
       "source": "Supply Chain Dive",
       "date": "10 Dec 2026",
       "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
@@ -351,42 +432,6 @@
       "date": "10 Dec 2026",
       "url": "https://www.freightwaves.com/news/diesel-down-1-in-5-weeks-why-oil-could-snap-back",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-Us6LMABxU2U.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Shippers Are Screaming: Freight Capacity Crunch is Here",
-      "description": "Freight volume just surged 20% post-Thanksgiving, catching shippers and brokers off guard as capacity tightens. John Ferguson and Ken Adamo break down the current state of freight, why holiday peak season feels completely different this year, and what to expec",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/shippers-are-screaming-freight-capacity-crunch-is-here",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-nfD-_imnCFg.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Spot Warehousing Index: 2% Market With Big Freight Impact",
-      "description": "Spot warehousing prices are finally in SONAR — and that gives shippers a missing benchmark for short-term storage decisions. Flexe CEO Karl Siebrecht breaks down how the new spot warehousing index works, why warehousing has lagged freight on market transparenc",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/spot-warehousing-index-2-market-with-big-freight-impact",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-nTzzCBLO8LQ.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "Are Load Boards Now Brokers? FMCSA Rule Shock",
-      "description": "Are load boards brokers now? That’s the biggest question in FMCSA’s new broker transparency proposal. Matthew Leffler breaks down what’s actually in the supplemental rulemaking: five-day record production, no waiver ban, bigger chain-of-custody requirements, a",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/are-load-boards-now-brokers-fmcsa-rule-shock",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-mKaUQH9lW38.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Minimal joins growing field of startups building road-going delivery bots",
-      "description": "Minimal, the London maker of Royal Mail’s Pedal 4 cargo bikes, unveiled Bot, an electric vehicle that drives itself on city streets and carries 440 pounds, with first deployments in 2028. The post Minimal joins growing field of startups building road-going del",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/minimal-bot-autonomous-delivery-vehicle",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/Minimal-Bot-autonomous-delivery-vehicle.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -452,24 +497,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Record El Niño Puts Panama Canal Capacity at Risk Into 2027",
-      "description": "A record-breaking El Niño could squeeze Panama Canal capacity and disrupt shipping elsewhere as drought lowers river levels and heavy rainfall threatens ports, the International Transport Forum warned Thursday. The...",
-      "source": "gCaptain",
-      "date": "10 Dec 2026",
-      "url": "https://gcaptain.com/record-el-nino-puts-panama-canal-capacity-at-risk-into-2027/",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Record El Niño Threatens Shipping Capacity and Port Operations Into 2027",
-      "description": "A record-breaking El Niño could leave ships carrying less cargo through drought-hit waterways while heavy rain and storm surges disrupt ports elsewhere, the International Transport Forum warned Thursday. The disruptions...",
-      "source": "gCaptain",
-      "date": "10 Dec 2026",
-      "url": "https://gcaptain.com/record-el-nino-threatens-shipping-capacity-and-port-operations-into-2027/",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
       "description": "Robust economic growth and labor market stability gave the central bank leeway to raise the federal funds rate for the second time in three months.",
@@ -494,15 +521,6 @@
       "source": "The Loadstar",
       "date": "10 Dec 2026",
       "url": "https://theloadstar.com/cma-cgm-wins-25-year-concession-to-operate-brazils-fortaleza-port/",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Funding squeeze could see forwarders and carriers snap up AI start-ups",
-      "description": "“100% growth for an AI company is not fast enough to get investors’ attention.” Jett McCandless has a case in point. The co-founder & CEO of project44 & LSP44 says one logistics AI start-up he backed was growing 100% year on year, yet can’t get a term sheet an",
-      "source": "The Loadstar",
-      "date": "10 Dec 2026",
-      "url": "https://theloadstar.com/funding-squeeze-could-see-forwarders-and-carriers-snap-up-ai-start-ups/",
       "image": ""
     },
     {
@@ -540,24 +558,6 @@
       "date": "09 Dec 2026",
       "url": "https://www.supplychaindive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876697/",
       "image": "https://imgproxy.divecdn.com/AmBLulS2zFr3ngj41I6b9duHNUaJlXeO3ybr9KRH8MA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDUzMTE5NTU4LmpwZw==.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
-      "description": "Industry groups are urging the agency to delay the Jan. 5 implementation date for new restrictions on foreign importers.",
-      "source": "Supply Chain Dive",
-      "date": "09 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
-      "image": "https://imgproxy.divecdn.com/iZzsMSi2CvccIqEWaK_b0w0iAixszaGr1muCSO_ULHQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzAxNjU0NjA5XzEuanBn.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "American Outdoor Brands prices tariffs into new products",
-      "description": "The strategy reduces cost pressure on suppliers and gives the outdoor products maker more sourcing flexibility, CEO Brian Murphy said.",
-      "source": "Supply Chain Dive",
-      "date": "09 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/",
-      "image": "https://imgproxy.divecdn.com/iYGbQMCLHUUitgXaIEXP2XofcC8ISshLak49uEOUS_k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BT0JCdWJiYUtuaWZlLmpwZw==.webp"
     }
   ]
 }
