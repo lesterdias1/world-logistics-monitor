@@ -1,6 +1,114 @@
 {
-  "updated_at": "2026-12-11T07:59:32.640199+00:00",
+  "updated_at": "2026-12-11T09:58:23.963294+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "NYK Line top brass ‘not bracing for a slump’ – industry discipline rules",
+      "description": "NYK’s windfall year is largely banked, and so the debate now is how much of it carries into 2027, and how the Japanese group spends it. Look As you know if you read my previous coverage last month, Nippon Yusen (NYK or NYK Line) – one of Japan’s three leading ",
+      "source": "The Loadstar",
+      "date": "11 Dec 2026",
+      "url": "https://theloadstar.com/nyk-line-top-brass-not-bracing-for-a-slump-industry-discipline-rules/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Taiwan’s CMT doubles down on newcastlemaxes",
+      "description": "Taiwanese dry bulk owner Chinese Maritime Transport (CMT) has returned to CSSC Qingdao Beihai Shipbuilding with an order for four newcastlemaxes worth up to $326m. The Taipei-listed company disclosed in four separate regulatory filings that its board had appro",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/",
+      "image": "https://splash247.com/wp-content/uploads/2024/08/China-Vista-CMT.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Splash Ports latest: Europe prepares for military mobilisation",
+      "description": "Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by a major corruption investigation – three ",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/",
+      "image": "https://splash247.com/wp-content/uploads/2026/10/Marine-drone-self-detonates-in-Romanian-Black-Sea-port-1.png-copy.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Noida to widen Charkha rotary by one metre to improve traffic flow and road safety",
+      "description": "The Noida Authority has announced plans to revamp the Charkha rotary to boost road safety and improve traffic flow. This initiative, budgeted at ₹25 lakh, aims to widen the road by one metre, addressing ongoing congestion.",
+      "source": "ET Infra · Roads & Highways",
+      "date": "11 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/noida-to-widen-charkha-rotary-by-one-metre-to-improve-traffic-flow-and-road-safety/136648480",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-3511784/136648480.cms"
+    },
+    {
+      "category": "Road",
+      "title": "Highway Infrastructure secures ₹108.08 crore AUDA toll contract, order book rises to ₹1,518.67 crore",
+      "description": "Highway Infrastructure Limited has secured a significant Letter of Acceptance amounting to ₹108.08 crore from the Ahmedabad Urban Development Authority.",
+      "source": "ET Infra · Roads & Highways",
+      "date": "11 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/highway-infrastructure-secures-108-08-crore-auda-toll-contract-order-book-rises-to-1518-67-crore/136648076",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-887691/136648076.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Alison Cusack: Clean-up in aisle cyber – what the Woolworths hack means for freight contracts",
+      "description": "The Shipping Lawyer‘s Alison Cusack writes: (Reposted article – first posted via DCN – Daily Cargo News… here) A CYBER incident at Woolworths has mostly been reported as a consumer data story: a customer database holding the personal details of 14 million Aust",
+      "source": "The Loadstar",
+      "date": "11 Dec 2026",
+      "url": "https://theloadstar.com/alison-cusack-clean-up-in-aisle-cyber-what-the-woolworths-hack-means-for-freight-contracts/",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Japanese consortium strikes deal to buy BW Epic Kosan",
+      "description": "Japanese trading house Itochu is leading a four-company consortium taking over Singapore-based gas carrier giant BW Epic Kosan from shareholders including Andreas Sohmen-Pao’s BW Group and Denmark’s J. Lauritzen. Itochu has teamed up with Iino Lines, Tokyo Cen",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/japanese-consortium-strikes-deal-to-buy-bw-epic-kosan/",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/BW-Epic-Kosan.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Sebi investigating SpiceJet over disclosure violations; airline says 'revival depends on' raising ₹55 billion",
+      "description": "India's Securities and Exchange Board of India is investigating SpiceJet for potential disclosure violations and financial irregularities.",
+      "source": "ET Infra · Aviation",
+      "date": "11 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/sebi-investigating-spicejet-over-disclosure-violations-airline-says-revival-depends-on-raising-55-billion/136647131",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-92648/136647131.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Putin threatens to take maritime war global",
+      "description": "Russian president Vladimir Putin has threatened to extend the maritime war with Ukraine across the globe, warning that Moscow could retaliate against shipping as far away as the Far East. Speaking at his annual televised press conference yesterday, Putin warne",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/putin-threatens-to-take-maritime-war-global/",
+      "image": "https://splash247.com/wp-content/uploads/2022/02/Vlad-Putin.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "RailTel bags ₹525 crore Indian Navy order for communication network maintenance",
+      "description": "The contract involves maintaining the IP MPLS naval communication network for three years, with billing carried out quarterly.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "11 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/railtel-bags-525-crore-indian-navy-order-for-communication-network-maintenance/136646665",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-115430/136646665.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Splash Wrap: Who carries the risk?",
+      "description": "Washington’s message to shipowners attending a maritime security forum in London this week was an extraordinary one: take more risks in the Strait of Hormuz or sell your ships to someone who will. The appeal came as Fujairah, once considered a relatively safe ",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/splash-wrap-who-carries-the-risk/",
+      "image": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Iran threatens two-year Hormuz ban for ships calling at Israel",
+      "description": "Iran has opened a new front in its campaign to control shipping through the Strait of Hormuz, announcing that any vessel calling at an Israeli port from January 1 will be barred from transiting the strategic waterway for two years. The Persian Gulf Strait Auth",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/iran-threatens-two-year-hormuz-ban-for-ships-calling-at-israel/",
+      "image": "https://splash247.com/wp-content/uploads/2026/06/Strait-of-Hormuz-2.jpeg"
+    },
     {
       "category": "Aviation",
       "title": "Govt to meet IATA, foreign airlines over Mumbai airport slot dispute",
@@ -11,6 +119,24 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-19462/136645218.cms"
     },
     {
+      "category": "Shipping",
+      "title": "South Africa’s smelter crisis fuels record chrome ore trades",
+      "description": "South Africa’s struggling ferrochrome industry is proving a boon for dry bulk shipping, with chrome ore exports hitting record levels and kamsarmaxes and ultramaxes emerging as the chief beneficiaries. Combined shipments from South African and Mozambican ports",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/south-africas-smelter-crisis-fuels-record-chrome-ore-trades/",
+      "image": "https://splash247.com/wp-content/uploads/2026/07/Port-of-Maputo.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Contships firms up major Chinese feeder order",
+      "description": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hube",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Contships-newbuild-order.jpg"
+    },
+    {
       "category": "Road",
       "title": "BMC completes 75% of cable-stayed flyover near Mahalaxmi station, set to open by March 2027",
       "description": "The Brihanmumbai Municipal Corporation is progressing towards completing its first cable-stayed flyover by the Mahalaxmi railway station.",
@@ -18,6 +144,24 @@
       "date": "11 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/bmc-completes-75-of-cable-stayed-flyover-near-mahalaxmi-station-set-to-open-by-march-2027/136642938",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-467182/136642938.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "OOCL lines up 27 boxships in $4.2bn fleet drive",
+      "description": "Hong Kong liner Orient Overseas Container Line (OOCL) has embarked on a $4.2bn fleet expansion drive, lining up 27 containership newbuilds through a combination of direct orders in China and long-term charter deals with Seaspan and COSCO Shipping Development. ",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
+      "image": "https://splash247.com/wp-content/uploads/2022/08/Cosco-and-OOCL.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Who pays for shipping’s cocaine problem?",
+      "description": "Governments are investing heavily in port security while shipowners shoulder mounting prevention costs, yet the industry has little visibility of the overall financial burden. Alex Byelyavtsev reports. 1,789,772 kg. That is the volume of illicit substances rec",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/who-pays-for-shippings-cocaine-problem/",
+      "image": "https://splash247.com/wp-content/uploads/2026/05/cocaine-found-aboard-Aquatravesia.jpg"
     },
     {
       "category": "Supply Chain",
@@ -353,24 +497,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-60630/136618581.cms"
     },
     {
-      "category": "Rail",
-      "title": "Ahilyanagar-Beed-Parli Vaijnath railway project to complete by Jan 2027 for direct Mumbai connectivity",
-      "description": "Chhatrapati Sambhajinagar has set a completion target of January 2027 for its rail project, as highlighted by Deputy Chief Minister Sunetra Pawar. The focus is on swiftly finalizing the link from Sirsala to Parli.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/ahilyanagar-beed-parli-vaijnath-railway-project-to-complete-by-jan-2027-for-direct-mumbai-connectivity/136618302",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-573880/136618302.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "South Coast Railway targets 150 MT freight loading by FY30, ₹1.25 lakh cr projects underway",
-      "description": "SCoR General Manager Sandeep Mathur highlighted the station redevelopment works under way at five key stations - Visakhapatnam, Vijayawada, Tirupati, Nellore and Rajahmundry.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-coast-railway-targets-150-mt-freight-loading-by-fy30-1-25-lakh-cr-projects-underway/136615068",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-369168/136615068.cms"
-    },
-    {
       "category": "Shipping",
       "title": "Transnet cyberattack – when ports invoke force majeure, who’s left holding the cargo?",
       "description": "In a nutshell: South Africa’s twin port disruptions expose a risk 3PLs struggle to price, control, and increasingly cannot ignore. Transnet Port Terminals declared force majeure on December 6 after a cyberattack disrupted operations at five South African conta",
@@ -378,24 +504,6 @@
       "date": "10 Dec 2026",
       "url": "https://theloadstar.com/transnet-cyberattack-when-ports-invoke-force-majeure-whos-left-holding-the-cargo/",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "SpiceJet extends flight cancellations till December 17 amid deepening crisis: Sources",
-      "description": "Crisis-hit SpiceJet has extended the cancellation of its scheduled flights until December 17. The airline previously suspended services from December 5 to 10 and is now only operating chartered flights.",
-      "source": "ET Infra · Aviation",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/aviation/spicejet-extends-flight-cancellations-till-december-17-amid-deepening-crisis-sources/136617399",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-82492/136617399.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Northern Railway's Jammu division cuts freight rates by up to 23.92% on 7 J&K routes",
-      "description": "The rate rationalisation covers the transportation of cement, gypsum, POP and minerals, with the maximum reduction of ₹717 per tonne on the Shaheed Captain Tushar Mahajan-ICD Birganj route, a railway spokesman said.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railways-jammu-division-cuts-freight-rates-by-up-to-23-92-on-7-jk-routes/136615082",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-206726/136615082.cms"
     },
     {
       "category": "Shipping",
@@ -407,15 +515,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "Guarulhos cargo curbs swamp Viracopos as Brazil airfreight rates surge",
-      "description": "Brazilian exports have taken a hit while airfreight costs are surging amid disruption at São Paulo’s Guarulhos Airport, as the diversion of shipments to alternative gateways places further pressure on the country’s already stretched air cargo network. Followin",
-      "source": "The Loadstar",
-      "date": "09 Dec 2026",
-      "url": "https://theloadstar.com/guarulhos-cargo-curbs-swamp-viracopos-as-brazil-air-freight-rates-surge/",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "Transpacific ocean rates could rebound as Lunar New Year nears",
       "description": "Due to the holiday’s early start in 2027, shippers will have less time to build critical buffer stock, potentially leading to demand and rate increases.",
@@ -423,15 +522,6 @@
       "date": "09 Dec 2026",
       "url": "https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/",
       "image": "https://imgproxy.divecdn.com/gtAyCD2cnnBb1FbjaQa2T5kdaZw_y6vaR334lG2Q5MQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwNTY4NjE1LmpwZw==.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Busy US project sector has little room to absorb legislation windfall",
-      "description": "Permitting legislation signed into law by President Trump on 3 December charts a faster route for large infrastructure development projects, like data centres and power plants – but the logistics sector has its hands full with energy and data centre jobs. The ",
-      "source": "The Loadstar",
-      "date": "09 Dec 2026",
-      "url": "https://theloadstar.com/busy-project-sector-has-little-room-to-absorb-legislation-windfall/",
-      "image": ""
     },
     {
       "category": "Supply Chain",
