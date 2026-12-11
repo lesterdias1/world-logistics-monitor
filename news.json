@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-11T03:50:44.953396+00:00",
+  "updated_at": "2026-12-11T05:53:04.166138+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "BMC completes 75% of cable-stayed flyover near Mahalaxmi station, set to open by March 2027",
+      "description": "The Brihanmumbai Municipal Corporation is progressing towards completing its first cable-stayed flyover by the Mahalaxmi railway station.",
+      "source": "ET Infra · Roads & Highways",
+      "date": "11 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/bmc-completes-75-of-cable-stayed-flyover-near-mahalaxmi-station-set-to-open-by-march-2027/136642938",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-467182/136642938.cms"
+    },
     {
       "category": "Supply Chain",
       "title": "Nuclear verdict for TQL; says it was hit by double-brokering",
@@ -477,15 +486,6 @@
       "date": "10 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/aviation/dgca-probes-spicejets-six-operational-aircraft-asks-airline-to-halt-new-bookings/136615401",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-134380/136615401.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Central Railway extends traffic, power blocks for CSMT redevelopment",
-      "description": "The existing block, which was scheduled to end on December 16, has been extended till January 15, while a fresh block on Washing Line No. 8 will continue till December 28, starting December 8, Central Railway's Chief Public Relations Officer Swapnil Nila said.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-extends-traffic-power-blocks-for-csmt-redevelopment/136615091",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-216888/136615091.cms"
     },
     {
       "category": "Shipping",
