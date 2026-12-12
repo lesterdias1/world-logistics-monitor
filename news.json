@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-12T10:31:36.475884+00:00",
+  "updated_at": "2026-12-12T11:46:18.605232+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "With EU nod, concerns over beaching method of ship recycling laid to rest",
+      "description": "Two Gujarat yards become the first in South Asia and the first non-OECD facilities approved to recycle EU-flagged ships, opening the door for more Indian recyclers to seek recognition.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "12 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/with-eu-nod-concerns-over-beaching-method-of-ship-recycling-laid-to-rest/136678228",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-225483/136678228.cms"
+    },
+    {
+      "category": "Road",
+      "title": "NHAI accelerates Guntur-Vinukonda highway widening",
+      "description": "NHAI expects to finalise bids by month-end for the first phase of the Guntur–Narasaraopet four-laning project.",
+      "source": "ET Infra · Roads & Highways",
+      "date": "12 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/nhai-accelerates-guntur-vinukonda-highway-widening/136677650",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-60021/136677650.cms"
+    },
     {
       "category": "Rail",
       "title": "Vijayawada Railway Station bags Sarvottam Station Shield",
@@ -288,24 +306,6 @@
       "date": "11 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/aviation/saint-gobain-india-bengaluru-airport-city-tie-up-to-set-up-sustainable-urbanism-centre/136657725",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-2622291/136657725.cms"
-    },
-    {
-      "category": "Road",
-      "title": "NHAI undertakes safety overhaul of accident-prone Danua Valley stretch on NH-19",
-      "description": "Fatalities rose by 262.5 per cent on the stretch, which is being equipped with automated speed monitoring systems, improved lighting, crash barriers, and advanced warning devices to curb recurring fatal accidents.",
-      "source": "ET Infra · Roads & Highways",
-      "date": "11 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/nhai-undertakes-safety-overhaul-of-accident-prone-danua-valley-stretch-on-nh-19/136649699",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-239406/136649699.cms"
-    },
-    {
-      "category": "Road",
-      "title": "Madras HC asks IIT Madras experts to inspect Pudukottai four-lane road",
-      "description": "The petitioner stated that the adequacy of warning boards, barricades, traffic diversions, reflective signs, caution lights, and other traffic-control arrangements at the work site is completely lacking, particularly at locations where construction activities ",
-      "source": "ET Infra · Roads & Highways",
-      "date": "11 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/madras-hc-asks-iit-madras-experts-to-inspect-pudukottai-four-lane-road/136649633",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-1211294/136649633.cms"
     },
     {
       "category": "Shipping",
