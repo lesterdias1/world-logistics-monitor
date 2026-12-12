@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-11T23:42:56.971942+00:00",
+  "updated_at": "2026-12-12T00:40:41.905788+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "At 50, Polar Star Heads South for Record Antarctic Mission as U.S. Awaits New Icebreakers",
+      "description": "The U.S. Coast Guard’s only operational heavy polar icebreaker is heading back to Antarctica for a record-setting deployment, underscoring the service’s continued reliance on a 50-year-old ship as repairs sideline Healy and...",
+      "source": "gCaptain",
+      "date": "11 Dec 2026",
+      "url": "https://gcaptain.com/at-50-polar-star-heads-south-for-record-antarctic-mission-as-u-s-awaits-new-icebreakers/",
+      "image": ""
+    },
     {
       "category": "Supply Chain",
       "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
@@ -72,6 +81,15 @@
       "date": "11 Dec 2026",
       "url": "https://gcaptain.com/world-oil-market-to-see-smaller-surplus-in-2027/",
       "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "FedEx seeks to increase Hong Kong-Philippines freighter flights",
+      "description": "FedEx plans to expand its cargo flights between Hong Kong International Airport and Clark International Airport in the Philippines from summer 2027. The US freighter airline applied to the US Department of Transportation (DOT) for an additional fifth-freedom f",
+      "source": "Air Cargo News",
+      "date": "11 Dec 2026",
+      "url": "https://www.aircargonews.net/freighter-operator/2026/12/fedex-seeks-to-increase-hong-kong-philippines-freighter-flights/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/09/FedEx-aircraft-Photo-FedEx-480x271.jpg"
     },
     {
       "category": "Shipping",
@@ -182,6 +200,15 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/a-blue-Swift-Transportation-sleeper-cab-with-a-Swift-trailer-pulling-into-a-truckstop.jpg?w=300&h=300&crop=1"
     },
     {
+      "category": "Aviation",
+      "title": "Gatwick announces £7bn investment and aims for dual runways by 2035",
+      "description": "London Gatwick Airport has announced a huge 15-year £7bn investment programme that includes bringing its northern runway into regular use by 2035. The investment is privately funded and will deliver 120 projects including the enhancement of the northern runway",
+      "source": "Air Cargo News",
+      "date": "11 Dec 2026",
+      "url": "https://www.aircargonews.net/cargo-airport/2026/12/gatwick-announces-7bn-investment-and-aims-for-dual-runways-by-2035/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Runway-graphic-updated.jpg-480x320.jpg"
+    },
+    {
       "category": "Supply Chain",
       "title": "FUEL SURCHARGE WHIPLASH",
       "description": "What record diesel volatility and mismatched fuel schedules are doing to broker margins When the scale you bill and the scale you pay don’t match, every weekly DOE print moves your margin. EXECUTIVE SUMMARY2026 is the most volatile year since the DOE diesel se",
@@ -209,6 +236,15 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-239406/136649699.cms"
     },
     {
+      "category": "Aviation",
+      "title": "DP World expands airfreight operations in Mexico by moving avocados",
+      "description": "DP World is expanding its airfreight forwarding operations in Mexico by facilitating regular shipments of premium avocados to Dubai and Kuwait. The first shipment departed Mexico on 1 October. Now, DP World facilitates almost daily avocado shipments to Dubai, ",
+      "source": "Air Cargo News",
+      "date": "11 Dec 2026",
+      "url": "https://www.aircargonews.net/freight-forwarder/2026/12/dp-world-expands-airfreight-operations-in-mexico-by-moving-avocados/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Avocados-Photo-DP-World-480x287.jpg"
+    },
+    {
       "category": "Road",
       "title": "Madras HC asks IIT Madras experts to inspect Pudukottai four-lane road",
       "description": "The petitioner stated that the adequacy of warning boards, barricades, traffic diversions, reflective signs, caution lights, and other traffic-control arrangements at the work site is completely lacking, particularly at locations where construction activities ",
@@ -225,6 +261,15 @@
       "date": "11 Dec 2026",
       "url": "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
       "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "FlyUs Aviation Group scoops Logistics Awards airfreight prize",
+      "description": "FlyUs Aviation Group was the winner of the airfreight trophy at Logistics UK’s 2026 Logistics Awards taking place in central London. The awards, which were this year presented by comedian and TV personality Josh Widdicombe, are now in their tenth year and incl",
+      "source": "Air Cargo News",
+      "date": "11 Dec 2026",
+      "url": "https://www.aircargonews.net/people/2026/12/flyus-aviation-group-scoops-logistics-awards-airfreight-prize/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Logistics-Awards-2026-Winners-source-Logistics-UK-1-480x320.jpg"
     },
     {
       "category": "Shipping",
@@ -272,6 +317,42 @@
       "image": ""
     },
     {
+      "category": "Aviation",
+      "title": "Cathay Cargo continues roll out of ONE Record standard",
+      "description": "Cathay Cargo is extending its use of the IATA ONE Record standard beyond airports and logistics partners to Hong Kong’s Port Community System (PCS). The airline said that by connecting via ONE Record to the PCS, which is typically used for sea and land cargo, ",
+      "source": "Air Cargo News",
+      "date": "11 Dec 2026",
+      "url": "https://www.aircargonews.net/technology/2026/12/cathay-cargo-continues-roll-out-of-one-record-standard/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/09/Cathay-Cargo-digital-mockup-Photo-Cathay-Cargo-480x294.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "AVIC unveils 10-tonne payload CM100 cargo UAV",
+      "description": "Chinese airframer AVIC has unveiled a full-scale mock-up of an unmanned cargo aircraft it calls the CM100 at the Zhuhai air show, targeting bulk freight and short-runway logistics across China. Developed by Chongming Aviation Technology – a joint venture forme",
+      "source": "Air Cargo News",
+      "date": "11 Dec 2026",
+      "url": "https://www.aircargonews.net/freighter-operator/2026/12/avic-unveils-10-tonne-payload-cm100-cargo-uav/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/shutterstock_2768612219-480x298.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Teleport deploys AI to improve efficiency and safety at e-commerce hub",
+      "description": "AirAsia logistics subsidiary Teleport is using artificial intelligence (AI) to monitor conveyor operations and identify workplace safety risks at its 24/7 e-commerce hub near Kuala Lumpur International Airport, helping supervisors improve operational efficienc",
+      "source": "Air Cargo News",
+      "date": "11 Dec 2026",
+      "url": "https://www.aircargonews.net/technology/2026/12/teleport-deploys-ai-to-improve-efficiency-and-safety-at-e-commerce-hub/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Teleport-e-commerce-hub-Photo-Teleport-480x261.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Frankfurt cargo volumes feel the e-commerce pinch",
+      "description": "Frankfurt Airport felt the impact of the European Union’s (EU) e-commerce charges in November as air cargo volumes fell for the first time since May. The German airfreight hub registered a 3.4% year-on-year decline in air cargo volumes to 180,300 tons, with im",
+      "source": "Air Cargo News",
+      "date": "11 Dec 2026",
+      "url": "https://www.aircargonews.net/cargo-airport/2026/12/frankfurt-cargo-volumes-feel-the-e-commerce-pinch/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Frankfurt-Airport-source-Fraport-480x320.jpg"
+    },
+    {
       "category": "Rail",
       "title": "IRFC becomes India's 15th Maharatna CPSE, first under Railways Ministry",
       "description": "The railway financing arm achieved the status in 21 months of securing Navratna recognition, marking the fastest progression to Maharatna since the category was created in 2010.",
@@ -299,6 +380,15 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-159650/136652183.cms"
     },
     {
+      "category": "Rail",
+      "title": "CFR Marfă bankruptcy leaves Romania’s infrastructure manager short of money",
+      "description": "The Romanian infrastructure manager CFR needs 195 million lei (€36.5 million) from the state to pay salaries and energy bills. The bankruptcy of the former…",
+      "source": "RailFreight",
+      "date": "11 Dec 2026",
+      "url": "https://www.railfreight.com/railfreight/2026/12/11/cfr-marfa-bankruptcy-leaves-romanias-infrastructure-manager-short-of-money/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/04/shutterstock_2638230217-480x320.jpg"
+    },
+    {
       "category": "Road",
       "title": "Trichy corporation pushes advertisers to green city road medians",
       "description": "Private advertisers displaying illuminated advertisements at Srirangam Gandhi Road, Chathiram bus stand, Gandhi Market and the Airport have been asked to sponsor greenery and graffiti works on medians and roundabouts.",
@@ -308,13 +398,31 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-262696/136648146.cms"
     },
     {
-      "category": "Shipping",
-      "title": "Taiwan’s CMT doubles down on newcastlemaxes",
-      "description": "Taiwanese dry bulk owner Chinese Maritime Transport (CMT) has returned to CSSC Qingdao Beihai Shipbuilding with an order for four newcastlemaxes worth up to $326m. The Taipei-listed company disclosed in four separate regulatory filings that its board had appro",
-      "source": "Splash247",
+      "category": "Rail",
+      "title": "Dutch shippers can claim 20 euros per container for shifting freight off the road",
+      "description": "A new fund of 9 million euros is available for companies that shift freight from road to water or rail. The money is meant for…",
+      "source": "RailFreight",
       "date": "11 Dec 2026",
-      "url": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/",
-      "image": "https://splash247.com/wp-content/uploads/2024/08/China-Vista-CMT.jpg"
+      "url": "https://www.railfreight.com/railfreight/2026/12/11/subsidieloket-modal-shift-heropent-deuren-nieuwe-pot-van-9-miljoen-euro/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/04/shutterstock_1166502514-480x320.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Greece finally awards concession for its largest logistics hub",
+      "description": "Greek rail infrastructure manager Hellenic Railways (OSE) has signed a 30-year concession for Thriasio II, the rail freight station and marshalling yard that is meant…",
+      "source": "RailFreight",
+      "date": "11 Dec 2026",
+      "url": "https://www.railfreight.com/railfreight/2026/12/11/greece-finally-awards-concession-for-its-largest-logistics-hub/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/12/1000034453.jpg-1-480x320.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Managing director change at forwarder network IFC8",
+      "description": "Rachel Tjong has stepped down as director of Singapore-based freight forwarder network IFC8, while Victor Gomez has taken over the position. The move was reported by logistics network WCAworld, of which IFC8 is a member. Both changes took effect on 1 December.",
+      "source": "Air Cargo News",
+      "date": "11 Dec 2026",
+      "url": "https://www.aircargonews.net/people/2026/12/managing-director-change-at-ifc8/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Victor-Gomez-IFC8-Photo-WCAWorld-480x372.jpg"
     },
     {
       "category": "Shipping",
@@ -344,24 +452,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-441038/136649678.cms"
     },
     {
-      "category": "Shipping",
-      "title": "Splash Ports latest: Europe prepares for military mobilisation",
-      "description": "Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by a major corruption investigation – three ",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/",
-      "image": "https://splash247.com/wp-content/uploads/2026/10/Marine-drone-self-detonates-in-Romanian-Black-Sea-port-1.png-copy.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Viridien strikes seismic data deal with Ghana",
-      "description": "French geoscience specialist Viridien has signed a multi-client collaboration agreement with Ghana’s Petroleum Commission to expand subsurface data coverage and support exploration across the country’s four sedimentary basins. The agreement establishes a frame",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/viridien-strikes-seismic-data-deal-with-ghana/",
-      "image": "https://splash247.com/wp-content/uploads/2026/08/Viridien.jpg"
-    },
-    {
       "category": "Road",
       "title": "Noida to widen Charkha rotary by one metre to improve traffic flow and road safety",
       "description": "The Noida Authority has announced plans to revamp the Charkha rotary to boost road safety and improve traffic flow. This initiative, budgeted at ₹25 lakh, aims to widen the road by one metre, addressing ongoing congestion.",
@@ -369,6 +459,15 @@
       "date": "11 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/noida-to-widen-charkha-rotary-by-one-metre-to-improve-traffic-flow-and-road-safety/136648480",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-3511784/136648480.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Heathrow expansion needs … rail freight",
+      "description": "London’s Heathrow Airport expansion proposals provide opportunities for rail freight. Construction work is an obvious opportunity, but so is the airport’s subsequent operation. The Government’s…",
+      "source": "RailFreight",
+      "date": "11 Dec 2026",
+      "url": "https://www.railfreight.com/railfreight/2026/12/11/heathrow-expansion-needs-rail-freight/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/12/Heathrow-from-above-Korea-Aerospace-Research-Institute-480x320.jpeg"
     },
     {
       "category": "Road",
@@ -389,15 +488,6 @@
       "image": ""
     },
     {
-      "category": "Supply Chain",
-      "title": "Japanese consortium strikes deal to buy BW Epic Kosan",
-      "description": "Japanese trading house Itochu is leading a four-company consortium taking over Singapore-based gas carrier giant BW Epic Kosan from shareholders including Andreas Sohmen-Pao’s BW Group and Denmark’s J. Lauritzen. Itochu has teamed up with Iino Lines, Tokyo Cen",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/japanese-consortium-strikes-deal-to-buy-bw-epic-kosan/",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/BW-Epic-Kosan.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "Sebi investigating SpiceJet over disclosure violations; airline says 'revival depends on' raising ₹55 billion",
       "description": "India's Securities and Exchange Board of India is investigating SpiceJet for potential disclosure violations and financial irregularities.",
@@ -408,66 +498,12 @@
     },
     {
       "category": "Shipping",
-      "title": "Putin threatens to take maritime war global",
-      "description": "Russian president Vladimir Putin has threatened to extend the maritime war with Ukraine across the globe, warning that Moscow could retaliate against shipping as far away as the Far East. Speaking at his annual televised press conference yesterday, Putin warne",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/putin-threatens-to-take-maritime-war-global/",
-      "image": "https://splash247.com/wp-content/uploads/2022/02/Vlad-Putin.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "RailTel bags ₹525 crore Indian Navy order for communication network maintenance",
       "description": "The contract involves maintaining the IP MPLS naval communication network for three years, with billing carried out quarterly.",
       "source": "ET Infra · Ports & Shipping",
       "date": "11 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/railtel-bags-525-crore-indian-navy-order-for-communication-network-maintenance/136646665",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-115430/136646665.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "Splash Wrap: Who carries the risk?",
-      "description": "Washington’s message to shipowners attending a maritime security forum in London this week was an extraordinary one: take more risks in the Strait of Hormuz or sell your ships to someone who will. The appeal came as Fujairah, once considered a relatively safe ",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/splash-wrap-who-carries-the-risk/",
-      "image": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Iran threatens two-year Hormuz ban for ships calling at Israel",
-      "description": "Iran has opened a new front in its campaign to control shipping through the Strait of Hormuz, announcing that any vessel calling at an Israeli port from January 1 will be barred from transiting the strategic waterway for two years. The Persian Gulf Strait Auth",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/iran-threatens-two-year-hormuz-ban-for-ships-calling-at-israel/",
-      "image": "https://splash247.com/wp-content/uploads/2026/06/Strait-of-Hormuz-2.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "South Africa’s smelter crisis fuels record chrome ore trades",
-      "description": "South Africa’s struggling ferrochrome industry is proving a boon for dry bulk shipping, with chrome ore exports hitting record levels and kamsarmaxes and ultramaxes emerging as the chief beneficiaries. Combined shipments from South African and Mozambican ports",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/south-africas-smelter-crisis-fuels-record-chrome-ore-trades/",
-      "image": "https://splash247.com/wp-content/uploads/2026/07/Port-of-Maputo.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Contships firms up major Chinese feeder order",
-      "description": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hube",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Contships-newbuild-order.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "OOCL lines up 27 boxships in $4.2bn fleet drive",
-      "description": "Hong Kong liner Orient Overseas Container Line (OOCL) has embarked on a $4.2bn fleet expansion drive, lining up 27 containership newbuilds through a combination of direct orders in China and long-term charter deals with Seaspan and COSCO Shipping Development. ",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
-      "image": "https://splash247.com/wp-content/uploads/2022/08/Cosco-and-OOCL.jpg"
     },
     {
       "category": "Supply Chain",
@@ -488,15 +524,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "UN Leaders Urge Protection for Seafarers Facing Attacks—and Job Retaliation",
-      "description": "Three senior United Nations officials have called for stronger protection of merchant seafarers as attacks on shipping kill and injure crews and leave thousands stranded far from home. In a joint...",
-      "source": "gCaptain",
-      "date": "10 Dec 2026",
-      "url": "https://gcaptain.com/un-leaders-urge-protection-for-seafarers-facing-attacks-and-job-retaliation/",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "Bloomberg: It’s never mattered more that gold can’t be hacked",
       "description": "Bloomberg‘s Simon White writes: Demand for physical gold is rising as encryption-breaking technology advances at an accelerating rate. That places precious metals and other real assets in a unique position to outperform cyber-vulnerable assets such as stocks, ",
@@ -513,6 +540,15 @@
       "date": "10 Dec 2026",
       "url": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/",
       "image": "https://imgproxy.divecdn.com/UozY_eCADjsKzA2FWraV1dTbpaLQmsQZvf5UeJSidpc/g:nowe:194:0/c:2718:1535/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTk3ODM5MDkyLmpwZw==.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "FERIER Cargo plans efficiency-focused cargo terminal off Warsaw Airport",
+      "description": "Polish aviation logistics provider FERIER Cargo plans to open a new 8,000 sq m cargo terminal near Warsaw Chopin Airport in spring next year. The facility will comprise 3,000 sq m dedicated to air cargo handling and 5,000 sq m for warehousing and third-party l",
+      "source": "Air Cargo News",
+      "date": "10 Dec 2026",
+      "url": "https://www.aircargonews.net/cargo-airport/2026/12/ferier-cargo-plans-efficiency-focused-cargo-terminal-off-warsaw-airport/",
+      "image": "https://www.aircargonews.net/wp-content/uploads/2026/01/12390_shane_hoggatt_shutterstock_1836506026_471892-480x320.jpg"
     },
     {
       "category": "Supply Chain",
@@ -551,6 +587,51 @@
       "image": "https://imgproxy.divecdn.com/n8jMxhAkje_q8v5nSKTVGu9UMB_YIXvL6YzZxEke36U/g:nowe:0:534/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMDg5NC5qcGc=.webp"
     },
     {
+      "category": "Rail",
+      "title": "New step in Dutch-German rail cooperation: automatic train handover at border",
+      "description": "Traffic controllers at the Dutch and German rail infrastructure managers ProRail and DB InfraGO no longer have to hand trains over to each other by…",
+      "source": "RailFreight",
+      "date": "10 Dec 2026",
+      "url": "https://www.railfreight.com/railfreight/2026/12/10/treinoverdracht-tussen-prorail-en-db-infrago-voortaan-automatisch/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2024/09/Betuweroute-bij-Zevenaar-Rob-Dammers-CC-2048x1333-1-480x312.jpeg"
+    },
+    {
+      "category": "Rail",
+      "title": "Romania’s zero-emission locomotive aid distorts market, lessors and operators warn",
+      "description": "The Association of European Rail Rolling Stock Lessors (AERRL) and the European Rail Freight Association (ERFA) want the European Commission to step in against Romania’s…",
+      "source": "RailFreight",
+      "date": "10 Dec 2026",
+      "url": "https://www.railfreight.com/railfreight/2026/12/10/romanias-zero-emission-locomotive-aid-distorts-market-lessors-and-operators-warn/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/12/shutterstock_2145890343-480x320.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "SBB Cargo orders 35 electric-battery shunting locos from Stadler",
+      "description": "Swiss freight operator SBB Cargo signed a deal with Stadler for 35 electric-battery shunting locomotives, with options for 20 more, as the latest stage in…",
+      "source": "RailFreight",
+      "date": "10 Dec 2026",
+      "url": "https://www.railfreight.com/business/2026/12/10/sbb-cargo-orders-electric-battery-shunting-locos-as-part-of-standardisation-strategy/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/12/2026_1209_SBB-Cargo-signing-ceremony_EUROC-CAB_DSC08251-480x320.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Restructuring is coming for RheinCargo’s rail freight business",
+      "description": "The German rail freight and port company RheinCargo will be broken up. Its shareholders HGK and NDH plan to take back the port and real…",
+      "source": "RailFreight",
+      "date": "10 Dec 2026",
+      "url": "https://www.railfreight.com/railfreight/2026/12/10/restructuring-is-coming-for-rheincargos-rail-freight-business/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/12/330-RheinCargo_Sggnss80_XL_Puetz_1_2000-480x329.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Trackwork Limited to expand London Gateway railway",
+      "description": "Trackwork Limited has been selected by DP World to undertake a £31 million (€37.1m) expansion of the rail infrastructure at London Gateway. The contract covers…",
+      "source": "RailFreight",
+      "date": "10 Dec 2026",
+      "url": "https://www.railfreight.com/intermodal/2026/12/10/trackwork-limited-to-expand-london-gateway-railway/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2024/08/London-Gateway-2024-Photo-credit-DP-World-480x320.jpeg"
+    },
+    {
       "category": "Supply Chain",
       "title": "Transpacific ocean rates could rebound as Lunar New Year nears",
       "description": "Due to the holiday’s early start in 2027, shippers will have less time to build critical buffer stock, potentially leading to demand and rate increases.",
@@ -558,6 +639,15 @@
       "date": "09 Dec 2026",
       "url": "https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/",
       "image": "https://imgproxy.divecdn.com/gtAyCD2cnnBb1FbjaQa2T5kdaZw_y6vaR334lG2Q5MQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwNTY4NjE1LmpwZw==.webp"
+    },
+    {
+      "category": "Rail",
+      "title": "Chaos looms for freight as DB InfraGO fails on 2027 construction timetable",
+      "description": "Four days before Germany’s timetable change on 13 December, thousands of freight and passenger trains still have no construction timetable. The infrastructure manager DB InfraGO…",
+      "source": "RailFreight",
+      "date": "09 Dec 2026",
+      "url": "https://www.railfreight.com/railfreight/2026/12/09/chaos-looms-for-freight-as-db-infrago-fails-on-2027-construction-timetable/",
+      "image": "https://www.railfreight.com/wp-content/uploads/2026/01/29090876307_325b139cb3_k-480x270.jpg"
     }
   ]
 }
