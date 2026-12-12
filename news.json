@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-12T08:53:30.266310+00:00",
+  "updated_at": "2026-12-12T10:31:36.475884+00:00",
   "articles": [
+    {
+      "category": "Rail",
+      "title": "Vijayawada Railway Station bags Sarvottam Station Shield",
+      "description": "Vijayawada railway station has received the Sarvottam Station Shield at the 2026 rail service awards, with the honour to be presented in Jaipur on Saturday.",
+      "source": "ET Infra · Railways",
+      "date": "12 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/vijayawada-railway-station-bags-sarvottam-station-shield/136676120",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-984636/136676120.cms"
+    },
     {
       "category": "Aviation",
       "title": "SpiceJet tells SAT share trading ban threatens ₹2,000 crore fundraise, airline’s survival",
@@ -315,15 +324,6 @@
       "date": "11 Dec 2026",
       "url": "https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals/",
       "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Bhusawal-Nagpur Express timetable issued, train to run thrice a week",
-      "description": "This service effectively restores a long-missed direct link that was disrupted when the earlier Dadadham Express (22111/22112) was suspended during the COVID-19 pandemic.",
-      "source": "ET Infra · Railways",
-      "date": "11 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/bhusawal-nagpur-express-timetable-issued-train-to-run-thrice-a-week/136649558",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-331916/136649558.cms"
     },
     {
       "category": "Supply Chain",
