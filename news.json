@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-12T07:02:08.411571+00:00",
+  "updated_at": "2026-12-12T08:53:30.266310+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "SpiceJet tells SAT share trading ban threatens ₹2,000 crore fundraise, airline’s survival",
+      "description": "SpiceJet has urged SAT to resume trading in its shares under the Z category, warning that it affect 4.5 lakh shareholders and push the cash-strapped airline closer to a shutdown.",
+      "source": "ET Infra · Aviation",
+      "date": "12 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/spicejet-tells-sat-share-trading-ban-threatens-2000-crore-fundraise-airlines-survival/136675835",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-82504/136675835.cms"
+    },
+    {
+      "category": "Road",
+      "title": "Bihar to borrow ₹4,184 crore from ADB for 10 road and bridge projects",
+      "description": "Bihar has announced plans to borrow ₹4,184 crore from Asian Development Bank to fund ten road projects.",
+      "source": "ET Infra · Roads & Highways",
+      "date": "12 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/bihar-to-borrow-4184-crore-from-adb-for-10-road-and-bridge-projects/136675701",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-166020/136675701.cms"
+    },
+    {
+      "category": "Road",
+      "title": "Ganga bridge in Prayagraj to remain toll-free during Magh Mela in January and February",
+      "description": "Tolling will be paused through January and February so Magh Mela pilgrims can cross free, with collections expected to start in March pending ministry approval of rates.",
+      "source": "ET Infra · Roads & Highways",
+      "date": "12 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/ganga-bridge-in-prayagraj-to-remain-toll-free-during-magh-mela-in-january-and-february/136675470",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-396817/136675470.cms"
+    },
     {
       "category": "Road",
       "title": "Kagal-Peth Naka highway project 50% complete after four years, NHAI floats ₹900 crore tender",
@@ -326,15 +353,6 @@
       "image": ""
     },
     {
-      "category": "Rail",
-      "title": "IRFC becomes India's 15th Maharatna CPSE, first under Railways Ministry",
-      "description": "The railway financing arm achieved the status in 21 months of securing Navratna recognition, marking the fastest progression to Maharatna since the category was created in 2010.",
-      "source": "ET Infra · Railways",
-      "date": "11 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/irfc-becomes-indias-15th-maharatna-cpse-first-under-railways-ministry/136653232",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-219521/136653232.cms"
-    },
-    {
       "category": "Shipping",
       "title": "Wave of new tonnage hits the water as liners boost capacity",
       "description": "A number of large containerships have been added to long-haul routes in the past week, CMA CGM, Maersk, and Evergreen deploying fresh tonnage on key east-west and north-south trades. CMA CGM received the 24,212 teu CMA CGM Luxembourg from China’s Yangzijiang S",
@@ -342,24 +360,6 @@
       "date": "11 Dec 2026",
       "url": "https://theloadstar.com/wave-of-new-tonnage-hits-the-water-as-liners-boost-capacity/",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Air India Express steps up winter fog preparedness with operational measures",
-      "description": "The airline has strengthened flight planning, weather monitoring and guest assistance measures to minimise disruptions during the winter fog season.",
-      "source": "ET Infra · Aviation",
-      "date": "11 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/aviation/air-india-express-steps-up-winter-fog-preparedness-with-operational-measures/136652183",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-159650/136652183.cms"
-    },
-    {
-      "category": "Road",
-      "title": "Trichy corporation pushes advertisers to green city road medians",
-      "description": "Private advertisers displaying illuminated advertisements at Srirangam Gandhi Road, Chathiram bus stand, Gandhi Market and the Airport have been asked to sponsor greenery and graffiti works on medians and roundabouts.",
-      "source": "ET Infra · Roads & Highways",
-      "date": "11 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/trichy-corporation-pushes-advertisers-to-green-city-road-medians/136648146",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-262696/136648146.cms"
     },
     {
       "category": "Shipping",
