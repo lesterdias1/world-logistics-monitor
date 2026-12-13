@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-13T07:11:59.131093+00:00",
+  "updated_at": "2026-12-13T09:04:49.515355+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Bengaluru civic body's road circulation plan draws objections over lake, park routes",
+      "description": "Activists have also questioned the timing of the plan, particularly in the context of recent amendments to the Karnataka Tank Conservation and Development Authority (KTCDA) Act, which relax restrictions on construction in lake and stormwater drain buffer zones",
+      "source": "ET Infra · Roads & Highways",
+      "date": "13 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/bengaluru-civic-bodys-road-circulation-plan-draws-objections-over-lake-park-routes/136696394",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-2306057/136696394.cms"
+    },
     {
       "category": "Shipping",
       "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
@@ -333,15 +342,6 @@
       "date": "11 Dec 2026",
       "url": "https://www.aircargonews.net/cargo-airport/2026/12/gatwick-announces-7bn-investment-and-aims-for-dual-runways-by-2035/",
       "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Runway-graphic-updated.jpg-480x320.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Saint-Gobain India, Bengaluru Airport City tie up to set up sustainable urbanism centre",
-      "description": "The proposed CityLabs centre will focus on acoustic testing, construction solutions and building performance simulations using artificial intelligence, digital twins and immersive technologies.",
-      "source": "ET Infra · Aviation",
-      "date": "11 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/aviation/saint-gobain-india-bengaluru-airport-city-tie-up-to-set-up-sustainable-urbanism-centre/136657725",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-2622291/136657725.cms"
     },
     {
       "category": "Aviation",
