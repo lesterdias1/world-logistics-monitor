@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-13T00:52:02.609291+00:00",
+  "updated_at": "2026-12-13T02:57:04.586409+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "US Wants More Oil Tankers Through Strait Of Hormuz",
+      "description": "By Ari Natter and Kailey Leinz Dec 12, 2026, 2:06 PM (Bloomberg) –US officials asked shipowners and commodity traders to send more tankers through the Strait of Hormuz during a meeting...",
+      "source": "gCaptain",
+      "date": "13 Dec 2026",
+      "url": "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
+      "description": "Warehousing capacity is in decline, which will have a lasting impact on transportation and supply chains into 2027. The post Warehousing prices hit COVID-era highs as capacity shrinks appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "13 Dec 2026",
+      "url": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/FW_GAL_T12-340.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Shipping",
       "title": "EU buries beaching debate with nod for two Alang recyclers",
@@ -290,15 +308,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/a-blue-Swift-Transportation-sleeper-cab-with-a-Swift-trailer-pulling-into-a-truckstop.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Supply Chain",
-      "title": "FUEL SURCHARGE WHIPLASH",
-      "description": "What record diesel volatility and mismatched fuel schedules are doing to broker margins When the scale you bill and the scale you pay don’t match, every weekly DOE print moves your margin. EXECUTIVE SUMMARY2026 is the most volatile year since the DOE diesel se",
-      "source": "FreightWaves",
-      "date": "11 Dec 2026",
-      "url": "https://www.freightwaves.com/news/fuel-surcharge-whiplash",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/04/SONAR-Sitrep-Fuel-Surcharge-Whiplash-Featured.png?w=300&h=300&crop=1"
-    },
-    {
       "category": "Aviation",
       "title": "Saint-Gobain India, Bengaluru Airport City tie up to set up sustainable urbanism centre",
       "description": "The proposed CityLabs centre will focus on acoustic testing, construction solutions and building performance simulations using artificial intelligence, digital twins and immersive technologies.",
@@ -486,15 +495,6 @@
       "date": "10 Dec 2026",
       "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
       "image": "https://imgproxy.divecdn.com/N50QGSnseZOQrXRvREJbolwO5PsAeNlvCAnT0edFWbI/g:nowe:0:92/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4Njc4OTc5LmpwZw==.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "Carnival Agrees to $10.1 Million Settlement Over Illegal Cruise Ship Discharges",
-      "description": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S....",
-      "source": "gCaptain",
-      "date": "10 Dec 2026",
-      "url": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
-      "image": ""
     },
     {
       "category": "Supply Chain",
