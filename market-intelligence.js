@@ -192,9 +192,9 @@ async function loadDisruptionTracker(){
  }
 
  function verificationStatus(article,location){
-  const hostOf=item=>{try{return new URL(item.url).hostname.replace(/^www\\./,"")}catch(e){return ""}};
+  const hostOf=item=>{try{return new URL(item.url).hostname.replace(/^www\./,"")}catch(e){return ""}};
   const host=hostOf(article);
-  const words=t=>new Set((t||"").toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\\s+/).filter(w=>w.length>3&&!["shipping","report","says","supply","chain","global","update"].includes(w)));
+  const words=t=>new Set((t||"").toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(w=>w.length>3&&!["shipping","report","says","supply","chain","global","update"].includes(w)));
   const base=words(article.title),time=Date.parse(article.date||"");
   const peers=state.articles.filter(other=>{
    if(other.url===article.url||!location.terms.test([other.title,other.description].join(" ")))return false;
