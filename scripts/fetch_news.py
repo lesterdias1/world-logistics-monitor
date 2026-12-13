@@ -21,7 +21,12 @@ FEEDS = [
     ("ET Infra · Railways", "https://infra.economictimes.indiatimes.com/rss/railways", "Rail"),
     ("ET Infra · Roads & Highways", "https://infra.economictimes.indiatimes.com/rss/roads-highways", "Road"),
     ("ET Infra · Aviation", "https://infra.economictimes.indiatimes.com/rss/aviation", "Aviation"),
+    ("Air Cargo Week", "https://aircargoweek.com/feed/", "Aviation"),
+    ("The STAT Trade Times", "https://www.stattimes.com/feed/", "Aviation"),
     ("RailFreight", "https://www.railfreight.com/feed/", "Rail"),
+    ("Railway Gazette International", "https://www.railwaygazette.com/149.rss", "Rail"),
+    ("Railway Pro", "https://www.railwaypro.com/wp/feed/", "Rail"),
+    ("Railway Track & Structures", "https://www.rtands.com/feed/", "Rail"),
 ]
 RULES = [
     ("Aviation", r"air cargo|air freight|aviation|airport|airline"),
@@ -58,6 +63,14 @@ def main():
     for source, url, preferred_category in FEEDS:
         try:
             feed = feedparser.parse(url)
+            status = getattr(feed, "status", None)
+            entry_count = len(feed.entries)
+            if status and status >= 400:
+                print(f"Feed HTTP issue: {source}: HTTP {status}; entries={entry_count}")
+            elif not entry_count:
+                print(f"Feed empty: {source}; status={status}; bozo={getattr(feed, 'bozo', False)}")
+            else:
+                print(f"Feed OK: {source}; status={status}; entries={entry_count}")
             for item in feed.entries[:35]:
                 title = plain(item.get("title", ""))
                 link = item.get("link", "")
