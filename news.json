@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T22:21:37.411183+00:00",
+  "updated_at": "2026-12-13T23:37:22.181829+00:00",
   "articles": [
     {
       "category": "Shipping",
@@ -299,15 +299,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "FedEx seeks to increase Hong Kong-Philippines freighter flights",
-      "description": "FedEx plans to expand its cargo flights between Hong Kong International Airport and Clark International Airport in the Philippines from summer 2027. The US freighter airline applied to the US Department of Transportation (DOT) for an additional fifth-freedom f",
-      "source": "Air Cargo News",
-      "date": "11 Dec 2026",
-      "url": "https://www.aircargonews.net/freighter-operator/2026/12/fedex-seeks-to-increase-hong-kong-philippines-freighter-flights/",
-      "image": "https://www.aircargonews.net/wp-content/uploads/2026/09/FedEx-aircraft-Photo-FedEx-480x271.jpg"
-    },
-    {
       "category": "Rail",
       "title": "Second TBM Arrives for Yonge North Subway Extension",
       "description": "The second tunnel boring machine (TBM) arrived at the tunnel launch shaft in Markham for the Yonge North Subway Extension. The other TBM arrived in October, as reported by RT&S. Both tunnels The post Second TBM Arrives for Yonge North Subway Extension appeared",
@@ -444,30 +435,12 @@
     },
     {
       "category": "Aviation",
-      "title": "Gatwick announces £7bn investment and aims for dual runways by 2035",
-      "description": "London Gatwick Airport has announced a huge 15-year £7bn investment programme that includes bringing its northern runway into regular use by 2035. The investment is privately funded and will deliver 120 projects including the enhancement of the northern runway",
-      "source": "Air Cargo News",
-      "date": "11 Dec 2026",
-      "url": "https://www.aircargonews.net/cargo-airport/2026/12/gatwick-announces-7bn-investment-and-aims-for-dual-runways-by-2035/",
-      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Runway-graphic-updated.jpg-480x320.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "LATAM pilots harness digital tool to boost flight efficiency",
       "description": "LATAM Airlines Group has begun implementing a digital tool across its fleet of more than 390 aircraft, providing pilots with recommendations to operate flights more efficiently- StorkJet’s Flight Profile Optimizer. Once implemented across its entire fleet, LAT",
       "source": "Air Cargo Week",
       "date": "11 Dec 2026",
       "url": "https://aircargoweek.com/latam-pilots-harness-digital-tool-to-boost-flight-efficiency/",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/03/FCP2848-copia-1-1080x719.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "DP World expands airfreight operations in Mexico by moving avocados",
-      "description": "DP World is expanding its airfreight forwarding operations in Mexico by facilitating regular shipments of premium avocados to Dubai and Kuwait. The first shipment departed Mexico on 1 October. Now, DP World facilitates almost daily avocado shipments to Dubai, ",
-      "source": "Air Cargo News",
-      "date": "11 Dec 2026",
-      "url": "https://www.aircargonews.net/freight-forwarder/2026/12/dp-world-expands-airfreight-operations-in-mexico-by-moving-avocados/",
-      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Avocados-Photo-DP-World-480x287.jpg"
     },
     {
       "category": "Shipping",
@@ -486,15 +459,6 @@
       "date": "11 Dec 2026",
       "url": "https://www.rtands.com/freight/class-1/lidar-and-rockfall-monitoring-lead-to-fewer-delays-cn-says/?utm_source=rss&utm_medium=rss&utm_campaign=lidar-and-rockfall-monitoring-lead-to-fewer-delays-cn-says",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "FlyUs Aviation Group scoops Logistics Awards airfreight prize",
-      "description": "FlyUs Aviation Group was the winner of the airfreight trophy at Logistics UK’s 2026 Logistics Awards taking place in central London. The awards, which were this year presented by comedian and TV personality Josh Widdicombe, are now in their tenth year and incl",
-      "source": "Air Cargo News",
-      "date": "11 Dec 2026",
-      "url": "https://www.aircargonews.net/people/2026/12/flyus-aviation-group-scoops-logistics-awards-airfreight-prize/",
-      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Logistics-Awards-2026-Winners-source-Logistics-UK-1-480x320.jpg"
     },
     {
       "category": "Shipping",
@@ -552,48 +516,12 @@
     },
     {
       "category": "Aviation",
-      "title": "Cathay Cargo continues roll out of ONE Record standard",
-      "description": "Cathay Cargo is extending its use of the IATA ONE Record standard beyond airports and logistics partners to Hong Kong’s Port Community System (PCS). The airline said that by connecting via ONE Record to the PCS, which is typically used for sea and land cargo, ",
-      "source": "Air Cargo News",
-      "date": "11 Dec 2026",
-      "url": "https://www.aircargonews.net/technology/2026/12/cathay-cargo-continues-roll-out-of-one-record-standard/",
-      "image": "https://www.aircargonews.net/wp-content/uploads/2026/09/Cathay-Cargo-digital-mockup-Photo-Cathay-Cargo-480x294.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "AVIC unveils 10-tonne payload CM100 cargo UAV",
-      "description": "Chinese airframer AVIC has unveiled a full-scale mock-up of an unmanned cargo aircraft it calls the CM100 at the Zhuhai air show, targeting bulk freight and short-runway logistics across China. Developed by Chongming Aviation Technology – a joint venture forme",
-      "source": "Air Cargo News",
-      "date": "11 Dec 2026",
-      "url": "https://www.aircargonews.net/freighter-operator/2026/12/avic-unveils-10-tonne-payload-cm100-cargo-uav/",
-      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/shutterstock_2768612219-480x298.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Teleport deploys AI to improve efficiency and safety at e-commerce hub",
-      "description": "AirAsia logistics subsidiary Teleport is using artificial intelligence (AI) to monitor conveyor operations and identify workplace safety risks at its 24/7 e-commerce hub near Kuala Lumpur International Airport, helping supervisors improve operational efficienc",
-      "source": "Air Cargo News",
-      "date": "11 Dec 2026",
-      "url": "https://www.aircargonews.net/technology/2026/12/teleport-deploys-ai-to-improve-efficiency-and-safety-at-e-commerce-hub/",
-      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Teleport-e-commerce-hub-Photo-Teleport-480x261.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "Hyderabad increases domestic cargo capacity by 150 percent",
       "description": "GMR Hyderabad International Airport Limited (GHIAL), a GMR Aero-led consortium, today announced the completion of its new dedicated Domestic Cargo Terminal at Rajiv Gandhi International Airport in Hyderabad (HYD). With an additional 4,300 sq m of space, the ne",
       "source": "Air Cargo Week",
       "date": "11 Dec 2026",
       "url": "https://aircargoweek.com/hyderabad-increases-domestic-cargo-capacity-by-150-percent/",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/hyderabad-increases-domestic-cargo-capacity-by-150-percent-1080x720.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Frankfurt cargo volumes feel the e-commerce pinch",
-      "description": "Frankfurt Airport felt the impact of the European Union’s (EU) e-commerce charges in November as air cargo volumes fell for the first time since May. The German airfreight hub registered a 3.4% year-on-year decline in air cargo volumes to 180,300 tons, with im",
-      "source": "Air Cargo News",
-      "date": "11 Dec 2026",
-      "url": "https://www.aircargonews.net/cargo-airport/2026/12/frankfurt-cargo-volumes-feel-the-e-commerce-pinch/",
-      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Frankfurt-Airport-source-Fraport-480x320.jpg"
     },
     {
       "category": "Shipping",
@@ -623,40 +551,13 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/cathay-cargo-2026-12-11-16-43-06.jpg"
     },
     {
-      "category": "Rail",
-      "title": "CFR Marfă bankruptcy leaves Romania’s infrastructure manager short of money",
-      "description": "The Romanian infrastructure manager CFR needs 195 million lei (€36.5 million) from the state to pay salaries and energy bills. The bankruptcy of the former…",
-      "source": "RailFreight",
+      "category": "Shipping",
+      "title": "Taiwan’s CMT doubles down on newcastlemaxes",
+      "description": "Taiwanese dry bulk owner Chinese Maritime Transport (CMT) has returned to CSSC Qingdao Beihai Shipbuilding with an order for four newcastlemaxes worth up to $326m. The Taipei-listed company disclosed in four separate regulatory filings that its board had appro",
+      "source": "Splash247",
       "date": "11 Dec 2026",
-      "url": "https://www.railfreight.com/railfreight/2026/12/11/cfr-marfa-bankruptcy-leaves-romanias-infrastructure-manager-short-of-money/",
-      "image": "https://www.railfreight.com/wp-content/uploads/2026/04/shutterstock_2638230217-480x320.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "Dutch shippers can claim 20 euros per container for shifting freight off the road",
-      "description": "A new fund of 9 million euros is available for companies that shift freight from road to water or rail. The money is meant for…",
-      "source": "RailFreight",
-      "date": "11 Dec 2026",
-      "url": "https://www.railfreight.com/railfreight/2026/12/11/subsidieloket-modal-shift-heropent-deuren-nieuwe-pot-van-9-miljoen-euro/",
-      "image": "https://www.railfreight.com/wp-content/uploads/2026/04/shutterstock_1166502514-480x320.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "Greece finally awards concession for its largest logistics hub",
-      "description": "Greek rail infrastructure manager Hellenic Railways (OSE) has signed a 30-year concession for Thriasio II, the rail freight station and marshalling yard that is meant…",
-      "source": "RailFreight",
-      "date": "11 Dec 2026",
-      "url": "https://www.railfreight.com/railfreight/2026/12/11/greece-finally-awards-concession-for-its-largest-logistics-hub/",
-      "image": "https://www.railfreight.com/wp-content/uploads/2026/12/1000034453.jpg-1-480x320.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Managing director change at forwarder network IFC8",
-      "description": "Rachel Tjong has stepped down as director of Singapore-based freight forwarder network IFC8, while Victor Gomez has taken over the position. The move was reported by logistics network WCAworld, of which IFC8 is a member. Both changes took effect on 1 December.",
-      "source": "Air Cargo News",
-      "date": "11 Dec 2026",
-      "url": "https://www.aircargonews.net/people/2026/12/managing-director-change-at-ifc8/",
-      "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Victor-Gomez-IFC8-Photo-WCAWorld-480x372.jpg"
+      "url": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/",
+      "image": "https://splash247.com/wp-content/uploads/2024/08/China-Vista-CMT.jpg"
     },
     {
       "category": "Aviation",
@@ -677,13 +578,22 @@
       "image": ""
     },
     {
-      "category": "Rail",
-      "title": "Heathrow expansion needs … rail freight",
-      "description": "London’s Heathrow Airport expansion proposals provide opportunities for rail freight. Construction work is an obvious opportunity, but so is the airport’s subsequent operation. The Government’s…",
-      "source": "RailFreight",
+      "category": "Shipping",
+      "title": "Splash Ports latest: Europe prepares for military mobilisation",
+      "description": "Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by a major corruption investigation – three ",
+      "source": "Splash247",
       "date": "11 Dec 2026",
-      "url": "https://www.railfreight.com/railfreight/2026/12/11/heathrow-expansion-needs-rail-freight/",
-      "image": "https://www.railfreight.com/wp-content/uploads/2026/12/Heathrow-from-above-Korea-Aerospace-Research-Institute-480x320.jpeg"
+      "url": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/",
+      "image": "https://splash247.com/wp-content/uploads/2026/10/Marine-drone-self-detonates-in-Romanian-Black-Sea-port-1.png-copy.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Viridien strikes seismic data deal with Ghana",
+      "description": "French geoscience specialist Viridien has signed a multi-client collaboration agreement with Ghana’s Petroleum Commission to expand subsurface data coverage and support exploration across the country’s four sedimentary basins. The agreement establishes a frame",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/viridien-strikes-seismic-data-deal-with-ghana/",
+      "image": "https://splash247.com/wp-content/uploads/2026/08/Viridien.jpg"
     },
     {
       "category": "Shipping",
@@ -695,6 +605,15 @@
       "image": ""
     },
     {
+      "category": "Supply Chain",
+      "title": "Japanese consortium strikes deal to buy BW Epic Kosan",
+      "description": "Japanese trading house Itochu is leading a four-company consortium taking over Singapore-based gas carrier giant BW Epic Kosan from shareholders including Andreas Sohmen-Pao’s BW Group and Denmark’s J. Lauritzen. Itochu has teamed up with Iino Lines, Tokyo Cen",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/japanese-consortium-strikes-deal-to-buy-bw-epic-kosan/",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/BW-Epic-Kosan.jpg"
+    },
+    {
       "category": "Aviation",
       "title": "Where autonomous cargo aircraft is heading and what it will take to commercialise it",
       "description": "With 2027 only a few weeks away, the question for the sector is no longer whether the machines can fly but whether they can carry freight on a schedule. In November 2025, Hili lifted off at Al Ain. Rashid Al Manai, chief executive of LODD Autonomous, remembers",
@@ -702,6 +621,24 @@
       "date": "11 Dec 2026",
       "url": "https://www.stattimes.com/technology/where-autonomous-cargo-aircraft-is-heading-and-what-it-will-take-to-commercialise-it-12898470",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/166a0115-copy-2-2026-12-11-13-11-09.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Putin threatens to take maritime war global",
+      "description": "Russian president Vladimir Putin has threatened to extend the maritime war with Ukraine across the globe, warning that Moscow could retaliate against shipping as far away as the Far East. Speaking at his annual televised press conference yesterday, Putin warne",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/putin-threatens-to-take-maritime-war-global/",
+      "image": "https://splash247.com/wp-content/uploads/2022/02/Vlad-Putin.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Splash Wrap: Who carries the risk?",
+      "description": "Washington’s message to shipowners attending a maritime security forum in London this week was an extraordinary one: take more risks in the Strait of Hormuz or sell your ships to someone who will. The appeal came as Fujairah, once considered a relatively safe ",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/splash-wrap-who-carries-the-risk/",
+      "image": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg"
     },
     {
       "category": "Aviation",
@@ -713,6 +650,33 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/pi7-image-cropper-3-2026-12-11-12-36-55.jpeg"
     },
     {
+      "category": "Shipping",
+      "title": "Iran threatens two-year Hormuz ban for ships calling at Israel",
+      "description": "Iran has opened a new front in its campaign to control shipping through the Strait of Hormuz, announcing that any vessel calling at an Israeli port from January 1 will be barred from transiting the strategic waterway for two years. The Persian Gulf Strait Auth",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/iran-threatens-two-year-hormuz-ban-for-ships-calling-at-israel/",
+      "image": "https://splash247.com/wp-content/uploads/2026/06/Strait-of-Hormuz-2.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "South Africa’s smelter crisis fuels record chrome ore trades",
+      "description": "South Africa’s struggling ferrochrome industry is proving a boon for dry bulk shipping, with chrome ore exports hitting record levels and kamsarmaxes and ultramaxes emerging as the chief beneficiaries. Combined shipments from South African and Mozambican ports",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/south-africas-smelter-crisis-fuels-record-chrome-ore-trades/",
+      "image": "https://splash247.com/wp-content/uploads/2026/07/Port-of-Maputo.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Contships firms up major Chinese feeder order",
+      "description": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hube",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/contships-firms-up-major-chinese-feeder-order/",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Contships-newbuild-order.jpg"
+    },
+    {
       "category": "Aviation",
       "title": "Steven Polmans on the future of air cargo handling, automation and Swissport’s global strategy",
       "description": "How are automation, AI and digitalisation reshaping air cargo handling, and what will the cargo warehouse of the future look like? In this episode of Conversations from the TIACA Air Cargo Forum 2026 in Miami, Rajarshi Chatterjee of STAT Publishing Group speak",
@@ -720,6 +684,42 @@
       "date": "11 Dec 2026",
       "url": "https://www.stattimes.com/videos/conversations/steven-polmans-on-the-future-of-air-cargo-handling-automation-and-swissports-global-strategy-12897868",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/H6rwk3eifTI/hqdefault-790136.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Ken Ryan on Chicago RFD’s cargo growth, trade lanes, AI data centres and specialised shipments",
+      "description": "How are AI data centre investments, pharmaceutical shipments and shifting global supply chains creating new opportunities for air cargo gateways in the US? In this episode of Conversations, recorded at the TIACA Air Cargo Forum 2026 in Miami, Rajarshi Chatterj",
+      "source": "The STAT Trade Times",
+      "date": "11 Dec 2026",
+      "url": "https://www.stattimes.com/videos/conversations/ken-ryan-on-chicago-rfds-cargo-growth-trade-lanes-ai-data-centres-and-specialised-shipments-12897655",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/fE2v9YCAUTk/hqdefault-383956.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "OOCL lines up 27 boxships in $4.2bn fleet drive",
+      "description": "Hong Kong liner Orient Overseas Container Line (OOCL) has embarked on a $4.2bn fleet expansion drive, lining up 27 containership newbuilds through a combination of direct orders in China and long-term charter deals with Seaspan and COSCO Shipping Development. ",
+      "source": "Splash247",
+      "date": "11 Dec 2026",
+      "url": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
+      "image": "https://splash247.com/wp-content/uploads/2022/08/Cosco-and-OOCL.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "PepsiCo puts food, beverage supply chain combination on ice",
+      "description": "North America CEO Ram Krishnan said the complexity and resource strain of a unified distribution model pilot in Texas outweighed the benefits.",
+      "source": "Supply Chain Dive",
+      "date": "10 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
+      "image": "https://imgproxy.divecdn.com/N50QGSnseZOQrXRvREJbolwO5PsAeNlvCAnT0edFWbI/g:nowe:0:92/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4Njc4OTc5LmpwZw==.webp"
+    },
+    {
+      "category": "Rail",
+      "title": "Crews Begin Micropile Work for Hudson River Tunnel Section",
+      "description": "The Gateway Development Commission (GDC) said in a Dec. 9 LinkedIn post that crews have begun installing concrete-filled steel micropiles beneath the Willow Avenue Bridge in Hoboken, N.J.GDC said the micropiles will The post Crews Begin Micropile Work for Huds",
+      "source": "Railway Track & Structures",
+      "date": "10 Dec 2026",
+      "url": "https://www.rtands.com/track-construction/crews-begin-micropile-work-for-hudson-river-tunnel-section/?utm_source=rss&utm_medium=rss&utm_campaign=crews-begin-micropile-work-for-hudson-river-tunnel-section",
+      "image": ""
     }
   ]
 }
