@@ -150,8 +150,11 @@ async function loadExternalMarketData(){
   const sources=fresh?.sources||{};
   const portDate=sources.portwatch?.last_complete_month||"not reported";
   const rateDate=sources.fbx?.last_rate_date||"not reported";
+  const lmiEur=sources.lmi?.EUR||"not reported";
+  const lmiUsa=sources.lmi?.USA||"not reported";
+  const teuDate=sources.teu?.last_quarter||"not reported";
   const checked=payload.updated_at?new Date(payload.updated_at).toLocaleString():"timestamp unavailable";
-  stamp.textContent=available+" of "+datasets.length+" data feeds responded · port activity through "+portDate+" · freight benchmark date "+rateDate+" · collected "+checked;
+  stamp.textContent=available+" of "+datasets.length+" endpoints responded · IMF PortWatch complete month "+portDate+" · FBX benchmark date "+rateDate+" · LinerIndex EUR activity "+lmiEur+" · USA activity "+lmiUsa+" (historical; over 12 months old) · TEU dataset latest quarter "+teuDate+" · collected "+checked;
  }catch(error){
   portPanel.innerHTML='<div class="panel-kicker">PORT ACTIVITY</div><p class="intel-note">Port intelligence is temporarily unavailable. Please check again after the next scheduled update.</p>';
   lanePanel.innerHTML='<div class="panel-kicker">SHIPPING LANE</div><p class="intel-note">Lane intelligence is temporarily unavailable. Please check again after the next scheduled update.</p>';
