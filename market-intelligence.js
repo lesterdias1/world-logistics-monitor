@@ -180,7 +180,7 @@ async function loadDisruptionTracker(){
    const matches=matchFor(loc),card=document.createElement("article");card.className="chokepoint-card";
    const top=document.createElement("div");top.className="chokepoint-card-top";
    const region=document.createElement("span");region.textContent=loc.region;
-   const status=document.createElement("span");status.className="monitoring-label";status.textContent="MONITORED";
+   const status=document.createElement("span");status.className="monitoring-label";status.textContent="REFERENCE AREA";
    top.append(region,status);
    const title=document.createElement("h3");title.textContent=loc.name;
    const desc=document.createElement("p");desc.textContent=loc.context;
@@ -192,26 +192,24 @@ async function loadDisruptionTracker(){
  }
 
  function verificationStatus(article,location){
-  const official=["ukmto.org","imo.org","maritime.dot.gov","pancanal.com","dgma.gov.in","recaap.org","icc-ccs.org"];
-  let host="";
-  try{host=new URL(article.url).hostname.replace(/^www\./,"")}catch(e){}
-  if(official.some(domain=>host===domain||host.endsWith("."+domain)))return {label:"Primary source",className:"status-official"};
+  const hostOf=item=>{try{return new URL(item.url).hostname.replace(/^www\./,"")}catch(e){return ""}};
+  const host=hostOf(article);
   const words=t=>new Set((t||"").toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(w=>w.length>3&&!["shipping","report","says","supply","chain","global","update"].includes(w)));
   const base=words(article.title),time=Date.parse(article.date||"");
   const peers=state.articles.filter(other=>{
    if(other.url===article.url||!location.terms.test([other.title,other.description].join(" ")))return false;
-   let otherHost="";try{otherHost=new URL(other.url).hostname.replace(/^www\./,"")}catch(e){}
+   const otherHost=hostOf(other);
    if(!otherHost||otherHost===host)return false;
    const otherTime=Date.parse(other.date||"");
    if(Number.isFinite(time)&&Number.isFinite(otherTime)&&Math.abs(time-otherTime)>7*86400000)return false;
    const candidate=words(other.title);let common=0;base.forEach(w=>{if(candidate.has(w))common++});
    return common>=Math.min(2,Math.max(1,Math.ceil(Math.min(base.size,candidate.size)*.25)));
   });
-  const domains=new Set(peers.map(x=>{try{return new URL(x.url).hostname.replace(/^www\./,"")}catch(e){return x.source}}));
-  if(domains.size>=1)return {label:"Corroborated coverage · "+(domains.size+1)+" publishers",className:"status-corroborated"};
-  return {label:"Reported · single publisher",className:"status-reported"};
+  const domains=new Set([host,...peers.map(hostOf)].filter(Boolean));
+  if(domains.size>=2)return {label:"Potential cross-publisher match · "+domains.size+" domains · editor review required",className:"status-corroborated"};
+  return {label:"Reported · editorial review required",className:"status-reported"};
  }
- function renderNews(){
+function renderNews(){
   newsEl.innerHTML="";
   const relevant=[];
   locations.forEach(loc=>matchFor(loc).slice(0,3).forEach(a=>relevant.push({loc,a})));
