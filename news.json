@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-14T09:21:44.693352+00:00",
+  "updated_at": "2026-12-14T09:29:57.712141+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Greek bulker owner Icon Energy dips into tankers",
+      "description": "Nasdaq-listed Greek dry bulk owner Icon Energy is extending its reach into another shipping sector, taking a minority stake in an MR product tanker following two investments in container shipping earlier this year. The Ismini Panagiotidi-led company has agreed",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/greek-bulker-owner-icon-energy-dips-into-tankers",
+      "image": "https://splash247.com/wp-content/uploads/2025/03/Icon-Energy.jpg"
+    },
     {
       "category": "Aviation",
       "title": "DP World bolstering avocado airfreight from Mexico to Middle East",
@@ -74,6 +83,15 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/unnamed-2026-12-14-12-37-18.png"
     },
     {
+      "category": "Aviation",
+      "title": "Afcom launches twice-weekly freighter service between Ahmedabad and Dubai",
+      "description": "Afcom Holdings has launched a twice-weekly freighter service connecting Ahmedabad Airport with Dubai World Central (DWC), expanding its international air cargo network and strengthening connectivity between India and the UAE. Raveesh Mohan Vashistha, chief car",
+      "source": "Indian Transport & Logistics News",
+      "date": "14 Dec 2026",
+      "url": "https://www.itln.in/aviation/afcom-launches-twice-weekly-freighter-service-between-ahmedabad-and-dubai-12906462",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/1797015670237-2026-12-14-12-30-12.jpeg"
+    },
+    {
       "category": "Shipping",
       "title": "No respite for tankers in Hormuz",
       "description": "Another tanker was struck in the Strait of Hormuz early this morning following a weekend of conflicting claims from Washington and Tehran over the scale of attacks on commercial shipping. UK Maritime Trade Operations (UKMTO) reported that an unidentified proje",
@@ -93,12 +111,12 @@
     },
     {
       "category": "Shipping",
-      "title": "MISC teams with Chinese partner in ammonia shipping venture",
-      "description": "Malaysian flagship MISC is expanding into ammonia-powered gas shipping, teaming up with China’s Sunrise Marine to jointly own and operate two mid-sized gas carriers. The 50:50 joint venture, expected to be established in the first quarter of next year, will ta",
-      "source": "Splash247",
+      "title": "EU backs three Alang Ship Recycling facilities for approved list",
+      "description": "India has moved closer to gaining access to the European ship recycling market after EU member states backed the inclusion of three facilities at Alang-Sosiya in Gujarat in the European List of Approved Ship Recycling Facilities. The proposed inclusion covers ",
+      "source": "Indian Transport & Logistics News",
       "date": "14 Dec 2026",
-      "url": "https://splash247.com/misc-teams-with-chinese-partner-in-ammonia-shipping-venture",
-      "image": "https://splash247.com/wp-content/uploads/2024/04/AET-MISC-ammonia-aframax-tanker.jpg"
+      "url": "https://www.itln.in/shipping/eu-backs-three-alang-ship-recycling-facilities-for-approved-list-12906169",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/ship-recyling-yard-2026-12-14-11-06-08.jpg"
     },
     {
       "category": "Aviation",
@@ -108,15 +126,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/air-cargo-capacity-to-outpace-demand-in-2027-12903395",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/13/flexport-webinar-xeneta-2026-12-13-01-13-41.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "To make nuclear ships pay, we’ll need to build reactors by the dozen",
-      "description": "Using a large container ship as its case, a recent UCL Energy Institute study finds nuclear propulsion is only cost-competitive with far cheaper reactors and income from the IMO’s Net-Zero Framework. Professor Jan Emblemsvåg of the Norwegian University of Scie",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/to-make-nuclear-ships-pay-well-need-to-build-reactors-by-the-dozen",
-      "image": "https://splash247.com/wp-content/uploads/2023/07/ABS-Nuclear.jpg"
     },
     {
       "category": "Aviation",
@@ -371,6 +380,15 @@
       "image": ""
     },
     {
+      "category": "Rail",
+      "title": "Bairabi-Sairang rail line moves 175 thousand tonnes of freight",
+      "description": "The Sairang Railway Terminal in Mizoram has handled 175,439 metric tonnes (MT) of freight since the commencement of operations on 13 September 2025, strengthening the supply of essential commodities and construction materials to the state. According to the Min",
+      "source": "Indian Transport & Logistics News",
+      "date": "11 Dec 2026",
+      "url": "https://www.itln.in/railway/bairabi-sairang-rail-line-moves-175-thousand-tonnes-of-freight-12899838",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/sairang_railway_station1-2026-12-11-17-53-06.jpg"
+    },
+    {
       "category": "Shipping",
       "title": "Carriers in line to develop new Panama Canal transhipment terminals",
       "description": "All three of the world’s largest container lines have qualified to compete for concessions to develop two new transhipment terminals on either side of the Panama Canal, which are expected to add 6m teu of annual capacity. Through CMA Terminals, APM Terminals, ",
@@ -444,6 +462,15 @@
     },
     {
       "category": "Aviation",
+      "title": "Hyderabad Airport expands domestic cargo capacity to 100,000 MT",
+      "description": "GMR Hyderabad International Airport Limited (GHIAL) has completed a new dedicated domestic cargo terminal at Rajiv Gandhi International Airport (RGIA), increasing the airport's annual domestic cargo handling capacity by 150% to 100,000 metric tonnes (MT). Anno",
+      "source": "Indian Transport & Logistics News",
+      "date": "11 Dec 2026",
+      "url": "https://www.itln.in/aviation/hyderabad-airport-expands-domestic-cargo-capacity-to-100000-mt-12899596",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/rajiv-gandhi-airport-2026-12-11-16-42-20.jpg"
+    },
+    {
+      "category": "Aviation",
       "title": "Cargo Shots by The STAT Trade Times presented by HACTL - 11 December 2026",
       "description": "Cargo Shots by The STAT Trade Times presented by HACTL - 11 December 2026",
       "source": "The STAT Trade Times",
@@ -477,6 +504,24 @@
       "date": "11 Dec 2026",
       "url": "https://www.stattimes.com/technology/where-autonomous-cargo-aircraft-is-heading-and-what-it-will-take-to-commercialise-it-12898470",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/166a0115-copy-2-2026-12-11-13-11-09.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Amazon announces inventory-led export model, rail expansion with Indian Railways",
+      "description": "Amazon has announced a new inventory-led model for e-commerce exports from India, alongside plans to expand its rail-based logistics network through an agreement with Indian Railways. The announcements, made at Amazon Smbhav 2026 in New Delhi on 10 December, a",
+      "source": "Indian Transport & Logistics News",
+      "date": "11 Dec 2026",
+      "url": "https://www.itln.in/logistics/amazon-announces-inventory-led-export-model-rail-expansion-with-indian-railways-12898167",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/amazon-2026-12-11-12-06-03.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Maharashtra plans freight corridor linking JNPA, Vadhvan Port with Nagpur and Gadchiroli",
+      "description": "Maharashtra is planning to strengthen freight connectivity between its maritime gateways and inland industrial centres through a proposed freight corridor linking Jawaharlal Nehru Port Authority (JNPA) and the upcoming Vadhvan Port with Nashik, Jalna, Wardha, ",
+      "source": "Indian Transport & Logistics News",
+      "date": "11 Dec 2026",
+      "url": "https://www.itln.in/logistics/maharashtra-plans-freight-corridor-linking-jnpa-vadhvan-port-with-nagpur-and-gadchiroli-12897994",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/devendra-fadnavis-file-2026-12-11-11-42-07.jpg"
     },
     {
       "category": "Supply Chain",
@@ -524,6 +569,15 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-nfD-_imnCFg.jpg?w=300&h=300&crop=1"
     },
     {
+      "category": "Road",
+      "title": "Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year",
+      "description": "Carriers hauling produce had a busier week and a better-paid one than a year ago, but the gains weren’t evenly The post Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year appeared first on DAT Freight & ",
+      "source": "DAT",
+      "date": "10 Dec 2026",
+      "url": "https://www.dat.com/blog/reefer-produce-report-volume-rebounds-21-after-thanksgiving-week-as-rates-hold-21-to-57-above-last-year",
+      "image": ""
+    },
+    {
       "category": "Supply Chain",
       "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
       "description": "Companies such as Procter & Gamble and Estée Lauder are protecting margins with closer supplier ties, simpler packaging and fixed-price freight.",
@@ -567,6 +621,15 @@
       "date": "10 Dec 2026",
       "url": "https://www.ttnews.com/articles/fmcsa-freight-broker-rules",
       "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Flipkart starts operations at Adani's Kochi logistics park",
+      "description": "Flipkart has commenced operations at Adani's Industrial and Logistics Park in Kochi, occupying approximately 200 thousand sq. ft. of logistics infrastructure. Another 1 million sq. ft. is currently under construction at the park to accommodate more businesses ",
+      "source": "Indian Transport & Logistics News",
+      "date": "10 Dec 2026",
+      "url": "https://www.itln.in/logistics/flipkart-starts-operations-at-adanis-kochi-logistics-park-12896599",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/10/pi7-image-cropper-2-2026-12-10-19-44-54.jpeg"
     },
     {
       "category": "Supply Chain",
@@ -641,6 +704,15 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-206726/136615082.cms"
     },
     {
+      "category": "Road",
+      "title": "Jeena & Company appoints Nari Katgara to overseas network role",
+      "description": "Jeena & Company, a global leader in freight forwarding, has announced that Nari Katgara will take on the role of Overseas Network Development and Marketing. The move forms part of a newly established Overseas Network Development structure, and the realignment ",
+      "source": "Indian Transport & Logistics News",
+      "date": "10 Dec 2026",
+      "url": "https://www.itln.in/supply-chain/jeena-company-appoints-nari-katgara-to-overseas-network-role-12888659",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/10/nari-katgara-1-2026-12-10-14-10-14.jpg"
+    },
+    {
       "category": "Rail",
       "title": "Central Railway extends traffic, power blocks for CSMT redevelopment",
       "description": "The existing block, which was scheduled to end on December 16, has been extended till January 15, while a fresh block on Washing Line No. 8 will continue till December 28, starting December 8, Central Railway's Chief Public Relations Officer Swapnil Nila said.",
@@ -648,78 +720,6 @@
       "date": "10 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-extends-traffic-power-blocks-for-csmt-redevelopment/136615091",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-216888/136615091.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "ClearJet Appoints Former United Cargo President Jan Krems to Board of Directors",
-      "description": "Jan Krems, Former President of United Cargo and TIACA Hall of Fame inductee joins ClearJet as an independent director . Air cargo veteran brings nearly 40 years of industry experience […]",
-      "source": "Cargo Newswire",
-      "date": "10 Dec 2026",
-      "url": "https://cargonewswire.com/clearjet-appoints-former-united-cargo-president-jan-krems-to-board-of-directors",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Aeromexico Cargo Partners with Aerion to Accelerate Commercial Growth and Digital Transformation",
-      "description": "Partnership focuses on international market expansion, pharmaceutical cargo development and digital sales solutions, with reported annual pharma growth of around 20% on the Europe–Mexico corridor. Aeromexico Cargo is strengthening its […]",
-      "source": "Cargo Newswire",
-      "date": "10 Dec 2026",
-      "url": "https://cargonewswire.com/aeromexico-cargo-partners-with-aerion-to-accelerate-commercial-growth-and-digital-transformation",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Etihad Cargo Supports Fine Art Residency in Abu Dhabi Through Partnership with hasenkamp Middle East",
-      "description": "Six-week ‘Uncrated’ programme brings together five artists at MiZa, highlighting the airline’s commitment to fine art logistics and the development of the creative sector. Etihad Cargo is extending its involvement […]",
-      "source": "Cargo Newswire",
-      "date": "10 Dec 2026",
-      "url": "https://cargonewswire.com/etihad-cargo-supports-fine-art-residency-in-abu-dhabi-through-partnership-with-hasenkamp-middle-east-2",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "AI Investment Boom Lifts Air Cargo’s Share of Global Trade Value to 37.3%",
-      "description": "Surging demand for semiconductors, data-centre equipment and other AI-enabling goods is reshaping international trade, with air freight accounting for more than 82% of their trade value in IATA’s 2026 country […]",
-      "source": "Cargo Newswire",
-      "date": "10 Dec 2026",
-      "url": "https://cargonewswire.com/ai-investment-boom-lifts-air-cargos-share-of-global-trade-value-to-37-3",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Air Cargo Strengthens Price Competitiveness Against Sea Freight Despite Rising Yields",
-      "description": "Middle East conflict pushes up shipping costs, narrowing the price gap between air and ocean freight, while IATA analysis highlights the resilience of air cargo operations and demand. Air cargo […]",
-      "source": "Cargo Newswire",
-      "date": "10 Dec 2026",
-      "url": "https://cargonewswire.com/air-cargo-strengthens-price-competitiveness-against-sea-freight-despite-rising-yields",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Judge blocks BNSF's BIG project, railroad to appeal",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "09 Dec 2026",
-      "url": "https://www.progressiverailroading.com/bnsf_railway/news/Judge-blocks-BNSFs-BIG-project-railroad-to-appeal--78234",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "4RCargo Appointed Exclusive GSA for JAL Cargo in Poland",
-      "description": "The agreement strengthens Japan Airlines Cargo’s commercial presence in Central Europe, giving Polish freight forwarders access to its global network through three major European gateways. 4RCargo has been appointed the […]",
-      "source": "Cargo Newswire",
-      "date": "09 Dec 2026",
-      "url": "https://cargonewswire.com/4rcargo-appointed-exclusive-gsa-for-jal-cargo-in-poland",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "US freight railroads log traffic increase for Week 47",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "03 Dec 2026",
-      "url": "https://www.progressiverailroading.com/rail_industry_trends/news/US-freight-railroads-log-traffic-increase-for-Week-47--78204",
-      "image": ""
     }
   ]
 }
