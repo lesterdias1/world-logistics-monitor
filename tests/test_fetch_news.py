@@ -9,7 +9,7 @@ SPEC.loader.exec_module(fetch_news)
 
 
 class ArticleScreeningTests(unittest.TestCase):
-    # Regression tests for known feed relevance and category errors.
+    # Regression tests for known feed relevance, editorial noise and category errors.
     def test_port_terminal_story_is_shipping_not_road(self):
         text = "Transnet port terminal operating system restored as container operations resume"
         self.assertEqual(fetch_news.category(text, "Road"), "Shipping")
@@ -73,6 +73,22 @@ class ArticleScreeningTests(unittest.TestCase):
             "LNG supply disruption raises costs for freight operators",
             "Shipping companies and logistics providers face higher fuel costs."
         ))
+
+    def test_trucking_fraud_profile_is_rejected(self):
+        self.assertFalse(fetch_news.article_is_relevant(
+            "Trucking owner’s fraud scheme doesn’t pass the check",
+            "A trucking owner faces charges after a fraud scheme."
+        ))
+
+    def test_emerging_leader_profile_is_rejected(self):
+        self.assertFalse(fetch_news.article_is_relevant(
+            "Emerging Leader Evan Bottari: Building Trucking’s Future",
+            "A career profile of a trucking executive."
+        ))
+
+    def test_truck_carrier_shutdown_is_road_not_shipping(self):
+        text = "Texas-based carrier with 71 trucks, 66 drivers shuts down after losing freight business"
+        self.assertEqual(fetch_news.category(text, "Shipping"), "Road")
 
     def test_url_tracking_parameters_are_removed(self):
         self.assertEqual(

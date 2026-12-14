@@ -55,6 +55,9 @@ EXCLUDE = re.compile(
     r"celebrity|award winners|obituary|rocket fuel|space launch|launch vehicle|spacecraft propulsion"
     r")\b", re.I
 )
+ROAD_EDITORIAL_EXCLUDE = re.compile(
+    r"\b(trucking owner.?s? fraud scheme|owner.?s? fraud scheme|emerging leader)\b", re.I
+)
 FREIGHT_SIGNAL = re.compile(
     r"\b(cargo|freight|container|intermodal|logistics|supply chain|"
     r"port|terminal|shipping|maritime|vessel|tanker|bulk carrier|"
@@ -88,7 +91,7 @@ def article_is_relevant(title, summary):
     text = f"{title} {summary}"
     # Keep space/aerospace stories out unless they are explicitly about moving
     # freight, cargo, equipment or supply-chain operations.
-    if EXCLUDE.search(title):
+    if EXCLUDE.search(title) or ROAD_EDITORIAL_EXCLUDE.search(title):
         return False
     if re.search(r"\b(passenger|commuter|tourism|holiday flights?)\b", title, re.I) and not FREIGHT_SIGNAL.search(text):
         return False
@@ -112,7 +115,8 @@ def category(text, preferred=None):
             (2, r"\b(railway|railroad|locomotive)\b"),
         ],
         "Road": [
-            (6, r"\b(road freight|truckload|trucking|haulage|drayage|long-haul truck|freight truck|road transport|last mile delivery)\b"),
+            (6, r"\b(road freight|truckload|trucking|haulage|drayage|long-haul truck|freight truck|road transport|last mile delivery|truck fleet|freight broker|ltl terminal|class 8 truck|truck parking|owner-operator)\b"),
+            (4, r"\b(truck|trucks|fleet|diesel)\b"),
             (2, r"\b(road transport|highway freight)\b"),
         ],
         "Supply Chain": [
