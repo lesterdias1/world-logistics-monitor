@@ -47,7 +47,7 @@ EXCLUDE = re.compile(
     r"flight attendant|cabin crew|passenger experience|tourism campaign|"
     r"road markings?|street markings?|municipal beautification|"
     r"school bus|commuter rail timetable|sports sponsorship|"
-    r"celebrity|award winners|obituary"
+    r"celebrity|award winners|obituary|rocket fuel|space launch|launch vehicle|spacecraft propulsion"
     r")\b", re.I
 )
 FREIGHT_SIGNAL = re.compile(
@@ -81,29 +81,48 @@ def clean_url(url):
 
 def article_is_relevant(title, summary):
     text = f"{title} {summary}"
+    # Keep space/aerospace stories out unless they are explicitly about moving
+    # freight, cargo, equipment or supply-chain operations.
     if EXCLUDE.search(title):
         return False
-    # Avoid general passenger-airline or rail stories unless the article has
-    # a direct freight, cargo, port, terminal or supply-chain connection.
-    if re.search(r"\b(passenger|commuter|tourism|holiday flights?)\b", title, re.I) and not FREIGHT_SIGNAL.search(text):
+    if re.search(r"\\b(passenger|commuter|tourism|holiday flights?)\\b", title, re.I) and not FREIGHT_SIGNAL.search(text):
         return False
     return bool(FREIGHT_SIGNAL.search(text) or INFRA_SIGNAL.search(title))
 
 def category(text, preferred=None):
-    # Classify from article content first. Port/terminal and freight-specific
-    # signals outrank generic road/rail/aviation wording in publisher feeds.
-    rules = [
-        ("Shipping", r"\b(port|container terminal|terminal operator|shipping|maritime|vessel|tanker|ocean freight|container line|port call|teu|bulk carrier|canal|shipping lane|dockworker)\b"),
-        ("Aviation", r"\b(air cargo|airfreight|air freight|cargo airline|cargo aircraft|freighter|air waybill|cargo terminal|airport cargo|ground handler)\b"),
-        ("Rail", r"\b(rail freight|freight train|rail cargo|intermodal rail|railway freight|railroad freight|locomotive|rail terminal)\b"),
-        ("Road", r"\b(road freight|truckload|trucking|haulage|drayage|long-haul truck|freight truck|road transport|last mile delivery)\b"),
-        ("Supply Chain", r"\b(supply chain|logistics|warehouse|distribution|procurement|fulfilment|fulfillment|customs|freight forwarder)\b"),
-    ]
-    for label, pattern in rules:
-        if re.search(pattern, text, re.I):
-            return label
-    # Publisher category is a fallback only, never an override of article text.
-    return preferred if preferred in {"Shipping", "Aviation", "Rail", "Road", "Supply Chain"} else "Supply Chain"
+    # Score direct subject-matter signals rather than returning the first
+    # keyword match. This prevents incidental words such as "shipping" in an
+    # air-cargo forecast from overriding the article's actual topic.
+    rules = {
+        "Shipping": [
+            (5, r"\\b(port|container terminal|terminal operator|vessel|tanker|ocean freight|container line|port call|bulk carrier|canal|shipping lane|dockworker)\\b"),
+            (2, r"\\b(shipping|maritime|teu)\\b"),
+        ],
+        "Aviation": [
+            (6, r"\\b(air cargo|airfreight|air freight|cargo airline|cargo aircraft|freighter|air waybill|cargo terminal|airport cargo|ground handler)\\b"),
+            (2, r"\\b(aviation|airline|airport)\\b"),
+        ],
+        "Rail": [
+            (6, r"\\b(rail freight|freight train|rail cargo|intermodal rail|railway freight|railroad freight|rail terminal)\\b"),
+            (2, r"\\b(railway|railroad|locomotive)\\b"),
+        ],
+        "Road": [
+            (6, r"\\b(road freight|truckload|trucking|haulage|drayage|long-haul truck|freight truck|road transport|last mile delivery)\\b"),
+            (2, r"\\b(road transport|highway freight)\\b"),
+        ],
+        "Supply Chain": [
+            (4, r"\\b(supply chain|warehouse|distribution|procurement|fulfilment|fulfillment|customs|freight forwarder)\\b"),
+            (1, r"\\b(logistics)\\b"),
+        ],
+    }
+    scores = {
+        label: sum(weight for weight, pattern in patterns if re.search(pattern, text, re.I))
+        for label, patterns in rules.items()
+    }
+    best = max(scores, key=scores.get)
+    if scores[best] > 0:
+        return best
+    return preferred if preferred in rules else "Supply Chain"
 
 def image_for(entry):
     for media in entry.get("media_content", []):
