@@ -27,7 +27,6 @@ FEEDS = [
     ("The Loadstar", "https://theloadstar.com/feed/", None),
     ("gCaptain", "https://gcaptain.com/feed/", "Shipping"),
     ("Splash247", "https://splash247.com/feed/", "Shipping"),
-    ("Air Cargo News", "https://www.aircargonews.net/feed/", "Aviation"),
     ("Supply Chain Dive", "https://www.supplychaindive.com/feeds/news/", "Supply Chain"),
     ("ET Infra · Ports & Shipping", "https://infra.economictimes.indiatimes.com/rss/ports-shipping", "Shipping"),
     ("ET Infra · Railways", "https://infra.economictimes.indiatimes.com/rss/railways", "Rail"),
@@ -35,7 +34,8 @@ FEEDS = [
     ("ET Infra · Aviation", "https://infra.economictimes.indiatimes.com/rss/aviation", "Aviation"),
     ("Air Cargo Week", "https://aircargoweek.com/feed/", "Aviation"),
     ("The STAT Trade Times", "https://www.stattimes.com/feed/", "Aviation"),
-    ("Railway Age", "https://www.railwayage.com/feed/", "Rail"),
+    ("Cargo Newswire", "https://cargonewswire.com/feed/", "Aviation"),
+    ("Transport Topics", "https://www.ttnews.com/rss.xml", "Road"),
     ("Progressive Railroading", "https://www.progressiverailroading.com/rss/prnews.asp", "Rail"),
     ("Railway Track & Structures", "https://www.rtands.com/feed/", "Rail"),
 ]
