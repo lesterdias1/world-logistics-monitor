@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-14T19:59:49.275377+00:00",
+  "updated_at": "2026-12-14T21:21:48.954731+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Boeing shares slid after 777X engine fix fails test",
+      "description": "Boeing shares fell more than 5 percent after GE Aerospace changed its approach to the GE9X engine’s mid-seal design following unsuccessful testing of its proposed fix. The redesign raises fresh uncertainty over the 777-9’s planned 2027 entry into service, with",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/boeing-shares-fall-777x-engine-fix-fails-test",
+      "image": "https://aircargoweek.com/wp-content/uploads/2020/01/Boeing-777X-Takeoff-1080x720.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Shipping pays for carbon. Where does the money go?",
+      "description": "Sunil Kapoor writes for Splash today. On September 30, while sitting in the office discussing the surrender of our European Union Allowances (EUAs) from our Maritime Operator Holding Account (MOHA), I asked a simple question: where does the money shipping pays",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/shipping-pays-for-carbon-where-does-the-money-go",
+      "image": "https://splash247.com/wp-content/uploads/2021/06/PIL-boxship-emissions-.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Reefer Report: Rates climb against the season as the load-to-truck ratio eases",
+      "description": "Reefer spot linehaul rates paid to carriers averaged $2.90 per mile last week, minus fuel, up 1.7%, or $0.05 per The post Reefer Report: Rates climb against the season as the load-to-truck ratio eases appeared first on DAT Freight & Analytics - Blog .",
+      "source": "DAT",
+      "date": "14 Dec 2026",
+      "url": "https://www.dat.com/blog/reefer-report-rates-climb-against-the-season-as-the-load-to-truck-ratio-eases",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Double brokering, nearly $400 million verdict rock TQL",
+      "description": "Two massive verdicts involving freight brokers have resulted in roughly $1 billion in damages. The latest comes with a double-brokering twist.",
+      "source": "Land Line",
+      "date": "14 Dec 2026",
+      "url": "https://landline.media/double-brokering-nearly-400-million-verdict-rock-tql",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Rail Volumes Hit Records While Truckload Stays Tight",
+      "description": "Record rail volumes are building as truckload capacity tightens and rates stay elevated. Tender rejections are up, the NTI is near its high, and shippers are saving 31% by moving freight intermodal instead of truckload. In this update, we break down the latest",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/rail-volumes-hit-records-while-truckload-stays-tight",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/fwtv-cD-sPI3rxSM.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "The Supreme Court Decision That Changes Broker Liability Forever",
+      "description": "Brokers just lost a key legal defense after the Supreme Court’s Montgomery ruling, opening the door to massive liability risks. Legal expert Doug Marcello joins FreightWaves Today to break down what this means for freight brokers, FMCSA’s broker transparency p",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/the-supreme-court-decision-that-changes-broker-liability-forever",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/fwtv-j7jgieZlABU.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Post-Montgomery Freight: Verify the Driver or Else",
+      "description": "Driver verification is becoming a broker requirement, not a nice-to-have. ReadyApp CEO Jonathan Vogt explains how a driver passport could speed hiring, organize CDL and medical docs, and help brokers verify who is actually behind the wheel. The conversation al",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/post-montgomery-freight-verify-the-driver-or-else",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/fwtv-heABGmw3BsI.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Trump Eyes Restart of U.S. Oil Shipments to China as High Tanker Rates Pose Hurdle",
+      "description": "President Donald Trump said he is working on a deal with China to send US oil there for refining, a move that would mark the first such shipment in nearly two years.",
+      "source": "gCaptain",
+      "date": "14 Dec 2026",
+      "url": "https://gcaptain.com/trump-eyes-restart-of-u-s-oil-shipments-to-china-as-high-tanker-rates-pose-hurdle",
+      "image": ""
+    },
     {
       "category": "Road",
       "title": "Flatbed Report: Factory orders are climbing while plants wait on inputs",
@@ -9,6 +81,15 @@
       "date": "14 Dec 2026",
       "url": "https://www.dat.com/blog/flatbed-report-factory-orders-are-climbing-while-plants-wait-on-inputs",
       "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Canadian trucking safety audit exposes broad enforcement gaps",
+      "description": "A Canadian government audit revealed that the province of New Brunswick audited less than 1% of its registered motor carriers in 2025-26. The post Canadian trucking safety audit exposes broad enforcement gaps appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/canadian-trucking-safety-audit-exposes-broad-enforcement-gaps",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/8Canadian_Driver-Inc2026.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Road",
@@ -173,15 +254,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/fwtv-Sm2lxVJYZJw.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Road",
-      "title": "Spot Rates Near Record High: $3.80 Could Break This Weekend",
-      "description": "Truckload spot rates are sitting at $3.79 per mile and could break the all-time NTI record of $3.80 this weekend. In this update, we break down what’s really driving the move: tight capacity, solid-but-not-great volumes, stronger industrial freight, and how th",
-      "source": "FreightWaves",
-      "date": "14 Dec 2026",
-      "url": "https://www.freightwaves.com/news/spot-rates-near-record-high-3-80-could-break-this-weekend",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/fwtv-A9Fa2l51sts.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Aviation",
       "title": "Philippine Airlines cargo returning to India after 13 years",
       "description": "Philippine Airlines (PR) will return to India after a 13 year hiatus with the launch of nonstop services to Delhi and Mumbai, India from Manila, the Philippines. Three weekly flights are scheduled from this month to Delhi, and four to Mumbai, on Airbus A321neo",
@@ -207,24 +279,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.ttnews.com/articles/mexican-class-8-november-2026",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Airline cargo agent AGI to pay $1.8M for wage theft, OSHA violations",
-      "description": "Cargo handling company Alliance Ground International has been ordered by the state of New Jersey and OSHA to pay more than $1.8 million for wage and safety violations. The post Airline cargo agent AGI to pay $1.8M for wage theft, OSHA violations appeared first",
-      "source": "FreightWaves",
-      "date": "14 Dec 2026",
-      "url": "https://www.freightwaves.com/news/airline-cargo-agent-agi-to-pay-1-8m-for-wage-theft-osha-violations",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/AGI-expansion_1.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "US shut out of Panama Canal’s $2.6B container terminals plan",
-      "description": "The Panama Canal Authority has prequalified the terminal arms of the three largest container carrier to bid on two container transshipment terminals worth $2.6 billion. The post US shut out of Panama Canal’s $2.6B container terminals plan appeared first on Fre",
-      "source": "FreightWaves",
-      "date": "14 Dec 2026",
-      "url": "https://www.freightwaves.com/news/us-shut-out-of-panama-canals-2-6b-terminals-plan",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/panama-canal-corozal-telfers-ports.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Aviation",
@@ -263,15 +317,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Daily-1-Page-1415-Option-1.jpg"
     },
     {
-      "category": "Supply Chain",
-      "title": "Why Logistics AI Keeps Underdelivering – and How to Fix It",
-      "description": "Lean Solutions Group CEO Jack Freker explains why logistics AI is underdelivering, and why workflow redesign now matters more than adding more technology. The post Why Logistics AI Keeps Underdelivering – and How to Fix It appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "14 Dec 2026",
-      "url": "https://www.freightwaves.com/news/why-logistics-ai-keeps-underdelivering-and-how-to-fix-it",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/Screenshot-2026-12-11-at-8.55.49-PM.png?w=300&h=300&crop=1"
-    },
-    {
       "category": "Road",
       "title": "Hapag-Lloyd sweetens $4.2bn ZIM deal with German state backing",
       "description": "Hapag-Lloyd has brought the German government into its push to secure Israeli approval for the $4.2bn takeover of ZIM, offering a bigger fleet, more capital and stronger state control over the Israeli shipping business that would emerge from the deal. The Hamb",
@@ -299,15 +344,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2025/02/1.-Turkish-1080x810.jpeg"
     },
     {
-      "category": "Aviation",
-      "title": "Malawi deploys drones to combat African Armyworm outbreak",
-      "description": "Malawi’s Department of Agriculture has deployed drones to spray pesticides across three affected areas of Lilongwe district, where an African Armyworm outbreak has damaged 1,109.6 hectares of farmland. Mlomba accounts for the largest share of the infestation, ",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/malawi-deploys-drones-combat-armyworm-outbreak",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/malawi-deploys-drones-to-combat-african-armyworm-outbreak.jpg"
-    },
-    {
       "category": "Road",
       "title": "Won’t get fooled again – why 2027’s rate slide isn’t what you think",
       "description": "For the third December running, the forecasters agree that next year will be easier for shippers. Xeneta expects global average spot rates to fall 30% across 2027 and contract rates by 5%, with the fleet growing 6.8% against demand growth of 2.5% to 4%. On pap",
@@ -315,6 +351,15 @@
       "date": "14 Dec 2026",
       "url": "https://theloadstar.com/wont-get-fooled-again-why-2027s-rate-slide-isnt-what-you-think",
       "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "House passes bill to map critical supply chain risks",
+      "description": "The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.",
+      "source": "Supply Chain Dive",
+      "date": "14 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044",
+      "image": "https://imgproxy.divecdn.com/DAzdM5U0RbmurXsIiWajrfadmeYPB5qVjDuOqI8KJJg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg0OTU5NTg5X0kwN1hOTjcuanBn.webp"
     },
     {
       "category": "Aviation",
@@ -506,15 +551,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
-      "description": "By Brendan Murray and Laura Curtis Dec 13, 2026 (Bloomberg) –Global merchandise trade, which started 2026 with a weak outlook, is ending the year smashing records and straining freight networks that...",
-      "source": "gCaptain",
-      "date": "13 Dec 2026",
-      "url": "https://gcaptain.com/global-trade-chases-ai-demand-with-suez-transits-nearing-normal",
-      "image": ""
-    },
-    {
       "category": "Rail",
       "title": "Vijayawada Railway Station bags Sarvottam Station Shield",
       "description": "Vijayawada railway station has received the Sarvottam Station Shield at the 2026 rail service awards, with the honour to be presented in Jaipur on Saturday.",
@@ -632,6 +668,15 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/cathay-cargo-2026-12-11-16-43-06.jpg"
     },
     {
+      "category": "Aviation",
+      "title": "Hyderabad Airport expands domestic cargo capacity to 100,000 MT",
+      "description": "GMR Hyderabad International Airport Limited (GHIAL) has completed a new dedicated domestic cargo terminal at Rajiv Gandhi International Airport (RGIA), increasing the airport's annual domestic cargo handling capacity by 150% to 100,000 metric tonnes (MT). Anno",
+      "source": "Indian Transport & Logistics News",
+      "date": "11 Dec 2026",
+      "url": "https://www.itln.in/aviation/hyderabad-airport-expands-domestic-cargo-capacity-to-100000-mt-12899596",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/rajiv-gandhi-airport-2026-12-11-16-42-20.jpg"
+    },
+    {
       "category": "Supply Chain",
       "title": "Amazon announces inventory-led export model, rail expansion with Indian Railways",
       "description": "Amazon has announced a new inventory-led model for e-commerce exports from India, alongside plans to expand its rail-based logistics network through an agreement with Indian Railways. The announcements, made at Amazon Smbhav 2026 in New Delhi on 10 December, a",
@@ -675,51 +720,6 @@
       "date": "10 Dec 2026",
       "url": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040",
       "image": "https://imgproxy.divecdn.com/UozY_eCADjsKzA2FWraV1dTbpaLQmsQZvf5UeJSidpc/g:nowe:194:0/c:2718:1535/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTk3ODM5MDkyLmpwZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Roadside rest or risky stop? Study analyzes truck parking on highway ramps",
-      "description": "Truck parking often extends to highway ramps. A study examined what forces trucks to stop in less than ideal locations.",
-      "source": "Land Line",
-      "date": "10 Dec 2026",
-      "url": "https://landline.media/roadside-rest-or-risky-stop-study-analyzes-truck-parking-on-highway-ramps",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "YMX Logistics targets Q1 2027 for driverless yard spotting",
-      "description": "The company’s five-year deal with tech firm Outrider is a step toward scaling autonomous yard operations.",
-      "source": "Trucking Dive",
-      "date": "10 Dec 2026",
-      "url": "https://www.truckingdive.com/news/ymx-logistics-targets-q1-2027-for-driverless-yard-spotting/876776",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Flipkart starts operations at Adani's Kochi logistics park",
-      "description": "Flipkart has commenced operations at Adani's Industrial and Logistics Park in Kochi, occupying approximately 200 thousand sq. ft. of logistics infrastructure. Another 1 million sq. ft. is currently under construction at the park to accommodate more businesses ",
-      "source": "Indian Transport & Logistics News",
-      "date": "10 Dec 2026",
-      "url": "https://www.itln.in/logistics/flipkart-starts-operations-at-adanis-kochi-logistics-park-12896599",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/10/pi7-image-cropper-2-2026-12-10-19-44-54.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Kerala revises land locations for Vizhinjam port-led industrialisation",
-      "description": "The Kerala government's recent decision to revise the land acquisition for the Vizhinjam International Seaport now targets 230 acres in Vizhinjam, Kollayil, and Neyyattinkara.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-revises-land-locations-for-vizhinjam-port-led-industrialisation/136619753",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-135654/136619753.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "South Western Railway to add 90 more ATVM facilitators to meet ticketing demand",
-      "description": "The facilitators will issue unreserved or general tickets through ATVM machines on a recharge bonus basis for a period of two years, which can be extended by another year.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-western-railway-to-add-90-more-atvm-facilitators-to-meet-ticketing-demand/136615044",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-564039/136615044.cms"
     }
   ]
 }
