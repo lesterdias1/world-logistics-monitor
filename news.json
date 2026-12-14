@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-14T13:23:34.432256+00:00",
+  "updated_at": "2026-12-14T15:37:10.832945+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
+      "description": "The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
+      "source": "Trucking Dive",
+      "date": "14 Dec 2026",
+      "url": "https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Mexican heavy-duty truck exports to U.S. continue to rise",
+      "description": "Freightliner, International and Kenworth exported 12,330 trucks built in Mexico in November, an increase of 19% compared with 10,367 trucks last year.",
+      "source": "Transport Topics",
+      "date": "14 Dec 2026",
+      "url": "https://www.ttnews.com/articles/mexican-class-8-november-2026",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Smart data platform unveiled by Cargo iQ",
+      "description": "Cargo iQ has launched its new Smart Data platform, enabling members to benchmark operational performance against community data and monitor data quality across the air cargo shipment lifecycle. Cargo iQ has launched its new Smart Data platform, enabling member",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/smart-data-platform-unveiled-by-cargo-iq",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Profile-Photo-Marie-Seco-Koppen-1080x1080.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Global GSA Group renews Turkish Cargo deals across Benelux",
+      "description": "Global GSA Group has retained its Turkish Cargo representation contract in the Netherlands and secured a three-year renewal of its Belgian contract, which also covers Luxembourg, extending its longstanding partnerships across the Benelux region. The Dutch part",
+      "source": "The STAT Trade Times",
+      "date": "14 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/global-gsa-group-renews-turkish-cargo-deals-across-benelux-12908965",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/global-gsa-group-extends-turkish-cargo-partnerships-in-the-benelux-2026-12-14-19-39-27.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "India-Canada CEPA talks conclude, Tariff cuts to expand trade access",
+      "description": "India and Canada have concluded negotiations for a Comprehensive Economic Partnership Agreement (CEPA), paving the way for expanded market access, investment and cooperation across goods, services and industrial sectors. The negotiations concluded on 12 Decemb",
+      "source": "Indian Transport & Logistics News",
+      "date": "14 Dec 2026",
+      "url": "https://www.itln.in/trade/india-canada-cepa-talks-conclude-tariff-cuts-to-expand-trade-access-12908963",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/india-canada-cepa-2026-12-14-19-43-09.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Volume growth fades despite tonnage edging upwards",
+      "description": "According to the latest weekly figures from WorldACD Market Data, worldwide total air cargo tonnages rose in week 49 (30 November to 6 December) by a further +1 percent, week on week (WoW), taking them +1 percent higher than the equivalent week last year. Aver",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/volume-growth-fades-despite-tonnage-edging-upwards",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Daily-1-Page-1415-Option-1.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Lawmakers move to end Postal Service prohibition on shipping alcohol",
+      "description": "Proposed legislation in Congress would give the U.S. Postal Service the ability to ship alcohol for the first time in a century. The post Lawmakers move to end Postal Service prohibition on shipping alcohol appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/lawmakers-move-to-end-postal-service-prohibition-on-shipping-alcohol",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/USPS-alcohol_2-prepared.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Hapag-Lloyd sweetens $4.2bn ZIM deal with German state backing",
+      "description": "Hapag-Lloyd has brought the German government into its push to secure Israeli approval for the $4.2bn takeover of ZIM, offering a bigger fleet, more capital and stronger state control over the Israeli shipping business that would emerge from the deal. The Hamb",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/hapag-lloyd-sweetens-4-2bn-zim-deal-with-german-state-backing",
+      "image": "https://splash247.com/wp-content/uploads/2022/02/Zim-Antwerp.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "AET locks in employment for VLCC newbuilds",
+      "description": "Malaysian shipping heavyweight MISC’s tanker arm AET has secured long-term charters for two LNG dual-fuel VLCC newbuildings with an unnamed European oil and gas company. The deals, disclosed in a Bursa Malaysia filing on Monday, cover firm employment periods o",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/aet-locks-in-employment-for-vlcc-newbuilds",
+      "image": "https://splash247.com/wp-content/uploads/2021/03/AET-LNG-VLCC.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Global GSA Group extends Turkish Cargo partnerships in the Benelux region",
@@ -27,6 +108,15 @@
       "date": "14 Dec 2026",
       "url": "https://theloadstar.com/wont-get-fooled-again-why-2027s-rate-slide-isnt-what-you-think",
       "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "House passes bill to map critical supply chain risks",
+      "description": "The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.",
+      "source": "Supply Chain Dive",
+      "date": "14 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044",
+      "image": "https://imgproxy.divecdn.com/DAzdM5U0RbmurXsIiWajrfadmeYPB5qVjDuOqI8KJJg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg0OTU5NTg5X0kwN1hOTjcuanBn.webp"
     },
     {
       "category": "Aviation",
@@ -183,30 +273,12 @@
     },
     {
       "category": "Aviation",
-      "title": "50-year-old freighter at centre of Falklands diplomatic storm",
-      "description": "A 50-year-old Chilean general cargo ship has become the focal point of an escalating diplomatic dispute between Argentina and Chile over freedom of navigation in the South Atlantic. Argentina has ordered its ambassador to Chile, Jorge Faurie, to return to Buen",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/50-year-old-freighter-at-centre-of-falklands-diplomatic-storm",
-      "image": "https://splash247.com/wp-content/uploads/2026/09/falklandsfinal.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "Philippine Airlines resumes India flights",
       "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
       "source": "The STAT Trade Times",
       "date": "14 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/philippine-airlines-resumes-india-flights-12906759",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-13-48-11.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Indian ship recycling wins landmark EU backing",
-      "description": "India is poised to break into the European ship recycling market after EU member states backed the inclusion of two Alang dismantling facilities on the bloc’s approved list, overcoming opposition from the European Parliament. The European Commission confirmed ",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/indian-ship-recycling-wins-landmark-eu-backing",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Shree-Ram-Vessel-Scrap.jpg"
     },
     {
       "category": "Aviation",
@@ -398,15 +470,6 @@
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-12-11_HDTTalksTrucking-Lytx-Cabrera_j0jjth.png"
     },
     {
-      "category": "Aviation",
-      "title": "GEODIS completes acquisition of Deret Group",
-      "description": "GEODIS has announced the acquisition of the transport and logistics operations of Deret Group, a long-established and recognised player in the French logistics market. This transaction is said by GEODIS to strengthen its position in the contract logistics mark",
-      "source": "Air Cargo Week",
-      "date": "11 Dec 2026",
-      "url": "https://aircargoweek.com/geodis-completes-acquisition-of-deret-group",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/78ab6a1b-c8bb-82b6-332d-80e997d04c42-1080x360.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
       "description": "Cross-border B2C logistics companies are combining to gain better economics and expand their geographic footprint in a competitive market, as Global-e’s latest acquisition shows. The post Passport Global to acquire UK e-commerce shipper with parent company hel",
@@ -414,15 +477,6 @@
       "date": "11 Dec 2026",
       "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/Screenshot-2026-12-11-070117.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Aviation",
-      "title": "Kintetsu World Express recognised for sustainable company profile",
-      "description": "Kintetsu World Express, Inc. (Minato-ku, Tokyo) has been named to CDP’s Climate Change A List, its highest rating, for the second consecutive year. Kintetsu World Express, Inc. (Minato-ku, Tokyo) has been named to CDP’s Climate Change A List, its highest ratin",
-      "source": "Air Cargo Week",
-      "date": "11 Dec 2026",
-      "url": "https://aircargoweek.com/kintetsu-world-express-recognised-for-sustainable-company-profile",
-      "image": "https://aircargoweek.com/wp-content/uploads/2025/02/Climate_Care_Wiese_1x1_1MB-e1740503192988-1080x610.jpg"
     },
     {
       "category": "Supply Chain",
@@ -587,15 +641,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-Us6LMABxU2U.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Supply Chain",
-      "title": "Shippers Are Screaming: Freight Capacity Crunch is Here",
-      "description": "Freight volume just surged 20% post-Thanksgiving, catching shippers and brokers off guard as capacity tightens. John Ferguson and Ken Adamo break down the current state of freight, why holiday peak season feels completely different this year, and what to expec",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/shippers-are-screaming-freight-capacity-crunch-is-here",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-nfD-_imnCFg.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Road",
       "title": "Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year",
       "description": "Carriers hauling produce had a busier week and a better-paid one than a year ago, but the gains weren’t evenly The post Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year appeared first on DAT Freight & ",
@@ -641,24 +686,6 @@
       "image": ""
     },
     {
-      "category": "Road",
-      "title": "Battery swapping unlocks era of electric trucking in China",
-      "description": "China has at least&nbsp;1,700 battery-swapping locations and that number is poised to jump&nbsp;next year as demand accelerates for a technology that promises to help deliver&nbsp;an electric era for heavy trucks.",
-      "source": "Transport Topics",
-      "date": "10 Dec 2026",
-      "url": "https://www.ttnews.com/articles/battery-swap-electric-truck",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "FMCSA proposes stricter freight broker rules",
-      "description": "“Whether you’re a large trucking company or an independent owner-operator, you deserve a fair opportunity to compete,” said Derek Barrs, FMCSA administrator.",
-      "source": "Transport Topics",
-      "date": "10 Dec 2026",
-      "url": "https://www.ttnews.com/articles/fmcsa-freight-broker-rules",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "YMX Logistics targets Q1 2027 for driverless yard spotting",
       "description": "The company’s five-year deal with tech firm Outrider is a step toward scaling autonomous yard operations.",
@@ -677,15 +704,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/10/pi7-image-cropper-2-2026-12-10-19-44-54.jpeg"
     },
     {
-      "category": "Supply Chain",
-      "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
-      "description": "The retailer was forced to handle freight for stores after the end of a service agreement, compounding other logistics hurdles.",
-      "source": "Supply Chain Dive",
-      "date": "10 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729",
-      "image": "https://imgproxy.divecdn.com/n8jMxhAkje_q8v5nSKTVGu9UMB_YIXvL6YzZxEke36U/g:nowe:0:534/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMDg5NC5qcGc=.webp"
-    },
-    {
       "category": "Rail",
       "title": "NS, Georgia DOT Complete Infrastructure Improvements",
       "description": "Norfolk Southern and the Georgia Department of Transportation (Georgia DOT) completed infrastructure improvements in Locust Grove and McDonough to improve operations and reduce delays while expanding capacity along the freight corridor from The post NS, Georgi",
@@ -702,24 +720,6 @@
       "date": "10 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-revises-land-locations-for-vizhinjam-port-led-industrialisation/136619753",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-135654/136619753.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Developing an Efficient Corrective and Preventive Rail Grinding Program on Mozambique’s Nacala Logistics Corridor",
-      "description": "Sometimes it’s easy to tell that a rail needs maintenance. Excessive rail wear, surface damage, profile degradation, and other issues are unsubtle, if severe enough. But knowing that rail grinding is in The post Developing an Efficient Corrective and Preventiv",
-      "source": "Railway Track & Structures",
-      "date": "10 Dec 2026",
-      "url": "https://www.rtands.com/freight/developing-an-efficient-corrective-and-preventive-rail-grinding-program-onmozambiques-nacala-logistics-corridor",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "South Western Railway to add 90 more ATVM facilitators to meet ticketing demand",
-      "description": "The facilitators will issue unreserved or general tickets through ATVM machines on a recharge bonus basis for a period of two years, which can be extended by another year.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-western-railway-to-add-90-more-atvm-facilitators-to-meet-ticketing-demand/136615044",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-564039/136615044.cms"
     }
   ]
 }
