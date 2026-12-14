@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-14T21:21:48.954731+00:00",
+  "updated_at": "2026-12-14T22:55:09.015685+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "Kodiak launches first driverless highway service with IKEA",
+      "description": "Kodiak AI pulled the driver on Dec. 5 and now runs IKEA freight daily on a 219-mile Dallas-Houston leg, its first driverless service on a public highway after years in the Permian. The post Kodiak launches first driverless highway service with IKEA appeared fi",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/kodiak-ikea-driverless-highway-launch",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/Kodiak_Driverless_1_1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Kodiak Launches Driverless Highway Freight Service",
+      "description": "Trucks are hauling IKEA products daily between Dallas and Houston with nobody in the cab, following a Dec. 5 launch.",
+      "source": "Heavy Duty Trucking",
+      "date": "14 Dec 2026",
+      "url": "https://www.truckinginfo.com/news/kodiak-launches-driverless-highway-freight-service",
+      "image": "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261214_Kodiak_Driverless_OnHighway_nrwz73.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "How Autonomous Trucking Advanced in 2026",
+      "description": "Driverless freight operations expanded, fleet agreements grew, and developers tackled inspections, customer facilities, and manufacturing. But deployment remained uneven, with important milestones still ahead.",
+      "source": "Heavy Duty Trucking",
+      "date": "14 Dec 2026",
+      "url": "https://www.truckinginfo.com/articles/how-autonomous-trucking-advanced-in-2026",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261214_TrackingtheTrends-HDT_jxad4v.png"
+    },
+    {
+      "category": "Shipping",
+      "title": "Britoil swoops for Seacor Marine in $502m takeover",
+      "description": "Singapore’s Britoil Offshore Services is set to take over US offshore vessel owner Seacor Marine in a $501.9m deal, creating an offshore support vessel player with a fleet of more than 100 ships. The Hartnoll family-backed company has struck a definitive agree",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/britoil-swoops-for-seacor-marine-in-502m-takeover",
+      "image": "https://splash247.com/wp-content/uploads/2024/12/Seacor-Nile-Seacor-Marine.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Boeing shares slid after 777X engine fix fails test",
@@ -12,12 +48,39 @@
     },
     {
       "category": "Shipping",
+      "title": "New $275M Arizona border crossing aims to expand Mexico trade",
+      "description": "President Donald Trump recently issued a presidential permit authorizing a dedicated commercial port of entry between Douglas, Arizona, and Agua Prieta, Mexico The post New $275M Arizona border crossing aims to expand Mexico trade appeared first on FreightWave",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/new-275m-arizona-border-crossing-aims-to-expand-mexico-trade",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/Douglas_presidential_permit2026.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
       "title": "Shipping pays for carbon. Where does the money go?",
       "description": "Sunil Kapoor writes for Splash today. On September 30, while sitting in the office discussing the surrender of our European Union Allowances (EUAs) from our Maritime Operator Holding Account (MOHA), I asked a simple question: where does the money shipping pays",
       "source": "Splash247",
       "date": "14 Dec 2026",
       "url": "https://splash247.com/shipping-pays-for-carbon-where-does-the-money-go",
       "image": "https://splash247.com/wp-content/uploads/2021/06/PIL-boxship-emissions-.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "New England Critical Freight Index: Expedited activity falls 13.5% in November",
+      "description": "28Freight's November index shows overall critical freight down 13.5%, airport freight down 11.3% The post New England Critical Freight Index: Expedited activity falls 13.5% in November appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/new-england-critical-freight-index-expedited-activity-falls-13-5-in-november",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/lifesciences28freight.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "TL linehaul rates surge 12% in November as capacity tightens",
+      "description": "Truckload linehaul rates have been on the rise for 23 straight months, logging the biggest increase yet during November. The post TL linehaul rates surge 12% in November as capacity tightens appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/tl-linehaul-rates-surge-12-in-november-as-capacity-tightens",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/a-red-tractor-pulling-a-trailer-in-the-forefront-with-a-white-trailer-behind-it.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Road",
@@ -146,15 +209,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/navi-mumbai-airport-claims-backlog-cleared-after-airlines-1080x813.jpg"
     },
     {
-      "category": "Road",
-      "title": "Carvana to buy Yellow Corp.’s largest terminal for $17M",
-      "description": "Bankrupt Yellow Corp., which was the nation’s third-largest less-than-truckload carrier when it closed in July 2023, is selling its Chicago Heights, Illinois, terminal to online car dealer Carvana for $17 million. The post Carvana to buy Yellow Corp.’s largest",
-      "source": "FreightWaves",
-      "date": "14 Dec 2026",
-      "url": "https://www.freightwaves.com/news/carvana-to-buy-yellow-corp-s-largest-terminal-for-17m",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/Yellow-and-Roadway-trailers-parked-at-a-service-center-1.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Shipping",
       "title": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
       "description": "It was still dark when Jose Quintero started pulling in his catch at an artificial lake that forms part of the Panama Canal, when all of a sudden something big started yanking hard on his gill net.",
@@ -225,33 +279,6 @@
       "date": "14 Dec 2026",
       "url": "https://aircargoweek.com/barcelona-based-level-takes-iata-new-members-to-25-so-far-this-year",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/barcelona-based-level-takes-iata-new-members-to-1080x720.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "Can Freight Brokers Survive Another Nuclear Verdict?",
-      "description": "Insurance costs for freight brokers are surging following landmark court cases. Centerline Insurance President Andy Kuchar breaks down liability risks, rising broker premiums, and what capacity limits mean for the supply chain. Show: FW Today A second nuclear ",
-      "source": "FreightWaves",
-      "date": "14 Dec 2026",
-      "url": "https://www.freightwaves.com/news/can-freight-brokers-survive-another-nuclear-verdict",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/fwtv-JmKF1EwBd0o.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "TQL Hit With $396M Nuclear Verdict: What It Means For Brokers",
-      "description": "TQL was hit with a staggering $396 million nuclear verdict in New Mexico over a fatal crash tied to double-brokering. FreightWaves Today breaks down what this means for carrier vetting, safety profiles, and broker liability across the supply chain. Show: FW To",
-      "source": "FreightWaves",
-      "date": "14 Dec 2026",
-      "url": "https://www.freightwaves.com/news/tql-hit-with-396m-nuclear-verdict-what-it-means-for-brokers",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/fwtv-TMxm85P8lcA.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Spot Rates Exploding: What Shippers Need to Know",
-      "description": "Tender rejections are bouncing back to two-year highs, signalling a major shift in freight market conditions. Get the full market update on spot rates, tender volumes, and capacity trends impacting supply chains right now. Show: FW Today Spot rates for dry van",
-      "source": "FreightWaves",
-      "date": "14 Dec 2026",
-      "url": "https://www.freightwaves.com/news/spot-rates-exploding-what-shippers-need-to-know",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/fwtv-Sm2lxVJYZJw.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Aviation",
@@ -353,15 +380,6 @@
       "image": ""
     },
     {
-      "category": "Supply Chain",
-      "title": "House passes bill to map critical supply chain risks",
-      "description": "The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.",
-      "source": "Supply Chain Dive",
-      "date": "14 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044",
-      "image": "https://imgproxy.divecdn.com/DAzdM5U0RbmurXsIiWajrfadmeYPB5qVjDuOqI8KJJg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg0OTU5NTg5X0kwN1hOTjcuanBn.webp"
-    },
-    {
       "category": "Aviation",
       "title": "Philippine Airlines to resume India operations",
       "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
@@ -459,15 +477,6 @@
       "date": "14 Dec 2026",
       "url": "https://splash247.com/tgs-lands-european-offshore-wind-survey-deal",
       "image": "https://splash247.com/wp-content/uploads/2021/05/ramform-vanguard.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Greek bulker owner Icon Energy dips into tankers",
-      "description": "Nasdaq-listed Greek dry bulk owner Icon Energy is extending its reach into another shipping sector, taking a minority stake in an MR product tanker following two investments in container shipping earlier this year. The Ismini Panagiotidi-led company has agreed",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/greek-bulker-owner-icon-energy-dips-into-tankers",
-      "image": "https://splash247.com/wp-content/uploads/2025/03/Icon-Energy.jpg"
     },
     {
       "category": "Aviation",
@@ -666,15 +675,6 @@
       "date": "11 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/cathay-cargo-expands-one-record-adoption-across-hong-kong-and-china-12899550",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/cathay-cargo-2026-12-11-16-43-06.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Hyderabad Airport expands domestic cargo capacity to 100,000 MT",
-      "description": "GMR Hyderabad International Airport Limited (GHIAL) has completed a new dedicated domestic cargo terminal at Rajiv Gandhi International Airport (RGIA), increasing the airport's annual domestic cargo handling capacity by 150% to 100,000 metric tonnes (MT). Anno",
-      "source": "Indian Transport & Logistics News",
-      "date": "11 Dec 2026",
-      "url": "https://www.itln.in/aviation/hyderabad-airport-expands-domestic-cargo-capacity-to-100000-mt-12899596",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/rajiv-gandhi-airport-2026-12-11-16-42-20.jpg"
     },
     {
       "category": "Supply Chain",
