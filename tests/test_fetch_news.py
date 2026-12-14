@@ -9,6 +9,7 @@ SPEC.loader.exec_module(fetch_news)
 
 
 class ArticleScreeningTests(unittest.TestCase):
+    # Regression tests for known feed relevance and category errors.
     def test_port_terminal_story_is_shipping_not_road(self):
         text = "Transnet port terminal operating system restored as container operations resume"
         self.assertEqual(fetch_news.category(text, "Road"), "Shipping")
