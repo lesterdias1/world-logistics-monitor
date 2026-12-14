@@ -59,8 +59,8 @@ FREIGHT_SIGNAL = re.compile(
     r"teu| teu|port call|cargo handling|cargo airline)\b", re.I
 )
 INFRA_SIGNAL = re.compile(
-    r"\b(port|terminal|airport|railway|railroad|truck|trucking|"
-    r"shipping|airline|aviation|freight|cargo|warehouse|"
+    r"\b(port|terminal|railway|railroad|truck|trucking|"
+    r"shipping|freight|cargo|warehouse|"
     r"border crossing|customs|canal|shipping lane)\b", re.I
 )
 
