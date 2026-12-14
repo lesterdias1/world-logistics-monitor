@@ -1,14 +1,59 @@
 {
-  "updated_at": "2026-12-14T10:22:33.186825+00:00",
+  "updated_at": "2026-12-14T11:39:51.808857+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Global air cargo demand softens, but rates hold firm",
+      "description": "Global air cargo demand growth has slowed to just 1%, year on year, with even the buoyant transpacific market showing signs of losing momentum – but there is little respite for shippers on rates. The latest figures from WorldACD show worldwide spot rates edged",
+      "source": "The Loadstar",
+      "date": "14 Dec 2026",
+      "url": "https://theloadstar.com/global-air-cargo-demand-softens-but-rates-hold-firm",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "AI-driven air freight: from boom to bust? So what…",
+      "description": "Not a day (hour?) goes by that… multi-billion AI projects are revealed or big data centre M&A is disclosed. With regard to the latter, well, take Samsung Electronics’ largest-ever deal abroad, its $14.5bn US investment to expand “AI data centre cooling solutio",
+      "source": "The Loadstar",
+      "date": "14 Dec 2026",
+      "url": "https://theloadstar.com/ai-driven-air-freight-from-boom-to-bust-so-what",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Freighters do the heavy lifting, but narrowbodies gain on transatlantic",
+      "description": "In air cargo, the transatlantic has always been, frankly, quite a dull lane. Low, steady rates, a lot of belly capacity (especially in summer), and fewer freighters to add interest. But – perhaps – things are changing. In the midst of carrier negotiations for ",
+      "source": "The Loadstar",
+      "date": "14 Dec 2026",
+      "url": "https://theloadstar.com/freighters-do-the-heavy-lifting-but-narrowbodies-gain-on-transatlantic",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "My Freighter to purchase five 777-8 Boeing freighters",
+      "description": "Boeing and My Freighter, the largest air cargo carrier in Central Asia and part of Centrum Holding, today announced the cargo airline intends to purchase five 777-8 Freighters to support its long-term growth ambitions and cargo fleet development plans. My Frei",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/my-freighter-to-purchase-five-777-8-boeing-freighters",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/my-freighter-to-purchase-five-777-8-boeing.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Astral Aviation and Oman Air’s MoU to strengthen Oman-Africa connectivity",
+      "description": "Oman Air has signed a Memorandum of Understanding (MoU) with Astral Aviation, a leading Kenyan cargo airline, to strengthen air cargo connectivity between Oman and Africa and explore new opportunities for commercial cooperation. The agreement follows the intro",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/astral-aviation-and-oman-airs-mou-to-strengthen-oman-africa-connectivity",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/astral-aviation-and-oman-airs-mou-to-strengthen-1080x669.jpg"
+    },
     {
       "category": "Rail",
       "title": "Northern Railway to run special train between Delhi-Katra to manage year-end rush",
       "description": "Train No. 04081 (New Delhi-Katra) will operate five trips between December 18 and January 1, 2027, departing every Friday and Monday at 11:45 pm and reaching Katra at noon the following day, a railway spokesman said.",
       "source": "ET Infra · Railways",
       "date": "14 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-to-run-special-train-between-delhi-katra-to-manage-year-end-rush/136722758",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-296666/136722758.cms"
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-to-run-special-train-between-delhi-katra-to-manage-year-end-rush/136724188",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1755361/136724188.cms"
     },
     {
       "category": "Aviation",
@@ -18,6 +63,15 @@
       "date": "14 Dec 2026",
       "url": "https://aircargoweek.com/indigos-cancels-flights-microsoft-outage",
       "image": "https://aircargoweek.com/wp-content/uploads/2025/10/Page-3-Main-ACW-China-India-Bilateral-ASA-Indigos-position-in-context-1080x720.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
+      "description": "Russia's nuclear-powered icebreaker Sibir has reached four cargo ships trapped in the East Siberian Sea and is forming a westbound convoy, ending a nearly two-week wait for assistance through one of the most challenging sections of the Northern Sea Route.",
+      "source": "gCaptain",
+      "date": "14 Dec 2026",
+      "url": "https://gcaptain.com/russia-sends-nuclear-icebreaker-to-free-four-cargo-ships-trapped-in-arctic-ice-for-two-weeks",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -272,24 +326,6 @@
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-12-11_HDTTalksTrucking-Lytx-Cabrera_j0jjth.png"
     },
     {
-      "category": "Shipping",
-      "title": "MOL Takes Delivery of First Bulker Combining Hard Sail and Rotor Sails",
-      "description": "Mitsui O.S.K. Lines has taken delivery of Harmony Winds, the world’s first bulk carrier equipped with both a Wind Challenger hard sail and rotor sails, combining two wind propulsion technologies expected...",
-      "source": "gCaptain",
-      "date": "11 Dec 2026",
-      "url": "https://gcaptain.com/mol-takes-delivery-of-first-bulker-combining-hard-sail-and-rotor-sails",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "LA–Long Beach Port Watchmen Ratify Four-Year Labor Deal",
-      "description": "Members of ILWU Local 26 have ratified a new four-year labor agreement covering approximately 250 watchmen at the Ports of Los Angeles and Long Beach, concluding negotiations that raised the...",
-      "source": "gCaptain",
-      "date": "11 Dec 2026",
-      "url": "https://gcaptain.com/la-long-beach-port-watchmen-ratify-four-year-labor-deal",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "GEODIS completes acquisition of Deret Group",
       "description": "GEODIS has announced the acquisition of the transport and logistics operations of Deret Group, a long-established and recognised player in the French logistics market. This transaction is said by GEODIS to strengthen its position in the contract logistics mark",
@@ -363,15 +399,6 @@
     },
     {
       "category": "Aviation",
-      "title": "Ethiopian Airlines connection between Addis Ababa and Durban launched",
-      "description": "Durban has welcomed the launch of Ethiopian Airlines’ new daily non-stop service connecting Durban’s King Shaka International Airport (DUR) and Addis Ababa, as KwaZulu-Natal, South Africa’s easternmost province, continues to drive efforts in strengthening inte",
-      "source": "Air Cargo Week",
-      "date": "11 Dec 2026",
-      "url": "https://aircargoweek.com/ethiopian-airlines-connection-between-addis-ababa-and-durban-launched",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/11-12-2026-Ethiopian-Airlines-King-Shaka-Int-Airport-34514-1080x663.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "Frankfurt cargo dips 3.4% to 180,268 tonnes in November",
       "description": "Frankfurt Airport handled 180,268 tonnes of cargo in November 2026, 3.4% less than in November 2025, according to traffic figures from airport operator Fraport. All cargo figures cover arriving and departing cargo, with transit cargo counted once. Freight, whi",
       "source": "The STAT Trade Times",
@@ -396,15 +423,6 @@
       "date": "11 Dec 2026",
       "url": "https://www.freightwaves.com/news/tl-recovery-to-hold-through-2027-despite-muted-demand-blue-wave",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/a-blue-Swift-Transportation-sleeper-cab-with-a-Swift-trailer-pulling-into-a-truckstop.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Aviation",
-      "title": "LATAM pilots harness digital tool to boost flight efficiency",
-      "description": "LATAM Airlines Group has begun implementing a digital tool across its fleet of more than 390 aircraft, providing pilots with recommendations to operate flights more efficiently- StorkJet’s Flight Profile Optimizer. Once implemented across its entire fleet, LAT",
-      "source": "Air Cargo Week",
-      "date": "11 Dec 2026",
-      "url": "https://aircargoweek.com/latam-pilots-harness-digital-tool-to-boost-flight-efficiency",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/03/FCP2848-copia-1-1080x719.jpg"
     },
     {
       "category": "Road",
@@ -470,15 +488,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Wave of new tonnage hits the water as liners boost capacity",
-      "description": "A number of large containerships have been added to long-haul routes in the past week, CMA CGM, Maersk, and Evergreen deploying fresh tonnage on key east-west and north-south trades. CMA CGM received the 24,212 teu CMA CGM Luxembourg from China’s Yangzijiang S",
-      "source": "The Loadstar",
-      "date": "11 Dec 2026",
-      "url": "https://theloadstar.com/wave-of-new-tonnage-hits-the-water-as-liners-boost-capacity",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "GMR strengthens Hyderabad's domestic air cargo network with new facility",
       "description": "GMR Hyderabad International Airport Limited (GHIAL) has completed a new dedicated domestic cargo terminal at Rajiv Gandhi International Airport (RGIA), increasing the airport's annual domestic cargo handling capacity by 150% to 100,000 metric tonnes (MT). Anno",
@@ -513,24 +522,6 @@
       "date": "11 Dec 2026",
       "url": "https://www.stattimes.com/videos/cargo-shots-by-the-stat-trade-times-presented-by-hactl-11-december-2026-12898979",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/UhoxNtwD7MU/hqdefault-670106.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "NYK Line top brass ‘not bracing for a slump’ – industry discipline rules",
-      "description": "NYK’s windfall year is largely banked, and so the debate now is how much of it carries into 2027, and how the Japanese group spends it. Look As you know if you read my coverage last month, Nippon Yusen (NYK or NYK Line) – one of Japan’s three leading shipping ",
-      "source": "The Loadstar",
-      "date": "11 Dec 2026",
-      "url": "https://theloadstar.com/nyk-line-top-brass-not-bracing-for-a-slump-industry-discipline-rules",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Alison Cusack: Clean-up in aisle cyber – what the Woolworths hack means for freight contracts",
-      "description": "The Shipping Lawyer‘s Alison Cusack writes: (Reposted article – first posted via DCN – Daily Cargo News… here) A CYBER incident at Woolworths has mostly been reported as a consumer data story: a customer database holding the personal details of 14 million Aust",
-      "source": "The Loadstar",
-      "date": "11 Dec 2026",
-      "url": "https://theloadstar.com/alison-cusack-clean-up-in-aisle-cyber-what-the-woolworths-hack-means-for-freight-contracts",
-      "image": ""
     },
     {
       "category": "Aviation",
@@ -720,6 +711,15 @@
       "date": "10 Dec 2026",
       "url": "https://www.rtands.com/freight/developing-an-efficient-corrective-and-preventive-rail-grinding-program-onmozambiques-nacala-logistics-corridor",
       "image": ""
+    },
+    {
+      "category": "Rail",
+      "title": "South Western Railway to add 90 more ATVM facilitators to meet ticketing demand",
+      "description": "The facilitators will issue unreserved or general tickets through ATVM machines on a recharge bonus basis for a period of two years, which can be extended by another year.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-western-railway-to-add-90-more-atvm-facilitators-to-meet-ticketing-demand/136615044",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-564039/136615044.cms"
     }
   ]
 }
