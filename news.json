@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-14T18:43:19.340160+00:00",
+  "updated_at": "2026-12-14T19:59:49.275377+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Flatbed Report: Factory orders are climbing while plants wait on inputs",
+      "description": "Flatbed spot linehaul rates paid to carriers averaged $2.73 per mile last week, minus fuel, up 1.5%, or $0.04 per The post Flatbed Report: Factory orders are climbing while plants wait on inputs appeared first on DAT Freight & Analytics - Blog .",
+      "source": "DAT",
+      "date": "14 Dec 2026",
+      "url": "https://www.dat.com/blog/flatbed-report-factory-orders-are-climbing-while-plants-wait-on-inputs",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Dry Van Report: Spot rates up 15% since Nov. 1, the biggest gain in 10 years",
+      "description": "Dry van spot linehaul rates paid to carriers averaged $2.53 per mile last week, minus fuel, up 3.1%, or $0.08 The post Dry Van Report: Spot rates up 15% since Nov. 1, the biggest gain in 10 years appeared first on DAT Freight & Analytics - Blog .",
+      "source": "DAT",
+      "date": "14 Dec 2026",
+      "url": "https://www.dat.com/blog/dry-van-report-rates-are-up-15-0-since-nov1-the-biggest-gain-in-10-years",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Busts uncover truck drivers without CDLs or driver's licenses",
+      "description": "Federal authorities are expanding investigations into CDL fraud, targeting unqualified drivers, fraudulent training schools and trucking companies evading enforcement.&nbsp;",
+      "source": "Transport Topics",
+      "date": "14 Dec 2026",
+      "url": "https://www.ttnews.com/articles/federal-efforts-cdl-fraud",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Major change to busy California truck route",
+      "description": "Truck traffic makes up as much as 30% of traffic on one California highway. An ongoing project is altering those routes.",
+      "source": "Land Line",
+      "date": "14 Dec 2026",
+      "url": "https://landline.media/major-change-to-busy-california-truck-route",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Customs brokers ask court to pause US crackdown on foreign importers",
+      "description": "Dozens of trade associations are asking U.S. Customs to slow down plans to tighten enforcement on imports, saying domestic shippers haven’t had sufficient time to comply and will be harmed. The post Customs brokers ask court to pause US crackdown on foreign im",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/customs-brokers-ask-court-to-pause-us-crackdown-on-foreign-importers",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/IOR-rule_1-1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Second-biggest Chinese liner orders 27 containerships, 240,600 TEUs, in fleet expansion",
+      "description": "Orient Overseas Container Line has signed for 12 11,900-TEU container ships at a combined price of $1.686 billion. The post Second-biggest Chinese liner orders 27 containerships, 240,600 TEUs, in fleet expansion appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/second-biggest-chinese-liner-orders-27-containerships-240600-teus-in-fleet-expansion",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/OOCL-Vessel-2010.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Aviation",
       "title": "Navi Mumbai airport cargo backlog cleared after airlines suspend operations",
@@ -216,15 +270,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.freightwaves.com/news/why-logistics-ai-keeps-underdelivering-and-how-to-fix-it",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/Screenshot-2026-12-11-at-8.55.49-PM.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Lawmakers move to end Postal Service prohibition on shipping alcohol",
-      "description": "Proposed legislation in Congress would give the U.S. Postal Service the ability to ship alcohol for the first time in a century. The post Lawmakers move to end Postal Service prohibition on shipping alcohol appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "14 Dec 2026",
-      "url": "https://www.freightwaves.com/news/lawmakers-move-to-end-postal-service-prohibition-on-shipping-alcohol",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/USPS-alcohol_2-prepared.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Road",
@@ -470,24 +515,6 @@
       "image": ""
     },
     {
-      "category": "Supply Chain",
-      "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
-      "description": "The World Trade Bridge in Laredo, Texas, has extended Saturday commercial operating hours for another 90 days. The post Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "13 Dec 2026",
-      "url": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/12/18Borderlands_Saturday_WTB2026.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
-      "description": "BUCHAREST, Dec 10 (Reuters) – Romania’s Black Sea port of Constanta has bought four US Triton surveillance drones, with eight more to follow, to protect one of the European Union’s largest grain-exporting facilities, its...",
-      "source": "gCaptain",
-      "date": "13 Dec 2026",
-      "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port",
-      "image": ""
-    },
-    {
       "category": "Rail",
       "title": "Vijayawada Railway Station bags Sarvottam Station Shield",
       "description": "Vijayawada railway station has received the Sarvottam Station Shield at the 2026 rail service awards, with the honour to be presented in Jaipur on Saturday.",
@@ -677,15 +704,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/10/pi7-image-cropper-2-2026-12-10-19-44-54.jpeg"
     },
     {
-      "category": "Rail",
-      "title": "NS, Georgia DOT Complete Infrastructure Improvements",
-      "description": "Norfolk Southern and the Georgia Department of Transportation (Georgia DOT) completed infrastructure improvements in Locust Grove and McDonough to improve operations and reduce delays while expanding capacity along the freight corridor from The post NS, Georgi",
-      "source": "Railway Track & Structures",
-      "date": "10 Dec 2026",
-      "url": "https://www.rtands.com/freight/class-1/ns-georgia-dot-complete-infrastructure-improvements",
-      "image": ""
-    },
-    {
       "category": "Shipping",
       "title": "Kerala revises land locations for Vizhinjam port-led industrialisation",
       "description": "The Kerala government's recent decision to revise the land acquisition for the Vizhinjam International Seaport now targets 230 acres in Vizhinjam, Kollayil, and Neyyattinkara.",
@@ -702,24 +720,6 @@
       "date": "10 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/south-western-railway-to-add-90-more-atvm-facilitators-to-meet-ticketing-demand/136615044",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-564039/136615044.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Ahilyanagar-Beed-Parli Vaijnath railway project to complete by Jan 2027 for direct Mumbai connectivity",
-      "description": "Chhatrapati Sambhajinagar has set a completion target of January 2027 for its rail project, as highlighted by Deputy Chief Minister Sunetra Pawar. The focus is on swiftly finalizing the link from Sirsala to Parli.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/ahilyanagar-beed-parli-vaijnath-railway-project-to-complete-by-jan-2027-for-direct-mumbai-connectivity/136618302",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-573880/136618302.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "South Coast Railway targets 150 MT freight loading by FY30, ₹1.25 lakh cr projects underway",
-      "description": "SCoR General Manager Sandeep Mathur highlighted the station redevelopment works under way at five key stations - Visakhapatnam, Vijayawada, Tirupati, Nellore and Rajahmundry.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-coast-railway-targets-150-mt-freight-loading-by-fy30-1-25-lakh-cr-projects-underway/136615068",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-369168/136615068.cms"
     }
   ]
 }
