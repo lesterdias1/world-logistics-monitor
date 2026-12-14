@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-14T11:39:51.808857+00:00",
+  "updated_at": "2026-12-14T13:23:34.432256+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Global GSA Group extends Turkish Cargo partnerships in the Benelux region",
+      "description": "Global GSA Group has renewed its Turkish Cargo representation agreements across the Benelux, extending longstanding partnerships in the region. The Group has retained its contract in the Netherlands and secured a three-year renewal of its Belgian contract, whi",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/global-gsa-group-extends-turkish-cargo-partnerships-in-the-benelux-region",
+      "image": "https://aircargoweek.com/wp-content/uploads/2025/02/1.-Turkish-1080x810.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Malawi deploys drones to combat African Armyworm outbreak",
+      "description": "Malawi’s Department of Agriculture has deployed drones to spray pesticides across three affected areas of Lilongwe district, where an African Armyworm outbreak has damaged 1,109.6 hectares of farmland. Mlomba accounts for the largest share of the infestation, ",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/malawi-deploys-drones-combat-armyworm-outbreak",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/malawi-deploys-drones-to-combat-african-armyworm-outbreak.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Won’t get fooled again – why 2027’s rate slide isn’t what you think",
+      "description": "For the third December running, the forecasters agree that next year will be easier for shippers. Xeneta expects global average spot rates to fall 30% across 2027 and contract rates by 5%, with the fleet growing 6.8% against demand growth of 2.5% to 4%. On pap",
+      "source": "The Loadstar",
+      "date": "14 Dec 2026",
+      "url": "https://theloadstar.com/wont-get-fooled-again-why-2027s-rate-slide-isnt-what-you-think",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Philippine Airlines to resume India operations",
+      "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
+      "source": "Indian Transport & Logistics News",
+      "date": "14 Dec 2026",
+      "url": "https://www.itln.in/aviation/philippine-airlines-to-resume-india-operations-12907630",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-17-36-05.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "OceanX: Watch PIF’s Global Ports & Logistics; Florida truce; SaaS is cooked",
+      "description": "Greetings from Germany! I am on a little road trip in the south of the country, catching up with some industry people and others. At first glance, it seems automotive remains tough but quite some data centre-related US-bound airfreight grabs the attention. On ",
+      "source": "The Loadstar",
+      "date": "14 Dec 2026",
+      "url": "https://theloadstar.com/oceanx-watch-pifs-global-ports-florida-truce-saas-is-cooked",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Yang Ming eyes hike in transpacific and Asia-Europe contract rates",
+      "description": "Yang Ming is going into 2027 contract talks expecting to win higher prices on both Asia-Europe and Transpacific trades. On Friday after the Taiwanese shipping line announced higher earnings for the first nine months of 2026, chief strategy officer Tseng Chien-",
+      "source": "The Loadstar",
+      "date": "14 Dec 2026",
+      "url": "https://theloadstar.com/yang-ming-eyes-hike-in-transpacific-and-asia-europe-contract-rates",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Oman Air and Astral Aviation sign deal on Oman-Africa air cargo links",
+      "description": "Oman Air has signed a Memorandum of Understanding (MoU) with Astral Aviation, a leading Kenyan cargo airline, to strengthen air cargo connectivity between Oman and Africa. The partnership also aims to explore new opportunities for commercial cooperation. The a",
+      "source": "The STAT Trade Times",
+      "date": "14 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/oman-air-and-astral-aviation-sign-deal-on-oman-africa-air-cargo-links-12907537",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/oman-air-and-astral-aviation-mou-scaled-2026-12-14-17-07-58.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Global air cargo demand softens, but rates hold firm",
@@ -38,6 +101,15 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/my-freighter-to-purchase-five-777-8-boeing.jpg"
     },
     {
+      "category": "Rail",
+      "title": "Central Railway recovers ₹100 crore in fines from 14 lakh ticketless travellers in Mumbai",
+      "description": "The figures, covering April 1 to December 12, 2026, highlight the scale of ticketless travel on the suburban network and the impact of intensified ticket-checking drives conducted daily across the division.",
+      "source": "ET Infra · Railways",
+      "date": "14 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-recovers-100-crore-in-fines-from-14-lakh-ticketless-travellers-in-mumbai/136724789",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-174208/136724789.cms"
+    },
+    {
       "category": "Aviation",
       "title": "Astral Aviation and Oman Air’s MoU to strengthen Oman-Africa connectivity",
       "description": "Oman Air has signed a Memorandum of Understanding (MoU) with Astral Aviation, a leading Kenyan cargo airline, to strengthen air cargo connectivity between Oman and Africa and explore new opportunities for commercial cooperation. The agreement follows the intro",
@@ -52,8 +124,8 @@
       "description": "Train No. 04081 (New Delhi-Katra) will operate five trips between December 18 and January 1, 2027, departing every Friday and Monday at 11:45 pm and reaching Katra at noon the following day, a railway spokesman said.",
       "source": "ET Infra · Railways",
       "date": "14 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-to-run-special-train-between-delhi-katra-to-manage-year-end-rush/136724188",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-1755361/136724188.cms"
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-to-run-special-train-between-delhi-katra-to-manage-year-end-rush/136722758",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-296666/136722758.cms"
     },
     {
       "category": "Aviation",
@@ -362,24 +434,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/MideastShipcentcom.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Aviation",
-      "title": "Who received the air cargo claim notice?",
-      "description": "A truck driver collecting a pallet from an airport handler notices that the wrapping is torn and one crate is crushed. The driver photographs it; the handler records an exception in the warehouse system. The consignee gets the shipment that afternoon and hears",
-      "source": "Air Cargo Week",
-      "date": "11 Dec 2026",
-      "url": "https://aircargoweek.com/who-received-the-air-cargo-claim-notice",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Daniel-Zahavi-in-office-864x1080.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Victor Gomez new managing director of IFC8",
-      "description": "IFC8, the independent freight forwarder network powered by WCAworld, announces that Rachel Tjong has stepped down as Director. Victor Gomez takes over the leadership of the network as Managing Director. Both changes took effect on 1st December 2026. IFC8, the ",
-      "source": "Air Cargo Week",
-      "date": "11 Dec 2026",
-      "url": "https://aircargoweek.com/victor-gomez-new-managing-director-of-ifc8",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Victor-Gomez-IFC8-e1797001675682.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
       "description": "Elevated retail predictions, tariffs, and a shorter window for pre-Chinese New Year shipping all point to continuing pressure on a strained US intermodal system, auguring more congestion at gateways and rail hubs. The port complex of Los Angeles and Long Beach",
@@ -434,15 +488,6 @@
       "image": "https://imgproxy.divecdn.com/u4j0bSDsEuxwxLqQKmv9nGibr7GB3oInietVkZdid6A/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc5MjQ5MjM5LmpwZw==.webp"
     },
     {
-      "category": "Supply Chain",
-      "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
-      "description": "Container spot rates on the main east-west trades travelled in opposite directions this week, with Asia-Europe trades continuing the gains from last week, and Transpacific prices edging downwards. This week’s World Container Index (WCI) by Drewry recorded rate",
-      "source": "The Loadstar",
-      "date": "11 Dec 2026",
-      "url": "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up",
-      "image": ""
-    },
-    {
       "category": "Rail",
       "title": "Bairabi-Sairang rail line moves 175 thousand tonnes of freight",
       "description": "The Sairang Railway Terminal in Mizoram has handled 175,439 metric tonnes (MT) of freight since the commencement of operations on 13 September 2025, strengthening the supply of essential commodities and construction materials to the state. According to the Min",
@@ -452,15 +497,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/sairang_railway_station1-2026-12-11-17-53-06.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "Carriers in line to develop new Panama Canal transhipment terminals",
-      "description": "All three of the world’s largest container lines have qualified to compete for concessions to develop two new transhipment terminals on either side of the Panama Canal, which are expected to add 6m teu of annual capacity. Through CMA Terminals, APM Terminals, ",
-      "source": "The Loadstar",
-      "date": "11 Dec 2026",
-      "url": "https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
       "description": "The apparel brand faced a shipment backlog and higher labor costs while deploying the warehouse management system, CEO Charlie Cole said.",
@@ -468,24 +504,6 @@
       "date": "11 Dec 2026",
       "url": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918",
       "image": "https://imgproxy.divecdn.com/zJ_u-G9byA-Zjr9y8FTGkSpTq9OcZeScOHV2ENqx3lk/g:nowe:0:84/c:797:450/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjItMDktMTJfMy4yNS40MF9QTS5wbmc=.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "Transnet eyes CapeTown port back online Monday, as trucker anger grows",
-      "description": "Harbour carriers at the port of Cape Town are waiting up to three days to access cargo in the stack, following last weekend’s cyber-attack on Transnet’s Navis N4 operating system – just as a heatwave grips the city with temperatures exceeding 40°C. Transnet Po",
-      "source": "The Loadstar",
-      "date": "11 Dec 2026",
-      "url": "https://theloadstar.com/transnet-eyes-capetown-port-back-online-monday-as-trucker-anger-grows",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Demand the greatest threat to airlines serving Asia-Europe in 2027",
-      "description": "General cargo shippers hoping to benefit from the collapse in Chinese ecommerce volumes into Europe have been disappointed, with airfreight rates rising 30% between September and November as airlines redeployed capacity. But the trade could be facing a signifi",
-      "source": "The Loadstar",
-      "date": "11 Dec 2026",
-      "url": "https://theloadstar.com/demand-the-greatest-threat-to-airlines-serving-asia-europe-in-2027",
-      "image": ""
     },
     {
       "category": "Aviation",
@@ -513,24 +531,6 @@
       "date": "11 Dec 2026",
       "url": "https://www.itln.in/aviation/hyderabad-airport-expands-domestic-cargo-capacity-to-100000-mt-12899596",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/rajiv-gandhi-airport-2026-12-11-16-42-20.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Cargo Shots by The STAT Trade Times presented by HACTL - 11 December 2026",
-      "description": "Cargo Shots by The STAT Trade Times presented by HACTL - 11 December 2026",
-      "source": "The STAT Trade Times",
-      "date": "11 Dec 2026",
-      "url": "https://www.stattimes.com/videos/cargo-shots-by-the-stat-trade-times-presented-by-hactl-11-december-2026-12898979",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/UhoxNtwD7MU/hqdefault-670106.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Where autonomous cargo aircraft is heading and what it will take to commercialise it",
-      "description": "With 2027 only a few weeks away, the question for the sector is no longer whether the machines can fly but whether they can carry freight on a schedule. In November 2025, Hili lifted off at Al Ain. Rashid Al Manai, chief executive of LODD Autonomous, remembers",
-      "source": "The STAT Trade Times",
-      "date": "11 Dec 2026",
-      "url": "https://www.stattimes.com/technology/where-autonomous-cargo-aircraft-is-heading-and-what-it-will-take-to-commercialise-it-12898470",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/166a0115-copy-2-2026-12-11-13-11-09.jpg"
     },
     {
       "category": "Supply Chain",
