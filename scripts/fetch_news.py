@@ -36,6 +36,9 @@ FEEDS = [
     ("The STAT Trade Times", "https://www.stattimes.com/feed/", "Aviation"),
     ("Cargo Newswire", "https://cargonewswire.com/feed/", "Aviation"),
     ("Transport Topics", "https://www.ttnews.com/rss.xml", "Road"),
+    ("Truck News", "https://www.trucknews.com/rss/", "Road"),
+    ("DAT", "https://www.dat.com/blog/feed", "Road"),
+    ("Indian Transport & Logistics News", "https://www.itln.in/feed", "Road"),
     ("Progressive Railroading", "https://www.progressiverailroading.com/rss/prnews.asp", "Rail"),
     ("Railway Track & Structures", "https://www.rtands.com/feed/", "Rail"),
 ]
