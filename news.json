@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-14T17:17:14.283767+00:00",
+  "updated_at": "2026-12-14T18:43:19.340160+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Navi Mumbai airport cargo backlog cleared after airlines suspend operations",
+      "description": "NMIA says it has handled 42,868 tonnes of cargo since launching dedicated freighter operations in August, with the airport disputing reports that nine airlines suspended services and confirming that corrective measures have cleared outstanding cargo pendency. ",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/navi-mumbai-airport-claims-backlog-cleared",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/navi-mumbai-airport-claims-backlog-cleared-after-airlines-1080x813.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Carvana to buy Yellow Corp.’s largest terminal for $17M",
+      "description": "Bankrupt Yellow Corp., which was the nation’s third-largest less-than-truckload carrier when it closed in July 2023, is selling its Chicago Heights, Illinois, terminal to online car dealer Carvana for $17 million. The post Carvana to buy Yellow Corp.’s largest",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/carvana-to-buy-yellow-corp-s-largest-terminal-for-17m",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/Yellow-and-Roadway-trailers-parked-at-a-service-center-1.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Shipping",
       "title": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
@@ -74,6 +92,42 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/barcelona-based-level-takes-iata-new-members-to-1080x720.jpg"
     },
     {
+      "category": "Road",
+      "title": "Can Freight Brokers Survive Another Nuclear Verdict?",
+      "description": "Insurance costs for freight brokers are surging following landmark court cases. Centerline Insurance President Andy Kuchar breaks down liability risks, rising broker premiums, and what capacity limits mean for the supply chain. Show: FW Today A second nuclear ",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/can-freight-brokers-survive-another-nuclear-verdict",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/fwtv-JmKF1EwBd0o.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "TQL Hit With $396M Nuclear Verdict: What It Means For Brokers",
+      "description": "TQL was hit with a staggering $396 million nuclear verdict in New Mexico over a fatal crash tied to double-brokering. FreightWaves Today breaks down what this means for carrier vetting, safety profiles, and broker liability across the supply chain. Show: FW To",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/tql-hit-with-396m-nuclear-verdict-what-it-means-for-brokers",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/fwtv-TMxm85P8lcA.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Spot Rates Exploding: What Shippers Need to Know",
+      "description": "Tender rejections are bouncing back to two-year highs, signalling a major shift in freight market conditions. Get the full market update on spot rates, tender volumes, and capacity trends impacting supply chains right now. Show: FW Today Spot rates for dry van",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/spot-rates-exploding-what-shippers-need-to-know",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/fwtv-Sm2lxVJYZJw.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Spot Rates Near Record High: $3.80 Could Break This Weekend",
+      "description": "Truckload spot rates are sitting at $3.79 per mile and could break the all-time NTI record of $3.80 this weekend. In this update, we break down what’s really driving the move: tight capacity, solid-but-not-great volumes, stronger industrial freight, and how th",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/spot-rates-near-record-high-3-80-could-break-this-weekend",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/fwtv-A9Fa2l51sts.jpg?w=300&h=300&crop=1"
+    },
+    {
       "category": "Aviation",
       "title": "Philippine Airlines cargo returning to India after 13 years",
       "description": "Philippine Airlines (PR) will return to India after a 13 year hiatus with the launch of nonstop services to Delhi and Mumbai, India from Manila, the Philippines. Three weekly flights are scheduled from this month to Delhi, and four to Mumbai, on Airbus A321neo",
@@ -99,6 +153,24 @@
       "date": "14 Dec 2026",
       "url": "https://www.ttnews.com/articles/mexican-class-8-november-2026",
       "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Airline cargo agent AGI to pay $1.8M for wage theft, OSHA violations",
+      "description": "Cargo handling company Alliance Ground International has been ordered by the state of New Jersey and OSHA to pay more than $1.8 million for wage and safety violations. The post Airline cargo agent AGI to pay $1.8M for wage theft, OSHA violations appeared first",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/airline-cargo-agent-agi-to-pay-1-8m-for-wage-theft-osha-violations",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/AGI-expansion_1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "US shut out of Panama Canal’s $2.6B container terminals plan",
+      "description": "The Panama Canal Authority has prequalified the terminal arms of the three largest container carrier to bid on two container transshipment terminals worth $2.6 billion. The post US shut out of Panama Canal’s $2.6B container terminals plan appeared first on Fre",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/us-shut-out-of-panama-canals-2-6b-terminals-plan",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/panama-canal-corozal-telfers-ports.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Aviation",
@@ -135,6 +207,15 @@
       "date": "14 Dec 2026",
       "url": "https://aircargoweek.com/volume-growth-fades-despite-tonnage-edging-upwards",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Daily-1-Page-1415-Option-1.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Why Logistics AI Keeps Underdelivering – and How to Fix It",
+      "description": "Lean Solutions Group CEO Jack Freker explains why logistics AI is underdelivering, and why workflow redesign now matters more than adding more technology. The post Why Logistics AI Keeps Underdelivering – and How to Fix It appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/why-logistics-ai-keeps-underdelivering-and-how-to-fix-it",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/Screenshot-2026-12-11-at-8.55.49-PM.png?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -252,15 +333,6 @@
       "date": "14 Dec 2026",
       "url": "https://theloadstar.com/freighters-do-the-heavy-lifting-but-narrowbodies-gain-on-transatlantic",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "My Freighter to purchase five 777-8 Boeing freighters",
-      "description": "Boeing and My Freighter, the largest air cargo carrier in Central Asia and part of Centrum Holding, today announced the cargo airline intends to purchase five 777-8 Freighters to support its long-term growth ambitions and cargo fleet development plans. My Frei",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/my-freighter-to-purchase-five-777-8-boeing-freighters",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/my-freighter-to-purchase-five-777-8-boeing.jpg"
     },
     {
       "category": "Rail",
@@ -461,15 +533,6 @@
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/HDT%20Talks%20Trucking%20Lytx%20Cabrera%20(1)_d7jsme.png"
     },
     {
-      "category": "Supply Chain",
-      "title": "DHL discloses system hacked by outside party",
-      "description": "DHL Group is the latest logistics company to report a cyber incident. The post DHL discloses system hacked by outside party appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "11 Dec 2026",
-      "url": "https://www.freightwaves.com/news/dhl-discloses-system-hacked-by-outside-party",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/DHL-cyber_1.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Road",
       "title": "Truck driver gets fired then reassigned after disability lawsuit",
       "description": "Medical issues forced a truck driver, who was later terminated, off the road. A disability discrimination lawsuit followed.",
@@ -488,33 +551,6 @@
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-12-11_HDTTalksTrucking-Lytx-Cabrera_j0jjth.png"
     },
     {
-      "category": "Supply Chain",
-      "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
-      "description": "Cross-border B2C logistics companies are combining to gain better economics and expand their geographic footprint in a competitive market, as Global-e’s latest acquisition shows. The post Passport Global to acquire UK e-commerce shipper with parent company hel",
-      "source": "FreightWaves",
-      "date": "11 Dec 2026",
-      "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/Screenshot-2026-12-11-070117.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Global container volumes hit record 17.89M TEUs in October, up 5.5% for the year",
-      "description": "Global container liftings reached 17.89 million TEUs in October, a new monthly record, while ocean rates remain highly elevated. The post Global container volumes hit record 17.89M TEUs in October, up 5.5% for the year appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "11 Dec 2026",
-      "url": "https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/MideastShipcentcom.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Rail volumes climb 7.7% in Week 48, led by double-digit intermodal growth",
-      "description": "U.S. rail traffic rose 7.7% year over year for the latest week, powered by higher intermodal units and carloads. The post Rail volumes climb 7.7% in Week 48, led by double-digit intermodal growth appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "11 Dec 2026",
-      "url": "https://www.freightwaves.com/news/rail-volumes-climb-7-7-in-week-48-led-by-double-digit-intermodal-growth",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/11/09/BNSFtraingrain.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Aviation",
       "title": "Frankfurt cargo dips 3.4% to 180,268 tonnes in November",
       "description": "Frankfurt Airport handled 180,268 tonnes of cargo in November 2026, 3.4% less than in November 2025, according to traffic figures from airport operator Fraport. All cargo figures cover arriving and departing cargo, with transit cargo counted once. Freight, whi",
@@ -522,24 +558,6 @@
       "date": "11 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/frankfurt-cargo-dips-34-to-180268-tonnes-in-november-12900212",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/pr-frapor-ovember_en-2026-12-11-12-53-37.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports",
-      "description": "ILWU Local 26 members ratify a new contract with the Pacific Maritime Association, which closes a dispute that threatened cargo at the nation's busiest port complex. The post ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports appeared first on F",
-      "source": "FreightWaves",
-      "date": "11 Dec 2026",
-      "url": "https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/Screenshot-2026-12-11-at-9.11.31-AM.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "TL recovery to hold through 2027 despite muted demand, blue wave",
-      "description": "Driven by further supply contraction due to ongoing regulatory enforcement, truckload contract rates are set to rise by double digits again next year, according to equity analysts. The post TL recovery to hold through 2027 despite muted demand, blue wave appea",
-      "source": "FreightWaves",
-      "date": "11 Dec 2026",
-      "url": "https://www.freightwaves.com/news/tl-recovery-to-hold-through-2027-despite-muted-demand-blue-wave",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/a-blue-Swift-Transportation-sleeper-cab-with-a-Swift-trailer-pulling-into-a-truckstop.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Road",
@@ -587,15 +605,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/cathay-cargo-2026-12-11-16-43-06.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "Hyderabad Airport expands domestic cargo capacity to 100,000 MT",
-      "description": "GMR Hyderabad International Airport Limited (GHIAL) has completed a new dedicated domestic cargo terminal at Rajiv Gandhi International Airport (RGIA), increasing the airport's annual domestic cargo handling capacity by 150% to 100,000 metric tonnes (MT). Anno",
-      "source": "Indian Transport & Logistics News",
-      "date": "11 Dec 2026",
-      "url": "https://www.itln.in/aviation/hyderabad-airport-expands-domestic-cargo-capacity-to-100000-mt-12899596",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/rajiv-gandhi-airport-2026-12-11-16-42-20.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Amazon announces inventory-led export model, rail expansion with Indian Railways",
       "description": "Amazon has announced a new inventory-led model for e-commerce exports from India, alongside plans to expand its rail-based logistics network through an agreement with Indian Railways. The announcements, made at Amazon Smbhav 2026 in New Delhi on 10 December, a",
@@ -623,33 +632,6 @@
       "image": "https://imgproxy.divecdn.com/N50QGSnseZOQrXRvREJbolwO5PsAeNlvCAnT0edFWbI/g:nowe:0:92/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4Njc4OTc5LmpwZw==.webp"
     },
     {
-      "category": "Shipping",
-      "title": "Texas-based carrier with 71 trucks, 66 drivers shuts down",
-      "description": "Alabama-based TransChem USA, a chemical and liquid bulk carrier with 71 trucks and 66 drivers listed in federal records, has ceased operations. The post Texas-based carrier with 71 trucks, 66 drivers shuts down appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/texas-based-carrier-with-71-trucks-66-drivers-shuts-down",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/1TransChem_USA_2026.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Port of Long Beach reports busiest November on record",
-      "description": "The port is on track to move more than 10 million TEUs in 2026, exceeding the 9.9 million record set in 2025, according to a statement released Dec. 10.",
-      "source": "Transport Topics",
-      "date": "10 Dec 2026",
-      "url": "https://www.ttnews.com/articles/port-long-beach-november",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Diesel Down $1 in 5 Weeks: Why Oil Could Snap Back",
-      "description": "Diesel prices are down about $1 in five weeks, but the oil market risk hasn’t disappeared. John Kingston breaks down the latest EIA diesel move, why sub-$5 diesel is spreading, and what the Strait of Hormuz and China demand could mean next for trucking costs. ",
-      "source": "FreightWaves",
-      "date": "10 Dec 2026",
-      "url": "https://www.freightwaves.com/news/diesel-down-1-in-5-weeks-why-oil-could-snap-back",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/fwtv-Us6LMABxU2U.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Road",
       "title": "Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year",
       "description": "Carriers hauling produce had a busier week and a better-paid one than a year ago, but the gains weren’t evenly The post Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year appeared first on DAT Freight & ",
@@ -666,15 +648,6 @@
       "date": "10 Dec 2026",
       "url": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040",
       "image": "https://imgproxy.divecdn.com/UozY_eCADjsKzA2FWraV1dTbpaLQmsQZvf5UeJSidpc/g:nowe:194:0/c:2718:1535/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTk3ODM5MDkyLmpwZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "A. Duie Pyle opens Maryland LTL terminal in latest expansion",
-      "description": "The facility, located along the Interstate 95 corridor between Baltimore and Philadelphia, is intended to strengthen connections with the Northeast and Ohio.",
-      "source": "Transport Topics",
-      "date": "10 Dec 2026",
-      "url": "https://www.ttnews.com/articles/duie-pyle-maryland-terminal",
-      "image": ""
     },
     {
       "category": "Road",
@@ -720,6 +693,33 @@
       "date": "10 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-revises-land-locations-for-vizhinjam-port-led-industrialisation/136619753",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-135654/136619753.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "South Western Railway to add 90 more ATVM facilitators to meet ticketing demand",
+      "description": "The facilitators will issue unreserved or general tickets through ATVM machines on a recharge bonus basis for a period of two years, which can be extended by another year.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-western-railway-to-add-90-more-atvm-facilitators-to-meet-ticketing-demand/136615044",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-564039/136615044.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Ahilyanagar-Beed-Parli Vaijnath railway project to complete by Jan 2027 for direct Mumbai connectivity",
+      "description": "Chhatrapati Sambhajinagar has set a completion target of January 2027 for its rail project, as highlighted by Deputy Chief Minister Sunetra Pawar. The focus is on swiftly finalizing the link from Sirsala to Parli.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/ahilyanagar-beed-parli-vaijnath-railway-project-to-complete-by-jan-2027-for-direct-mumbai-connectivity/136618302",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-573880/136618302.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "South Coast Railway targets 150 MT freight loading by FY30, ₹1.25 lakh cr projects underway",
+      "description": "SCoR General Manager Sandeep Mathur highlighted the station redevelopment works under way at five key stations - Visakhapatnam, Vijayawada, Tirupati, Nellore and Rajahmundry.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-coast-railway-targets-150-mt-freight-loading-by-fy30-1-25-lakh-cr-projects-underway/136615068",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-369168/136615068.cms"
     }
   ]
 }
