@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-14T09:29:57.712141+00:00",
+  "updated_at": "2026-12-14T09:34:44.614645+00:00",
   "articles": [
-    {
-      "category": "Shipping",
-      "title": "Greek bulker owner Icon Energy dips into tankers",
-      "description": "Nasdaq-listed Greek dry bulk owner Icon Energy is extending its reach into another shipping sector, taking a minority stake in an MR product tanker following two investments in container shipping earlier this year. The Ismini Panagiotidi-led company has agreed",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/greek-bulker-owner-icon-energy-dips-into-tankers",
-      "image": "https://splash247.com/wp-content/uploads/2025/03/Icon-Energy.jpg"
-    },
     {
       "category": "Aviation",
       "title": "DP World bolstering avocado airfreight from Mexico to Middle East",
@@ -30,39 +21,12 @@
     },
     {
       "category": "Aviation",
-      "title": "50-year-old freighter at centre of Falklands diplomatic storm",
-      "description": "A 50-year-old Chilean general cargo ship has become the focal point of an escalating diplomatic dispute between Argentina and Chile over freedom of navigation in the South Atlantic. Argentina has ordered its ambassador to Chile, Jorge Faurie, to return to Buen",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/50-year-old-freighter-at-centre-of-falklands-diplomatic-storm",
-      "image": "https://splash247.com/wp-content/uploads/2026/09/falklandsfinal.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "Philippine Airlines resumes India flights",
       "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
       "source": "The STAT Trade Times",
       "date": "14 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/philippine-airlines-resumes-india-flights-12906759",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-13-48-11.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Indian ship recycling wins landmark EU backing",
-      "description": "India is poised to break into the European ship recycling market after EU member states backed the inclusion of two Alang dismantling facilities on the bloc’s approved list, overcoming opposition from the European Parliament. The European Commission confirmed ",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/indian-ship-recycling-wins-landmark-eu-backing",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Shree-Ram-Vessel-Scrap.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Black Sea shipping takes another pounding",
-      "description": "Two more Turkish-controlled ships carrying citrus fruit to Russia have been struck by drones in the Black Sea, while Moscow claims to have hit four vessels trading to Ukraine over the weekend. The roro Mira and containership Aurelia were both able to return to",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/black-sea-shipping-takes-another-pounding",
-      "image": "https://splash247.com/wp-content/uploads/2024/10/Ukraine-1.jpg"
     },
     {
       "category": "Aviation",
@@ -90,15 +54,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.itln.in/aviation/afcom-launches-twice-weekly-freighter-service-between-ahmedabad-and-dubai-12906462",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/1797015670237-2026-12-14-12-30-12.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "No respite for tankers in Hormuz",
-      "description": "Another tanker was struck in the Strait of Hormuz early this morning following a weekend of conflicting claims from Washington and Tehran over the scale of attacks on commercial shipping. UK Maritime Trade Operations (UKMTO) reported that an unidentified proje",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/no-respite-for-tankers-in-hormuz",
-      "image": "https://splash247.com/wp-content/uploads/2026/09/CENTCOMNITC.jpeg"
     },
     {
       "category": "Aviation",
@@ -218,6 +173,15 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-490989/136671137.cms"
     },
     {
+      "category": "Road",
+      "title": "What’s Next for AI Truck Cameras? With Chris Cabrera [Podcast]",
+      "description": "Artificial intelligence is moving fast. Listen to Lytx's Chris Cabrera and HDT's Deb Lockridge discuss the latest developments and trends in camera-based safety technology.",
+      "source": "Heavy Duty Trucking",
+      "date": "11 Dec 2026",
+      "url": "https://www.truckinginfo.com/podcasts/whats-next-for-ai-truck-cameras-with-chris-cabrera-podcast",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/HDT%20Talks%20Trucking%20Lytx%20Cabrera%20(1)_d7jsme.png"
+    },
+    {
       "category": "Supply Chain",
       "title": "DHL discloses system hacked by outside party",
       "description": "DHL Group is the latest logistics company to report a cyber incident. The post DHL discloses system hacked by outside party appeared first on FreightWaves .",
@@ -234,6 +198,15 @@
       "date": "11 Dec 2026",
       "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude",
       "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Truck Cameras Look Beyond the Cab [Video]",
+      "description": "Lytx CEO Chris Cabrera explains why fleets want a 360-degree view and how AI could help safety managers sort through the extra footage in this episode of HDT Talks Trucking.",
+      "source": "Heavy Duty Trucking",
+      "date": "11 Dec 2026",
+      "url": "https://www.truckinginfo.com/videos/truck-cameras-look-beyond-the-cab",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-12-11_HDTTalksTrucking-Lytx-Cabrera_j0jjth.png"
     },
     {
       "category": "Shipping",
@@ -371,6 +344,15 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/03/FCP2848-copia-1-1080x719.jpg"
     },
     {
+      "category": "Road",
+      "title": "Trucking, broker groups voice issues over transaction reg proposal",
+      "description": "Small Business in Transportation Coalition Executive Director James Lamb said the potential rule change currently “has everything in it except what we asked for.”",
+      "source": "Trucking Dive",
+      "date": "11 Dec 2026",
+      "url": "https://www.truckingdive.com/news/trucking-broker-groups-voice-issues-over-transaction-reg-proposal/876956",
+      "image": "https://imgproxy.divecdn.com/u4j0bSDsEuxwxLqQKmv9nGibr7GB3oInietVkZdid6A/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc5MjQ5MjM5LmpwZw==.webp"
+    },
+    {
       "category": "Supply Chain",
       "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
       "description": "Container spot rates on the main east-west trades travelled in opposite directions this week, with Asia-Europe trades continuing the gains from last week, and Transpacific prices edging downwards. This week’s World Container Index (WCI) by Drewry recorded rate",
@@ -468,6 +450,15 @@
       "date": "11 Dec 2026",
       "url": "https://www.itln.in/aviation/hyderabad-airport-expands-domestic-cargo-capacity-to-100000-mt-12899596",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/rajiv-gandhi-airport-2026-12-11-16-42-20.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Emerging Leader Chris Incudine: From the Dock to Designing Logistics Solutions",
+      "description": "HDT Emerging Leader Chris Incudine turned a part-time college job at A. Duie Pyle into a career solving complex transportation challenges.",
+      "source": "Heavy Duty Trucking",
+      "date": "11 Dec 2026",
+      "url": "https://www.truckinginfo.com/articles/emerging-leader-chris-incudine-from-the-dock-to-designing-logistics-solutions",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261203-Emerging-Leaders-2026-Chris-Incudine_gu873i.png"
     },
     {
       "category": "Aviation",
@@ -624,12 +615,30 @@
     },
     {
       "category": "Supply Chain",
+      "title": "YMX Logistics targets Q1 2027 for driverless yard spotting",
+      "description": "The company’s five-year deal with tech firm Outrider is a step toward scaling autonomous yard operations.",
+      "source": "Trucking Dive",
+      "date": "10 Dec 2026",
+      "url": "https://www.truckingdive.com/news/ymx-logistics-targets-q1-2027-for-driverless-yard-spotting/876776",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
       "title": "Flipkart starts operations at Adani's Kochi logistics park",
       "description": "Flipkart has commenced operations at Adani's Industrial and Logistics Park in Kochi, occupying approximately 200 thousand sq. ft. of logistics infrastructure. Another 1 million sq. ft. is currently under construction at the park to accommodate more businesses ",
       "source": "Indian Transport & Logistics News",
       "date": "10 Dec 2026",
       "url": "https://www.itln.in/logistics/flipkart-starts-operations-at-adanis-kochi-logistics-park-12896599",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/10/pi7-image-cropper-2-2026-12-10-19-44-54.jpeg"
+    },
+    {
+      "category": "Road",
+      "title": "Emerging Leader Evan Bottari: Building Trucking's Future",
+      "description": "From solving shipping problems at a chemical plant to helping YMX Logistics deploy electric trucks, this HDT Emerging Leader sees a technology-driven future for trucking.",
+      "source": "Heavy Duty Trucking",
+      "date": "10 Dec 2026",
+      "url": "https://www.truckinginfo.com/articles/emerging-leader-evan-bottari-making-smarter-fleet-investments",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261207-Emerging-Leaders-2026-Evan-Bottari_b74dvh.png"
     },
     {
       "category": "Supply Chain",
@@ -711,15 +720,6 @@
       "date": "10 Dec 2026",
       "url": "https://www.itln.in/supply-chain/jeena-company-appoints-nari-katgara-to-overseas-network-role-12888659",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/10/nari-katgara-1-2026-12-10-14-10-14.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "Central Railway extends traffic, power blocks for CSMT redevelopment",
-      "description": "The existing block, which was scheduled to end on December 16, has been extended till January 15, while a fresh block on Washing Line No. 8 will continue till December 28, starting December 8, Central Railway's Chief Public Relations Officer Swapnil Nila said.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-extends-traffic-power-blocks-for-csmt-redevelopment/136615091",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-216888/136615091.cms"
     }
   ]
 }
