@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:03:14.927626+00:00",
+  "updated_at": "2026-12-14T04:28:06.153100+00:00",
   "articles": [
     {
       "category": "Aviation",
@@ -434,33 +434,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/pi7-image-cropper-3-2026-12-11-12-36-55.jpeg"
     },
     {
-      "category": "Shipping",
-      "title": "Iran threatens two-year Hormuz ban for ships calling at Israel",
-      "description": "Iran has opened a new front in its campaign to control shipping through the Strait of Hormuz, announcing that any vessel calling at an Israeli port from January 1 will be barred from transiting the strategic waterway for two years. The Persian Gulf Strait Auth",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/iran-threatens-two-year-hormuz-ban-for-ships-calling-at-israel",
-      "image": "https://splash247.com/wp-content/uploads/2026/06/Strait-of-Hormuz-2.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "South Africa’s smelter crisis fuels record chrome ore trades",
-      "description": "South Africa’s struggling ferrochrome industry is proving a boon for dry bulk shipping, with chrome ore exports hitting record levels and kamsarmaxes and ultramaxes emerging as the chief beneficiaries. Combined shipments from South African and Mozambican ports",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/south-africas-smelter-crisis-fuels-record-chrome-ore-trades",
-      "image": "https://splash247.com/wp-content/uploads/2026/07/Port-of-Maputo.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Contships firms up major Chinese feeder order",
-      "description": "Greek feeder specialist Contships Logistics has firmed up its ambitious fleet renewal programme in China, signing shipbuilding contracts for 10 containerships and securing options for another 20. The Nikolas Pateras-led owner has finalised agreements with Hube",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/contships-firms-up-major-chinese-feeder-order",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Contships-newbuild-order.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "Steven Polmans on the future of air cargo handling, automation and Swissport’s global strategy",
       "description": "How are automation, AI and digitalisation reshaping air cargo handling, and what will the cargo warehouse of the future look like? In this episode of Conversations from the TIACA Air Cargo Forum 2026 in Miami, Rajarshi Chatterjee of STAT Publishing Group speak",
@@ -477,15 +450,6 @@
       "date": "11 Dec 2026",
       "url": "https://www.stattimes.com/videos/conversations/ken-ryan-on-chicago-rfds-cargo-growth-trade-lanes-ai-data-centres-and-specialised-shipments-12897655",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/fE2v9YCAUTk/hqdefault-383956.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "OOCL lines up 27 boxships in $4.2bn fleet drive",
-      "description": "Hong Kong liner Orient Overseas Container Line (OOCL) has embarked on a $4.2bn fleet expansion drive, lining up 27 containership newbuilds through a combination of direct orders in China and long-term charter deals with Seaspan and COSCO Shipping Development. ",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen",
-      "image": "https://splash247.com/wp-content/uploads/2022/08/Cosco-and-OOCL.jpg"
     },
     {
       "category": "Supply Chain",
@@ -578,6 +542,15 @@
       "image": ""
     },
     {
+      "category": "Shipping",
+      "title": "Air cargo gains price competitiveness despite rising yields",
+      "description": "Air cargo became more price-competitive against maritime transport in 2026 despite a sharp increase in cargo yields, as the Middle East conflict drove up ocean freight prices and imposed greater operational constraints on maritime shipping, according to the In",
+      "source": "The STAT Trade Times",
+      "date": "10 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/air-cargo-gains-price-competitiveness-despite-rising-yields-12896737",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/10/iata-global-media-day-2026_6-2026-12-10-20-45-26.jpg"
+    },
+    {
       "category": "Aviation",
       "title": "AI boom pushes air cargo’s share of global trade value to 37%",
       "description": "The global artificial intelligence (AI) investment boom is increasing the share of international trade transported by air, with air cargo accounting for 37.3% of trade value across a sample of 42 countries in the first nine months of 2026, up from 29.5% in 202",
@@ -596,15 +569,6 @@
       "image": "https://imgproxy.divecdn.com/n8jMxhAkje_q8v5nSKTVGu9UMB_YIXvL6YzZxEke36U/g:nowe:0:534/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMDg5NC5qcGc=.webp"
     },
     {
-      "category": "Aviation",
-      "title": "Eric Lamare on Etihad Cargo’s network expansion, specialised cargo and AI-driven demand",
-      "description": "How is Etihad Cargo strengthening its global network and positioning its business to capture emerging cargo opportunities across Europe and the Americas? In this episode of Conversations, recorded at the TIACA Air Cargo Forum 2026 in Miami, Rajarshi Chatterjee",
-      "source": "The STAT Trade Times",
-      "date": "10 Dec 2026",
-      "url": "https://www.stattimes.com/videos/eric-lamare-on-etihad-cargos-network-expansion-specialised-cargo-and-ai-driven-demand-12896032",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/8SegUhbIr_w/hqdefault-302002.jpg"
-    },
-    {
       "category": "Rail",
       "title": "NS, Georgia DOT Complete Infrastructure Improvements",
       "description": "Norfolk Southern and the Georgia Department of Transportation (Georgia DOT) completed infrastructure improvements in Locust Grove and McDonough to improve operations and reduce delays while expanding capacity along the freight corridor from The post NS, Georgi",
@@ -612,6 +576,15 @@
       "date": "10 Dec 2026",
       "url": "https://www.rtands.com/freight/class-1/ns-georgia-dot-complete-infrastructure-improvements",
       "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Kerala revises land locations for Vizhinjam port-led industrialisation",
+      "description": "The Kerala government's recent decision to revise the land acquisition for the Vizhinjam International Seaport now targets 230 acres in Vizhinjam, Kollayil, and Neyyattinkara.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-revises-land-locations-for-vizhinjam-port-led-industrialisation/136619753",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-135654/136619753.cms"
     },
     {
       "category": "Supply Chain",
@@ -704,6 +677,15 @@
       "image": ""
     },
     {
+      "category": "Shipping",
+      "title": "Air Cargo Strengthens Price Competitiveness Against Sea Freight Despite Rising Yields",
+      "description": "Middle East conflict pushes up shipping costs, narrowing the price gap between air and ocean freight, while IATA analysis highlights the resilience of air cargo operations and demand. Air cargo […]",
+      "source": "Cargo Newswire",
+      "date": "10 Dec 2026",
+      "url": "https://cargonewswire.com/air-cargo-strengthens-price-competitiveness-against-sea-freight-despite-rising-yields",
+      "image": ""
+    },
+    {
       "category": "Rail",
       "title": "Judge blocks BNSF's BIG project, railroad to appeal",
       "description": "Read the original report from the publisher.",
@@ -713,13 +695,31 @@
       "image": ""
     },
     {
-      "category": "Rail",
-      "title": "Central Railway proposes 18 special train trips on Nagpur-Mumbai, Pune routes for winter rush",
-      "description": "The Lokmanya Tilak Terminus (LTT)-Nagpur bi-weekly superfast special (01089) will depart from LTT at 9.45pm on December 24, 27 and 31 and reach Nagpur at 12.10pm the following day.",
-      "source": "ET Infra · Railways",
+      "category": "Aviation",
+      "title": "4RCargo Appointed Exclusive GSA for JAL Cargo in Poland",
+      "description": "The agreement strengthens Japan Airlines Cargo’s commercial presence in Central Europe, giving Polish freight forwarders access to its global network through three major European gateways. 4RCargo has been appointed the […]",
+      "source": "Cargo Newswire",
       "date": "09 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-proposes-18-special-train-trips-on-nagpur-mumbai-pune-routes-for-winter-rush/136594924",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-275332/136594924.cms"
+      "url": "https://cargonewswire.com/4rcargo-appointed-exclusive-gsa-for-jal-cargo-in-poland",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "ATSG Appoints Kirsten de Bruijn as Chief Commercial Strategy Officer",
+      "description": "The former WestJet Cargo executive will join Air Transport Services Group on 1 February 2027, bringing extensive international air cargo experience to the company’s aircraft leasing, airline operations and aviation […]",
+      "source": "Cargo Newswire",
+      "date": "09 Dec 2026",
+      "url": "https://cargonewswire.com/atsg-appoints-kirsten-de-bruijn-as-chief-commercial-strategy-officer",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Freighter Fleet Investment: Airlines Navigate Rising Costs, Aircraft Shortages and Changing Cargo Demand",
+      "description": "Airlines are reshaping their freighter strategies as demand for dedicated air cargo capacity evolves. From medium-widebody aircraft and converted narrowbodies to regional freighters, operators are balancing network expansion against rising […]",
+      "source": "Cargo Newswire",
+      "date": "09 Dec 2026",
+      "url": "https://cargonewswire.com/freighter-fleet-investment-airlines-navigate-rising-costs-aircraft-shortages-and-changing-cargo-demand",
+      "image": ""
     }
   ]
 }
