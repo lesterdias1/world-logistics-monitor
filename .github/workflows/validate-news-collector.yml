@@ -24,3 +24,5 @@ jobs:
         run: python -m py_compile scripts/fetch_news.py
       - name: Run screening tests
         run: python -m unittest discover -s tests -v
+      - name: Probe live publisher feeds
+        run: python scripts/fetch_news.py
