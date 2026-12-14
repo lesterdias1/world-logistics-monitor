@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-14T06:47:15.591863+00:00",
+  "updated_at": "2026-12-14T09:21:44.693352+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "DP World bolstering avocado airfreight from Mexico to Middle East",
+      "description": "DP World is expanding its air freight operations in Mexico, facilitating regular shipments of fresh premium avocados to Dubai and Kuwait, helping Mexican producers reach new customers in the Middle East. The shipments are supported by secured airline capacity,",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/dp-world-bolstering-avocado-airfreight-from-mexico-to-middle-east",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/1920_avocados-dpworldshipmentmexicotothemiddleeast1-1060x1080.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Infinity 360 Group appoints AVICO as Official Partner and Reseller",
+      "description": "Infinity 360 Group has signed an Official Partner and Reseller Agreement with AVICO UK, bringing its aviation training, behavioural assessment and learning technology solutions to AVICO’s international customer network. The partnership covers the Unity Mentor ",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/infinity-360-avico-official-partner-reseller",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/infinity-360-group-appoints-avico-as-official-partner.png"
+    },
+    {
+      "category": "Aviation",
+      "title": "50-year-old freighter at centre of Falklands diplomatic storm",
+      "description": "A 50-year-old Chilean general cargo ship has become the focal point of an escalating diplomatic dispute between Argentina and Chile over freedom of navigation in the South Atlantic. Argentina has ordered its ambassador to Chile, Jorge Faurie, to return to Buen",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/50-year-old-freighter-at-centre-of-falklands-diplomatic-storm",
+      "image": "https://splash247.com/wp-content/uploads/2026/09/falklandsfinal.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Philippine Airlines resumes India flights",
+      "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
+      "source": "The STAT Trade Times",
+      "date": "14 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/philippine-airlines-resumes-india-flights-12906759",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-13-48-11.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Indian ship recycling wins landmark EU backing",
+      "description": "India is poised to break into the European ship recycling market after EU member states backed the inclusion of two Alang dismantling facilities on the bloc’s approved list, overcoming opposition from the European Parliament. The European Commission confirmed ",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/indian-ship-recycling-wins-landmark-eu-backing",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Shree-Ram-Vessel-Scrap.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Black Sea shipping takes another pounding",
+      "description": "Two more Turkish-controlled ships carrying citrus fruit to Russia have been struck by drones in the Black Sea, while Moscow claims to have hit four vessels trading to Ukraine over the weekend. The roro Mira and containership Aurelia were both able to return to",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/black-sea-shipping-takes-another-pounding",
+      "image": "https://splash247.com/wp-content/uploads/2024/10/Ukraine-1.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Afcom expands India network with new Ahmedabad-Dubai service",
+      "description": "Afcom Holdings has launched a twice-weekly freighter service connecting Ahmedabad Airport with Dubai World Central (DWC), expanding its international air cargo network and strengthening connectivity between India and the UAE. Raveesh Mohan Vashistha, Chief Car",
+      "source": "The STAT Trade Times",
+      "date": "14 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/afcom-expands-india-network-with-new-ahmedabad-dubai-service-12906519",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/1797015670237-2026-12-14-12-46-04.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Global air cargo growth slows as rates remain elevated",
+      "description": "Global air cargo tonnages and spot rates continued to edge upwards last week, although the return of capacity following Thanksgiving pushed US spot rates back to pre-holiday levels. Meanwhile, year-on-year growth in global cargo volumes continued to moderate. ",
+      "source": "The STAT Trade Times",
+      "date": "14 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/global-air-cargo-growth-slows-as-rates-remain-elevated-12906494",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/unnamed-2026-12-14-12-37-18.png"
+    },
+    {
+      "category": "Shipping",
+      "title": "No respite for tankers in Hormuz",
+      "description": "Another tanker was struck in the Strait of Hormuz early this morning following a weekend of conflicting claims from Washington and Tehran over the scale of attacks on commercial shipping. UK Maritime Trade Operations (UKMTO) reported that an unidentified proje",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/no-respite-for-tankers-in-hormuz",
+      "image": "https://splash247.com/wp-content/uploads/2026/09/CENTCOMNITC.jpeg"
+    },
     {
       "category": "Aviation",
       "title": "My Freighter commits to five Boeing 777-8F freighters",
@@ -12,12 +93,30 @@
     },
     {
       "category": "Shipping",
+      "title": "MISC teams with Chinese partner in ammonia shipping venture",
+      "description": "Malaysian flagship MISC is expanding into ammonia-powered gas shipping, teaming up with China’s Sunrise Marine to jointly own and operate two mid-sized gas carriers. The 50:50 joint venture, expected to be established in the first quarter of next year, will ta",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/misc-teams-with-chinese-partner-in-ammonia-shipping-venture",
+      "image": "https://splash247.com/wp-content/uploads/2024/04/AET-MISC-ammonia-aframax-tanker.jpg"
+    },
+    {
+      "category": "Aviation",
       "title": "Global air cargo capacity to outpace demand in 2027",
       "description": "Airlines are expected to add capacity faster than shippers can fill it in 2027. Much of the extra space will be on flights linking Asia and Europe through the Gulf, while the biggest source of new demand—equipment for US data centres—will compete for space acr",
       "source": "The STAT Trade Times",
       "date": "14 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/air-cargo-capacity-to-outpace-demand-in-2027-12903395",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/13/flexport-webinar-xeneta-2026-12-13-01-13-41.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "To make nuclear ships pay, we’ll need to build reactors by the dozen",
+      "description": "Using a large container ship as its case, a recent UCL Energy Institute study finds nuclear propulsion is only cost-competitive with far cheaper reactors and income from the IMO’s Net-Zero Framework. Professor Jan Emblemsvåg of the Norwegian University of Scie",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/to-make-nuclear-ships-pay-well-need-to-build-reactors-by-the-dozen",
+      "image": "https://splash247.com/wp-content/uploads/2023/07/ABS-Nuclear.jpg"
     },
     {
       "category": "Aviation",
@@ -29,16 +128,7 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2025/10/page-8-oct-20-1080x720.jpg"
     },
     {
-      "category": "Supply Chain",
-      "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
-      "description": "By Ruth Liao Dec 13, 2026 (Bloomberg) –America’s fast-growing space industry has a new fuel — and will need an entirely new supply chain to make it work. Rockets from SpaceX and...",
-      "source": "gCaptain",
-      "date": "13 Dec 2026",
-      "url": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
+      "category": "Aviation",
       "title": "News in Brief Podcast | Week 49 | AI advantages and air cargo factors",
       "description": "https://youtu.be/gNY2Uaao88E In this week’s episode of The Loadstar’s News in Brief Podcast, we explore how AI could level the playing field for smaller freight forwarders and examine the factors shaping the air cargo market as the year draws to a close. Freig",
       "source": "The Loadstar",
@@ -74,24 +164,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/12/18Borderlands_Saturday_WTB2026.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Aviation",
-      "title": "TRIPP could reshape South Caucasus freight routes",
-      "description": "The proposed Trump Route for Peace and Prosperity (TRIPP) through southern Armenia could establish a direct transport link between mainland Azerbaijan, Nakhchivan and Turkey, adding another east-west freight corridor to the South Caucasus alongside the Baku-Tb",
-      "source": "Air Cargo Week",
-      "date": "13 Dec 2026",
-      "url": "https://aircargoweek.com/tripp-could-reshape-south-caucasus-freight-routes",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/tripp-could-reshape-south-caucasus-freight-routes-1080x720.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Tajikistan’s air cargo volumes fall as road and rail freight surge",
-      "description": "Tajikistan transported 154.8 million tonnes of freight in 2025, up 15.2 percent year on year, but air cargo volumes declined as road and rail accounted for almost all national freight movements. Road transport represented 95.2 percent of the total. Limited ded",
-      "source": "Air Cargo Week",
-      "date": "13 Dec 2026",
-      "url": "https://aircargoweek.com/tajikistans-air-cargo-volumes-fall-as-road-and-rail-freight-surge",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/08/Page-3-shutterstock_2336248645-1.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
       "description": "BUCHAREST, Dec 10 (Reuters) – Romania’s Black Sea port of Constanta has bought four US Triton surveillance drones, with eight more to follow, to protect one of the European Union’s largest grain-exporting facilities, its...",
@@ -110,7 +182,7 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-984636/136676120.cms"
     },
     {
-      "category": "Supply Chain",
+      "category": "Rail",
       "title": "IRITM to train Asia-Pacific railway professionals in logistics and multimodal transport",
       "description": "Railway professionals from across the Asia-Pacific will travel to Lucknow, Prayagraj and New Delhi in April 2027 for a five-day training programme on Indian Railways’ freight operations.",
       "source": "ET Infra · Railways",
@@ -362,22 +434,13 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/image-2-2026-12-11-16-47-26.jpg"
     },
     {
-      "category": "Shipping",
+      "category": "Aviation",
       "title": "Cathay Cargo expands ONE Record adoption across Hong Kong and China",
       "description": "Cathay Cargo is expanding the use of the International Air Transport Association’s (IATA) ONE Record standard through new partnerships in Hong Kong and the Chinese Mainland, connecting air cargo data with existing logistics platforms used by airports, authorit",
       "source": "The STAT Trade Times",
       "date": "11 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/cathay-cargo-expands-one-record-adoption-across-hong-kong-and-china-12899550",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/cathay-cargo-2026-12-11-16-43-06.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Taiwan’s CMT doubles down on newcastlemaxes",
-      "description": "Taiwanese dry bulk owner Chinese Maritime Transport (CMT) has returned to CSSC Qingdao Beihai Shipbuilding with an order for four newcastlemaxes worth up to $326m. The Taipei-listed company disclosed in four separate regulatory filings that its board had appro",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes",
-      "image": "https://splash247.com/wp-content/uploads/2024/08/China-Vista-CMT.jpg"
     },
     {
       "category": "Aviation",
@@ -398,16 +461,7 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Splash Ports latest: Europe prepares for military mobilisation",
-      "description": "Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by a major corruption investigation – three ",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation",
-      "image": "https://splash247.com/wp-content/uploads/2026/10/Marine-drone-self-detonates-in-Romanian-Black-Sea-port-1.png-copy.jpg"
-    },
-    {
-      "category": "Shipping",
+      "category": "Supply Chain",
       "title": "Alison Cusack: Clean-up in aisle cyber – what the Woolworths hack means for freight contracts",
       "description": "The Shipping Lawyer‘s Alison Cusack writes: (Reposted article – first posted via DCN – Daily Cargo News… here) A CYBER incident at Woolworths has mostly been reported as a consumer data story: a customer database holding the personal details of 14 million Aust",
       "source": "The Loadstar",
@@ -416,58 +470,13 @@
       "image": ""
     },
     {
-      "category": "Shipping",
+      "category": "Aviation",
       "title": "Where autonomous cargo aircraft is heading and what it will take to commercialise it",
       "description": "With 2027 only a few weeks away, the question for the sector is no longer whether the machines can fly but whether they can carry freight on a schedule. In November 2025, Hili lifted off at Al Ain. Rashid Al Manai, chief executive of LODD Autonomous, remembers",
       "source": "The STAT Trade Times",
       "date": "11 Dec 2026",
       "url": "https://www.stattimes.com/technology/where-autonomous-cargo-aircraft-is-heading-and-what-it-will-take-to-commercialise-it-12898470",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/166a0115-copy-2-2026-12-11-13-11-09.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Putin threatens to take maritime war global",
-      "description": "Russian president Vladimir Putin has threatened to extend the maritime war with Ukraine across the globe, warning that Moscow could retaliate against shipping as far away as the Far East. Speaking at his annual televised press conference yesterday, Putin warne",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/putin-threatens-to-take-maritime-war-global",
-      "image": "https://splash247.com/wp-content/uploads/2022/02/Vlad-Putin.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Splash Wrap: Who carries the risk?",
-      "description": "Washington’s message to shipowners attending a maritime security forum in London this week was an extraordinary one: take more risks in the Strait of Hormuz or sell your ships to someone who will. The appeal came as Fujairah, once considered a relatively safe ",
-      "source": "Splash247",
-      "date": "11 Dec 2026",
-      "url": "https://splash247.com/splash-wrap-who-carries-the-risk",
-      "image": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "FMS names Jan Kleine-Lasthues as global managing director",
-      "description": "Hamburg-headquartered Fr. Meyer's Sohn (FMS) is expanding its Executive Management Board, appointing Jan Kleine-Lasthues as a global managing director from 1 February 2027. Kleine-Lasthues will lead the family-owned forwarder together with Dominik Lucius, who ",
-      "source": "The STAT Trade Times",
-      "date": "11 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/fms-names-jan-kleine-lasthues-as-global-managing-director-12898249",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/pi7-image-cropper-3-2026-12-11-12-36-55.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Steven Polmans on the future of air cargo handling, automation and Swissport’s global strategy",
-      "description": "How are automation, AI and digitalisation reshaping air cargo handling, and what will the cargo warehouse of the future look like? In this episode of Conversations from the TIACA Air Cargo Forum 2026 in Miami, Rajarshi Chatterjee of STAT Publishing Group speak",
-      "source": "The STAT Trade Times",
-      "date": "11 Dec 2026",
-      "url": "https://www.stattimes.com/videos/conversations/steven-polmans-on-the-future-of-air-cargo-handling-automation-and-swissports-global-strategy-12897868",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/H6rwk3eifTI/hqdefault-790136.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Ken Ryan on Chicago RFD’s cargo growth, trade lanes, AI data centres and specialised shipments",
-      "description": "How are AI data centre investments, pharmaceutical shipments and shifting global supply chains creating new opportunities for air cargo gateways in the US? In this episode of Conversations, recorded at the TIACA Air Cargo Forum 2026 in Miami, Rajarshi Chatterj",
-      "source": "The STAT Trade Times",
-      "date": "11 Dec 2026",
-      "url": "https://www.stattimes.com/videos/conversations/ken-ryan-on-chicago-rfds-cargo-growth-trade-lanes-ai-data-centres-and-specialised-shipments-12897655",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/fE2v9YCAUTk/hqdefault-383956.jpg"
     },
     {
       "category": "Supply Chain",
@@ -587,7 +596,7 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-135654/136619753.cms"
     },
     {
-      "category": "Supply Chain",
+      "category": "Rail",
       "title": "Developing an Efficient Corrective and Preventive Rail Grinding Program on Mozambique’s Nacala Logistics Corridor",
       "description": "Sometimes it’s easy to tell that a rail needs maintenance. Excessive rail wear, surface damage, profile degradation, and other issues are unsubtle, if severe enough. But knowing that rail grinding is in The post Developing an Efficient Corrective and Preventiv",
       "source": "Railway Track & Structures",
@@ -659,7 +668,7 @@
       "image": ""
     },
     {
-      "category": "Supply Chain",
+      "category": "Aviation",
       "title": "Etihad Cargo Supports Fine Art Residency in Abu Dhabi Through Partnership with hasenkamp Middle East",
       "description": "Six-week ‘Uncrated’ programme brings together five artists at MiZa, highlighting the airline’s commitment to fine art logistics and the development of the creative sector. Etihad Cargo is extending its involvement […]",
       "source": "Cargo Newswire",
@@ -704,21 +713,12 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "ATSG Appoints Kirsten de Bruijn as Chief Commercial Strategy Officer",
-      "description": "The former WestJet Cargo executive will join Air Transport Services Group on 1 February 2027, bringing extensive international air cargo experience to the company’s aircraft leasing, airline operations and aviation […]",
-      "source": "Cargo Newswire",
-      "date": "09 Dec 2026",
-      "url": "https://cargonewswire.com/atsg-appoints-kirsten-de-bruijn-as-chief-commercial-strategy-officer",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Freighter Fleet Investment: Airlines Navigate Rising Costs, Aircraft Shortages and Changing Cargo Demand",
-      "description": "Airlines are reshaping their freighter strategies as demand for dedicated air cargo capacity evolves. From medium-widebody aircraft and converted narrowbodies to regional freighters, operators are balancing network expansion against rising […]",
-      "source": "Cargo Newswire",
-      "date": "09 Dec 2026",
-      "url": "https://cargonewswire.com/freighter-fleet-investment-airlines-navigate-rising-costs-aircraft-shortages-and-changing-cargo-demand",
+      "category": "Rail",
+      "title": "US freight railroads log traffic increase for Week 47",
+      "description": "Read the original report from the publisher.",
+      "source": "Progressive Railroading",
+      "date": "03 Dec 2026",
+      "url": "https://www.progressiverailroading.com/rail_industry_trends/news/US-freight-railroads-log-traffic-increase-for-Week-47--78204",
       "image": ""
     }
   ]
