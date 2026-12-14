@@ -74,7 +74,7 @@ class ArticleScreeningTests(unittest.TestCase):
             "Shipping companies and logistics providers face higher fuel costs."
         ))
 
-    def test_url_tracking_parameters_are_removed(self):
+    def test_trucking_fraud_profile_is_rejected(self):\n        self.assertFalse(fetch_news.article_is_relevant(\n            "Trucking owner’s fraud scheme doesn’t pass the check",\n            "A trucking owner faces charges after a fraud scheme."\n        ))\n\n    def test_emerging_leader_profile_is_rejected(self):\n        self.assertFalse(fetch_news.article_is_relevant(\n            "Emerging Leader Evan Bottari: Building Trucking’s Future",\n            "A career profile of a trucking executive."\n        ))\n\n    def test_truck_carrier_shutdown_is_road_not_shipping(self):\n        text = "Texas-based carrier with 71 trucks, 66 drivers shuts down after losing freight business"\n        self.assertEqual(fetch_news.category(text, "Shipping"), "Road")\n\n    def test_url_tracking_parameters_are_removed(self):
         self.assertEqual(
             fetch_news.clean_url("https://EXAMPLE.com/story/?utm_source=rss&ref=feed"),
             "https://example.com/story?ref=feed"
