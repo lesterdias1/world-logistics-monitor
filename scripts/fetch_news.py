@@ -85,7 +85,7 @@ def article_is_relevant(title, summary):
     # freight, cargo, equipment or supply-chain operations.
     if EXCLUDE.search(title):
         return False
-    if re.search(r"\\b(passenger|commuter|tourism|holiday flights?)\\b", title, re.I) and not FREIGHT_SIGNAL.search(text):
+    if re.search(r"\b(passenger|commuter|tourism|holiday flights?)\\b", title, re.I) and not FREIGHT_SIGNAL.search(text):
         return False
     return bool(FREIGHT_SIGNAL.search(text) or INFRA_SIGNAL.search(title))
 
@@ -95,24 +95,24 @@ def category(text, preferred=None):
     # air-cargo forecast from overriding the article's actual topic.
     rules = {
         "Shipping": [
-            (5, r"\\b(port|container terminal|terminal operator|vessel|tanker|ocean freight|container line|port call|bulk carrier|canal|shipping lane|dockworker)\\b"),
-            (2, r"\\b(shipping|maritime|teu)\\b"),
+            (5, r"\b(port|container terminal|terminal operator|vessel|tanker|ocean freight|container line|port call|bulk carrier|canal|shipping lane|dockworker)\\b"),
+            (2, r"\b(shipping|maritime|teu)\\b"),
         ],
         "Aviation": [
-            (6, r"\\b(air cargo|airfreight|air freight|cargo airline|cargo aircraft|freighter|air waybill|cargo terminal|airport cargo|ground handler)\\b"),
-            (2, r"\\b(aviation|airline|airport)\\b"),
+            (6, r"\b(air cargo|airfreight|air freight|cargo airline|cargo aircraft|freighter|air waybill|cargo terminal|airport cargo|ground handler)\\b"),
+            (2, r"\b(aviation|airline|airport)\\b"),
         ],
         "Rail": [
-            (6, r"\\b(rail freight|freight train|rail cargo|intermodal rail|railway freight|railroad freight|rail terminal)\\b"),
-            (2, r"\\b(railway|railroad|locomotive)\\b"),
+            (6, r"\b(rail freight|freight train|rail cargo|intermodal rail|railway freight|railroad freight|rail terminal)\\b"),
+            (2, r"\b(railway|railroad|locomotive)\\b"),
         ],
         "Road": [
-            (6, r"\\b(road freight|truckload|trucking|haulage|drayage|long-haul truck|freight truck|road transport|last mile delivery)\\b"),
-            (2, r"\\b(road transport|highway freight)\\b"),
+            (6, r"\b(road freight|truckload|trucking|haulage|drayage|long-haul truck|freight truck|road transport|last mile delivery)\\b"),
+            (2, r"\b(road transport|highway freight)\\b"),
         ],
         "Supply Chain": [
-            (4, r"\\b(supply chain|warehouse|distribution|procurement|fulfilment|fulfillment|customs|freight forwarder)\\b"),
-            (1, r"\\b(logistics)\\b"),
+            (4, r"\b(supply chain|warehouse|distribution|procurement|fulfilment|fulfillment|customs|freight forwarder)\\b"),
+            (1, r"\b(logistics)\\b"),
         ],
     }
     scores = {
