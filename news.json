@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-14T09:45:29.244644+00:00",
+  "updated_at": "2026-12-14T10:22:33.186825+00:00",
   "articles": [
+    {
+      "category": "Rail",
+      "title": "Northern Railway to run special train between Delhi-Katra to manage year-end rush",
+      "description": "Train No. 04081 (New Delhi-Katra) will operate five trips between December 18 and January 1, 2027, departing every Friday and Monday at 11:45 pm and reaching Katra at noon the following day, a railway spokesman said.",
+      "source": "ET Infra · Railways",
+      "date": "14 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-to-run-special-train-between-delhi-katra-to-manage-year-end-rush/136722758",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-296666/136722758.cms"
+    },
     {
       "category": "Aviation",
       "title": "IndiGo’s largest airline cancels flights amid Microsoft outage",
@@ -139,7 +148,7 @@
     {
       "category": "Aviation",
       "title": "News in Brief Podcast | Week 49 | AI advantages and air cargo factors",
-      "description": "https://youtu.be/gNY2Uaao88E In this week’s episode of The Loadstar’s News in Brief Podcast, we explore how AI could level the playing field for smaller freight forwarders and examine the factors shaping the air cargo market as the year draws to a close. Freig",
+      "description": "In this week’s episode of The Loadstar’s News in Brief Podcast, we explore how AI could level the playing field for smaller freight forwarders and examine the factors shaping the air cargo market as the year draws to a close. Freightmate CEO and co-founder Bry",
       "source": "The Loadstar",
       "date": "13 Dec 2026",
       "url": "https://theloadstar.com/news-in-brief-podcast-week-49-ai-advantages-and-air-cargo-factors",
@@ -497,15 +506,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/rajiv-gandhi-airport-2026-12-11-16-42-20.jpg"
     },
     {
-      "category": "Supply Chain",
-      "title": "Emerging Leader Chris Incudine: From the Dock to Designing Logistics Solutions",
-      "description": "HDT Emerging Leader Chris Incudine turned a part-time college job at A. Duie Pyle into a career solving complex transportation challenges.",
-      "source": "Heavy Duty Trucking",
-      "date": "11 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/emerging-leader-chris-incudine-from-the-dock-to-designing-logistics-solutions",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261203-Emerging-Leaders-2026-Chris-Incudine_gu873i.png"
-    },
-    {
       "category": "Aviation",
       "title": "Cargo Shots by The STAT Trade Times presented by HACTL - 11 December 2026",
       "description": "Cargo Shots by The STAT Trade Times presented by HACTL - 11 December 2026",
@@ -614,15 +614,6 @@
       "image": ""
     },
     {
-      "category": "Road",
-      "title": "Trucking owner’s fraud scheme doesn’t pass the check",
-      "description": "A trucking owner faces up to 20 years in prison after pleading guilty to fraud charges. His con cost victims hundreds of thousands of dollars.",
-      "source": "Land Line",
-      "date": "10 Dec 2026",
-      "url": "https://landline.media/trucking-owners-fraud-scheme-doesnt-pass-the-check",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
       "description": "Companies such as Procter & Gamble and Estée Lauder are protecting margins with closer supplier ties, simpler packaging and fixed-price freight.",
@@ -695,15 +686,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/10/pi7-image-cropper-2-2026-12-10-19-44-54.jpeg"
     },
     {
-      "category": "Road",
-      "title": "Emerging Leader Evan Bottari: Building Trucking's Future",
-      "description": "From solving shipping problems at a chemical plant to helping YMX Logistics deploy electric trucks, this HDT Emerging Leader sees a technology-driven future for trucking.",
-      "source": "Heavy Duty Trucking",
-      "date": "10 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/emerging-leader-evan-bottari-making-smarter-fleet-investments",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261207-Emerging-Leaders-2026-Evan-Bottari_b74dvh.png"
-    },
-    {
       "category": "Supply Chain",
       "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
       "description": "The retailer was forced to handle freight for stores after the end of a service agreement, compounding other logistics hurdles.",
@@ -719,6 +701,24 @@
       "source": "Railway Track & Structures",
       "date": "10 Dec 2026",
       "url": "https://www.rtands.com/freight/class-1/ns-georgia-dot-complete-infrastructure-improvements",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Kerala revises land locations for Vizhinjam port-led industrialisation",
+      "description": "The Kerala government's recent decision to revise the land acquisition for the Vizhinjam International Seaport now targets 230 acres in Vizhinjam, Kollayil, and Neyyattinkara.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-revises-land-locations-for-vizhinjam-port-led-industrialisation/136619753",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-135654/136619753.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Developing an Efficient Corrective and Preventive Rail Grinding Program on Mozambique’s Nacala Logistics Corridor",
+      "description": "Sometimes it’s easy to tell that a rail needs maintenance. Excessive rail wear, surface damage, profile degradation, and other issues are unsubtle, if severe enough. But knowing that rail grinding is in The post Developing an Efficient Corrective and Preventiv",
+      "source": "Railway Track & Structures",
+      "date": "10 Dec 2026",
+      "url": "https://www.rtands.com/freight/developing-an-efficient-corrective-and-preventive-rail-grinding-program-onmozambiques-nacala-logistics-corridor",
       "image": ""
     }
   ]
