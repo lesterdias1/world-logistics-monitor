@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-14T15:37:10.832945+00:00",
+  "updated_at": "2026-12-14T17:17:14.283767+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
+      "description": "It was still dark when Jose Quintero started pulling in his catch at an artificial lake that forms part of the Panama Canal, when all of a sudden something big started yanking hard on his gill net.",
+      "source": "gCaptain",
+      "date": "14 Dec 2026",
+      "url": "https://gcaptain.com/a-shark-in-the-panama-canal-shows-the-threat-of-salty-waters-to-the-trade-hub",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "MARAD Tightens Tanker Security Rules, Bars New Entries Built in Arms-Embargoed Countries",
+      "description": "The U.S. Maritime Administration is barring product tankers built in arms-embargoed countries from entering key U.S. defense sealift programs, arguing that American ownership, flagging and crews do not eliminate dependence...",
+      "source": "gCaptain",
+      "date": "14 Dec 2026",
+      "url": "https://gcaptain.com/marad-tightens-tanker-security-rules-bars-new-entries-built-in-arms-embargoed-countries",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Aeromexico Cargo targeting collaborative regional and transatlantic growth",
+      "description": "Aeromexico Cargo launched its largest ever European expansion this year as part of its radical growth strategy. It is also working with Aerion to hone in on three key areas for performance improvement. Aeromexico Cargo launched its largest ever European expans",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/aeromexico-cargo-targeting-collaborative-regional-and-transatlantic-growth",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/07/ECS-Group-drives-Aeromexico-Cargos-enhanced-European-connections-1080x720.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Germany to provide state guarantee to New Zim under Hapag’s revised offer",
+      "description": "Hapag-Lloyd and Israeli private equity fund FIMI have resubmitted their joint Zim takeover proposal to the Israeli government, promising a much-enlarged New Zim fleet as well as state guarantees obtained from the German government. With the original proposal –",
+      "source": "The Loadstar",
+      "date": "14 Dec 2026",
+      "url": "https://theloadstar.com/germany-to-provide-state-guarantee-to-new-zim-under-hapags-revised-offer",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Doncaster Sheffield Airport prepares for re-opening with senior appointments",
+      "description": "Doncaster Sheffield Airport (DSA) has appointed a Head of Landside and Customer Experience and three Airport Duty Managers as it continues to expand its leadership team ahead of the airport’s planned reopening. Nikki Griffiths has joined as Head of Landside an",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/doncaster-sheffield-airport-prepares-for-re-opening-with-senior-appointments",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Newest-DSA-recruits-1080x720.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "UN Establishes New Group to Protect Seafarers Caught in Armed Conflicts",
+      "description": "The International Maritime Organization (IMO) has announced the establishment of a new United Nations coordination group to assist seafarers caught in geopolitical conflicts, as attacks on commercial shipping continue to...",
+      "source": "gCaptain",
+      "date": "14 Dec 2026",
+      "url": "https://gcaptain.com/un-establishes-new-group-to-protect-seafarers-caught-in-armed-conflicts",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "transport logistic 2027 expands logistics IT expertise to two halls",
+      "description": "New think tank: IT, Telematics, E-Business, and Telecommunications in Halls C3 and C4 Focus on key drivers: Cyber risk and regulations from eFTI and NIS2 to the Cyber Resilience Act Real-world practice on stage: Conference program on AI and automation in every",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/transport-logistic-2027-expands-logistics-it-expertise-to-two-halls",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/transport-logistic-IT-halls.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Barcelona based LEVEL takes IATA new members to 25 so far this year",
+      "description": "Barcelona, Spain, headquartered LEVEL Airlines (LL) has become the latest addition to the International Air Transport Association (IATA) taking its count to 25 new members this year. Founded in 2017 by International Airlines Group (IAG), LEVEL was created to d",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/barcelona-based-level-takes-iata-new-members-to-25-so-far-this-year",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/barcelona-based-level-takes-iata-new-members-to-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Philippine Airlines cargo returning to India after 13 years",
+      "description": "Philippine Airlines (PR) will return to India after a 13 year hiatus with the launch of nonstop services to Delhi and Mumbai, India from Manila, the Philippines. Three weekly flights are scheduled from this month to Delhi, and four to Mumbai, on Airbus A321neo",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/philippine-airlines-cargo-returning-to-india-after-13-years",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/07/shutterstock_2332456749-1.jpg"
+    },
     {
       "category": "Road",
       "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
@@ -110,15 +191,6 @@
       "image": ""
     },
     {
-      "category": "Supply Chain",
-      "title": "House passes bill to map critical supply chain risks",
-      "description": "The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.",
-      "source": "Supply Chain Dive",
-      "date": "14 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044",
-      "image": "https://imgproxy.divecdn.com/DAzdM5U0RbmurXsIiWajrfadmeYPB5qVjDuOqI8KJJg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg0OTU5NTg5X0kwN1hOTjcuanBn.webp"
-    },
-    {
       "category": "Aviation",
       "title": "Philippine Airlines to resume India operations",
       "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
@@ -200,15 +272,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-174208/136724789.cms"
     },
     {
-      "category": "Aviation",
-      "title": "Astral Aviation and Oman Air’s MoU to strengthen Oman-Africa connectivity",
-      "description": "Oman Air has signed a Memorandum of Understanding (MoU) with Astral Aviation, a leading Kenyan cargo airline, to strengthen air cargo connectivity between Oman and Africa and explore new opportunities for commercial cooperation. The agreement follows the intro",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/astral-aviation-and-oman-airs-mou-to-strengthen-oman-africa-connectivity",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/astral-aviation-and-oman-airs-mou-to-strengthen-1080x669.jpg"
-    },
-    {
       "category": "Rail",
       "title": "Northern Railway to run special train between Delhi-Katra to manage year-end rush",
       "description": "Train No. 04081 (New Delhi-Katra) will operate five trips between December 18 and January 1, 2027, departing every Friday and Monday at 11:45 pm and reaching Katra at noon the following day, a railway spokesman said.",
@@ -216,15 +279,6 @@
       "date": "14 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-to-run-special-train-between-delhi-katra-to-manage-year-end-rush/136722758",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-296666/136722758.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "IndiGo’s largest airline cancels flights amid Microsoft outage",
-      "description": "IndiGo cancelled more than 250 flights on 14 December after a global Microsoft Azure outage disrupted its operational systems The airline said its systems were back online and operations were stabilising Microsoft attributed the disruption to a possible softwa",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/indigos-cancels-flights-microsoft-outage",
-      "image": "https://aircargoweek.com/wp-content/uploads/2025/10/Page-3-Main-ACW-China-India-Bilateral-ASA-Indigos-position-in-context-1080x720.jpg"
     },
     {
       "category": "Shipping",
@@ -252,24 +306,6 @@
       "date": "14 Dec 2026",
       "url": "https://splash247.com/greek-bulker-owner-icon-energy-dips-into-tankers",
       "image": "https://splash247.com/wp-content/uploads/2025/03/Icon-Energy.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "DP World bolstering avocado airfreight from Mexico to Middle East",
-      "description": "DP World is expanding its air freight operations in Mexico, facilitating regular shipments of fresh premium avocados to Dubai and Kuwait, helping Mexican producers reach new customers in the Middle East. The shipments are supported by secured airline capacity,",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/dp-world-bolstering-avocado-airfreight-from-mexico-to-middle-east",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/1920_avocados-dpworldshipmentmexicotothemiddleeast1-1060x1080.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Infinity 360 Group appoints AVICO as Official Partner and Reseller",
-      "description": "Infinity 360 Group has signed an Official Partner and Reseller Agreement with AVICO UK, bringing its aviation training, behavioural assessment and learning technology solutions to AVICO’s international customer network. The partnership covers the Unity Mentor ",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/infinity-360-avico-official-partner-reseller",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/infinity-360-group-appoints-avico-as-official-partner.png"
     },
     {
       "category": "Aviation",
@@ -333,15 +369,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/air-cargo-capacity-to-outpace-demand-in-2027-12903395",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/13/flexport-webinar-xeneta-2026-12-13-01-13-41.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "How is Cathay Cargo driving wider IATA ONE record adoption?",
-      "description": "Building on its early adoption and practical application of the International Air Transport Association’s (IATA) ONE Record standard in day-to-day operations, Cathay Cargo is extending its use beyond airline and forwarder systems through new partnerships in Ho",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/how-is-cathay-cargo-driving-wider-iata-one-record-adoption",
-      "image": "https://aircargoweek.com/wp-content/uploads/2025/10/page-8-oct-20-1080x720.jpg"
     },
     {
       "category": "Aviation",
@@ -443,15 +470,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/DHL-cyber_1.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
-      "description": "Oil tankers resumed loading crude at Egypt’s Sidi Kerir oil terminal on the Mediterranean, a key port for shipments of Saudi crude to Europe and the Americas that’s been idle since the end of November.",
-      "source": "gCaptain",
-      "date": "11 Dec 2026",
-      "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude",
-      "image": ""
-    },
-    {
       "category": "Road",
       "title": "Truck driver gets fired then reassigned after disability lawsuit",
       "description": "Medical issues forced a truck driver, who was later terminated, off the road. A disability discrimination lawsuit followed.",
@@ -486,15 +504,6 @@
       "date": "11 Dec 2026",
       "url": "https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/11/MideastShipcentcom.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
-      "description": "Elevated retail predictions, tariffs, and a shorter window for pre-Chinese New Year shipping all point to continuing pressure on a strained US intermodal system, auguring more congestion at gateways and rail hubs. The port complex of Los Angeles and Long Beach",
-      "source": "The Loadstar",
-      "date": "11 Dec 2026",
-      "url": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system",
-      "image": ""
     },
     {
       "category": "Supply Chain",
@@ -665,15 +674,6 @@
       "source": "Transport Topics",
       "date": "10 Dec 2026",
       "url": "https://www.ttnews.com/articles/duie-pyle-maryland-terminal",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Class 8 truck orders hit all-time high in November, ACT says",
-      "description": "Class 8 truck orders reached a monthly record in November after a lackluster start to the order season.",
-      "source": "Transport Topics",
-      "date": "10 Dec 2026",
-      "url": "https://www.ttnews.com/articles/class-8-truck-orders-nov-2026",
       "image": ""
     },
     {
