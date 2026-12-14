@@ -49,3 +49,5 @@ class ArticleScreeningTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+# Feed list also includes live-tested road freight and cargo publisher candidates.
