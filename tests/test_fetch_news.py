@@ -22,6 +22,16 @@ class ArticleScreeningTests(unittest.TestCase):
         text = "Rail freight operator expands intermodal cargo service"
         self.assertEqual(fetch_news.category(text, "Supply Chain"), "Rail")
 
+    def test_trucking_freight_story_is_road(self):
+        text = "Truckload carrier expands long-haul freight capacity"
+        self.assertEqual(fetch_news.category(text, "Supply Chain"), "Road")
+
+    def test_road_haulage_story_is_relevant(self):
+        self.assertTrue(fetch_news.article_is_relevant(
+            "UK haulage operators face new freight compliance rules",
+            "The rules affect commercial road freight fleets and logistics operators."
+        ))
+
     def test_municipal_road_marking_story_is_rejected(self):
         self.assertFalse(fetch_news.article_is_relevant(
             "Municipal road markings project begins",
