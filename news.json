@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-14T09:34:44.614645+00:00",
+  "updated_at": "2026-12-14T09:45:29.244644+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "IndiGo’s largest airline cancels flights amid Microsoft outage",
+      "description": "IndiGo cancelled more than 250 flights on 14 December after a global Microsoft Azure outage disrupted its operational systems The airline said its systems were back online and operations were stabilising Microsoft attributed the disruption to a possible softwa",
+      "source": "Air Cargo Week",
+      "date": "14 Dec 2026",
+      "url": "https://aircargoweek.com/indigos-cancels-flights-microsoft-outage",
+      "image": "https://aircargoweek.com/wp-content/uploads/2025/10/Page-3-Main-ACW-China-India-Bilateral-ASA-Indigos-position-in-context-1080x720.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "TGS lands European offshore wind survey deal",
+      "description": "Oslo-listed seismic data specialist TGS has secured an offshore wind site characterisation contract in Europe for its seismic vessel Ramform Vanguard. The vessel is scheduled to begin operations in the second quarter of 2027, with the campaign expected to last",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/tgs-lands-european-offshore-wind-survey-deal",
+      "image": "https://splash247.com/wp-content/uploads/2021/05/ramform-vanguard.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Greek bulker owner Icon Energy dips into tankers",
+      "description": "Nasdaq-listed Greek dry bulk owner Icon Energy is extending its reach into another shipping sector, taking a minority stake in an MR product tanker following two investments in container shipping earlier this year. The Ismini Panagiotidi-led company has agreed",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/greek-bulker-owner-icon-energy-dips-into-tankers",
+      "image": "https://splash247.com/wp-content/uploads/2025/03/Icon-Energy.jpg"
+    },
     {
       "category": "Aviation",
       "title": "DP World bolstering avocado airfreight from Mexico to Middle East",
@@ -21,12 +48,30 @@
     },
     {
       "category": "Aviation",
+      "title": "50-year-old freighter at centre of Falklands diplomatic storm",
+      "description": "A 50-year-old Chilean general cargo ship has become the focal point of an escalating diplomatic dispute between Argentina and Chile over freedom of navigation in the South Atlantic. Argentina has ordered its ambassador to Chile, Jorge Faurie, to return to Buen",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/50-year-old-freighter-at-centre-of-falklands-diplomatic-storm",
+      "image": "https://splash247.com/wp-content/uploads/2026/09/falklandsfinal.jpg"
+    },
+    {
+      "category": "Aviation",
       "title": "Philippine Airlines resumes India flights",
       "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
       "source": "The STAT Trade Times",
       "date": "14 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/philippine-airlines-resumes-india-flights-12906759",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-13-48-11.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Indian ship recycling wins landmark EU backing",
+      "description": "India is poised to break into the European ship recycling market after EU member states backed the inclusion of two Alang dismantling facilities on the bloc’s approved list, overcoming opposition from the European Parliament. The European Commission confirmed ",
+      "source": "Splash247",
+      "date": "14 Dec 2026",
+      "url": "https://splash247.com/indian-ship-recycling-wins-landmark-eu-backing",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Shree-Ram-Vessel-Scrap.jpg"
     },
     {
       "category": "Aviation",
@@ -197,6 +242,15 @@
       "source": "gCaptain",
       "date": "11 Dec 2026",
       "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Truck driver gets fired then reassigned after disability lawsuit",
+      "description": "Medical issues forced a truck driver, who was later terminated, off the road. A disability discrimination lawsuit followed.",
+      "source": "Land Line",
+      "date": "11 Dec 2026",
+      "url": "https://landline.media/truck-driver-gets-fired-then-reassigned-after-disability-lawsuit",
       "image": ""
     },
     {
@@ -380,15 +434,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "Gatwick’s £7 billion expansion investment plan announced",
-      "description": "London Gatwick (LGW), a 50.01 percent VINCI Airports subsidiary, has now published its expansion plan including a projected investment of £7 billion over 15 years. About 50 percent of this sum will be spent on the expansion project and the investment will deri",
-      "source": "Air Cargo Week",
-      "date": "11 Dec 2026",
-      "url": "https://aircargoweek.com/gatwicks-7-billion-expansion-investment-plan-announced",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Gatwick-Airport-view-along-runway-J-Millstein-3-1.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
       "description": "The apparel brand faced a shipment backlog and higher labor costs while deploying the warehouse management system, CEO Charlie Cole said.",
@@ -569,6 +614,15 @@
       "image": ""
     },
     {
+      "category": "Road",
+      "title": "Trucking owner’s fraud scheme doesn’t pass the check",
+      "description": "A trucking owner faces up to 20 years in prison after pleading guilty to fraud charges. His con cost victims hundreds of thousands of dollars.",
+      "source": "Land Line",
+      "date": "10 Dec 2026",
+      "url": "https://landline.media/trucking-owners-fraud-scheme-doesnt-pass-the-check",
+      "image": ""
+    },
+    {
       "category": "Supply Chain",
       "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
       "description": "Companies such as Procter & Gamble and Estée Lauder are protecting margins with closer supplier ties, simpler packaging and fixed-price freight.",
@@ -593,6 +647,15 @@
       "source": "Transport Topics",
       "date": "10 Dec 2026",
       "url": "https://www.ttnews.com/articles/class-8-truck-orders-nov-2026",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Roadside rest or risky stop? Study analyzes truck parking on highway ramps",
+      "description": "Truck parking often extends to highway ramps. A study examined what forces trucks to stop in less than ideal locations.",
+      "source": "Land Line",
+      "date": "10 Dec 2026",
+      "url": "https://landline.media/roadside-rest-or-risky-stop-study-analyzes-truck-parking-on-highway-ramps",
       "image": ""
     },
     {
@@ -657,69 +720,6 @@
       "date": "10 Dec 2026",
       "url": "https://www.rtands.com/freight/class-1/ns-georgia-dot-complete-infrastructure-improvements",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Kerala revises land locations for Vizhinjam port-led industrialisation",
-      "description": "The Kerala government's recent decision to revise the land acquisition for the Vizhinjam International Seaport now targets 230 acres in Vizhinjam, Kollayil, and Neyyattinkara.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-revises-land-locations-for-vizhinjam-port-led-industrialisation/136619753",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-135654/136619753.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Developing an Efficient Corrective and Preventive Rail Grinding Program on Mozambique’s Nacala Logistics Corridor",
-      "description": "Sometimes it’s easy to tell that a rail needs maintenance. Excessive rail wear, surface damage, profile degradation, and other issues are unsubtle, if severe enough. But knowing that rail grinding is in The post Developing an Efficient Corrective and Preventiv",
-      "source": "Railway Track & Structures",
-      "date": "10 Dec 2026",
-      "url": "https://www.rtands.com/freight/developing-an-efficient-corrective-and-preventive-rail-grinding-program-onmozambiques-nacala-logistics-corridor",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "South Western Railway to add 90 more ATVM facilitators to meet ticketing demand",
-      "description": "The facilitators will issue unreserved or general tickets through ATVM machines on a recharge bonus basis for a period of two years, which can be extended by another year.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-western-railway-to-add-90-more-atvm-facilitators-to-meet-ticketing-demand/136615044",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-564039/136615044.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Ahilyanagar-Beed-Parli Vaijnath railway project to complete by Jan 2027 for direct Mumbai connectivity",
-      "description": "Chhatrapati Sambhajinagar has set a completion target of January 2027 for its rail project, as highlighted by Deputy Chief Minister Sunetra Pawar. The focus is on swiftly finalizing the link from Sirsala to Parli.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/ahilyanagar-beed-parli-vaijnath-railway-project-to-complete-by-jan-2027-for-direct-mumbai-connectivity/136618302",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-573880/136618302.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "South Coast Railway targets 150 MT freight loading by FY30, ₹1.25 lakh cr projects underway",
-      "description": "SCoR General Manager Sandeep Mathur highlighted the station redevelopment works under way at five key stations - Visakhapatnam, Vijayawada, Tirupati, Nellore and Rajahmundry.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-coast-railway-targets-150-mt-freight-loading-by-fy30-1-25-lakh-cr-projects-underway/136615068",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-369168/136615068.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Northern Railway's Jammu division cuts freight rates by up to 23.92% on 7 J&K routes",
-      "description": "The rate rationalisation covers the transportation of cement, gypsum, POP and minerals, with the maximum reduction of ₹717 per tonne on the Shaheed Captain Tushar Mahajan-ICD Birganj route, a railway spokesman said.",
-      "source": "ET Infra · Railways",
-      "date": "10 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railways-jammu-division-cuts-freight-rates-by-up-to-23-92-on-7-jk-routes/136615082",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-206726/136615082.cms"
-    },
-    {
-      "category": "Road",
-      "title": "Jeena & Company appoints Nari Katgara to overseas network role",
-      "description": "Jeena & Company, a global leader in freight forwarding, has announced that Nari Katgara will take on the role of Overseas Network Development and Marketing. The move forms part of a newly established Overseas Network Development structure, and the realignment ",
-      "source": "Indian Transport & Logistics News",
-      "date": "10 Dec 2026",
-      "url": "https://www.itln.in/supply-chain/jeena-company-appoints-nari-katgara-to-overseas-network-role-12888659",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/10/nari-katgara-1-2026-12-10-14-10-14.jpg"
     }
   ]
 }
