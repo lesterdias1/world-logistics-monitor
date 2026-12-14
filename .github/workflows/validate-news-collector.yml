@@ -1,0 +1,26 @@
+name: Validate news collector
+on:
+  pull_request:
+    paths:
+      - "scripts/fetch_news.py"
+      - "tests/**"
+      - ".github/workflows/validate-news-collector.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out pull request
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install feed parser
+        run: pip install feedparser
+      - name: Compile collector
+        run: python -m py_compile scripts/fetch_news.py
+      - name: Run screening tests
+        run: python -m unittest discover -s tests -v
