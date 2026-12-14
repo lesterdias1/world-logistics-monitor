@@ -40,6 +40,30 @@ class ArticleScreeningTests(unittest.TestCase):
             "Freight forwarders report stronger cargo demand."
         ))
 
+    def test_air_cargo_capacity_is_aviation_despite_shipping_word(self):
+        text = "Global air cargo capacity to outpace demand in 2027 as shipping markets shift"
+        self.assertEqual(fetch_news.category(text, "Shipping"), "Aviation")
+
+    def test_airport_cargo_operations_are_aviation(self):
+        text = "Airport cargo terminal expands airfreight handling capacity"
+        self.assertEqual(fetch_news.category(text, "Shipping"), "Aviation")
+
+    def test_port_container_terminal_is_shipping(self):
+        text = "Container terminal operator expands port capacity"
+        self.assertEqual(fetch_news.category(text, "Road"), "Shipping")
+
+    def test_space_launch_fuel_story_is_rejected(self):
+        self.assertFalse(fetch_news.article_is_relevant(
+            "SpaceX and Blue Origin tap supercooled LNG for rocket fuel",
+            "The companies are developing fuel systems for launch vehicles."
+        ))
+
+    def test_actual_freight_fuel_supply_chain_story_is_retained(self):
+        self.assertTrue(fetch_news.article_is_relevant(
+            "LNG supply disruption raises costs for freight operators",
+            "Shipping companies and logistics providers face higher fuel costs."
+        ))
+
     def test_url_tracking_parameters_are_removed(self):
         self.assertEqual(
             fetch_news.clean_url("https://EXAMPLE.com/story/?utm_source=rss&ref=feed"),
