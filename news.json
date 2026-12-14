@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-14T04:28:06.153100+00:00",
+  "updated_at": "2026-12-14T06:47:15.591863+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "My Freighter commits to five Boeing 777-8F freighters",
+      "description": "Uzbekistan's My Freighter, part of Centrum Holding, has committed to five Boeing 777-8 Freighters. The deal was signed on the sidelines of the G20 Summit in Miami. The aircraft will be the first 777-8Fs operated in Central Asia, and the deal is the airline's f",
+      "source": "The STAT Trade Times",
+      "date": "14 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/my-freighter-commits-to-five-boeing-777-8f-freighters-12906173",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/pi7-image-cropper-4-2026-12-14-11-16-42.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Global air cargo capacity to outpace demand in 2027",
+      "description": "Airlines are expected to add capacity faster than shippers can fill it in 2027. Much of the extra space will be on flights linking Asia and Europe through the Gulf, while the biggest source of new demand—equipment for US data centres—will compete for space acr",
+      "source": "The STAT Trade Times",
+      "date": "14 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/air-cargo-capacity-to-outpace-demand-in-2027-12903395",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/13/flexport-webinar-xeneta-2026-12-13-01-13-41.jpg"
+    },
     {
       "category": "Aviation",
       "title": "How is Cathay Cargo driving wider IATA ONE record adoption?",
@@ -540,24 +558,6 @@
       "date": "10 Dec 2026",
       "url": "https://www.ttnews.com/articles/fmcsa-freight-broker-rules",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Air cargo gains price competitiveness despite rising yields",
-      "description": "Air cargo became more price-competitive against maritime transport in 2026 despite a sharp increase in cargo yields, as the Middle East conflict drove up ocean freight prices and imposed greater operational constraints on maritime shipping, according to the In",
-      "source": "The STAT Trade Times",
-      "date": "10 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/air-cargo-gains-price-competitiveness-despite-rising-yields-12896737",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/10/iata-global-media-day-2026_6-2026-12-10-20-45-26.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "AI boom pushes air cargo’s share of global trade value to 37%",
-      "description": "The global artificial intelligence (AI) investment boom is increasing the share of international trade transported by air, with air cargo accounting for 37.3% of trade value across a sample of 42 countries in the first nine months of 2026, up from 29.5% in 202",
-      "source": "The STAT Trade Times",
-      "date": "10 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/ai-boom-pushes-air-cargos-share-of-global-trade-value-to-37-12896628",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/10/iata-global-media-day-2026_1-2026-12-10-20-09-04.jpg"
     },
     {
       "category": "Supply Chain",
