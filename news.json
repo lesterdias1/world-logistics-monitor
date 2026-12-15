@@ -1,14 +1,32 @@
 {
-  "updated_at": "2026-12-15T13:52:32.946769+00:00",
+  "updated_at": "2026-12-15T15:49:23.819479+00:00",
   "articles": [
     {
-      "category": "Aviation",
-      "title": "Airfreight rates rise as jet fuel cost continues to ease",
-      "description": "Global airfreight rates continued to rise last week, extending their traditional peak season gains for a second full week after Black Friday according to the latest data from TAC Index, leading price reporting agency on air freight markets. The global Baltic A",
-      "source": "Air Cargo Week",
+      "category": "Supply Chain",
+      "title": "Freight Company enters freight market with $20m seed funding",
+      "description": "Freight Company has emerged from stealth with $20 million in seed funding to develop its AI-enabled freight platform, which connects shippers directly with carriers and automates the entire freight booking process. The funding round was led by Eclipse, with pa",
+      "source": "The STAT Trade Times",
       "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/airfreight-rates-rise-as-jet-fuel-cost-continues-to-ease",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/11/shutterstock_2340083283-1080x720.jpg"
+      "url": "https://www.stattimes.com/transport/freight-company-enters-freight-market-with-20m-seed-funding-12912499",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/vp1r9tbwcmhmgxro5zlwdvq7f585gshrcd4uazffilzncwjwvr-2026-12-15-21-06-52.jpeg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Helly Hansen to close Washington distribution center",
+      "description": "The phased closure will take place between March and August next year even after parent company Kontoor Brands called the banner its “growth engine.”",
+      "source": "Supply Chain Dive",
+      "date": "15 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/helly-hansen-to-close-washington-distribution-center/877159",
+      "image": "https://imgproxy.divecdn.com/TOzaClVhoriZt_37f0fRLCUZS4fmt3q3xIww72cnRxw/g:nowe:0:210/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9fQzVBODU0MV8xLmpwZw==.webp"
+    },
+    {
+      "category": "Road",
+      "title": "Thieves increasingly target trucks carrying AI, crypto gear",
+      "description": "Trucking companies are deploying enhanced tracking, AI-enabled cameras and stricter driver verification as sophisticated cargo theft schemes challenge law enforcement.",
+      "source": "Transport Topics",
+      "date": "15 Dec 2026",
+      "url": "https://www.ttnews.com/articles/trucking-ai-hardware-thefts",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -47,15 +65,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "G20 India and Vietnam deals could shake-up airfreight options",
-      "description": "‘Interim’ trade agreements with India and Vietnam have been announced at the G20 summit in Miami, Florida, by US President Donald Trump. Both of these deals are reported to involve Boeing aircraft, which given the momentum in both the Indian and Vietnamese air",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/g20-india-and-vietnam-deals-could-shake-up-airfreight-options",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/330848_SQ6_7779_Phu_Quoc_rendering-1080x608.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Loram Promotes Chad Rolstad to SVP, Global Supply Chain and Innovation",
       "description": "Chad Rolstad has been promoted to Senior Vice President, Global Supply Chain and Innovation at Loram Maintenance of Way, Inc. Effective January 1, 2027, Rolstad will have expanded leadership responsibilities across the The post Loram Promotes Chad Rolstad to S",
@@ -72,15 +81,6 @@
       "date": "15 Dec 2026",
       "url": "https://theloadstar.com/exclusive-the-ceva-logistics-reorg-heres-the-latest-update",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Air cargo market intelligence for informed decision making",
-      "description": "For over 20 years, WorldACD Market Data has been providing its customers with access to the most complete, detailed and reliable database in the air cargo industry. We deliver accurate weekly and monthly insights based on primary-source data from 200+ airlines",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/air-cargo-market-intelligence-informed-decision",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/WorldACD-main-illustration-copy-1080x540.webp"
     },
     {
       "category": "Road",
@@ -102,24 +102,6 @@
     },
     {
       "category": "Aviation",
-      "title": "Qatar Airways first airline to achieve IATA ISP Sustainability Performance Certification",
-      "description": "Qatar Airways has become the first airline to receive the International Air Transport Association (IATA) Integrated Sustainability Program (ISP) – Sustainability Performance certification. The Sustainability Performance standard provides the aviation industry ",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/qatar-airways-first-airline-to-achieve-iata-isp-sustainability-performance-certification",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/01/Qatar_1-doha.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "Royal Air Maroc almost doubles tonnage on Beijing-Casablanca lane",
-      "description": "Royal Air Maroc has reported that it has almost doubled tonnage on its direct Beijing-Casablanca service, first introduced in early 2025. This year, the airline trimmed 2 hours off the flight time and recently added a fourth weekly flight to the routing, signi",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/royal-air-maroc-almost-doubles-tonnage-on-beijing-casablanca-lane",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/08/Royal-Air-Maroc-premieres-Casablanca–Los-Angeles-service-copy.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "GAC China boosts Royal Air Maroc cargo volumes",
       "description": "ECS Group subsidiary Globe Air Cargo China (GAC China) has nearly doubled the cargo tonnage carried on Royal Air Maroc’s direct Beijing–Casablanca service since its launch in early 2025. The increase follows improvements to the route, including a two-hour redu",
       "source": "The STAT Trade Times",
@@ -135,15 +117,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.itln.in/shipping/voc-port-to-invest-517-billion-in-third-container-terminal-12911604",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/img_2922-2026-12-15-16-44-10.png"
-    },
-    {
-      "category": "Aviation",
-      "title": "India’s airline graveyard: Why 11 airlines have failed to survive",
-      "description": "Eleven airlines have exited India’s aviation market since 2016, including eight regional operators, highlighting the challenges of sustaining commercially viable services despite rapid passenger and infrastructure growth. High fuel costs, rupee depreciation, a",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/indias-airline-graveyard-11-airlines-failed",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/06/Page-10-shutterstock_2403557545.jpg"
     },
     {
       "category": "Aviation",
@@ -173,24 +146,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/dhl-nairobi-liege-connection-2026-12-15-14-29-32.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "Strategic theft: the growing freight threat",
-      "description": "Freight theft is a real concern for many operators in the supply chain, Josh Finch, Senior Logistics Risk Manager for Loss Prevention at the TT Club explains what can be done to in part mitigate against this emerging risk environment and protect assets. By pos",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/strategic-theft-the-growing-freight-threat",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/08/shutterstock_2041371503.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "SAF activation and guarantee multi-stakeholder pilot agreed",
-      "description": "The International Air Transport Association (IATA), Fiji Airways, Malaysia Aviation Group (MAG), Airbus, BOC Aviation, Boeing, GenZero, SAFCo, and the World Bank Group’s Multilateral Investment Guarantee Agency (MIGA) have agreed to establish the Sustainable A",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/saf-activation-and-guarantee-multi-stakeholder-pilot-agreed",
-      "image": "https://aircargoweek.com/wp-content/uploads/2016/02/Fiji-Airways-Airbus-A330-200-for-web.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "DP World Chennai records highest monthly container throughput",
       "description": "DP World Chennai Container Terminal handled 93,804 twenty-foot equivalent units (TEUs) in October 2026, its highest-ever monthly container throughput. The figure represents a 4.5% month-on-month increase, or 4,061 TEUs more than the 89,743 TEUs handled in Sept",
@@ -198,24 +153,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.itln.in/shipping/dp-world-chennai-records-highest-monthly-container-throughput-12911231",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/dp-world-chennai-approaching-quay-cranes-at-sunset-2026-12-15-14-40-48.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Bcube acquires Alha Group",
-      "description": "Italian logistics group BCUBE has completed its acquisition of air cargo handler ALHA Group in a transaction valued at more than €100 million, creating a combined business with revenues of around €600 million. The acquisition strengthens BCUBE’s presence at It",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/bcube-acquires-alha-group",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/BCUBE-Air-Cargo_Team-Leader-1080x720.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "How Humanitarian Organisations Can Plan Airlifts Before a Crisis",
-      "description": "Humanitarian organisations can use tabletop exercises based on historical shipment data to assess potential air transport options, indicative costs and transit times under current market conditions. Chapman Freeborn says the exercises help NGOs develop more in",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/how-humanitarian-organisations-can-plan-airlifts-before-a-crisis",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/How-Humanitarian-Organisations-Can-Plan-Airlifts-Before-a-Crisis-1080x720.jpg"
     },
     {
       "category": "Aviation",
@@ -270,15 +207,6 @@
       "date": "15 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/planned-shipping-jv-between-sci-and-oil-refiners-loses-steam/136749683",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-680004/136749683.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "TIACA Reflects on a Year of Industry Resilience and Sets Priorities for 2027",
-      "description": "Roos Bakker highlights collaboration, sustainability, digital transformation and workforce development as key drivers of the global air cargo industry’s future, with Singapore and Abu Dhabi set to host major TIACA […]",
-      "source": "Cargo Newswire",
-      "date": "15 Dec 2026",
-      "url": "https://cargonewswire.com/tiaca-reflects-on-a-year-of-industry-resilience-and-sets-priorities-for-2027",
-      "image": ""
     },
     {
       "category": "Rail",
@@ -508,7 +436,7 @@
     {
       "category": "Road",
       "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
-      "description": "The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
+      "description": "The snack maker reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
       "source": "Trucking Dive",
       "date": "14 Dec 2026",
       "url": "https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566",
@@ -540,6 +468,15 @@
       "date": "14 Dec 2026",
       "url": "https://www.itln.in/trade/india-canada-cepa-talks-conclude-tariff-cuts-to-expand-trade-access-12908963",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/india-canada-cepa-2026-12-14-19-43-09.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "House passes bill to map critical supply chain risks",
+      "description": "The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.",
+      "source": "Supply Chain Dive",
+      "date": "14 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044",
+      "image": "https://imgproxy.divecdn.com/DAzdM5U0RbmurXsIiWajrfadmeYPB5qVjDuOqI8KJJg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg0OTU5NTg5X0kwN1hOTjcuanBn.webp"
     },
     {
       "category": "Aviation",
@@ -587,33 +524,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-13-48-11.jpg"
     },
     {
-      "category": "Supply Chain",
-      "title": "GEODIS Completes Acquisition of Deret Group’s Logistics and Transport Operations",
-      "description": "The transaction adds 28 logistics sites, 13 transport branches and approximately 2,400 employees to GEODIS’s French operations, strengthening its contract logistics network and capabilities in key industry sectors. GEODIS has […]",
-      "source": "Cargo Newswire",
-      "date": "14 Dec 2026",
-      "url": "https://cargonewswire.com/geodis-completes-acquisition-of-deret-groups-logistics-and-transport-operations",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Cayman Airways Launches Direct Miami–Cayman Brac Freighter Service",
-      "description": "The temporary weekly operation, using a chartered Convair 5800 with approximately 8.5 tonnes of cargo capacity, will initially run for three flights as the airline evaluates demand for a longer-term […]",
-      "source": "Cargo Newswire",
-      "date": "14 Dec 2026",
-      "url": "https://cargonewswire.com/cayman-airways-launches-direct-miami-cayman-brac-freighter-service",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Air Canada Cargo Promotes Janik Gagne to Director of Revenue and Network Planning",
-      "description": "Gagne steps into the leadership role after four and a half years as senior manager in the same function, bringing more than 16 years of experience with Air Canada. Air […]",
-      "source": "Cargo Newswire",
-      "date": "14 Dec 2026",
-      "url": "https://cargonewswire.com/air-canada-cargo-promotes-janik-gagne-to-director-of-revenue-and-network-planning",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "Afcom expands India network with new Ahmedabad-Dubai service",
       "description": "Afcom Holdings has launched a twice-weekly freighter service connecting Ahmedabad Airport with Dubai World Central (DWC), expanding its international air cargo network and strengthening connectivity between India and the UAE. Raveesh Mohan Vashistha, Chief Car",
@@ -639,24 +549,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.itln.in/aviation/afcom-launches-twice-weekly-freighter-service-between-ahmedabad-and-dubai-12906462",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/1797015670237-2026-12-14-12-30-12.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "DP World Expands Mexican Avocado Air Freight Services to Dubai and Kuwait",
-      "description": "New temperature-controlled air cargo connections are helping Mexican exporters access Middle Eastern markets, with almost-daily shipments to Dubai and regular deliveries to Kuwait. DP World is strengthening its air freight […]",
-      "source": "Cargo Newswire",
-      "date": "14 Dec 2026",
-      "url": "https://cargonewswire.com/dp-world-expands-mexican-avocado-air-freight-services-to-dubai-and-kuwait",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "My Freighter Commits to Five Boeing 777-8 Freighters in Major Fleet Expansion Drive",
-      "description": "Central Asian cargo carrier takes a step towards next-generation widebody operations, with the proposed acquisition set to strengthen its long-haul capacity, payload capabilities and international network. Boeing and My Freighter, […]",
-      "source": "Cargo Newswire",
-      "date": "14 Dec 2026",
-      "url": "https://cargonewswire.com/my-freighter-commits-to-five-boeing-777-8-freighters-in-major-fleet-expansion-drive",
-      "image": ""
     },
     {
       "category": "Shipping",
@@ -720,6 +612,114 @@
       "date": "11 Dec 2026",
       "url": "https://www.itln.in/railway/bairabi-sairang-rail-line-moves-175-thousand-tonnes-of-freight-12899838",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/sairang_railway_station1-2026-12-11-17-53-06.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
+      "description": "The apparel brand faced a shipment backlog and higher labor costs while deploying the warehouse management system, CEO Charlie Cole said.",
+      "source": "Supply Chain Dive",
+      "date": "11 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918",
+      "image": "https://imgproxy.divecdn.com/zJ_u-G9byA-Zjr9y8FTGkSpTq9OcZeScOHV2ENqx3lk/g:nowe:0:84/c:797:450/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjItMDktMTJfMy4yNS40MF9QTS5wbmc=.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Hyderabad Airport expands domestic cargo capacity to 100,000 MT",
+      "description": "GMR Hyderabad International Airport Limited (GHIAL) has completed a new dedicated domestic cargo terminal at Rajiv Gandhi International Airport (RGIA), increasing the airport's annual domestic cargo handling capacity by 150% to 100,000 metric tonnes (MT). Anno",
+      "source": "Indian Transport & Logistics News",
+      "date": "11 Dec 2026",
+      "url": "https://www.itln.in/aviation/hyderabad-airport-expands-domestic-cargo-capacity-to-100000-mt-12899596",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/rajiv-gandhi-airport-2026-12-11-16-42-20.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Amazon announces inventory-led export model, rail expansion with Indian Railways",
+      "description": "Amazon has announced a new inventory-led model for e-commerce exports from India, alongside plans to expand its rail-based logistics network through an agreement with Indian Railways. The announcements, made at Amazon Smbhav 2026 in New Delhi on 10 December, a",
+      "source": "Indian Transport & Logistics News",
+      "date": "11 Dec 2026",
+      "url": "https://www.itln.in/logistics/amazon-announces-inventory-led-export-model-rail-expansion-with-indian-railways-12898167",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/amazon-2026-12-11-12-06-03.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "PepsiCo puts food, beverage supply chain combination on ice",
+      "description": "North America CEO Ram Krishnan said the complexity and resource strain of a unified distribution model pilot in Texas outweighed the benefits.",
+      "source": "Supply Chain Dive",
+      "date": "10 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975",
+      "image": "https://imgproxy.divecdn.com/N50QGSnseZOQrXRvREJbolwO5PsAeNlvCAnT0edFWbI/g:nowe:0:92/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4Njc4OTc5LmpwZw==.webp"
+    },
+    {
+      "category": "Road",
+      "title": "Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year",
+      "description": "Carriers hauling produce had a busier week and a better-paid one than a year ago, but the gains weren’t evenly The post Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year appeared first on DAT Freight & ",
+      "source": "DAT",
+      "date": "10 Dec 2026",
+      "url": "https://www.dat.com/blog/reefer-produce-report-volume-rebounds-21-after-thanksgiving-week-as-rates-hold-21-to-57-above-last-year",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "YMX Logistics targets Q1 2027 for driverless yard spotting",
+      "description": "The company’s five-year deal with tech firm Outrider is a step toward scaling autonomous yard operations.",
+      "source": "Trucking Dive",
+      "date": "10 Dec 2026",
+      "url": "https://www.truckingdive.com/news/ymx-logistics-targets-q1-2027-for-driverless-yard-spotting/876776",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "FMCSA Revises Broker Transparency Proposal",
+      "description": "Freight brokers would have five business days to turn over requested records to motor carriers. FMCSA also proposed new cargo theft safeguards.",
+      "source": "Heavy Duty Trucking",
+      "date": "09 Dec 2026",
+      "url": "https://www.truckinginfo.com/news/fmcsa-revises-broker-transparency-proposal",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/brokertransparency_1768115502677_ztmfdr.png"
+    },
+    {
+      "category": "Rail",
+      "title": "Judge blocks BNSF's BIG project, railroad to appeal",
+      "description": "Read the original report from the publisher.",
+      "source": "Progressive Railroading",
+      "date": "09 Dec 2026",
+      "url": "https://www.progressiverailroading.com/bnsf_railway/news/Judge-blocks-BNSFs-BIG-project-railroad-to-appeal--78234",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Trucking’s Next Generation Gets to Work",
+      "description": "They may not have set out to build careers in trucking. But HDT’s 2026 Emerging Leaders are giving fleets good reasons to invest in the next generation.",
+      "source": "Heavy Duty Trucking",
+      "date": "09 Dec 2026",
+      "url": "https://www.truckinginfo.com/articles/truckings-next-generation-gets-to-work",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261201-EmergingLeaders_7tq1v8.png"
+    },
+    {
+      "category": "Road",
+      "title": "2027 Fleet Fact Book Is Here: The Numbers that Drive Fleets",
+      "description": "Get a look at annual truck mileage, cargo theft losses, and diesel technician training in a new Fleet Fact Book edition that brings together data from four fleet sectors.",
+      "source": "Heavy Duty Trucking",
+      "date": "08 Dec 2026",
+      "url": "https://www.truckinginfo.com/news/whats-inside-the-2027-fleet-fact-book",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-1207-FleetFactBook_l221wp.png"
+    },
+    {
+      "category": "Road",
+      "title": "Reefer Report: Rates flatten after November run-up as truck supply tightens",
+      "description": "Reefer spot linehaul rates paid to carriers averaged $2.88 per mile last week, minus fuel, up 0.2%, or $0.01 per The post Reefer Report: Rates flatten after November run-up as truck supply tightens appeared first on DAT Freight & Analytics - Blog .",
+      "source": "DAT",
+      "date": "07 Dec 2026",
+      "url": "https://www.dat.com/blog/reefer-report-rates-flatten-after-november-run-up-as-truck-supply-tightens",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Flatbed Report: Factory orders climb while plants wait on inputs",
+      "description": "Flatbed spot linehaul rates paid to carriers averaged $2.71 per mile last week, minus fuel, up 3.9%, or $0.10 per The post Flatbed Report: Factory orders climb while plants wait on inputs appeared first on DAT Freight & Analytics - Blog .",
+      "source": "DAT",
+      "date": "07 Dec 2026",
+      "url": "https://www.dat.com/blog/flatbed-report-factory-orders-climb-while-plants-wait-on-inputs",
+      "image": ""
     }
   ]
 }
