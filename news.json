@@ -1,6 +1,168 @@
 {
-  "updated_at": "2026-12-15T08:06:57.246474+00:00",
+  "updated_at": "2026-12-15T10:10:36.122887+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "DHL boosts Kenya–Europe air cargo capacity",
+      "description": "DHL Global Forwarding has launched a weekly airfreight service connecting Nairobi, Kenya, with Liège, Belgium, adding capacity between East Africa and Europe. The service began operations on 3 November 2026 and offers around 100 tonnes of cargo capacity per fl",
+      "source": "The STAT Trade Times",
+      "date": "15 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/dhl-boosts-kenyaeurope-air-cargo-capacity-12911217",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/dhl-nairobi-liege-connection-2026-12-15-14-29-32.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Shearwater sends seismic vessel back to Pelotas Basin",
+      "description": "Norwegian offshore seismic player Shearwater GeoServices has launched the fourth season of its multi-client 3D seismic acquisition programme in the Pelotas Basin offshore Brazil. The survey, carried out in partnership with Australian seismic data specialist Se",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/shearwater-sends-seismic-vessel-back-to-pelotas-basin",
+      "image": "https://splash247.com/wp-content/uploads/2023/01/SW-Empress.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Strategic theft: the growing freight threat",
+      "description": "Freight theft is a real concern for many operators in the supply chain, Josh Finch, Senior Logistics Risk Manager for Loss Prevention at the TT Club explains what can be done to in part mitigate against this emerging risk environment and protect assets. By pos",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/strategic-theft-the-growing-freight-threat",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/08/shutterstock_2041371503.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "SAF activation and guarantee multi-stakeholder pilot agreed",
+      "description": "The International Air Transport Association (IATA), Fiji Airways, Malaysia Aviation Group (MAG), Airbus, BOC Aviation, Boeing, GenZero, SAFCo, and the World Bank Group’s Multilateral Investment Guarantee Agency (MIGA) have agreed to establish the Sustainable A",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/saf-activation-and-guarantee-multi-stakeholder-pilot-agreed",
+      "image": "https://aircargoweek.com/wp-content/uploads/2016/02/Fiji-Airways-Airbus-A330-200-for-web.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Fifty shades of ammonia",
+      "description": "As ammonia-powered ships enter service, competing emissions regulations and industrial demand for renewable ammonia complicate shipping’s decarbonisation ambitions. Alex Byelyavtsev reports. On an ammonia carrier the bunker and the cargo can be the same tank. ",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/fifty-shades-of-ammonia",
+      "image": "https://splash247.com/wp-content/uploads/2026/10/Terra-Clove-first-ammonia-powered-VLAC.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "DP World Chennai records highest monthly container throughput",
+      "description": "DP World Chennai Container Terminal handled 93,804 twenty-foot equivalent units (TEUs) in October 2026, its highest-ever monthly container throughput. The figure represents a 4.5% month-on-month increase, or 4,061 TEUs more than the 89,743 TEUs handled in Sept",
+      "source": "Indian Transport & Logistics News",
+      "date": "15 Dec 2026",
+      "url": "https://www.itln.in/shipping/dp-world-chennai-records-highest-monthly-container-throughput-12911231",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/dp-world-chennai-approaching-quay-cranes-at-sunset-2026-12-15-14-40-48.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Who pays when a ship refuses to enter a war zone?",
+      "description": "A recent Black Sea arbitration award provides timely guidance for owners and charterers navigating the contractual complexities of the Gulf conflict. Captain A K Srivastava, a maritime arbitrator, explains. The hostilities in the Persian Gulf, which commenced ",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/who-pays-when-a-ship-refuses-to-enter-a-war-zone",
+      "image": "https://splash247.com/wp-content/uploads/2026/08/TurkUkra.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Bcube acquires Alha Group",
+      "description": "Italian logistics group BCUBE has completed its acquisition of air cargo handler ALHA Group in a transaction valued at more than €100 million, creating a combined business with revenues of around €600 million. The acquisition strengthens BCUBE’s presence at It",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/bcube-acquires-alha-group",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/BCUBE-Air-Cargo_Team-Leader-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "How Humanitarian Organisations Can Plan Airlifts Before a Crisis",
+      "description": "Humanitarian organisations can use tabletop exercises based on historical shipment data to assess potential air transport options, indicative costs and transit times under current market conditions. Chapman Freeborn says the exercises help NGOs develop more in",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/how-humanitarian-organisations-can-plan-airlifts-before-a-crisis",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/How-Humanitarian-Organisations-Can-Plan-Airlifts-Before-a-Crisis-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Embraer delivers C-390 Millennium to first operator in East Asia",
+      "description": "Embraer has delivered the first C-390 Millennium to the Republic of Korea Air Force (ROKAF) on schedule, making South Korea the aircraft’s first operator in East Asia. Selected under the LTA-II programme in December 2023, the aircraft strengthens South Korea’s",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/embraer-delivers-c-390-millennium-to-first-operator-in-east-asia",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/C-390-MILLENNIUM-ROKAF_01-copy.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "New Nairobi–Liège connection boosts capacity for Kenyan flower exports",
+      "description": "Weekly service offers approximately 100 tonnes of airfreight capacity per flight New connection supports exports of flowers, fresh produce and engineering equipment Additional capacity strengthens DHL Global Forwarding’s Food and Perishable Logistics offering ",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/new-nairobi-liege-capacity-for-kenyan-flower",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/DHL-Global-Forwarding.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Kruger National Park deploys UAVs and AI for 1m-hectare ecological aerial survey",
+      "description": "Kruger National Park has surveyed nearly 600,000 hectares using UAVs and AI as part of a 1m-hectare ecological mapping project developed with South African technology company Veriphy. The survey will generate an estimated 50m–60m images, totalling up to 200TB ",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/kruger-deploys-uavs-and-ai-ecological-survey",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/kruger-national-park-deploys-uavs-and-ai-for.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Ukraine’s grain export crisis deepens",
+      "description": "Russia claims to have struck another six cargo ships and a tug in the Black Sea as the mounting economic consequences of the maritime war threaten to severely disrupt Ukraine’s spring planting season. Russia’s defence ministry issued two separate announcements",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/ukraines-grain-export-crisis-deepens",
+      "image": "https://splash247.com/wp-content/uploads/2023/05/Ukraine-Black-Sea-grain-deal.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Cargo iQ launches Smart Data platform",
+      "description": "Cargo iQ has launched its Smart Data platform, enabling members to benchmark operational performance against industry data and track data quality across the air cargo shipment lifecycle. Using data from the Cargo iQ Shipment Route Map, the platform provides me",
+      "source": "The STAT Trade Times",
+      "date": "15 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/cargo-iq-launches-smart-data-platform-12911066",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/member-scorecard-2-scaled-2026-12-15-14-05-00.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Hapag-Lloyd sweetens $4.2bn ZIM deal with German state backing",
+      "description": "Hapag-Lloyd has brought the German government into its push to secure Israeli approval for the $4.2bn takeover of ZIM, offering a bigger fleet, more capital and stronger state control over the Israeli shipping business that would emerge from the deal. The Hamb",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/hapag-lloyd-sweetens-4-2bn-zim-deal-with-german-state-backing",
+      "image": "https://splash247.com/wp-content/uploads/2022/02/Zim-Antwerp.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Welspun One leases Nhava Sheva space to Bismarck World",
+      "description": "Welspun One has leased 62,821 sq. ft. of space at Gateway, World Trade Center Nhava Sheva, located within the Jawaharlal Nehru Port Authority (JNPA) Special Economic Zone (SEZ), to integrated logistics company Bismarck World for its Free Trade Warehousing Zone",
+      "source": "Indian Transport & Logistics News",
+      "date": "15 Dec 2026",
+      "url": "https://www.itln.in/shipping/welspun-one-leases-nhava-sheva-space-to-bismarck-world-12910984",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/welspun-one-signs-strategic-partnership-with-bismarck-world-2026-12-15-13-44-32.jpeg"
+    },
+    {
+      "category": "Rail",
+      "title": "Southern Railway adds Chennai-Bengaluru Vande Bharat specials on Dec 15 and 16 after IndiGo cancellations",
+      "description": "Southern Railway will operate Vande Bharat special trains between Chennai and Bengaluru on December 15 and 16. The services aim to accommodate passengers affected by IndiGo flight cancellations, according to a Southern Railway release.",
+      "source": "ET Infra · Railways",
+      "date": "15 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/southern-railway-adds-chennai-bengaluru-vande-bharat-specials-on-dec-15-and-16-after-indigo-cancellations/136751029",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-158764/136751029.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Støhle to depart Angelicoussis Group after five years",
+      "description": "One of the best-known names in LNG shipping, Sveinung Støhle, is leaving the Angelicoussis Group after five years with Greece’s largest shipowner. The Norwegian will step down as deputy CEO in early January, the Athens-based shipping giant has confirmed, with ",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/stohle-to-depart-angelicoussis-group-after-five-years",
+      "image": "https://splash247.com/wp-content/uploads/2018/11/Hoegh-LNG-Sveinung-Støhle-e1634877481969.jpg"
+    },
     {
       "category": "Supply Chain",
       "title": "Röhlig Logistics brings together ‘digital and technology teams under cargonerds’",
@@ -9,6 +171,24 @@
       "date": "15 Dec 2026",
       "url": "https://theloadstar.com/rohlig-logistics-brings-together-digital-and-technology-teams-under-cargonerds",
       "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Bekmezci junior makes his mark on dry bulk",
+      "description": "Turkey’s Bekmezci family looks to have sealed another deal, with numerous broking sources suggesting Turkish interests are behind the cape deal of the week. Beks has been listed as a potential buyer of a pair of 15-year-old capesizes, the Athens and Villars, s",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/bekmezci-junior-makes-his-mark-on-dry-bulk",
+      "image": "https://splash247.com/wp-content/uploads/2022/12/Istanbul-Bosphurus.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Karnataka pitches 17 maritime projects worth ₹11,343 crore to attract private investment",
+      "description": "The Karnataka Maritime Board will hold roadshows in four cities in December to showcase opportunities across port infrastructure, shipbuilding, island development, tourism and coastal mobility.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "15 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/karnataka-pitches-17-maritime-projects-worth-11343-crore-to-attract-private-investment/136749868",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-72882/136749868.cms"
     },
     {
       "category": "Shipping",
@@ -30,42 +210,6 @@
     },
     {
       "category": "Shipping",
-      "title": "Ukraine’s grain export crisis deepens",
-      "description": "Russia claims to have struck another six cargo ships and a tug in the Black Sea as the mounting economic consequences of the maritime war threaten to severely disrupt Ukraine’s spring planting season. Russia’s defence ministry issued two separate announcements",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/ukraines-grain-export-crisis-deepens",
-      "image": "https://splash247.com/wp-content/uploads/2023/05/Ukraine-Black-Sea-grain-deal.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Støhle to depart Angelicoussis Group after five years",
-      "description": "One of the best-known names in LNG shipping, Sveinung Støhle, is leaving the Angelicoussis Group after five years with Greece’s largest shipowner. The Norwegian will step down as deputy CEO in early January, the Athens-based shipping giant has confirmed, with ",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/stohle-to-depart-angelicoussis-group-after-five-years",
-      "image": "https://splash247.com/wp-content/uploads/2018/11/Hoegh-LNG-Sveinung-Støhle-e1634877481969.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "DNV reshuffles leadership as Eriksen returns",
-      "description": "Norwegian classification society DNV has announced a management reshuffle, with Remi Eriksen returning as group president and CEO on January 1 and Cristina Saenz de Santa Maria taking permanent charge of its maritime business. Eriksen, who has headed DNV since",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/dnv-reshuffles-leadership-as-eriksen-returns",
-      "image": "https://splash247.com/wp-content/uploads/2015/07/DNV-GL-Remi-Eriksen.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Bekmezci junior makes his mark on dry bulk",
-      "description": "Turkey’s Bekmezci family looks to have sealed another deal, with numerous broking sources suggesting Turkish interests are behind the cape deal of the week. Beks has been listed as a potential buyer of a pair of 15-year-old capesizes, the Athens and Villars, s",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/bekmezci-junior-makes-his-mark-on-dry-bulk",
-      "image": "https://splash247.com/wp-content/uploads/2022/12/Istanbul-Bosphurus.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "Tankers remain in the firing line in Hormuz",
       "description": "Two Indian seafarers are missing and the crew of a product tanker has reportedly abandoned ship as attacks on commercial shipping in and around the Strait of Hormuz intensify. India’s Ministry of External Affairs confirmed yesterday that the UAE-flagged dhow E",
       "source": "Splash247",
@@ -81,6 +225,15 @@
       "date": "15 Dec 2026",
       "url": "https://cargonewswire.com/tiaca-reflects-on-a-year-of-industry-resilience-and-sets-priorities-for-2027",
       "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Ship financiers lose ground on IMO climate targets",
+      "description": "The world’s leading ship financiers have slipped further away from international shipping’s decarbonisation targets, with just one of 36 financial institutions reporting portfolios aligned with the International Maritime Organization’s (IMO) climate ambitions.",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/ship-financiers-lose-ground-on-imo-climate-targets",
+      "image": "https://splash247.com/wp-content/uploads/2022/05/Poseidon-Principles-for-Marine-Insurance.jpg"
     },
     {
       "category": "Rail",
@@ -99,15 +252,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/fedex-and-vietnam-airlines-explore-cargo-partnership-12910061",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/download-2026-12-15-10-31-35.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "Britoil swoops for Seacor Marine in $502m takeover",
-      "description": "Singapore’s Britoil Offshore Services is set to take over US offshore vessel owner Seacor Marine in a $501.9m deal, creating an offshore support vessel player with a fleet of more than 100 ships. The Hartnoll family-backed company has struck a definitive agree",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/britoil-swoops-for-seacor-marine-in-502m-takeover",
-      "image": "https://splash247.com/wp-content/uploads/2024/12/Seacor-Nile-Seacor-Marine.jpg"
     },
     {
       "category": "Rail",
@@ -353,15 +497,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "Doncaster Sheffield Airport prepares for re-opening with senior appointments",
-      "description": "Doncaster Sheffield Airport (DSA) has appointed a Head of Landside and Customer Experience and three Airport Duty Managers as it continues to expand its leadership team ahead of the airport’s planned reopening. Nikki Griffiths has joined as Head of Landside an",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/doncaster-sheffield-airport-prepares-for-re-opening-with-senior-appointments",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Newest-DSA-recruits-1080x720.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "UN Establishes New Group to Protect Seafarers Caught in Armed Conflicts",
       "description": "The International Maritime Organization (IMO) has announced the establishment of a new United Nations coordination group to assist seafarers caught in geopolitical conflicts, as attacks on commercial shipping continue to...",
@@ -369,33 +504,6 @@
       "date": "14 Dec 2026",
       "url": "https://gcaptain.com/un-establishes-new-group-to-protect-seafarers-caught-in-armed-conflicts",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "transport logistic 2027 expands logistics IT expertise to two halls",
-      "description": "New think tank: IT, Telematics, E-Business, and Telecommunications in Halls C3 and C4 Focus on key drivers: Cyber risk and regulations from eFTI and NIS2 to the Cyber Resilience Act Real-world practice on stage: Conference program on AI and automation in every",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/transport-logistic-2027-expands-logistics-it-expertise-to-two-halls",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/transport-logistic-IT-halls.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "Barcelona based LEVEL takes IATA new members to 25 so far this year",
-      "description": "Barcelona, Spain, headquartered LEVEL Airlines (LL) has become the latest addition to the International Air Transport Association (IATA) taking its count to 25 new members this year. Founded in 2017 by International Airlines Group (IAG), LEVEL was created to d",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/barcelona-based-level-takes-iata-new-members-to-25-so-far-this-year",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/barcelona-based-level-takes-iata-new-members-to-1080x720.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Philippine Airlines cargo returning to India after 13 years",
-      "description": "Philippine Airlines (PR) will return to India after a 13 year hiatus with the launch of nonstop services to Delhi and Mumbai, India from Manila, the Philippines. Three weekly flights are scheduled from this month to Delhi, and four to Mumbai, on Airbus A321neo",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/philippine-airlines-cargo-returning-to-india-after-13-years",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/07/shutterstock_2332456749-1.jpg"
     },
     {
       "category": "Road",
@@ -417,15 +525,6 @@
     },
     {
       "category": "Aviation",
-      "title": "Smart data platform unveiled by Cargo iQ",
-      "description": "Cargo iQ has launched its new Smart Data platform, enabling members to benchmark operational performance against community data and monitor data quality across the air cargo shipment lifecycle. Cargo iQ has launched its new Smart Data platform, enabling member",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/smart-data-platform-unveiled-by-cargo-iq",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Profile-Photo-Marie-Seco-Koppen-1080x1080.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "Global GSA Group renews Turkish Cargo deals across Benelux",
       "description": "Global GSA Group has retained its Turkish Cargo representation contract in the Netherlands and secured a three-year renewal of its Belgian contract, which also covers Luxembourg, extending its longstanding partnerships across the Benelux region. The Dutch part",
       "source": "The STAT Trade Times",
@@ -441,24 +540,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.itln.in/trade/india-canada-cepa-talks-conclude-tariff-cuts-to-expand-trade-access-12908963",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/india-canada-cepa-2026-12-14-19-43-09.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Volume growth fades despite tonnage edging upwards",
-      "description": "According to the latest weekly figures from WorldACD Market Data, worldwide total air cargo tonnages rose in week 49 (30 November to 6 December) by a further +1 percent, week on week (WoW), taking them +1 percent higher than the equivalent week last year. Aver",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/volume-growth-fades-despite-tonnage-edging-upwards",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Daily-1-Page-1415-Option-1.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Global GSA Group extends Turkish Cargo partnerships in the Benelux region",
-      "description": "Global GSA Group has renewed its Turkish Cargo representation agreements across the Benelux, extending longstanding partnerships in the region. The Group has retained its contract in the Netherlands and secured a three-year renewal of its Belgian contract, whi",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/global-gsa-group-extends-turkish-cargo-partnerships-in-the-benelux-region",
-      "image": "https://aircargoweek.com/wp-content/uploads/2025/02/1.-Turkish-1080x810.jpeg"
     },
     {
       "category": "Road",
@@ -623,24 +704,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/1797015670237-2026-12-14-12-30-12.jpeg"
     },
     {
-      "category": "Aviation",
-      "title": "DP World Expands Mexican Avocado Air Freight Services to Dubai and Kuwait",
-      "description": "New temperature-controlled air cargo connections are helping Mexican exporters access Middle Eastern markets, with almost-daily shipments to Dubai and regular deliveries to Kuwait. DP World is strengthening its air freight […]",
-      "source": "Cargo Newswire",
-      "date": "14 Dec 2026",
-      "url": "https://cargonewswire.com/dp-world-expands-mexican-avocado-air-freight-services-to-dubai-and-kuwait",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "My Freighter Commits to Five Boeing 777-8 Freighters in Major Fleet Expansion Drive",
-      "description": "Central Asian cargo carrier takes a step towards next-generation widebody operations, with the proposed acquisition set to strengthen its long-haul capacity, payload capabilities and international network. Boeing and My Freighter, […]",
-      "source": "Cargo Newswire",
-      "date": "14 Dec 2026",
-      "url": "https://cargonewswire.com/my-freighter-commits-to-five-boeing-777-8-freighters-in-major-fleet-expansion-drive",
-      "image": ""
-    },
-    {
       "category": "Shipping",
       "title": "EU backs three Alang Ship Recycling facilities for approved list",
       "description": "India has moved closer to gaining access to the European ship recycling market after EU member states backed the inclusion of three facilities at Alang-Sosiya in Gujarat in the European List of Approved Ship Recycling Facilities. The proposed inclusion covers ",
@@ -657,69 +720,6 @@
       "date": "12 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/vijayawada-railway-station-bags-sarvottam-station-shield/136676120",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-984636/136676120.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "IRITM to train Asia-Pacific railway professionals in logistics and multimodal transport",
-      "description": "Railway professionals from across the Asia-Pacific will travel to Lucknow, Prayagraj and New Delhi in April 2027 for a five-day training programme on Indian Railways’ freight operations.",
-      "source": "ET Infra · Railways",
-      "date": "12 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/iritm-to-train-asia-pacific-railway-professionals-in-logistics-and-multimodal-transport/136673248",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-511243/136673248.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "After a long wait, two Indian ship recyclers gain entry into EU list of approved facilities",
-      "description": "The approval, hailed as a “defining moment” will allow EU-flagged ships that reach the end of their commercial life to be recycled in the facilities run by Shree Ram Vessel Scrap Pvt Ltd/Shree Ram Shipping Industries Pvt Ltd and YSI Recyclers LLP",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "12 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/after-a-long-wait-two-indian-ship-recyclers-gain-entry-into-eu-list-of-approved-facilities/136671200",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-783870/136671200.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "India targets 13 deepwater ports by 2035, says Sonowal",
-      "description": "National port capacity has doubled from 1,400 million tonnes in 2013-14 to 2,818 million tonnes in 2025-26, while cargo volumes and coastal and inland waterway shipping have grown.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "12 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/india-targets-13-deepwater-ports-by-2035-says-sonowal/136671137",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-490989/136671137.cms"
-    },
-    {
-      "category": "Road",
-      "title": "What’s Next for AI Truck Cameras? With Chris Cabrera [Podcast]",
-      "description": "Artificial intelligence is moving fast. Listen to Lytx's Chris Cabrera and HDT's Deb Lockridge discuss the latest developments and trends in camera-based safety technology.",
-      "source": "Heavy Duty Trucking",
-      "date": "11 Dec 2026",
-      "url": "https://www.truckinginfo.com/podcasts/whats-next-for-ai-truck-cameras-with-chris-cabrera-podcast",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/HDT%20Talks%20Trucking%20Lytx%20Cabrera%20(1)_d7jsme.png"
-    },
-    {
-      "category": "Road",
-      "title": "Truck driver gets fired then reassigned after disability lawsuit",
-      "description": "Medical issues forced a truck driver, who was later terminated, off the road. A disability discrimination lawsuit followed.",
-      "source": "Land Line",
-      "date": "11 Dec 2026",
-      "url": "https://landline.media/truck-driver-gets-fired-then-reassigned-after-disability-lawsuit",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Truck Cameras Look Beyond the Cab [Video]",
-      "description": "Lytx CEO Chris Cabrera explains why fleets want a 360-degree view and how AI could help safety managers sort through the extra footage in this episode of HDT Talks Trucking.",
-      "source": "Heavy Duty Trucking",
-      "date": "11 Dec 2026",
-      "url": "https://www.truckinginfo.com/videos/truck-cameras-look-beyond-the-cab",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-12-11_HDTTalksTrucking-Lytx-Cabrera_j0jjth.png"
-    },
-    {
-      "category": "Road",
-      "title": "Trucking, broker groups voice issues over transaction reg proposal",
-      "description": "Small Business in Transportation Coalition Executive Director James Lamb said the potential rule change currently “has everything in it except what we asked for.”",
-      "source": "Trucking Dive",
-      "date": "11 Dec 2026",
-      "url": "https://www.truckingdive.com/news/trucking-broker-groups-voice-issues-over-transaction-reg-proposal/876956",
-      "image": "https://imgproxy.divecdn.com/u4j0bSDsEuxwxLqQKmv9nGibr7GB3oInietVkZdid6A/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc5MjQ5MjM5LmpwZw==.webp"
     }
   ]
 }
