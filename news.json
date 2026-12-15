@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-15T04:15:54.941200+00:00",
+  "updated_at": "2026-12-15T05:59:25.741762+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "FedEx and Vietnam Airlines explore cargo partnership",
+      "description": "FedEx and Vietnam Airlines have signed a non-binding Memorandum of Understanding (MoU) to explore opportunities to strengthen Vietnam’s cargo and logistics infrastructure, including the potential development of express cargo terminal services. The agreement pr",
+      "source": "The STAT Trade Times",
+      "date": "15 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/fedex-and-vietnam-airlines-explore-cargo-partnership-12910061",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/download-2026-12-15-10-31-35.webp"
+    },
     {
       "category": "Rail",
       "title": "Deputies recover $4.2M in stolen rail cargo, sheriff links four arrested to Sinaloa Cartel",
@@ -310,7 +319,7 @@
     {
       "category": "Road",
       "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
-      "description": "The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
+      "description": "The snack maker reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
       "source": "Trucking Dive",
       "date": "14 Dec 2026",
       "url": "https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566",
@@ -552,6 +561,24 @@
     },
     {
       "category": "Aviation",
+      "title": "Philippine Airlines Resumes India Services After 13-Year Absence, Expanding Cargo Connectivity",
+      "description": "New Manila–Delhi and Manila–Mumbai flights will strengthen trade links between India and the Philippines, with Group Concorde appointed as the airline’s cargo GSA in India. Philippine Airlines (PAL) is preparing […]",
+      "source": "Cargo Newswire",
+      "date": "14 Dec 2026",
+      "url": "https://cargonewswire.com/philippine-airlines-resumes-india-services-after-13-year-absence-expanding-cargo-connectivity",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Global GSA Group Renews Turkish Cargo Representation Agreements Across Benelux",
+      "description": "Longstanding partnerships in the Netherlands, Belgium and Luxembourg are extended, reinforcing regional sales operations and ambitions to grow specialist cargo business. Global GSA Group has strengthened its longstanding relationship with […]",
+      "source": "Cargo Newswire",
+      "date": "14 Dec 2026",
+      "url": "https://cargonewswire.com/global-gsa-group-renews-turkish-cargo-representation-agreements-across-benelux",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
       "title": "Global air cargo capacity to outpace demand in 2027",
       "description": "Airlines are expected to add capacity faster than shippers can fill it in 2027. Much of the extra space will be on flights linking Asia and Europe through the Gulf, while the biggest source of new demand—equipment for US data centres—will compete for space acr",
       "source": "The STAT Trade Times",
@@ -632,15 +659,6 @@
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-12-11_HDTTalksTrucking-Lytx-Cabrera_j0jjth.png"
     },
     {
-      "category": "Aviation",
-      "title": "Frankfurt cargo dips 3.4% to 180,268 tonnes in November",
-      "description": "Frankfurt Airport handled 180,268 tonnes of cargo in November 2026, 3.4% less than in November 2025, according to traffic figures from airport operator Fraport. All cargo figures cover arriving and departing cargo, with transit cargo counted once. Freight, whi",
-      "source": "The STAT Trade Times",
-      "date": "11 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/frankfurt-cargo-dips-34-to-180268-tonnes-in-november-12900212",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/pr-frapor-ovember_en-2026-12-11-12-53-37.jpg"
-    },
-    {
       "category": "Road",
       "title": "Trucking, broker groups voice issues over transaction reg proposal",
       "description": "Small Business in Transportation Coalition Executive Director James Lamb said the potential rule change currently “has everything in it except what we asked for.”",
@@ -666,24 +684,6 @@
       "date": "11 Dec 2026",
       "url": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918",
       "image": "https://imgproxy.divecdn.com/zJ_u-G9byA-Zjr9y8FTGkSpTq9OcZeScOHV2ENqx3lk/g:nowe:0:84/c:797:450/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjItMDktMTJfMy4yNS40MF9QTS5wbmc=.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "GMR strengthens Hyderabad's domestic air cargo network with new facility",
-      "description": "GMR Hyderabad International Airport Limited (GHIAL) has completed a new dedicated domestic cargo terminal at Rajiv Gandhi International Airport (RGIA), increasing the airport's annual domestic cargo handling capacity by 150% to 100,000 metric tonnes (MT). Anno",
-      "source": "The STAT Trade Times",
-      "date": "11 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/gmr-strengthens-hyderabads-domestic-air-cargo-network-with-new-facility-12899634",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/image-2-2026-12-11-16-47-26.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Cathay Cargo expands ONE Record adoption across Hong Kong and China",
-      "description": "Cathay Cargo is expanding the use of the International Air Transport Association’s (IATA) ONE Record standard through new partnerships in Hong Kong and the Chinese Mainland, connecting air cargo data with existing logistics platforms used by airports, authorit",
-      "source": "The STAT Trade Times",
-      "date": "11 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/cathay-cargo-expands-one-record-adoption-across-hong-kong-and-china-12899550",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/11/cathay-cargo-2026-12-11-16-43-06.jpg"
     },
     {
       "category": "Supply Chain",
