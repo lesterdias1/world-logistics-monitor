@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-15T17:39:21.828495+00:00",
+  "updated_at": "2026-12-15T18:54:14.924143+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Tanker rates on key route hit 3-month low despite attacks",
+      "description": "Daily earnings for very large crude carriers on the Gulf of Oman-to-China route, among the worst hit by recent tanker attacks, plunged to $274,000 on Dec. 14 from a peak of $913,000 in early October.",
+      "source": "Transport Topics",
+      "date": "15 Dec 2026",
+      "url": "https://www.ttnews.com/articles/tanker-rates-key-route-low",
+      "image": ""
+    },
     {
       "category": "Aviation",
       "title": "DAT and Xeneta partner to help shippers benchmark truck and ocean freight",
@@ -711,15 +720,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.itln.in/aviation/philippine-airlines-to-resume-india-operations-12907630",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-17-36-05.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Oman Air and Astral Aviation sign deal on Oman-Africa air cargo links",
-      "description": "Oman Air has signed a Memorandum of Understanding (MoU) with Astral Aviation, a leading Kenyan cargo airline, to strengthen air cargo connectivity between Oman and Africa. The partnership also aims to explore new opportunities for commercial cooperation. The a",
-      "source": "The STAT Trade Times",
-      "date": "14 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/oman-air-and-astral-aviation-sign-deal-on-oman-africa-air-cargo-links-12907537",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/oman-air-and-astral-aviation-mou-scaled-2026-12-14-17-07-58.jpg"
     }
   ]
 }
