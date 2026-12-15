@@ -1,6 +1,123 @@
 {
-  "updated_at": "2026-12-15T10:10:36.122887+00:00",
+  "updated_at": "2026-12-15T11:50:03.002485+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Qatar Airways first airline to achieve IATA ISP Sustainability Performance Certification",
+      "description": "Qatar Airways has become the first airline to receive the International Air Transport Association (IATA) Integrated Sustainability Program (ISP) – Sustainability Performance certification. The Sustainability Performance standard provides the aviation industry ",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/qatar-airways-first-airline-to-achieve-iata-isp-sustainability-performance-certification",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/01/Qatar_1-doha.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Royal Air Maroc almost doubles tonnage on Beijing-Casablanca lane",
+      "description": "Royal Air Maroc has reported that it has almost doubled tonnage on its direct Beijing-Casablanca service, first introduced in early 2025. This year, the airline trimmed 2 hours off the flight time and recently added a fourth weekly flight to the routing, signi",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/royal-air-maroc-almost-doubles-tonnage-on-beijing-casablanca-lane",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/08/Royal-Air-Maroc-premieres-Casablanca–Los-Angeles-service-copy.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "GAC China boosts Royal Air Maroc cargo volumes",
+      "description": "ECS Group subsidiary Globe Air Cargo China (GAC China) has nearly doubled the cargo tonnage carried on Royal Air Maroc’s direct Beijing–Casablanca service since its launch in early 2025. The increase follows improvements to the route, including a two-hour redu",
+      "source": "The STAT Trade Times",
+      "date": "15 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/gac-china-boosts-royal-air-maroc-cargo-volumes-12911784",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/gac-china-secures-continued-success-for-royal-air-maroc-2026-12-15-16-56-36.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "VOC Port to invest ₹5.17 billion in third container terminal",
+      "description": "V.O. Chidambaranar (VOC) Port Authority will invest ₹5.17 billion to develop a dedicated container terminal at Berth No. 7 in Thoothukudi, Tamil Nadu, to expand its container-handling capacity. The project will be developed under the Public-Private Partnership",
+      "source": "Indian Transport & Logistics News",
+      "date": "15 Dec 2026",
+      "url": "https://www.itln.in/shipping/voc-port-to-invest-517-billion-in-third-container-terminal-12911604",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/img_2922-2026-12-15-16-44-10.png"
+    },
+    {
+      "category": "Aviation",
+      "title": "India’s airline graveyard: Why 11 airlines have failed to survive",
+      "description": "Eleven airlines have exited India’s aviation market since 2016, including eight regional operators, highlighting the challenges of sustaining commercially viable services despite rapid passenger and infrastructure growth. High fuel costs, rupee depreciation, a",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/indias-airline-graveyard-11-airlines-failed",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/06/Page-10-shutterstock_2403557545.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "DeepOcean secures charter for diving support vessel in Asia-Pacific",
+      "description": "Norwegian subsea services player DeepOcean has secured a multi-year charter for the diving support and construction vessel DSV Challenger, strengthening its Asia-Pacific offshore fleet. The agreement, which includes extension options, was signed with a partner",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/deepocean-secures-charter-for-diving-support-vessel-in-asia-pacific",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Deep-Orca.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Delhi Airport's Terminal 1 faces glitch in baggage handling system",
+      "description": "A technical glitch disrupted Delhi Airport's Terminal 1 baggage system for an hour on Tuesday, leaving 110 bags behind even as seven IndiGo and Air India Express flights departed on schedule.",
+      "source": "ET Infra · Aviation",
+      "date": "15 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/delhi-airports-terminal-1-faces-glitch-in-baggage-handling-system/136755287",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-84804/136755287.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Southern Railway introduces 16-coach Ernakulam-Kollam MEMU service via Kottayam",
+      "description": "Southern Railway has announced a new sixteen-coach MEMU service from Ernakulam Junction to Kollam via Kottayam. The train will depart at 4:20pm, filling an afternoon gap and helping relieve pressure on the Venad Express.",
+      "source": "ET Infra · Railways",
+      "date": "15 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/southern-railway-introduces-16-coach-ernakulam-kollam-memu-service-via-kottayam/136754696",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-199260/136754696.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Centrofin steps up tanker expansion with LR1 sextet",
+      "description": "Dimitris Procopiou’s Centrofin Management has returned to China’s Titan Wind Energy for six more tanker newbuilds, taking its reported commitments at the merchant shipbuilding newcomer to 12 vessels worth up to $830m. Athens-based Xclusiv Shipbrokers identifie",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/centrofin-steps-up-tanker-expansion-with-lr1-sextet",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Apanemo-LR1-tanker-Centrofin-Paul-Gerdes-Marine-Traffic.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Eidesvik lands triple vessel deal with Aker BP",
+      "description": "Norwegian offshore vessel owner Eidesvik Offshore has strengthened its contract backlog with a trio of deals with compatriot oil and gas player Aker BP, covering two platform supply vessels (PSVs) and a vessel currently operating in the offshore wind sector. T",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/eidesvik-bolsters-offshore-wind-backlog",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Viking-Wind-Power-Eidesvik.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Comninos’ Target Marine eyes up to 10 newbuilds in China",
+      "description": "Greek shipowner Anthony Comninos is making a fresh move into the newbuilding market, with his Target Marine linked to a programme spanning up to 10 bulkers and containerships in China. Shipping industry sources have identified the Piraeus-based outfit behind a",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/comninos-target-marine-eyes-up-to-10-newbuilds-in-china",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Leda-C-Target-Marine.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Airbus taps Zephyr & Boree for wind-assisted roro newbuild",
+      "description": "French shipowner Zephyr & Boree has secured a contract with European aircraft manufacturing giant Airbus to build and operate a wind-assisted roro vessel for its Mediterranean supply chain. The Lorient-based company emerged successful from an international ten",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/airbus-taps-zephyr-boree-for-wind-assisted-roro-newbuild",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/ZephyrBoree.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Greece’s Y/Knot expands dry bulk interests with handysize pair",
+      "description": "Athens-listed Y/Knot Invest is expanding its dry bulk portfolio through two related-party acquisitions worth a combined $11.8m, with payment deferred until next year unless the ships are sold earlier. The Greek investment outfit’s board on Monday authorised it",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/greeces-y-knot-expands-dry-bulk-interests-with-handysize-pair",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Dimitra-handy-bulker-Thorsten-Aurin-Marine-Traffic.jpg"
+    },
     {
       "category": "Aviation",
       "title": "DHL boosts Kenya–Europe air cargo capacity",
@@ -128,15 +245,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/member-scorecard-2-scaled-2026-12-15-14-05-00.jpg"
     },
     {
-      "category": "Road",
-      "title": "Hapag-Lloyd sweetens $4.2bn ZIM deal with German state backing",
-      "description": "Hapag-Lloyd has brought the German government into its push to secure Israeli approval for the $4.2bn takeover of ZIM, offering a bigger fleet, more capital and stronger state control over the Israeli shipping business that would emerge from the deal. The Hamb",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/hapag-lloyd-sweetens-4-2bn-zim-deal-with-german-state-backing",
-      "image": "https://splash247.com/wp-content/uploads/2022/02/Zim-Antwerp.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "Welspun One leases Nhava Sheva space to Bismarck World",
       "description": "Welspun One has leased 62,821 sq. ft. of space at Gateway, World Trade Center Nhava Sheva, located within the Jawaharlal Nehru Port Authority (JNPA) Special Economic Zone (SEZ), to integrated logistics company Bismarck World for its Free Trade Warehousing Zone",
@@ -155,15 +263,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-158764/136751029.cms"
     },
     {
-      "category": "Shipping",
-      "title": "Støhle to depart Angelicoussis Group after five years",
-      "description": "One of the best-known names in LNG shipping, Sveinung Støhle, is leaving the Angelicoussis Group after five years with Greece’s largest shipowner. The Norwegian will step down as deputy CEO in early January, the Athens-based shipping giant has confirmed, with ",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/stohle-to-depart-angelicoussis-group-after-five-years",
-      "image": "https://splash247.com/wp-content/uploads/2018/11/Hoegh-LNG-Sveinung-Støhle-e1634877481969.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Röhlig Logistics brings together ‘digital and technology teams under cargonerds’",
       "description": "PRESS RELEASE Röhlig Logistics strengthens technology and AI capabilities by bringing together digital and technology teams under cargonerds cargonerds will take responsibility for Röhlig’s technology platform and work exclusively for the logistics group and i",
@@ -171,15 +270,6 @@
       "date": "15 Dec 2026",
       "url": "https://theloadstar.com/rohlig-logistics-brings-together-digital-and-technology-teams-under-cargonerds",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Bekmezci junior makes his mark on dry bulk",
-      "description": "Turkey’s Bekmezci family looks to have sealed another deal, with numerous broking sources suggesting Turkish interests are behind the cape deal of the week. Beks has been listed as a potential buyer of a pair of 15-year-old capesizes, the Athens and Villars, s",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/bekmezci-junior-makes-his-mark-on-dry-bulk",
-      "image": "https://splash247.com/wp-content/uploads/2022/12/Istanbul-Bosphurus.jpg"
     },
     {
       "category": "Shipping",
@@ -192,30 +282,12 @@
     },
     {
       "category": "Shipping",
-      "title": "US shuts door on Chinese-built tankers for military sealift",
-      "description": "Washington has introduced restrictions on the use of Chinese-built tankers in its military sealift programmes, with further measures targeting shiprepair, chartering, financing and insurance in the pipeline. The US Maritime Administration (MARAD) announced yes",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/us-shuts-door-on-chinese-built-tankers-for-military-sealift",
-      "image": "https://splash247.com/wp-content/uploads/2021/05/Guangzhou-Shipyard-International-GSI.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "Planned shipping JV between SCI and oil refiners loses steam",
       "description": "State-run oil companies are now independently eyeing tanker purchases on their own without Shipping Corporation of India’s involvement",
       "source": "ET Infra · Ports & Shipping",
       "date": "15 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/planned-shipping-jv-between-sci-and-oil-refiners-loses-steam/136749683",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-680004/136749683.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "Tankers remain in the firing line in Hormuz",
-      "description": "Two Indian seafarers are missing and the crew of a product tanker has reportedly abandoned ship as attacks on commercial shipping in and around the Strait of Hormuz intensify. India’s Ministry of External Affairs confirmed yesterday that the UAE-flagged dhow E",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/tankers-remain-in-the-firing-line-in-hormuz",
-      "image": "https://splash247.com/wp-content/uploads/2026/09/CENTCOMNITC.jpeg"
     },
     {
       "category": "Aviation",
@@ -225,15 +297,6 @@
       "date": "15 Dec 2026",
       "url": "https://cargonewswire.com/tiaca-reflects-on-a-year-of-industry-resilience-and-sets-priorities-for-2027",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Ship financiers lose ground on IMO climate targets",
-      "description": "The world’s leading ship financiers have slipped further away from international shipping’s decarbonisation targets, with just one of 36 financial institutions reporting portfolios aligned with the International Maritime Organization’s (IMO) climate ambitions.",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/ship-financiers-lose-ground-on-imo-climate-targets",
-      "image": "https://splash247.com/wp-content/uploads/2022/05/Poseidon-Principles-for-Marine-Insurance.jpg"
     },
     {
       "category": "Rail",
@@ -306,15 +369,6 @@
       "date": "14 Dec 2026",
       "url": "https://gcaptain.com/stena-immaculate-crew-receives-imo-bravery-honor-for-response-to-tanker-inferno",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Boeing shares slid after 777X engine fix fails test",
-      "description": "Boeing shares fell more than 5 percent after GE Aerospace changed its approach to the GE9X engine’s mid-seal design following unsuccessful testing of its proposed fix. The redesign raises fresh uncertainty over the 777-9’s planned 2027 entry into service, with",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/boeing-shares-fall-777x-engine-fix-fails-test",
-      "image": "https://aircargoweek.com/wp-content/uploads/2020/01/Boeing-777X-Takeoff-1080x720.jpg"
     },
     {
       "category": "Shipping",
@@ -452,15 +506,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/IOR-rule_1-1.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Aviation",
-      "title": "Navi Mumbai airport cargo backlog cleared after airlines suspend operations",
-      "description": "NMIA says it has handled 42,868 tonnes of cargo since launching dedicated freighter operations in August, with the airport disputing reports that nine airlines suspended services and confirming that corrective measures have cleared outstanding cargo pendency. ",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/navi-mumbai-airport-claims-backlog-cleared",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/navi-mumbai-airport-claims-backlog-cleared-after-airlines-1080x813.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
       "description": "It was still dark when Jose Quintero started pulling in his catch at an artificial lake that forms part of the Panama Canal, when all of a sudden something big started yanking hard on his gill net.",
@@ -479,18 +524,9 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "Aeromexico Cargo targeting collaborative regional and transatlantic growth",
-      "description": "Aeromexico Cargo launched its largest ever European expansion this year as part of its radical growth strategy. It is also working with Aerion to hone in on three key areas for performance improvement. Aeromexico Cargo launched its largest ever European expans",
-      "source": "Air Cargo Week",
-      "date": "14 Dec 2026",
-      "url": "https://aircargoweek.com/aeromexico-cargo-targeting-collaborative-regional-and-transatlantic-growth",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/07/ECS-Group-drives-Aeromexico-Cargos-enhanced-European-connections-1080x720.jpg"
-    },
-    {
       "category": "Road",
-      "title": "Germany to provide state guarantee to New Zim under Hapag’s revised offer",
-      "description": "Hapag-Lloyd and Israeli private equity fund FIMI have resubmitted their joint Zim takeover proposal to the Israeli government, promising a much-enlarged New Zim fleet as well as state guarantees obtained from the German government. With the original proposal –",
+      "title": "Germany promises state guarantee to New Zim in Hapag’s revised offer",
+      "description": "Hapag-Lloyd and Israeli private equity fund FIMI have resubmitted their joint Zim takeover proposal to the Israeli government, promising a much-enlarged New Zim fleet, as well as state guarantees obtained from the German government. With the original proposal ",
       "source": "The Loadstar",
       "date": "14 Dec 2026",
       "url": "https://theloadstar.com/germany-to-provide-state-guarantee-to-new-zim-under-hapags-revised-offer",
@@ -632,15 +668,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-296666/136722758.cms"
     },
     {
-      "category": "Shipping",
-      "title": "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
-      "description": "Russia's nuclear-powered icebreaker Sibir has reached four cargo ships trapped in the East Siberian Sea and is forming a westbound convoy, ending a nearly two-week wait for assistance through one of the most challenging sections of the Northern Sea Route.",
-      "source": "gCaptain",
-      "date": "14 Dec 2026",
-      "url": "https://gcaptain.com/russia-sends-nuclear-icebreaker-to-free-four-cargo-ships-trapped-in-arctic-ice-for-two-weeks",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "Philippine Airlines resumes India flights",
       "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
@@ -686,24 +713,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/1797015670237-2026-12-14-12-46-04.jpeg"
     },
     {
-      "category": "Aviation",
-      "title": "Global air cargo growth slows as rates remain elevated",
-      "description": "Global air cargo tonnages and spot rates continued to edge upwards last week, although the return of capacity following Thanksgiving pushed US spot rates back to pre-holiday levels. Meanwhile, year-on-year growth in global cargo volumes continued to moderate. ",
-      "source": "The STAT Trade Times",
-      "date": "14 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/global-air-cargo-growth-slows-as-rates-remain-elevated-12906494",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/unnamed-2026-12-14-12-37-18.png"
-    },
-    {
-      "category": "Aviation",
-      "title": "Afcom launches twice-weekly freighter service between Ahmedabad and Dubai",
-      "description": "Afcom Holdings has launched a twice-weekly freighter service connecting Ahmedabad Airport with Dubai World Central (DWC), expanding its international air cargo network and strengthening connectivity between India and the UAE. Raveesh Mohan Vashistha, chief car",
-      "source": "Indian Transport & Logistics News",
-      "date": "14 Dec 2026",
-      "url": "https://www.itln.in/aviation/afcom-launches-twice-weekly-freighter-service-between-ahmedabad-and-dubai-12906462",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/1797015670237-2026-12-14-12-30-12.jpeg"
-    },
-    {
       "category": "Shipping",
       "title": "EU backs three Alang Ship Recycling facilities for approved list",
       "description": "India has moved closer to gaining access to the European ship recycling market after EU member states backed the inclusion of three facilities at Alang-Sosiya in Gujarat in the European List of Approved Ship Recycling Facilities. The proposed inclusion covers ",
@@ -711,15 +720,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.itln.in/shipping/eu-backs-three-alang-ship-recycling-facilities-for-approved-list-12906169",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/ship-recyling-yard-2026-12-14-11-06-08.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "Vijayawada Railway Station bags Sarvottam Station Shield",
-      "description": "Vijayawada railway station has received the Sarvottam Station Shield at the 2026 rail service awards, with the honour to be presented in Jaipur on Saturday.",
-      "source": "ET Infra · Railways",
-      "date": "12 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/vijayawada-railway-station-bags-sarvottam-station-shield/136676120",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-984636/136676120.cms"
     }
   ]
 }
