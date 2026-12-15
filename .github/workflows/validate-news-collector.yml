@@ -3,6 +3,9 @@ on:
   pull_request:
     paths:
       - "scripts/fetch_news.py"
+      - "scripts/market-data-utils.js"
+      - "market-intelligence.js"
+      - "market-intelligence.html"
       - "tests/**"
       - ".github/workflows/validate-news-collector.yml"
   workflow_dispatch:
@@ -24,5 +27,9 @@ jobs:
         run: python -m py_compile scripts/fetch_news.py
       - name: Run screening tests
         run: python -m unittest discover -s tests -v
+      - name: Check market-data utility syntax
+        run: node --check scripts/market-data-utils.js
+      - name: Test market-data rendering helpers
+        run: node --test tests/market-data-utils.test.js
       - name: Probe live publisher feeds
         run: python scripts/fetch_news.py

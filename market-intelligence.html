@@ -46,9 +46,10 @@
           <article class="intelligence-panel" id="lanePanel"><div class="panel-kicker">CONTAINER FREIGHT BENCHMARK</div><div class="loading-card">Loading trade lane data…</div></article>
         </div>
         <div class="market-table-wrap">
-          <div class="table-heading"><div><div class="eyebrow dark"><i></i> MARKET MOVEMENTS</div><h3>Largest weekly freight-rate changes</h3><p>Selected published container benchmark movements.</p></div><span class="table-source">Source: <a href="https://terminal.freightos.com/" target="_blank" rel="noopener noreferrer">Freightos Baltic Index (FBX) · Freightos Terminal ↗</a></span></div>
+          <div class="table-heading"><div><div class="eyebrow dark"><i></i> MARKET MOVEMENTS</div><h3>Largest freight-rate changes</h3><p>Selected published container benchmark movements; comparison dates are shown for each lane.</p></div><span class="table-source">Source: <a href="https://terminal.freightos.com/" target="_blank" rel="noopener noreferrer">Freightos Baltic Index (FBX) · Freightos Terminal ↗</a></span></div>
           <div id="rateMovesTable" class="market-table"><div class="loading-card">Loading rate movements…</div></div>
         </div>
+        <div class="historical-data-warning" id="historicalDataWarning" role="status" hidden></div>
         <div class="data-refresh" id="dataRefresh">Checking source dates…</div>
       </div>
     </section>
@@ -95,6 +96,7 @@
   </main>
   <footer><div class="wrap footer-main"><a class="brand footer-brand" href="index.html"><span class="brand-mark">W<span>·</span>L<span>·</span>M</span><span class="brand-copy"><b>WORLD LOGISTICS</b><small>MONITOR</small></span></a><p>Global logistics. Connected insights.</p><a href="#" class="back-top">BACK TO TOP ↑</a></div><div class="wrap footer-bottom"><span>© <span id="year"></span> WORLD LOGISTICS MONITOR</span><span><a href="methodology.html">Methodology & Editorial Standards</a> · Stories remain the property of their respective publishers.</span></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="scripts/market-data-utils.js"></script>
   <script src="market-intelligence.js"></script>
 </body>
 </html>

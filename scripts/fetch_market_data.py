@@ -14,7 +14,7 @@ OUTPUT = ROOT / "market-data.json"
 BASE = "https://linerindex.com"
 DATASETS = [
     {"id":"lmi","name":"Maritime activity index","path":"/api/v1/lmi","description":"LinerIndex Maritime Activity Index; derived activity indicator.","source":"LinerIndex"},
-    {"id":"rate_moves","name":"Freight-rate movements","path":"/api/v1/rate-moves","description":"Largest published week-on-week freight-rate index movements by lane.","source":"Freightos Baltic Index via LinerIndex"},
+    {"id":"rate_moves","name":"Freight-rate movements","path":"/api/v1/rate-moves","description":"Largest published freight-rate index movements by lane; provider comparison dates are retained.","source":"Freightos Baltic Index via LinerIndex"},
     {"id":"lanes","name":"Global trade lanes","path":"/api/v1/lanes","description":"Published lane index and transit information, where available.","source":"LinerIndex / Freightos"},
     {"id":"overview","name":"Port activity overview","path":"/api/v1/overview","description":"Port activity overview and featured-port indicators.","source":"IMF PortWatch via LinerIndex"},
     {"id":"freshness","name":"Source freshness","path":"/api/v1/freshness","description":"Latest available data date by underlying source.","source":"LinerIndex"},
