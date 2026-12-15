@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:55:09.015685+00:00",
+  "updated_at": "2026-12-15T00:21:30.525966+00:00",
   "articles": [
     {
       "category": "Supply Chain",
@@ -17,7 +17,7 @@
       "source": "Heavy Duty Trucking",
       "date": "14 Dec 2026",
       "url": "https://www.truckinginfo.com/news/kodiak-launches-driverless-highway-freight-service",
-      "image": "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261214_Kodiak_Driverless_OnHighway_nrwz73.jpg"
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261214_Kodiak_Driverless_OnHighway_nrwz73.jpg"
     },
     {
       "category": "Road",
@@ -36,6 +36,24 @@
       "date": "14 Dec 2026",
       "url": "https://splash247.com/britoil-swoops-for-seacor-marine-in-502m-takeover",
       "image": "https://splash247.com/wp-content/uploads/2024/12/Seacor-Nile-Seacor-Marine.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
+      "description": "Britoil Offshore Services has agreed to acquire SEACOR Marine in an all-cash transaction valued at approximately $501.9 million, including debt, expanding the Singapore-based offshore vessel operator’s fleet and reach into...",
+      "source": "gCaptain",
+      "date": "14 Dec 2026",
+      "url": "https://gcaptain.com/britoil-to-take-seacor-marine-private-in-502-million-deal",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
+      "description": "Captain Thomas Michael Leaf and the crew of the tanker Stena Immaculate received an IMO Certificate of Commendation in London on Monday for their response to the collision and fire that forced...",
+      "source": "gCaptain",
+      "date": "14 Dec 2026",
+      "url": "https://gcaptain.com/stena-immaculate-crew-receives-imo-bravery-honor-for-response-to-tanker-inferno",
+      "image": ""
     },
     {
       "category": "Aviation",
@@ -219,7 +237,7 @@
     },
     {
       "category": "Shipping",
-      "title": "MARAD Tightens Tanker Security Rules, Bars New Entries Built in Arms-Embargoed Countries",
+      "title": "MARAD Tightens Tanker Security Rules, Barring New Chinese-Built Entries",
       "description": "The U.S. Maritime Administration is barring product tankers built in arms-embargoed countries from entering key U.S. defense sealift programs, arguing that American ownership, flagging and crews do not eliminate dependence...",
       "source": "gCaptain",
       "date": "14 Dec 2026",
@@ -551,15 +569,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa",
-      "description": "Dec 13 (Reuters) – Russia’s Defence Ministry said on Sunday that its forces had struck three cargo ships around the Black Sea port of Odesa, as well as Ukrainian energy and industrial facilities, in...",
-      "source": "gCaptain",
-      "date": "13 Dec 2026",
-      "url": "https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa",
-      "image": ""
-    },
-    {
       "category": "Rail",
       "title": "Vijayawada Railway Station bags Sarvottam Station Shield",
       "description": "Vijayawada railway station has received the Sarvottam Station Shield at the 2026 rail service awards, with the honour to be presented in Jaipur on Saturday.",
@@ -711,15 +720,6 @@
       "date": "10 Dec 2026",
       "url": "https://www.dat.com/blog/reefer-produce-report-volume-rebounds-21-after-thanksgiving-week-as-rates-hold-21-to-57-above-last-year",
       "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
-      "description": "Companies such as Procter & Gamble and Estée Lauder are protecting margins with closer supplier ties, simpler packaging and fixed-price freight.",
-      "source": "Supply Chain Dive",
-      "date": "10 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040",
-      "image": "https://imgproxy.divecdn.com/UozY_eCADjsKzA2FWraV1dTbpaLQmsQZvf5UeJSidpc/g:nowe:194:0/c:2718:1535/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTk3ODM5MDkyLmpwZw==.webp"
     }
   ]
 }
