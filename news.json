@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-15T05:59:25.741762+00:00",
+  "updated_at": "2026-12-15T08:06:57.246474+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "Röhlig Logistics brings together ‘digital and technology teams under cargonerds’",
+      "description": "PRESS RELEASE Röhlig Logistics strengthens technology and AI capabilities by bringing together digital and technology teams under cargonerds cargonerds will take responsibility for Röhlig’s technology platform and work exclusively for the logistics group and i",
+      "source": "The Loadstar",
+      "date": "15 Dec 2026",
+      "url": "https://theloadstar.com/rohlig-logistics-brings-together-digital-and-technology-teams-under-cargonerds",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "US shuts door on Chinese-built tankers for military sealift",
+      "description": "Washington has introduced restrictions on the use of Chinese-built tankers in its military sealift programmes, with further measures targeting shiprepair, chartering, financing and insurance in the pipeline. The US Maritime Administration (MARAD) announced yes",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/us-shuts-door-on-chinese-built-tankers-for-military-sealift",
+      "image": "https://splash247.com/wp-content/uploads/2021/05/Guangzhou-Shipyard-International-GSI.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Planned shipping JV between SCI and oil refiners loses steam",
+      "description": "State-run oil companies are now independently eyeing tanker purchases on their own without Shipping Corporation of India’s involvement",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "15 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/planned-shipping-jv-between-sci-and-oil-refiners-loses-steam/136749683",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-680004/136749683.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Ukraine’s grain export crisis deepens",
+      "description": "Russia claims to have struck another six cargo ships and a tug in the Black Sea as the mounting economic consequences of the maritime war threaten to severely disrupt Ukraine’s spring planting season. Russia’s defence ministry issued two separate announcements",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/ukraines-grain-export-crisis-deepens",
+      "image": "https://splash247.com/wp-content/uploads/2023/05/Ukraine-Black-Sea-grain-deal.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Støhle to depart Angelicoussis Group after five years",
+      "description": "One of the best-known names in LNG shipping, Sveinung Støhle, is leaving the Angelicoussis Group after five years with Greece’s largest shipowner. The Norwegian will step down as deputy CEO in early January, the Athens-based shipping giant has confirmed, with ",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/stohle-to-depart-angelicoussis-group-after-five-years",
+      "image": "https://splash247.com/wp-content/uploads/2018/11/Hoegh-LNG-Sveinung-Støhle-e1634877481969.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "DNV reshuffles leadership as Eriksen returns",
+      "description": "Norwegian classification society DNV has announced a management reshuffle, with Remi Eriksen returning as group president and CEO on January 1 and Cristina Saenz de Santa Maria taking permanent charge of its maritime business. Eriksen, who has headed DNV since",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/dnv-reshuffles-leadership-as-eriksen-returns",
+      "image": "https://splash247.com/wp-content/uploads/2015/07/DNV-GL-Remi-Eriksen.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Bekmezci junior makes his mark on dry bulk",
+      "description": "Turkey’s Bekmezci family looks to have sealed another deal, with numerous broking sources suggesting Turkish interests are behind the cape deal of the week. Beks has been listed as a potential buyer of a pair of 15-year-old capesizes, the Athens and Villars, s",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/bekmezci-junior-makes-his-mark-on-dry-bulk",
+      "image": "https://splash247.com/wp-content/uploads/2022/12/Istanbul-Bosphurus.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Tankers remain in the firing line in Hormuz",
+      "description": "Two Indian seafarers are missing and the crew of a product tanker has reportedly abandoned ship as attacks on commercial shipping in and around the Strait of Hormuz intensify. India’s Ministry of External Affairs confirmed yesterday that the UAE-flagged dhow E",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/tankers-remain-in-the-firing-line-in-hormuz",
+      "image": "https://splash247.com/wp-content/uploads/2026/09/CENTCOMNITC.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "TIACA Reflects on a Year of Industry Resilience and Sets Priorities for 2027",
+      "description": "Roos Bakker highlights collaboration, sustainability, digital transformation and workforce development as key drivers of the global air cargo industry’s future, with Singapore and Abu Dhabi set to host major TIACA […]",
+      "source": "Cargo Newswire",
+      "date": "15 Dec 2026",
+      "url": "https://cargonewswire.com/tiaca-reflects-on-a-year-of-industry-resilience-and-sets-priorities-for-2027",
+      "image": ""
+    },
+    {
+      "category": "Rail",
+      "title": "Northern Railway adds Lucknow-New Delhi special train after IndiGo flight cancellations",
+      "description": "Northern Railway arranged a reserved special train from Lucknow to New Delhi after IndiGo cancellations disrupted passengers’ plans, train 04203 was scheduled to leave Lucknow Monday night and reach New Delhi Tuesday morning.",
+      "source": "ET Infra · Railways",
+      "date": "15 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-adds-lucknow-new-delhi-special-train-after-indigo-flight-cancellations/136747893",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-126166/136747893.cms"
+    },
     {
       "category": "Aviation",
       "title": "FedEx and Vietnam Airlines explore cargo partnership",
@@ -9,6 +99,15 @@
       "date": "15 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/fedex-and-vietnam-airlines-explore-cargo-partnership-12910061",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/download-2026-12-15-10-31-35.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "Britoil swoops for Seacor Marine in $502m takeover",
+      "description": "Singapore’s Britoil Offshore Services is set to take over US offshore vessel owner Seacor Marine in a $501.9m deal, creating an offshore support vessel player with a fleet of more than 100 ships. The Hartnoll family-backed company has struck a definitive agree",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/britoil-swoops-for-seacor-marine-in-502m-takeover",
+      "image": "https://splash247.com/wp-content/uploads/2024/12/Seacor-Nile-Seacor-Marine.jpg"
     },
     {
       "category": "Rail",
@@ -48,15 +147,6 @@
     },
     {
       "category": "Shipping",
-      "title": "Britoil swoops for Seacor Marine in $502m takeover",
-      "description": "Singapore’s Britoil Offshore Services is set to take over US offshore vessel owner Seacor Marine in a $501.9m deal, creating an offshore support vessel player with a fleet of more than 100 ships. The Hartnoll family-backed company has struck a definitive agree",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/britoil-swoops-for-seacor-marine-in-502m-takeover",
-      "image": "https://splash247.com/wp-content/uploads/2024/12/Seacor-Nile-Seacor-Marine.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
       "description": "Britoil Offshore Services has agreed to acquire SEACOR Marine in an all-cash transaction valued at approximately $501.9 million, including debt, expanding the Singapore-based offshore vessel operator’s fleet and reach into...",
       "source": "gCaptain",
@@ -90,15 +180,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.freightwaves.com/news/new-275m-arizona-border-crossing-aims-to-expand-mexico-trade",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/Douglas_presidential_permit2026.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Shipping pays for carbon. Where does the money go?",
-      "description": "Sunil Kapoor writes for Splash today. On September 30, while sitting in the office discussing the surrender of our European Union Allowances (EUAs) from our Maritime Operator Holding Account (MOHA), I asked a simple question: where does the money shipping pays",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/shipping-pays-for-carbon-where-does-the-money-go",
-      "image": "https://splash247.com/wp-content/uploads/2021/06/PIL-boxship-emissions-.jpg"
     },
     {
       "category": "Aviation",
@@ -319,7 +400,7 @@
     {
       "category": "Road",
       "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
-      "description": "The snack maker reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
+      "description": "The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
       "source": "Trucking Dive",
       "date": "14 Dec 2026",
       "url": "https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566",
@@ -369,24 +450,6 @@
       "date": "14 Dec 2026",
       "url": "https://aircargoweek.com/volume-growth-fades-despite-tonnage-edging-upwards",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Daily-1-Page-1415-Option-1.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "Hapag-Lloyd sweetens $4.2bn ZIM deal with German state backing",
-      "description": "Hapag-Lloyd has brought the German government into its push to secure Israeli approval for the $4.2bn takeover of ZIM, offering a bigger fleet, more capital and stronger state control over the Israeli shipping business that would emerge from the deal. The Hamb",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/hapag-lloyd-sweetens-4-2bn-zim-deal-with-german-state-backing",
-      "image": "https://splash247.com/wp-content/uploads/2022/02/Zim-Antwerp.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "AET locks in employment for VLCC newbuilds",
-      "description": "Malaysian shipping heavyweight MISC’s tanker arm AET has secured long-term charters for two LNG dual-fuel VLCC newbuildings with an unnamed European oil and gas company. The deals, disclosed in a Bursa Malaysia filing on Monday, cover firm employment periods o",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/aet-locks-in-employment-for-vlcc-newbuilds",
-      "image": "https://splash247.com/wp-content/uploads/2021/03/AET-LNG-VLCC.jpg"
     },
     {
       "category": "Aviation",
@@ -497,15 +560,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "TGS lands European offshore wind survey deal",
-      "description": "Oslo-listed seismic data specialist TGS has secured an offshore wind site characterisation contract in Europe for its seismic vessel Ramform Vanguard. The vessel is scheduled to begin operations in the second quarter of 2027, with the campaign expected to last",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/tgs-lands-european-offshore-wind-survey-deal",
-      "image": "https://splash247.com/wp-content/uploads/2021/05/ramform-vanguard.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "Philippine Airlines resumes India flights",
       "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
@@ -513,6 +567,33 @@
       "date": "14 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/philippine-airlines-resumes-india-flights-12906759",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-13-48-11.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "GEODIS Completes Acquisition of Deret Group’s Logistics and Transport Operations",
+      "description": "The transaction adds 28 logistics sites, 13 transport branches and approximately 2,400 employees to GEODIS’s French operations, strengthening its contract logistics network and capabilities in key industry sectors. GEODIS has […]",
+      "source": "Cargo Newswire",
+      "date": "14 Dec 2026",
+      "url": "https://cargonewswire.com/geodis-completes-acquisition-of-deret-groups-logistics-and-transport-operations",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Cayman Airways Launches Direct Miami–Cayman Brac Freighter Service",
+      "description": "The temporary weekly operation, using a chartered Convair 5800 with approximately 8.5 tonnes of cargo capacity, will initially run for three flights as the airline evaluates demand for a longer-term […]",
+      "source": "Cargo Newswire",
+      "date": "14 Dec 2026",
+      "url": "https://cargonewswire.com/cayman-airways-launches-direct-miami-cayman-brac-freighter-service",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Air Canada Cargo Promotes Janik Gagne to Director of Revenue and Network Planning",
+      "description": "Gagne steps into the leadership role after four and a half years as senior manager in the same function, bringing more than 16 years of experience with Air Canada. Air […]",
+      "source": "Cargo Newswire",
+      "date": "14 Dec 2026",
+      "url": "https://cargonewswire.com/air-canada-cargo-promotes-janik-gagne-to-director-of-revenue-and-network-planning",
+      "image": ""
     },
     {
       "category": "Aviation",
@@ -543,12 +624,21 @@
     },
     {
       "category": "Aviation",
-      "title": "My Freighter commits to five Boeing 777-8F freighters",
-      "description": "Uzbekistan's My Freighter, part of Centrum Holding, has committed to five Boeing 777-8 Freighters. The deal was signed on the sidelines of the G20 Summit in Miami. The aircraft will be the first 777-8Fs operated in Central Asia, and the deal is the airline's f",
-      "source": "The STAT Trade Times",
+      "title": "DP World Expands Mexican Avocado Air Freight Services to Dubai and Kuwait",
+      "description": "New temperature-controlled air cargo connections are helping Mexican exporters access Middle Eastern markets, with almost-daily shipments to Dubai and regular deliveries to Kuwait. DP World is strengthening its air freight […]",
+      "source": "Cargo Newswire",
       "date": "14 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/my-freighter-commits-to-five-boeing-777-8f-freighters-12906173",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/pi7-image-cropper-4-2026-12-14-11-16-42.jpeg"
+      "url": "https://cargonewswire.com/dp-world-expands-mexican-avocado-air-freight-services-to-dubai-and-kuwait",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "My Freighter Commits to Five Boeing 777-8 Freighters in Major Fleet Expansion Drive",
+      "description": "Central Asian cargo carrier takes a step towards next-generation widebody operations, with the proposed acquisition set to strengthen its long-haul capacity, payload capabilities and international network. Boeing and My Freighter, […]",
+      "source": "Cargo Newswire",
+      "date": "14 Dec 2026",
+      "url": "https://cargonewswire.com/my-freighter-commits-to-five-boeing-777-8-freighters-in-major-fleet-expansion-drive",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -558,42 +648,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.itln.in/shipping/eu-backs-three-alang-ship-recycling-facilities-for-approved-list-12906169",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/ship-recyling-yard-2026-12-14-11-06-08.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Philippine Airlines Resumes India Services After 13-Year Absence, Expanding Cargo Connectivity",
-      "description": "New Manila–Delhi and Manila–Mumbai flights will strengthen trade links between India and the Philippines, with Group Concorde appointed as the airline’s cargo GSA in India. Philippine Airlines (PAL) is preparing […]",
-      "source": "Cargo Newswire",
-      "date": "14 Dec 2026",
-      "url": "https://cargonewswire.com/philippine-airlines-resumes-india-services-after-13-year-absence-expanding-cargo-connectivity",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Global GSA Group Renews Turkish Cargo Representation Agreements Across Benelux",
-      "description": "Longstanding partnerships in the Netherlands, Belgium and Luxembourg are extended, reinforcing regional sales operations and ambitions to grow specialist cargo business. Global GSA Group has strengthened its longstanding relationship with […]",
-      "source": "Cargo Newswire",
-      "date": "14 Dec 2026",
-      "url": "https://cargonewswire.com/global-gsa-group-renews-turkish-cargo-representation-agreements-across-benelux",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Global air cargo capacity to outpace demand in 2027",
-      "description": "Airlines are expected to add capacity faster than shippers can fill it in 2027. Much of the extra space will be on flights linking Asia and Europe through the Gulf, while the biggest source of new demand—equipment for US data centres—will compete for space acr",
-      "source": "The STAT Trade Times",
-      "date": "14 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/air-cargo-capacity-to-outpace-demand-in-2027-12903395",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/13/flexport-webinar-xeneta-2026-12-13-01-13-41.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "News in Brief Podcast | Week 49 | AI advantages and air cargo factors",
-      "description": "In this week’s episode of The Loadstar’s News in Brief Podcast, we explore how AI could level the playing field for smaller freight forwarders and examine the factors shaping the air cargo market as the year draws to a close. Freightmate CEO and co-founder Bry",
-      "source": "The Loadstar",
-      "date": "13 Dec 2026",
-      "url": "https://theloadstar.com/news-in-brief-podcast-week-49-ai-advantages-and-air-cargo-factors",
-      "image": ""
     },
     {
       "category": "Rail",
@@ -666,60 +720,6 @@
       "date": "11 Dec 2026",
       "url": "https://www.truckingdive.com/news/trucking-broker-groups-voice-issues-over-transaction-reg-proposal/876956",
       "image": "https://imgproxy.divecdn.com/u4j0bSDsEuxwxLqQKmv9nGibr7GB3oInietVkZdid6A/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc5MjQ5MjM5LmpwZw==.webp"
-    },
-    {
-      "category": "Rail",
-      "title": "Bairabi-Sairang rail line moves 175 thousand tonnes of freight",
-      "description": "The Sairang Railway Terminal in Mizoram has handled 175,439 metric tonnes (MT) of freight since the commencement of operations on 13 September 2025, strengthening the supply of essential commodities and construction materials to the state. According to the Min",
-      "source": "Indian Transport & Logistics News",
-      "date": "11 Dec 2026",
-      "url": "https://www.itln.in/railway/bairabi-sairang-rail-line-moves-175-thousand-tonnes-of-freight-12899838",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/sairang_railway_station1-2026-12-11-17-53-06.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
-      "description": "The apparel brand faced a shipment backlog and higher labor costs while deploying the warehouse management system, CEO Charlie Cole said.",
-      "source": "Supply Chain Dive",
-      "date": "11 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918",
-      "image": "https://imgproxy.divecdn.com/zJ_u-G9byA-Zjr9y8FTGkSpTq9OcZeScOHV2ENqx3lk/g:nowe:0:84/c:797:450/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjItMDktMTJfMy4yNS40MF9QTS5wbmc=.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Amazon announces inventory-led export model, rail expansion with Indian Railways",
-      "description": "Amazon has announced a new inventory-led model for e-commerce exports from India, alongside plans to expand its rail-based logistics network through an agreement with Indian Railways. The announcements, made at Amazon Smbhav 2026 in New Delhi on 10 December, a",
-      "source": "Indian Transport & Logistics News",
-      "date": "11 Dec 2026",
-      "url": "https://www.itln.in/logistics/amazon-announces-inventory-led-export-model-rail-expansion-with-indian-railways-12898167",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/amazon-2026-12-11-12-06-03.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Maharashtra plans freight corridor linking JNPA, Vadhvan Port with Nagpur and Gadchiroli",
-      "description": "Maharashtra is planning to strengthen freight connectivity between its maritime gateways and inland industrial centres through a proposed freight corridor linking Jawaharlal Nehru Port Authority (JNPA) and the upcoming Vadhvan Port with Nashik, Jalna, Wardha, ",
-      "source": "Indian Transport & Logistics News",
-      "date": "11 Dec 2026",
-      "url": "https://www.itln.in/logistics/maharashtra-plans-freight-corridor-linking-jnpa-vadhvan-port-with-nagpur-and-gadchiroli-12897994",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/devendra-fadnavis-file-2026-12-11-11-42-07.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "PepsiCo puts food, beverage supply chain combination on ice",
-      "description": "North America CEO Ram Krishnan said the complexity and resource strain of a unified distribution model pilot in Texas outweighed the benefits.",
-      "source": "Supply Chain Dive",
-      "date": "10 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975",
-      "image": "https://imgproxy.divecdn.com/N50QGSnseZOQrXRvREJbolwO5PsAeNlvCAnT0edFWbI/g:nowe:0:92/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4Njc4OTc5LmpwZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year",
-      "description": "Carriers hauling produce had a busier week and a better-paid one than a year ago, but the gains weren’t evenly The post Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year appeared first on DAT Freight & ",
-      "source": "DAT",
-      "date": "10 Dec 2026",
-      "url": "https://www.dat.com/blog/reefer-produce-report-volume-rebounds-21-after-thanksgiving-week-as-rates-hold-21-to-57-above-last-year",
-      "image": ""
     }
   ]
 }
