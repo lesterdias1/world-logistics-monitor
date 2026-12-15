@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-15T00:21:30.525966+00:00",
+  "updated_at": "2026-12-15T02:23:07.048346+00:00",
   "articles": [
+    {
+      "category": "Rail",
+      "title": "Deputies recover $4.2M in stolen rail cargo, sheriff links four arrested to Sinaloa Cartel",
+      "description": "A San Bernardino storage facility search uncovered millions in stolen merchandise, including Nike footwear, electronics and Lululemon clothing. Investigators link the recovery to an organized cargo theft network with suspected ties to the Sinaloa Cartel. The p",
+      "source": "FreightWaves",
+      "date": "14 Dec 2026",
+      "url": "https://www.freightwaves.com/news/deputies-recover-4-2m-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/rail_yard_cover_1200x628_keep_logo.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Supply Chain",
       "title": "Kodiak launches first driverless highway service with IKEA",
@@ -27,15 +36,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.truckinginfo.com/articles/how-autonomous-trucking-advanced-in-2026",
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261214_TrackingtheTrends-HDT_jxad4v.png"
-    },
-    {
-      "category": "Shipping",
-      "title": "Britoil swoops for Seacor Marine in $502m takeover",
-      "description": "Singapore’s Britoil Offshore Services is set to take over US offshore vessel owner Seacor Marine in a $501.9m deal, creating an offshore support vessel player with a fleet of more than 100 ships. The Hartnoll family-backed company has struck a definitive agree",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/britoil-swoops-for-seacor-marine-in-502m-takeover",
-      "image": "https://splash247.com/wp-content/uploads/2024/12/Seacor-Nile-Seacor-Marine.jpg"
     },
     {
       "category": "Shipping",
@@ -74,15 +74,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/Douglas_presidential_permit2026.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Shipping pays for carbon. Where does the money go?",
-      "description": "Sunil Kapoor writes for Splash today. On September 30, while sitting in the office discussing the surrender of our European Union Allowances (EUAs) from our Maritime Operator Holding Account (MOHA), I asked a simple question: where does the money shipping pays",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/shipping-pays-for-carbon-where-does-the-money-go",
-      "image": "https://splash247.com/wp-content/uploads/2021/06/PIL-boxship-emissions-.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "New England Critical Freight Index: Expedited activity falls 13.5% in November",
       "description": "28Freight's November index shows overall critical freight down 13.5%, airport freight down 11.3% The post New England Critical Freight Index: Expedited activity falls 13.5% in November appeared first on FreightWaves .",
@@ -107,15 +98,6 @@
       "source": "DAT",
       "date": "14 Dec 2026",
       "url": "https://www.dat.com/blog/reefer-report-rates-climb-against-the-season-as-the-load-to-truck-ratio-eases",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Double brokering, nearly $400 million verdict rock TQL",
-      "description": "Two massive verdicts involving freight brokers have resulted in roughly $1 billion in damages. The latest comes with a double-brokering twist.",
-      "source": "Land Line",
-      "date": "14 Dec 2026",
-      "url": "https://landline.media/double-brokering-nearly-400-million-verdict-rock-tql",
       "image": ""
     },
     {
@@ -191,15 +173,6 @@
       "image": ""
     },
     {
-      "category": "Road",
-      "title": "Major change to busy California truck route",
-      "description": "Truck traffic makes up as much as 30% of traffic on one California highway. An ongoing project is altering those routes.",
-      "source": "Land Line",
-      "date": "14 Dec 2026",
-      "url": "https://landline.media/major-change-to-busy-california-truck-route",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "Customs brokers ask court to pause US crackdown on foreign importers",
       "description": "Dozens of trade associations are asking U.S. Customs to slow down plans to tighten enforcement on imports, saying domestic shippers haven’t had sufficient time to comply and will be harmed. The post Customs brokers ask court to pause US crackdown on foreign im",
@@ -207,15 +180,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.freightwaves.com/news/customs-brokers-ask-court-to-pause-us-crackdown-on-foreign-importers",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/IOR-rule_1-1.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Second-biggest Chinese liner orders 27 containerships, 240,600 TEUs, in fleet expansion",
-      "description": "Orient Overseas Container Line has signed for 12 11,900-TEU container ships at a combined price of $1.686 billion. The post Second-biggest Chinese liner orders 27 containerships, 240,600 TEUs, in fleet expansion appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "14 Dec 2026",
-      "url": "https://www.freightwaves.com/news/second-biggest-chinese-liner-orders-27-containerships-240600-teus-in-fleet-expansion",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/OOCL-Vessel-2010.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Aviation",
@@ -362,24 +326,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Daily-1-Page-1415-Option-1.jpg"
     },
     {
-      "category": "Road",
-      "title": "Hapag-Lloyd sweetens $4.2bn ZIM deal with German state backing",
-      "description": "Hapag-Lloyd has brought the German government into its push to secure Israeli approval for the $4.2bn takeover of ZIM, offering a bigger fleet, more capital and stronger state control over the Israeli shipping business that would emerge from the deal. The Hamb",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/hapag-lloyd-sweetens-4-2bn-zim-deal-with-german-state-backing",
-      "image": "https://splash247.com/wp-content/uploads/2022/02/Zim-Antwerp.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "AET locks in employment for VLCC newbuilds",
-      "description": "Malaysian shipping heavyweight MISC’s tanker arm AET has secured long-term charters for two LNG dual-fuel VLCC newbuildings with an unnamed European oil and gas company. The deals, disclosed in a Bursa Malaysia filing on Monday, cover firm employment periods o",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/aet-locks-in-employment-for-vlcc-newbuilds",
-      "image": "https://splash247.com/wp-content/uploads/2021/03/AET-LNG-VLCC.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "Global GSA Group extends Turkish Cargo partnerships in the Benelux region",
       "description": "Global GSA Group has renewed its Turkish Cargo representation agreements across the Benelux, extending longstanding partnerships in the region. The Group has retained its contract in the Netherlands and secured a three-year renewal of its Belgian contract, whi",
@@ -486,15 +432,6 @@
       "date": "14 Dec 2026",
       "url": "https://gcaptain.com/russia-sends-nuclear-icebreaker-to-free-four-cargo-ships-trapped-in-arctic-ice-for-two-weeks",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "TGS lands European offshore wind survey deal",
-      "description": "Oslo-listed seismic data specialist TGS has secured an offshore wind site characterisation contract in Europe for its seismic vessel Ramform Vanguard. The vessel is scheduled to begin operations in the second quarter of 2027, with the campaign expected to last",
-      "source": "Splash247",
-      "date": "14 Dec 2026",
-      "url": "https://splash247.com/tgs-lands-european-offshore-wind-survey-deal",
-      "image": "https://splash247.com/wp-content/uploads/2021/05/ramform-vanguard.jpg"
     },
     {
       "category": "Aviation",
@@ -615,15 +552,6 @@
     },
     {
       "category": "Road",
-      "title": "Truck driver gets fired then reassigned after disability lawsuit",
-      "description": "Medical issues forced a truck driver, who was later terminated, off the road. A disability discrimination lawsuit followed.",
-      "source": "Land Line",
-      "date": "11 Dec 2026",
-      "url": "https://landline.media/truck-driver-gets-fired-then-reassigned-after-disability-lawsuit",
-      "image": ""
-    },
-    {
-      "category": "Road",
       "title": "Truck Cameras Look Beyond the Cab [Video]",
       "description": "Lytx CEO Chris Cabrera explains why fleets want a 360-degree view and how AI could help safety managers sort through the extra footage in this episode of HDT Talks Trucking.",
       "source": "Heavy Duty Trucking",
@@ -720,6 +648,78 @@
       "date": "10 Dec 2026",
       "url": "https://www.dat.com/blog/reefer-produce-report-volume-rebounds-21-after-thanksgiving-week-as-rates-hold-21-to-57-above-last-year",
       "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
+      "description": "Companies such as Procter & Gamble and Estée Lauder are protecting margins with closer supplier ties, simpler packaging and fixed-price freight.",
+      "source": "Supply Chain Dive",
+      "date": "10 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040",
+      "image": "https://imgproxy.divecdn.com/UozY_eCADjsKzA2FWraV1dTbpaLQmsQZvf5UeJSidpc/g:nowe:194:0/c:2718:1535/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTk3ODM5MDkyLmpwZw==.webp"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "YMX Logistics targets Q1 2027 for driverless yard spotting",
+      "description": "The company’s five-year deal with tech firm Outrider is a step toward scaling autonomous yard operations.",
+      "source": "Trucking Dive",
+      "date": "10 Dec 2026",
+      "url": "https://www.truckingdive.com/news/ymx-logistics-targets-q1-2027-for-driverless-yard-spotting/876776",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Flipkart starts operations at Adani's Kochi logistics park",
+      "description": "Flipkart has commenced operations at Adani's Industrial and Logistics Park in Kochi, occupying approximately 200 thousand sq. ft. of logistics infrastructure. Another 1 million sq. ft. is currently under construction at the park to accommodate more businesses ",
+      "source": "Indian Transport & Logistics News",
+      "date": "10 Dec 2026",
+      "url": "https://www.itln.in/logistics/flipkart-starts-operations-at-adanis-kochi-logistics-park-12896599",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/10/pi7-image-cropper-2-2026-12-10-19-44-54.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Kerala revises land locations for Vizhinjam port-led industrialisation",
+      "description": "The Kerala government's recent decision to revise the land acquisition for the Vizhinjam International Seaport now targets 230 acres in Vizhinjam, Kollayil, and Neyyattinkara.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-revises-land-locations-for-vizhinjam-port-led-industrialisation/136619753",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-135654/136619753.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "South Western Railway to add 90 more ATVM facilitators to meet ticketing demand",
+      "description": "The facilitators will issue unreserved or general tickets through ATVM machines on a recharge bonus basis for a period of two years, which can be extended by another year.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-western-railway-to-add-90-more-atvm-facilitators-to-meet-ticketing-demand/136615044",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-564039/136615044.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Ahilyanagar-Beed-Parli Vaijnath railway project to complete by Jan 2027 for direct Mumbai connectivity",
+      "description": "Chhatrapati Sambhajinagar has set a completion target of January 2027 for its rail project, as highlighted by Deputy Chief Minister Sunetra Pawar. The focus is on swiftly finalizing the link from Sirsala to Parli.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/ahilyanagar-beed-parli-vaijnath-railway-project-to-complete-by-jan-2027-for-direct-mumbai-connectivity/136618302",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-573880/136618302.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "South Coast Railway targets 150 MT freight loading by FY30, ₹1.25 lakh cr projects underway",
+      "description": "SCoR General Manager Sandeep Mathur highlighted the station redevelopment works under way at five key stations - Visakhapatnam, Vijayawada, Tirupati, Nellore and Rajahmundry.",
+      "source": "ET Infra · Railways",
+      "date": "10 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-coast-railway-targets-150-mt-freight-loading-by-fy30-1-25-lakh-cr-projects-underway/136615068",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-369168/136615068.cms"
+    },
+    {
+      "category": "Road",
+      "title": "Jeena & Company appoints Nari Katgara to overseas network role",
+      "description": "Jeena & Company, a global leader in freight forwarding, has announced that Nari Katgara will take on the role of Overseas Network Development and Marketing. The move forms part of a newly established Overseas Network Development structure, and the realignment ",
+      "source": "Indian Transport & Logistics News",
+      "date": "10 Dec 2026",
+      "url": "https://www.itln.in/supply-chain/jeena-company-appoints-nari-katgara-to-overseas-network-role-12888659",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/10/nari-katgara-1-2026-12-10-14-10-14.jpg"
     }
   ]
 }
