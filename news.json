@@ -1,6 +1,105 @@
 {
-  "updated_at": "2026-12-15T11:50:03.002485+00:00",
+  "updated_at": "2026-12-15T13:52:32.946769+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Airfreight rates rise as jet fuel cost continues to ease",
+      "description": "Global airfreight rates continued to rise last week, extending their traditional peak season gains for a second full week after Black Friday according to the latest data from TAC Index, leading price reporting agency on air freight markets. The global Baltic A",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/airfreight-rates-rise-as-jet-fuel-cost-continues-to-ease",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/11/shutterstock_2340083283-1080x720.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Premier Alliance unveils 2027 network, while Gemini teases changes",
+      "description": "The Premier Alliance was the first global east-west vessel sharing agreement (VSA) to outline its 2027 network plans today, with new pro forma schedules due to be phased in over April and May next year. “Our 2027 network is designed to optimise coverage and co",
+      "source": "The Loadstar",
+      "date": "15 Dec 2026",
+      "url": "https://theloadstar.com/premier-alliance-unveils-2027-network-while-gemini-teases-changes",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Call for rules on charges as Australian stevedores rake in record profits",
+      "description": "Shipping lines and cargo owners are at odds over how container terminal access charges should be levied in Australia. It follows the country’s competition watchdog calling for regulatory intervention as stevedore profits hit record highs. The Australian Compet",
+      "source": "The Loadstar",
+      "date": "15 Dec 2026",
+      "url": "https://theloadstar.com/call-for-rules-on-charges-as-australian-stevedores-rake-in-record-profits",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027",
+      "description": "It is easy to get carried away judging Kuehne + Nagel (K+N) by its eye-catching performance on the stock market this year. M&A… In a town hall* at the start of the fourth quarter (Q4 26), Stefan Paul talked up the success of “Roadmap 2026: 7+ acquisitions”, mo",
+      "source": "The Loadstar",
+      "date": "15 Dec 2026",
+      "url": "https://theloadstar.com/one-year-with-kuehne-nagel-looking-forward-to-ai-driven-2027",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Bottlenecks fuel surge in freight rates across ex-Asia lanes",
+      "description": "The Shanghai Containerised Freight Index reached a two-year high on Friday, with Asia-Europe and Asia-Middle East rates rallying on the back of congestion in major ports in Asia, Europe, and the Middle East. Meanwhile, Linerlytica today reports tight vessel sp",
+      "source": "The Loadstar",
+      "date": "15 Dec 2026",
+      "url": "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "G20 India and Vietnam deals could shake-up airfreight options",
+      "description": "‘Interim’ trade agreements with India and Vietnam have been announced at the G20 summit in Miami, Florida, by US President Donald Trump. Both of these deals are reported to involve Boeing aircraft, which given the momentum in both the Indian and Vietnamese air",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/g20-india-and-vietnam-deals-could-shake-up-airfreight-options",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/330848_SQ6_7779_Phu_Quoc_rendering-1080x608.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Loram Promotes Chad Rolstad to SVP, Global Supply Chain and Innovation",
+      "description": "Chad Rolstad has been promoted to Senior Vice President, Global Supply Chain and Innovation at Loram Maintenance of Way, Inc. Effective January 1, 2027, Rolstad will have expanded leadership responsibilities across the The post Loram Promotes Chad Rolstad to S",
+      "source": "Railway Track & Structures",
+      "date": "15 Dec 2026",
+      "url": "https://www.rtands.com/supplier-news/loram-promotes-chad-rolstad-to-svp-global-supply-chain-and-innovation",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "EXCLUSIVE: The Ceva Logistics reorg – here’s the latest update",
+      "description": "Rewind to the pre-Christmas days of 2025. And you may recall the headline story concerning a Ceva Logistics family that back then, with hindsight, had just started to look for its inner soul. Essentially, preparing for new leadership without ex-CEO Mathieu Fri",
+      "source": "The Loadstar",
+      "date": "15 Dec 2026",
+      "url": "https://theloadstar.com/exclusive-the-ceva-logistics-reorg-heres-the-latest-update",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Air cargo market intelligence for informed decision making",
+      "description": "For over 20 years, WorldACD Market Data has been providing its customers with access to the most complete, detailed and reliable database in the air cargo industry. We deliver accurate weekly and monthly insights based on primary-source data from 200+ airlines",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/air-cargo-market-intelligence-informed-decision",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/WorldACD-main-illustration-copy-1080x540.webp"
+    },
+    {
+      "category": "Road",
+      "title": "Humble Advances Autonomous Electric Truck Plans",
+      "description": "A California testing permit and $51 million funding round move Humble Robotics toward its goal of electric, driverless freight service on regional routes.",
+      "source": "Heavy Duty Trucking",
+      "date": "15 Dec 2026",
+      "url": "https://www.truckinginfo.com/news/humble-advances-autonomous-electric-truck-plans",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261214-Humble-Robotics-PR-Image_kqf1u7.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Contracts 2027: shippers need to weigh the price of unreliable shipping",
+      "description": "Shippers could enter 2027 with more room to negotiate ocean rates – but little assurance that their cargo will arrive when promised. Xeneta forecasts global average container spot rates 30% lower, and long-term rates 5% lower, than in the third quarter of 2026",
+      "source": "The Loadstar",
+      "date": "15 Dec 2026",
+      "url": "https://theloadstar.com/contracts-2027-shippers-need-to-weigh-the-price-of-unreliable-shipping",
+      "image": ""
+    },
     {
       "category": "Aviation",
       "title": "Qatar Airways first airline to achieve IATA ISP Sustainability Performance Certification",
@@ -47,15 +146,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/06/Page-10-shutterstock_2403557545.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "DeepOcean secures charter for diving support vessel in Asia-Pacific",
-      "description": "Norwegian subsea services player DeepOcean has secured a multi-year charter for the diving support and construction vessel DSV Challenger, strengthening its Asia-Pacific offshore fleet. The agreement, which includes extension options, was signed with a partner",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/deepocean-secures-charter-for-diving-support-vessel-in-asia-pacific",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Deep-Orca.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "Delhi Airport's Terminal 1 faces glitch in baggage handling system",
       "description": "A technical glitch disrupted Delhi Airport's Terminal 1 baggage system for an hour on Tuesday, leaving 110 bags behind even as seven IndiGo and Air India Express flights departed on schedule.",
@@ -74,51 +164,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-199260/136754696.cms"
     },
     {
-      "category": "Shipping",
-      "title": "Centrofin steps up tanker expansion with LR1 sextet",
-      "description": "Dimitris Procopiou’s Centrofin Management has returned to China’s Titan Wind Energy for six more tanker newbuilds, taking its reported commitments at the merchant shipbuilding newcomer to 12 vessels worth up to $830m. Athens-based Xclusiv Shipbrokers identifie",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/centrofin-steps-up-tanker-expansion-with-lr1-sextet",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Apanemo-LR1-tanker-Centrofin-Paul-Gerdes-Marine-Traffic.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Eidesvik lands triple vessel deal with Aker BP",
-      "description": "Norwegian offshore vessel owner Eidesvik Offshore has strengthened its contract backlog with a trio of deals with compatriot oil and gas player Aker BP, covering two platform supply vessels (PSVs) and a vessel currently operating in the offshore wind sector. T",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/eidesvik-bolsters-offshore-wind-backlog",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Viking-Wind-Power-Eidesvik.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Comninos’ Target Marine eyes up to 10 newbuilds in China",
-      "description": "Greek shipowner Anthony Comninos is making a fresh move into the newbuilding market, with his Target Marine linked to a programme spanning up to 10 bulkers and containerships in China. Shipping industry sources have identified the Piraeus-based outfit behind a",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/comninos-target-marine-eyes-up-to-10-newbuilds-in-china",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Leda-C-Target-Marine.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Airbus taps Zephyr & Boree for wind-assisted roro newbuild",
-      "description": "French shipowner Zephyr & Boree has secured a contract with European aircraft manufacturing giant Airbus to build and operate a wind-assisted roro vessel for its Mediterranean supply chain. The Lorient-based company emerged successful from an international ten",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/airbus-taps-zephyr-boree-for-wind-assisted-roro-newbuild",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/ZephyrBoree.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Greece’s Y/Knot expands dry bulk interests with handysize pair",
-      "description": "Athens-listed Y/Knot Invest is expanding its dry bulk portfolio through two related-party acquisitions worth a combined $11.8m, with payment deferred until next year unless the ships are sold earlier. The Greek investment outfit’s board on Monday authorised it",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/greeces-y-knot-expands-dry-bulk-interests-with-handysize-pair",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Dimitra-handy-bulker-Thorsten-Aurin-Marine-Traffic.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "DHL boosts Kenya–Europe air cargo capacity",
       "description": "DHL Global Forwarding has launched a weekly airfreight service connecting Nairobi, Kenya, with Liège, Belgium, adding capacity between East Africa and Europe. The service began operations on 3 November 2026 and offers around 100 tonnes of cargo capacity per fl",
@@ -126,15 +171,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/dhl-boosts-kenyaeurope-air-cargo-capacity-12911217",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/dhl-nairobi-liege-connection-2026-12-15-14-29-32.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Shearwater sends seismic vessel back to Pelotas Basin",
-      "description": "Norwegian offshore seismic player Shearwater GeoServices has launched the fourth season of its multi-client 3D seismic acquisition programme in the Pelotas Basin offshore Brazil. The survey, carried out in partnership with Australian seismic data specialist Se",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/shearwater-sends-seismic-vessel-back-to-pelotas-basin",
-      "image": "https://splash247.com/wp-content/uploads/2023/01/SW-Empress.jpg"
     },
     {
       "category": "Aviation",
@@ -155,15 +191,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2016/02/Fiji-Airways-Airbus-A330-200-for-web.jpg"
     },
     {
-      "category": "Road",
-      "title": "Fifty shades of ammonia",
-      "description": "As ammonia-powered ships enter service, competing emissions regulations and industrial demand for renewable ammonia complicate shipping’s decarbonisation ambitions. Alex Byelyavtsev reports. On an ammonia carrier the bunker and the cargo can be the same tank. ",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/fifty-shades-of-ammonia",
-      "image": "https://splash247.com/wp-content/uploads/2026/10/Terra-Clove-first-ammonia-powered-VLAC.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "DP World Chennai records highest monthly container throughput",
       "description": "DP World Chennai Container Terminal handled 93,804 twenty-foot equivalent units (TEUs) in October 2026, its highest-ever monthly container throughput. The figure represents a 4.5% month-on-month increase, or 4,061 TEUs more than the 89,743 TEUs handled in Sept",
@@ -171,15 +198,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.itln.in/shipping/dp-world-chennai-records-highest-monthly-container-throughput-12911231",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/dp-world-chennai-approaching-quay-cranes-at-sunset-2026-12-15-14-40-48.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Who pays when a ship refuses to enter a war zone?",
-      "description": "A recent Black Sea arbitration award provides timely guidance for owners and charterers navigating the contractual complexities of the Gulf conflict. Captain A K Srivastava, a maritime arbitrator, explains. The hostilities in the Persian Gulf, which commenced ",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/who-pays-when-a-ship-refuses-to-enter-a-war-zone",
-      "image": "https://splash247.com/wp-content/uploads/2026/08/TurkUkra.jpeg"
     },
     {
       "category": "Aviation",
@@ -198,42 +216,6 @@
       "date": "15 Dec 2026",
       "url": "https://aircargoweek.com/how-humanitarian-organisations-can-plan-airlifts-before-a-crisis",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/How-Humanitarian-Organisations-Can-Plan-Airlifts-Before-a-Crisis-1080x720.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Embraer delivers C-390 Millennium to first operator in East Asia",
-      "description": "Embraer has delivered the first C-390 Millennium to the Republic of Korea Air Force (ROKAF) on schedule, making South Korea the aircraft’s first operator in East Asia. Selected under the LTA-II programme in December 2023, the aircraft strengthens South Korea’s",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/embraer-delivers-c-390-millennium-to-first-operator-in-east-asia",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/C-390-MILLENNIUM-ROKAF_01-copy.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "New Nairobi–Liège connection boosts capacity for Kenyan flower exports",
-      "description": "Weekly service offers approximately 100 tonnes of airfreight capacity per flight New connection supports exports of flowers, fresh produce and engineering equipment Additional capacity strengthens DHL Global Forwarding’s Food and Perishable Logistics offering ",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/new-nairobi-liege-capacity-for-kenyan-flower",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/DHL-Global-Forwarding.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Kruger National Park deploys UAVs and AI for 1m-hectare ecological aerial survey",
-      "description": "Kruger National Park has surveyed nearly 600,000 hectares using UAVs and AI as part of a 1m-hectare ecological mapping project developed with South African technology company Veriphy. The survey will generate an estimated 50m–60m images, totalling up to 200TB ",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/kruger-deploys-uavs-and-ai-ecological-survey",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/kruger-national-park-deploys-uavs-and-ai-for.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Ukraine’s grain export crisis deepens",
-      "description": "Russia claims to have struck another six cargo ships and a tug in the Black Sea as the mounting economic consequences of the maritime war threaten to severely disrupt Ukraine’s spring planting season. Russia’s defence ministry issued two separate announcements",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/ukraines-grain-export-crisis-deepens",
-      "image": "https://splash247.com/wp-content/uploads/2023/05/Ukraine-Black-Sea-grain-deal.jpg"
     },
     {
       "category": "Aviation",
@@ -408,15 +390,6 @@
     },
     {
       "category": "Road",
-      "title": "Double brokering, nearly $400 million verdict rock TQL",
-      "description": "Two massive verdicts involving freight brokers have resulted in roughly $1 billion in damages. The latest comes with a double-brokering twist.",
-      "source": "Land Line",
-      "date": "14 Dec 2026",
-      "url": "https://landline.media/double-brokering-nearly-400-million-verdict-rock-tql",
-      "image": ""
-    },
-    {
-      "category": "Road",
       "title": "Rail Volumes Hit Records While Truckload Stays Tight",
       "description": "Record rail volumes are building as truckload capacity tightens and rates stay elevated. Tender rejections are up, the NTI is near its high, and shippers are saving 31% by moving freight intermodal instead of truckload. In this update, we break down the latest",
       "source": "FreightWaves",
@@ -485,15 +458,6 @@
       "source": "Transport Topics",
       "date": "14 Dec 2026",
       "url": "https://www.ttnews.com/articles/federal-efforts-cdl-fraud",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Major change to busy California truck route",
-      "description": "Truck traffic makes up as much as 30% of traffic on one California highway. An ongoing project is altering those routes.",
-      "source": "Land Line",
-      "date": "14 Dec 2026",
-      "url": "https://landline.media/major-change-to-busy-california-truck-route",
       "image": ""
     },
     {
@@ -578,15 +542,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/india-canada-cepa-2026-12-14-19-43-09.jpg"
     },
     {
-      "category": "Road",
-      "title": "Won’t get fooled again – why 2027’s rate slide isn’t what you think",
-      "description": "For the third December running, the forecasters agree that next year will be easier for shippers. Xeneta expects global average spot rates to fall 30% across 2027 and contract rates by 5%, with the fleet growing 6.8% against demand growth of 2.5% to 4%. On pap",
-      "source": "The Loadstar",
-      "date": "14 Dec 2026",
-      "url": "https://theloadstar.com/wont-get-fooled-again-why-2027s-rate-slide-isnt-what-you-think",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "Philippine Airlines to resume India operations",
       "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
@@ -597,57 +552,12 @@
     },
     {
       "category": "Aviation",
-      "title": "OceanX: Watch PIF’s Global Ports & Logistics; Florida truce; SaaS is cooked",
-      "description": "Greetings from Germany! I am on a little road trip in the south of the country, catching up with some industry people and others. At first glance, it seems automotive remains tough but quite some data centre-related US-bound airfreight grabs the attention. On ",
-      "source": "The Loadstar",
-      "date": "14 Dec 2026",
-      "url": "https://theloadstar.com/oceanx-watch-pifs-global-ports-florida-truce-saas-is-cooked",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Yang Ming eyes hike in transpacific and Asia-Europe contract rates",
-      "description": "Yang Ming is going into 2027 contract talks expecting to win higher prices on both Asia-Europe and Transpacific trades. On Friday after the Taiwanese shipping line announced higher earnings for the first nine months of 2026, chief strategy officer Tseng Chien-",
-      "source": "The Loadstar",
-      "date": "14 Dec 2026",
-      "url": "https://theloadstar.com/yang-ming-eyes-hike-in-transpacific-and-asia-europe-contract-rates",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
       "title": "Oman Air and Astral Aviation sign deal on Oman-Africa air cargo links",
       "description": "Oman Air has signed a Memorandum of Understanding (MoU) with Astral Aviation, a leading Kenyan cargo airline, to strengthen air cargo connectivity between Oman and Africa. The partnership also aims to explore new opportunities for commercial cooperation. The a",
       "source": "The STAT Trade Times",
       "date": "14 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/oman-air-and-astral-aviation-sign-deal-on-oman-africa-air-cargo-links-12907537",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/oman-air-and-astral-aviation-mou-scaled-2026-12-14-17-07-58.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Global air cargo demand softens, but rates hold firm",
-      "description": "Global air cargo demand growth has slowed to just 1%, year on year, with even the buoyant transpacific market showing signs of losing momentum – but there is little respite for shippers on rates. The latest figures from WorldACD show worldwide spot rates edged",
-      "source": "The Loadstar",
-      "date": "14 Dec 2026",
-      "url": "https://theloadstar.com/global-air-cargo-demand-softens-but-rates-hold-firm",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "AI-driven air freight: from boom to bust? So what…",
-      "description": "Not a day (hour?) goes by that… multi-billion AI projects are revealed or big data centre M&A is disclosed. With regard to the latter, well, take Samsung Electronics’ largest-ever deal abroad, its $14.5bn US investment to expand “AI data centre cooling solutio",
-      "source": "The Loadstar",
-      "date": "14 Dec 2026",
-      "url": "https://theloadstar.com/ai-driven-air-freight-from-boom-to-bust-so-what",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Freighters do the heavy lifting, but narrowbodies gain on transatlantic",
-      "description": "In air cargo, the transatlantic has always been, frankly, quite a dull lane. Low, steady rates, a lot of belly capacity (especially in summer), and fewer freighters to add interest. But – perhaps – things are changing. In the midst of carrier negotiations for ",
-      "source": "The Loadstar",
-      "date": "14 Dec 2026",
-      "url": "https://theloadstar.com/freighters-do-the-heavy-lifting-but-narrowbodies-gain-on-transatlantic",
-      "image": ""
     },
     {
       "category": "Rail",
@@ -713,6 +623,42 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/1797015670237-2026-12-14-12-46-04.jpeg"
     },
     {
+      "category": "Aviation",
+      "title": "Global air cargo growth slows as rates remain elevated",
+      "description": "Global air cargo tonnages and spot rates continued to edge upwards last week, although the return of capacity following Thanksgiving pushed US spot rates back to pre-holiday levels. Meanwhile, year-on-year growth in global cargo volumes continued to moderate. ",
+      "source": "The STAT Trade Times",
+      "date": "14 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/global-air-cargo-growth-slows-as-rates-remain-elevated-12906494",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/unnamed-2026-12-14-12-37-18.png"
+    },
+    {
+      "category": "Aviation",
+      "title": "Afcom launches twice-weekly freighter service between Ahmedabad and Dubai",
+      "description": "Afcom Holdings has launched a twice-weekly freighter service connecting Ahmedabad Airport with Dubai World Central (DWC), expanding its international air cargo network and strengthening connectivity between India and the UAE. Raveesh Mohan Vashistha, chief car",
+      "source": "Indian Transport & Logistics News",
+      "date": "14 Dec 2026",
+      "url": "https://www.itln.in/aviation/afcom-launches-twice-weekly-freighter-service-between-ahmedabad-and-dubai-12906462",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/1797015670237-2026-12-14-12-30-12.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "DP World Expands Mexican Avocado Air Freight Services to Dubai and Kuwait",
+      "description": "New temperature-controlled air cargo connections are helping Mexican exporters access Middle Eastern markets, with almost-daily shipments to Dubai and regular deliveries to Kuwait. DP World is strengthening its air freight […]",
+      "source": "Cargo Newswire",
+      "date": "14 Dec 2026",
+      "url": "https://cargonewswire.com/dp-world-expands-mexican-avocado-air-freight-services-to-dubai-and-kuwait",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "My Freighter Commits to Five Boeing 777-8 Freighters in Major Fleet Expansion Drive",
+      "description": "Central Asian cargo carrier takes a step towards next-generation widebody operations, with the proposed acquisition set to strengthen its long-haul capacity, payload capabilities and international network. Boeing and My Freighter, […]",
+      "source": "Cargo Newswire",
+      "date": "14 Dec 2026",
+      "url": "https://cargonewswire.com/my-freighter-commits-to-five-boeing-777-8-freighters-in-major-fleet-expansion-drive",
+      "image": ""
+    },
+    {
       "category": "Shipping",
       "title": "EU backs three Alang Ship Recycling facilities for approved list",
       "description": "India has moved closer to gaining access to the European ship recycling market after EU member states backed the inclusion of three facilities at Alang-Sosiya in Gujarat in the European List of Approved Ship Recycling Facilities. The proposed inclusion covers ",
@@ -720,6 +666,60 @@
       "date": "14 Dec 2026",
       "url": "https://www.itln.in/shipping/eu-backs-three-alang-ship-recycling-facilities-for-approved-list-12906169",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/ship-recyling-yard-2026-12-14-11-06-08.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Vijayawada Railway Station bags Sarvottam Station Shield",
+      "description": "Vijayawada railway station has received the Sarvottam Station Shield at the 2026 rail service awards, with the honour to be presented in Jaipur on Saturday.",
+      "source": "ET Infra · Railways",
+      "date": "12 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/vijayawada-railway-station-bags-sarvottam-station-shield/136676120",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-984636/136676120.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "IRITM to train Asia-Pacific railway professionals in logistics and multimodal transport",
+      "description": "Railway professionals from across the Asia-Pacific will travel to Lucknow, Prayagraj and New Delhi in April 2027 for a five-day training programme on Indian Railways’ freight operations.",
+      "source": "ET Infra · Railways",
+      "date": "12 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/iritm-to-train-asia-pacific-railway-professionals-in-logistics-and-multimodal-transport/136673248",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-511243/136673248.cms"
+    },
+    {
+      "category": "Road",
+      "title": "What’s Next for AI Truck Cameras? With Chris Cabrera [Podcast]",
+      "description": "Artificial intelligence is moving fast. Listen to Lytx's Chris Cabrera and HDT's Deb Lockridge discuss the latest developments and trends in camera-based safety technology.",
+      "source": "Heavy Duty Trucking",
+      "date": "11 Dec 2026",
+      "url": "https://www.truckinginfo.com/podcasts/whats-next-for-ai-truck-cameras-with-chris-cabrera-podcast",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/HDT%20Talks%20Trucking%20Lytx%20Cabrera%20(1)_d7jsme.png"
+    },
+    {
+      "category": "Road",
+      "title": "Truck Cameras Look Beyond the Cab [Video]",
+      "description": "Lytx CEO Chris Cabrera explains why fleets want a 360-degree view and how AI could help safety managers sort through the extra footage in this episode of HDT Talks Trucking.",
+      "source": "Heavy Duty Trucking",
+      "date": "11 Dec 2026",
+      "url": "https://www.truckinginfo.com/videos/truck-cameras-look-beyond-the-cab",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-12-11_HDTTalksTrucking-Lytx-Cabrera_j0jjth.png"
+    },
+    {
+      "category": "Road",
+      "title": "Trucking, broker groups voice issues over transaction reg proposal",
+      "description": "Small Business in Transportation Coalition Executive Director James Lamb said the potential rule change currently “has everything in it except what we asked for.”",
+      "source": "Trucking Dive",
+      "date": "11 Dec 2026",
+      "url": "https://www.truckingdive.com/news/trucking-broker-groups-voice-issues-over-transaction-reg-proposal/876956",
+      "image": "https://imgproxy.divecdn.com/u4j0bSDsEuxwxLqQKmv9nGibr7GB3oInietVkZdid6A/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc5MjQ5MjM5LmpwZw==.webp"
+    },
+    {
+      "category": "Rail",
+      "title": "Bairabi-Sairang rail line moves 175 thousand tonnes of freight",
+      "description": "The Sairang Railway Terminal in Mizoram has handled 175,439 metric tonnes (MT) of freight since the commencement of operations on 13 September 2025, strengthening the supply of essential commodities and construction materials to the state. According to the Min",
+      "source": "Indian Transport & Logistics News",
+      "date": "11 Dec 2026",
+      "url": "https://www.itln.in/railway/bairabi-sairang-rail-line-moves-175-thousand-tonnes-of-freight-12899838",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/sairang_railway_station1-2026-12-11-17-53-06.jpg"
     }
   ]
 }
