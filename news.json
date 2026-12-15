@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-15T15:49:23.819479+00:00",
+  "updated_at": "2026-12-15T17:39:21.828495+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "DAT and Xeneta partner to help shippers benchmark truck and ocean freight",
+      "description": "DAT just announced a partnership with Xeneta, the AI-driven ocean and air freight intelligence platform behind the world’s biggest shippers. The post DAT and Xeneta partner to help shippers benchmark truck and ocean freight appeared first on DAT Freight & Anal",
+      "source": "DAT",
+      "date": "15 Dec 2026",
+      "url": "https://www.dat.com/blog/dat-and-xeneta-partner-to-help-shippers-benchmark-truck-and-ocean-freight",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "How 3 truck makers are navigating the Class 8 order rebound",
+      "description": "Paccar, Volvo and Daimler Truck North America all saw demand build in Q3, but emissions-rule uncertainty and supplier constraints shaped how each one handled it.",
+      "source": "Trucking Dive",
+      "date": "15 Dec 2026",
+      "url": "https://www.truckingdive.com/news/how-3-truck-makers-are-navigating-the-class-8-order-rebound/877195",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "SONAR PPI Outlook Rises to 79 on Tightening Truckload Capacity",
+      "description": "Spot rates held at $3.78 a mile, within $0.02 of the all-time daily high of $3.80 set on July 5, while the rejection rate climbed to 14.18%—its highest since late September—and the spot-to-contract spread held firmly positive at $0.17 a mile in the weekly seri",
+      "source": "FreightWaves",
+      "date": "15 Dec 2026",
+      "url": "https://www.freightwaves.com/news/sonar-ppi-outlook-rises-to-79-on-tightening-truckload-capacity",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/10/13/SONAR-PPI-Header-1200x628-1.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Long Beach port set to surge past 10M containers in 2026",
+      "description": "Read the original report from the publisher.",
+      "source": "Progressive Railroading",
+      "date": "15 Dec 2026",
+      "url": "https://www.progressiverailroading.com/intermodal/news/Long-Beach-port-set-to-surge-past-10M-containers-in-2026--78266",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "US–China trade truce faces growing pressure as G20 leaders meet in Florida",
+      "description": "US lawmakers have included competing measures to tighten restrictions on China’s access to advanced semiconductor technology in both versions of the National Defence Authorisation Act, complicating President Trump’s efforts to extend the US–China trade truce a",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/us-china-trade-truce-620-meeting-florida",
+      "image": "https://aircargoweek.com/wp-content/uploads/2025/04/Page-1-CHINA-vs-US-conflict-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "AI-driven demand to sustain airfreight growth as fuel costs keep rates elevated in 2027",
+      "description": "Data centre hardware has overtaken e-commerce as the main driver of air cargo growth, with AI infrastructure investment expected to sustain technology-related shipments in 2027 despite potential US political opposition and tighter chip export controls. Airfrei",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/ai-demand-sustain-airfreight-growth-fuel-costs",
+      "image": "https://aircargoweek.com/wp-content/uploads/2025/02/Page-5-Artificial-Intelligence-AI-1080x608.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Bulk Carrier Boarded Off Yemen as Crew Shelters in Citadel",
+      "description": "Four unauthorized people have boarded a bulk carrier off Yemen, forcing its master and crew to shelter in the vessel’s citadel, according to a Tuesday update from United Kingdom Maritime...",
+      "source": "gCaptain",
+      "date": "15 Dec 2026",
+      "url": "https://gcaptain.com/bulk-carrier-boarded-off-yemen-as-crew-shelters-in-citadel",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "UPS deploys RFID tech for packages across Europe",
+      "description": "UPS is pioneering the use of Radio Frequency Identification (RFID) technology for package delivery in Europe, with an initial focus on Germany and France. This rollout builds on UPS’s established use of RFID for specialized shipments in healthcare logistics an",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/ups-deploys-rfid-tech-for-packages-across-europe",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/02/Article-5-shutterstock_1033560787-1080x720.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles",
+      "description": "Responders removed a container involved in a methyl bromide release from the Maersk Yosemite at the Port of Los Angeles Monday, moving it to a secure location for further mitigation, the U.S....",
+      "source": "gCaptain",
+      "date": "15 Dec 2026",
+      "url": "https://gcaptain.com/hazardous-container-removed-from-maersk-ship-after-chemical-release-at-port-of-los-angeles",
+      "image": ""
+    },
     {
       "category": "Supply Chain",
       "title": "Freight Company enters freight market with $20m seed funding",
@@ -18,6 +99,24 @@
       "date": "15 Dec 2026",
       "url": "https://www.supplychaindive.com/news/helly-hansen-to-close-washington-distribution-center/877159",
       "image": "https://imgproxy.divecdn.com/TOzaClVhoriZt_37f0fRLCUZS4fmt3q3xIww72cnRxw/g:nowe:0:210/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9fQzVBODU0MV8xLmpwZw==.webp"
+    },
+    {
+      "category": "Road",
+      "title": "OTR Solutions’ new majority owner is TJC, which also owns Echo Global",
+      "description": "OTR Solutions, one of the trucking industry’s largest factoring companies as well as providing other financial services, is getting a significant new owner that already has deep involvement in logistics. Much of the ownership stake that is now owned by Summit ",
+      "source": "FreightWaves",
+      "date": "15 Dec 2026",
+      "url": "https://www.freightwaves.com/news/otr-solutions-new-majority-owner-is-tjc-which-also-owns-echo-global",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/truck-money-4.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Aviation",
+      "title": "Airfreight rates rise as jet fuel cost continues to ease",
+      "description": "Global airfreight rates continued to rise last week, extending their traditional peak season gains for a second full week after Black Friday according to the latest data from TAC Index, leading price reporting agency on air freight markets. The global Baltic A",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/airfreight-rates-rise-as-jet-fuel-cost-continues-to-ease",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/11/shutterstock_2340083283-1080x720.jpg"
     },
     {
       "category": "Road",
@@ -65,6 +164,15 @@
       "image": ""
     },
     {
+      "category": "Aviation",
+      "title": "G20 India and Vietnam deals could shake-up airfreight options",
+      "description": "‘Interim’ trade agreements with India and Vietnam have been announced at the G20 summit in Miami, Florida, by US President Donald Trump. Both of these deals are reported to involve Boeing aircraft, which given the momentum in both the Indian and Vietnamese air",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/g20-india-and-vietnam-deals-could-shake-up-airfreight-options",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/330848_SQ6_7779_Phu_Quoc_rendering-1080x608.jpg"
+    },
+    {
       "category": "Supply Chain",
       "title": "Loram Promotes Chad Rolstad to SVP, Global Supply Chain and Innovation",
       "description": "Chad Rolstad has been promoted to Senior Vice President, Global Supply Chain and Innovation at Loram Maintenance of Way, Inc. Effective January 1, 2027, Rolstad will have expanded leadership responsibilities across the The post Loram Promotes Chad Rolstad to S",
@@ -81,6 +189,15 @@
       "date": "15 Dec 2026",
       "url": "https://theloadstar.com/exclusive-the-ceva-logistics-reorg-heres-the-latest-update",
       "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Air cargo market intelligence for informed decision making",
+      "description": "For over 20 years, WorldACD Market Data has been providing its customers with access to the most complete, detailed and reliable database in the air cargo industry. We deliver accurate weekly and monthly insights based on primary-source data from 200+ airlines",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/air-cargo-market-intelligence-informed-decision",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/WorldACD-main-illustration-copy-1080x540.webp"
     },
     {
       "category": "Road",
@@ -102,6 +219,24 @@
     },
     {
       "category": "Aviation",
+      "title": "Qatar Airways first airline to achieve IATA ISP Sustainability Performance Certification",
+      "description": "Qatar Airways has become the first airline to receive the International Air Transport Association (IATA) Integrated Sustainability Program (ISP) – Sustainability Performance certification. The Sustainability Performance standard provides the aviation industry ",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/qatar-airways-first-airline-to-achieve-iata-isp-sustainability-performance-certification",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/01/Qatar_1-doha.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Royal Air Maroc almost doubles tonnage on Beijing-Casablanca lane",
+      "description": "Royal Air Maroc has reported that it has almost doubled tonnage on its direct Beijing-Casablanca service, first introduced in early 2025. This year, the airline trimmed 2 hours off the flight time and recently added a fourth weekly flight to the routing, signi",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/royal-air-maroc-almost-doubles-tonnage-on-beijing-casablanca-lane",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/08/Royal-Air-Maroc-premieres-Casablanca–Los-Angeles-service-copy.jpg"
+    },
+    {
+      "category": "Aviation",
       "title": "GAC China boosts Royal Air Maroc cargo volumes",
       "description": "ECS Group subsidiary Globe Air Cargo China (GAC China) has nearly doubled the cargo tonnage carried on Royal Air Maroc’s direct Beijing–Casablanca service since its launch in early 2025. The increase follows improvements to the route, including a two-hour redu",
       "source": "The STAT Trade Times",
@@ -117,6 +252,15 @@
       "date": "15 Dec 2026",
       "url": "https://www.itln.in/shipping/voc-port-to-invest-517-billion-in-third-container-terminal-12911604",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/img_2922-2026-12-15-16-44-10.png"
+    },
+    {
+      "category": "Aviation",
+      "title": "India’s airline graveyard: Why 11 airlines have failed to survive",
+      "description": "Eleven airlines have exited India’s aviation market since 2016, including eight regional operators, highlighting the challenges of sustaining commercially viable services despite rapid passenger and infrastructure growth. High fuel costs, rupee depreciation, a",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/indias-airline-graveyard-11-airlines-failed",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/06/Page-10-shutterstock_2403557545.jpg"
     },
     {
       "category": "Aviation",
@@ -137,6 +281,51 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-199260/136754696.cms"
     },
     {
+      "category": "Shipping",
+      "title": "Centrofin steps up tanker expansion with LR1 sextet",
+      "description": "Dimitris Procopiou’s Centrofin Management has returned to China’s Titan Wind Energy for six more tanker newbuilds, taking its reported commitments at the merchant shipbuilding newcomer to 12 vessels worth up to $830m. Athens-based Xclusiv Shipbrokers identifie",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/centrofin-steps-up-tanker-expansion-with-lr1-sextet",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Apanemo-LR1-tanker-Centrofin-Paul-Gerdes-Marine-Traffic.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Eidesvik lands triple vessel deal with Aker BP",
+      "description": "Norwegian offshore vessel owner Eidesvik Offshore has strengthened its contract backlog with a trio of deals with compatriot oil and gas player Aker BP, covering two platform supply vessels (PSVs) and a vessel currently operating in the offshore wind sector. T",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/eidesvik-bolsters-offshore-wind-backlog",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Viking-Wind-Power-Eidesvik.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Comninos’ Target Marine eyes up to 10 newbuilds in China",
+      "description": "Greek shipowner Anthony Comninos is making a fresh move into the newbuilding market, with his Target Marine linked to a programme spanning up to 10 bulkers and containerships in China. Shipping industry sources have identified the Piraeus-based outfit behind a",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/comninos-target-marine-eyes-up-to-10-newbuilds-in-china",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Leda-C-Target-Marine.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Airbus taps Zephyr & Boree for wind-assisted roro newbuild",
+      "description": "French shipowner Zephyr & Boree has secured a contract with European aircraft manufacturing giant Airbus to build and operate a wind-assisted roro vessel for its Mediterranean supply chain. The Lorient-based company emerged successful from an international ten",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/airbus-taps-zephyr-boree-for-wind-assisted-roro-newbuild",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/ZephyrBoree.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Greece’s Y/Knot expands dry bulk interests with handysize pair",
+      "description": "Athens-listed Y/Knot Invest is expanding its dry bulk portfolio through two related-party acquisitions worth a combined $11.8m, with payment deferred until next year unless the ships are sold earlier. The Greek investment outfit’s board on Monday authorised it",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/greeces-y-knot-expands-dry-bulk-interests-with-handysize-pair",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Dimitra-handy-bulker-Thorsten-Aurin-Marine-Traffic.jpg"
+    },
+    {
       "category": "Aviation",
       "title": "DHL boosts Kenya–Europe air cargo capacity",
       "description": "DHL Global Forwarding has launched a weekly airfreight service connecting Nairobi, Kenya, with Liège, Belgium, adding capacity between East Africa and Europe. The service began operations on 3 November 2026 and offers around 100 tonnes of cargo capacity per fl",
@@ -147,12 +336,57 @@
     },
     {
       "category": "Shipping",
+      "title": "Shearwater sends seismic vessel back to Pelotas Basin",
+      "description": "Norwegian offshore seismic player Shearwater GeoServices has launched the fourth season of its multi-client 3D seismic acquisition programme in the Pelotas Basin offshore Brazil. The survey, carried out in partnership with Australian seismic data specialist Se",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/shearwater-sends-seismic-vessel-back-to-pelotas-basin",
+      "image": "https://splash247.com/wp-content/uploads/2023/01/SW-Empress.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Strategic theft: the growing freight threat",
+      "description": "Freight theft is a real concern for many operators in the supply chain, Josh Finch, Senior Logistics Risk Manager for Loss Prevention at the TT Club explains what can be done to in part mitigate against this emerging risk environment and protect assets. By pos",
+      "source": "Air Cargo Week",
+      "date": "15 Dec 2026",
+      "url": "https://aircargoweek.com/strategic-theft-the-growing-freight-threat",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/08/shutterstock_2041371503.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "DeepOcean secures charter for diving support vessel in Asia-Pacific",
+      "description": "Norwegian subsea services player DeepOcean has secured a multi-year charter for the diving support and construction vessel DSV Challenger, strengthening its Asia-Pacific offshore fleet. The agreement, which includes extension options, was signed with a partner",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/deepocean-secures-charter-for-diving-support-vessel-in-asia-pacific",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Deep-Orca.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Fifty shades of ammonia",
+      "description": "As ammonia-powered ships enter service, competing emissions regulations and industrial demand for renewable ammonia complicate shipping’s decarbonisation ambitions. Alex Byelyavtsev reports. On an ammonia carrier the bunker and the cargo can be the same tank. ",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/fifty-shades-of-ammonia",
+      "image": "https://splash247.com/wp-content/uploads/2026/10/Terra-Clove-first-ammonia-powered-VLAC.jpg"
+    },
+    {
+      "category": "Shipping",
       "title": "DP World Chennai records highest monthly container throughput",
       "description": "DP World Chennai Container Terminal handled 93,804 twenty-foot equivalent units (TEUs) in October 2026, its highest-ever monthly container throughput. The figure represents a 4.5% month-on-month increase, or 4,061 TEUs more than the 89,743 TEUs handled in Sept",
       "source": "Indian Transport & Logistics News",
       "date": "15 Dec 2026",
       "url": "https://www.itln.in/shipping/dp-world-chennai-records-highest-monthly-container-throughput-12911231",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/dp-world-chennai-approaching-quay-cranes-at-sunset-2026-12-15-14-40-48.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Who pays when a ship refuses to enter a war zone?",
+      "description": "A recent Black Sea arbitration award provides timely guidance for owners and charterers navigating the contractual complexities of the Gulf conflict. Captain A K Srivastava, a maritime arbitrator, explains. The hostilities in the Persian Gulf, which commenced ",
+      "source": "Splash247",
+      "date": "15 Dec 2026",
+      "url": "https://splash247.com/who-pays-when-a-ship-refuses-to-enter-a-war-zone",
+      "image": "https://splash247.com/wp-content/uploads/2026/08/TurkUkra.jpeg"
     },
     {
       "category": "Aviation",
@@ -207,6 +441,15 @@
       "date": "15 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/planned-shipping-jv-between-sci-and-oil-refiners-loses-steam/136749683",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-680004/136749683.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "TIACA Reflects on a Year of Industry Resilience and Sets Priorities for 2027",
+      "description": "Roos Bakker highlights collaboration, sustainability, digital transformation and workforce development as key drivers of the global air cargo industry’s future, with Singapore and Abu Dhabi set to host major TIACA […]",
+      "source": "Cargo Newswire",
+      "date": "15 Dec 2026",
+      "url": "https://cargonewswire.com/tiaca-reflects-on-a-year-of-industry-resilience-and-sets-priorities-for-2027",
+      "image": ""
     },
     {
       "category": "Rail",
@@ -318,6 +561,15 @@
     },
     {
       "category": "Road",
+      "title": "Double brokering, nearly $400 million verdict rock TQL",
+      "description": "Two massive verdicts involving freight brokers have resulted in roughly $1 billion in damages. The latest comes with a double-brokering twist.",
+      "source": "Land Line",
+      "date": "14 Dec 2026",
+      "url": "https://landline.media/double-brokering-nearly-400-million-verdict-rock-tql",
+      "image": ""
+    },
+    {
+      "category": "Road",
       "title": "Rail Volumes Hit Records While Truckload Stays Tight",
       "description": "Record rail volumes are building as truckload capacity tightens and rates stay elevated. Tender rejections are up, the NTI is near its high, and shippers are saving 31% by moving freight intermodal instead of truckload. In this update, we break down the latest",
       "source": "FreightWaves",
@@ -363,15 +615,6 @@
     },
     {
       "category": "Road",
-      "title": "Canadian trucking safety audit exposes broad enforcement gaps",
-      "description": "A Canadian government audit revealed that the province of New Brunswick audited less than 1% of its registered motor carriers in 2025-26. The post Canadian trucking safety audit exposes broad enforcement gaps appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "14 Dec 2026",
-      "url": "https://www.freightwaves.com/news/canadian-trucking-safety-audit-exposes-broad-enforcement-gaps",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/8Canadian_Driver-Inc2026.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
       "title": "Dry Van Report: Spot rates up 15% since Nov. 1, the biggest gain in 10 years",
       "description": "Dry van spot linehaul rates paid to carriers averaged $2.53 per mile last week, minus fuel, up 3.1%, or $0.08 The post Dry Van Report: Spot rates up 15% since Nov. 1, the biggest gain in 10 years appeared first on DAT Freight & Analytics - Blog .",
       "source": "DAT",
@@ -389,13 +632,13 @@
       "image": ""
     },
     {
-      "category": "Supply Chain",
-      "title": "Customs brokers ask court to pause US crackdown on foreign importers",
-      "description": "Dozens of trade associations are asking U.S. Customs to slow down plans to tighten enforcement on imports, saying domestic shippers haven’t had sufficient time to comply and will be harmed. The post Customs brokers ask court to pause US crackdown on foreign im",
-      "source": "FreightWaves",
+      "category": "Road",
+      "title": "Major change to busy California truck route",
+      "description": "Truck traffic makes up as much as 30% of traffic on one California highway. An ongoing project is altering those routes.",
+      "source": "Land Line",
       "date": "14 Dec 2026",
-      "url": "https://www.freightwaves.com/news/customs-brokers-ask-court-to-pause-us-crackdown-on-foreign-importers",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/IOR-rule_1-1.jpg?w=300&h=300&crop=1"
+      "url": "https://landline.media/major-change-to-busy-california-truck-route",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -407,30 +650,12 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "MARAD Tightens Tanker Security Rules, Barring New Chinese-Built Entries",
-      "description": "The U.S. Maritime Administration is barring product tankers built in arms-embargoed countries from entering key U.S. defense sealift programs, arguing that American ownership, flagging and crews do not eliminate dependence...",
-      "source": "gCaptain",
-      "date": "14 Dec 2026",
-      "url": "https://gcaptain.com/marad-tightens-tanker-security-rules-bars-new-entries-built-in-arms-embargoed-countries",
-      "image": ""
-    },
-    {
       "category": "Road",
       "title": "Germany promises state guarantee to New Zim in Hapag’s revised offer",
       "description": "Hapag-Lloyd and Israeli private equity fund FIMI have resubmitted their joint Zim takeover proposal to the Israeli government, promising a much-enlarged New Zim fleet, as well as state guarantees obtained from the German government. With the original proposal ",
       "source": "The Loadstar",
       "date": "14 Dec 2026",
       "url": "https://theloadstar.com/germany-to-provide-state-guarantee-to-new-zim-under-hapags-revised-offer",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "UN Establishes New Group to Protect Seafarers Caught in Armed Conflicts",
-      "description": "The International Maritime Organization (IMO) has announced the establishment of a new United Nations coordination group to assist seafarers caught in geopolitical conflicts, as attacks on commercial shipping continue to...",
-      "source": "gCaptain",
-      "date": "14 Dec 2026",
-      "url": "https://gcaptain.com/un-establishes-new-group-to-protect-seafarers-caught-in-armed-conflicts",
       "image": ""
     },
     {
@@ -495,231 +720,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/oman-air-and-astral-aviation-sign-deal-on-oman-africa-air-cargo-links-12907537",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/oman-air-and-astral-aviation-mou-scaled-2026-12-14-17-07-58.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "Central Railway recovers ₹100 crore in fines from 14 lakh ticketless travellers in Mumbai",
-      "description": "The figures, covering April 1 to December 12, 2026, highlight the scale of ticketless travel on the suburban network and the impact of intensified ticket-checking drives conducted daily across the division.",
-      "source": "ET Infra · Railways",
-      "date": "14 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-recovers-100-crore-in-fines-from-14-lakh-ticketless-travellers-in-mumbai/136724789",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-174208/136724789.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Northern Railway to run special train between Delhi-Katra to manage year-end rush",
-      "description": "Train No. 04081 (New Delhi-Katra) will operate five trips between December 18 and January 1, 2027, departing every Friday and Monday at 11:45 pm and reaching Katra at noon the following day, a railway spokesman said.",
-      "source": "ET Infra · Railways",
-      "date": "14 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-to-run-special-train-between-delhi-katra-to-manage-year-end-rush/136722758",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-296666/136722758.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "Philippine Airlines resumes India flights",
-      "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
-      "source": "The STAT Trade Times",
-      "date": "14 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/philippine-airlines-resumes-india-flights-12906759",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-13-48-11.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Afcom expands India network with new Ahmedabad-Dubai service",
-      "description": "Afcom Holdings has launched a twice-weekly freighter service connecting Ahmedabad Airport with Dubai World Central (DWC), expanding its international air cargo network and strengthening connectivity between India and the UAE. Raveesh Mohan Vashistha, Chief Car",
-      "source": "The STAT Trade Times",
-      "date": "14 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/afcom-expands-india-network-with-new-ahmedabad-dubai-service-12906519",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/1797015670237-2026-12-14-12-46-04.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Global air cargo growth slows as rates remain elevated",
-      "description": "Global air cargo tonnages and spot rates continued to edge upwards last week, although the return of capacity following Thanksgiving pushed US spot rates back to pre-holiday levels. Meanwhile, year-on-year growth in global cargo volumes continued to moderate. ",
-      "source": "The STAT Trade Times",
-      "date": "14 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/global-air-cargo-growth-slows-as-rates-remain-elevated-12906494",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/unnamed-2026-12-14-12-37-18.png"
-    },
-    {
-      "category": "Aviation",
-      "title": "Afcom launches twice-weekly freighter service between Ahmedabad and Dubai",
-      "description": "Afcom Holdings has launched a twice-weekly freighter service connecting Ahmedabad Airport with Dubai World Central (DWC), expanding its international air cargo network and strengthening connectivity between India and the UAE. Raveesh Mohan Vashistha, chief car",
-      "source": "Indian Transport & Logistics News",
-      "date": "14 Dec 2026",
-      "url": "https://www.itln.in/aviation/afcom-launches-twice-weekly-freighter-service-between-ahmedabad-and-dubai-12906462",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/1797015670237-2026-12-14-12-30-12.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "EU backs three Alang Ship Recycling facilities for approved list",
-      "description": "India has moved closer to gaining access to the European ship recycling market after EU member states backed the inclusion of three facilities at Alang-Sosiya in Gujarat in the European List of Approved Ship Recycling Facilities. The proposed inclusion covers ",
-      "source": "Indian Transport & Logistics News",
-      "date": "14 Dec 2026",
-      "url": "https://www.itln.in/shipping/eu-backs-three-alang-ship-recycling-facilities-for-approved-list-12906169",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/ship-recyling-yard-2026-12-14-11-06-08.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "Vijayawada Railway Station bags Sarvottam Station Shield",
-      "description": "Vijayawada railway station has received the Sarvottam Station Shield at the 2026 rail service awards, with the honour to be presented in Jaipur on Saturday.",
-      "source": "ET Infra · Railways",
-      "date": "12 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/vijayawada-railway-station-bags-sarvottam-station-shield/136676120",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-984636/136676120.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "IRITM to train Asia-Pacific railway professionals in logistics and multimodal transport",
-      "description": "Railway professionals from across the Asia-Pacific will travel to Lucknow, Prayagraj and New Delhi in April 2027 for a five-day training programme on Indian Railways’ freight operations.",
-      "source": "ET Infra · Railways",
-      "date": "12 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/iritm-to-train-asia-pacific-railway-professionals-in-logistics-and-multimodal-transport/136673248",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-511243/136673248.cms"
-    },
-    {
-      "category": "Road",
-      "title": "What’s Next for AI Truck Cameras? With Chris Cabrera [Podcast]",
-      "description": "Artificial intelligence is moving fast. Listen to Lytx's Chris Cabrera and HDT's Deb Lockridge discuss the latest developments and trends in camera-based safety technology.",
-      "source": "Heavy Duty Trucking",
-      "date": "11 Dec 2026",
-      "url": "https://www.truckinginfo.com/podcasts/whats-next-for-ai-truck-cameras-with-chris-cabrera-podcast",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/HDT%20Talks%20Trucking%20Lytx%20Cabrera%20(1)_d7jsme.png"
-    },
-    {
-      "category": "Road",
-      "title": "Truck Cameras Look Beyond the Cab [Video]",
-      "description": "Lytx CEO Chris Cabrera explains why fleets want a 360-degree view and how AI could help safety managers sort through the extra footage in this episode of HDT Talks Trucking.",
-      "source": "Heavy Duty Trucking",
-      "date": "11 Dec 2026",
-      "url": "https://www.truckinginfo.com/videos/truck-cameras-look-beyond-the-cab",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-12-11_HDTTalksTrucking-Lytx-Cabrera_j0jjth.png"
-    },
-    {
-      "category": "Road",
-      "title": "Trucking, broker groups voice issues over transaction reg proposal",
-      "description": "Small Business in Transportation Coalition Executive Director James Lamb said the potential rule change currently “has everything in it except what we asked for.”",
-      "source": "Trucking Dive",
-      "date": "11 Dec 2026",
-      "url": "https://www.truckingdive.com/news/trucking-broker-groups-voice-issues-over-transaction-reg-proposal/876956",
-      "image": "https://imgproxy.divecdn.com/u4j0bSDsEuxwxLqQKmv9nGibr7GB3oInietVkZdid6A/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc5MjQ5MjM5LmpwZw==.webp"
-    },
-    {
-      "category": "Rail",
-      "title": "Bairabi-Sairang rail line moves 175 thousand tonnes of freight",
-      "description": "The Sairang Railway Terminal in Mizoram has handled 175,439 metric tonnes (MT) of freight since the commencement of operations on 13 September 2025, strengthening the supply of essential commodities and construction materials to the state. According to the Min",
-      "source": "Indian Transport & Logistics News",
-      "date": "11 Dec 2026",
-      "url": "https://www.itln.in/railway/bairabi-sairang-rail-line-moves-175-thousand-tonnes-of-freight-12899838",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/sairang_railway_station1-2026-12-11-17-53-06.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
-      "description": "The apparel brand faced a shipment backlog and higher labor costs while deploying the warehouse management system, CEO Charlie Cole said.",
-      "source": "Supply Chain Dive",
-      "date": "11 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918",
-      "image": "https://imgproxy.divecdn.com/zJ_u-G9byA-Zjr9y8FTGkSpTq9OcZeScOHV2ENqx3lk/g:nowe:0:84/c:797:450/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjItMDktMTJfMy4yNS40MF9QTS5wbmc=.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "Hyderabad Airport expands domestic cargo capacity to 100,000 MT",
-      "description": "GMR Hyderabad International Airport Limited (GHIAL) has completed a new dedicated domestic cargo terminal at Rajiv Gandhi International Airport (RGIA), increasing the airport's annual domestic cargo handling capacity by 150% to 100,000 metric tonnes (MT). Anno",
-      "source": "Indian Transport & Logistics News",
-      "date": "11 Dec 2026",
-      "url": "https://www.itln.in/aviation/hyderabad-airport-expands-domestic-cargo-capacity-to-100000-mt-12899596",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/rajiv-gandhi-airport-2026-12-11-16-42-20.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Amazon announces inventory-led export model, rail expansion with Indian Railways",
-      "description": "Amazon has announced a new inventory-led model for e-commerce exports from India, alongside plans to expand its rail-based logistics network through an agreement with Indian Railways. The announcements, made at Amazon Smbhav 2026 in New Delhi on 10 December, a",
-      "source": "Indian Transport & Logistics News",
-      "date": "11 Dec 2026",
-      "url": "https://www.itln.in/logistics/amazon-announces-inventory-led-export-model-rail-expansion-with-indian-railways-12898167",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/11/amazon-2026-12-11-12-06-03.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "PepsiCo puts food, beverage supply chain combination on ice",
-      "description": "North America CEO Ram Krishnan said the complexity and resource strain of a unified distribution model pilot in Texas outweighed the benefits.",
-      "source": "Supply Chain Dive",
-      "date": "10 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975",
-      "image": "https://imgproxy.divecdn.com/N50QGSnseZOQrXRvREJbolwO5PsAeNlvCAnT0edFWbI/g:nowe:0:92/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4Njc4OTc5LmpwZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year",
-      "description": "Carriers hauling produce had a busier week and a better-paid one than a year ago, but the gains weren’t evenly The post Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year appeared first on DAT Freight & ",
-      "source": "DAT",
-      "date": "10 Dec 2026",
-      "url": "https://www.dat.com/blog/reefer-produce-report-volume-rebounds-21-after-thanksgiving-week-as-rates-hold-21-to-57-above-last-year",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "YMX Logistics targets Q1 2027 for driverless yard spotting",
-      "description": "The company’s five-year deal with tech firm Outrider is a step toward scaling autonomous yard operations.",
-      "source": "Trucking Dive",
-      "date": "10 Dec 2026",
-      "url": "https://www.truckingdive.com/news/ymx-logistics-targets-q1-2027-for-driverless-yard-spotting/876776",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "FMCSA Revises Broker Transparency Proposal",
-      "description": "Freight brokers would have five business days to turn over requested records to motor carriers. FMCSA also proposed new cargo theft safeguards.",
-      "source": "Heavy Duty Trucking",
-      "date": "09 Dec 2026",
-      "url": "https://www.truckinginfo.com/news/fmcsa-revises-broker-transparency-proposal",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/brokertransparency_1768115502677_ztmfdr.png"
-    },
-    {
-      "category": "Rail",
-      "title": "Judge blocks BNSF's BIG project, railroad to appeal",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "09 Dec 2026",
-      "url": "https://www.progressiverailroading.com/bnsf_railway/news/Judge-blocks-BNSFs-BIG-project-railroad-to-appeal--78234",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Trucking’s Next Generation Gets to Work",
-      "description": "They may not have set out to build careers in trucking. But HDT’s 2026 Emerging Leaders are giving fleets good reasons to invest in the next generation.",
-      "source": "Heavy Duty Trucking",
-      "date": "09 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/truckings-next-generation-gets-to-work",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261201-EmergingLeaders_7tq1v8.png"
-    },
-    {
-      "category": "Road",
-      "title": "2027 Fleet Fact Book Is Here: The Numbers that Drive Fleets",
-      "description": "Get a look at annual truck mileage, cargo theft losses, and diesel technician training in a new Fleet Fact Book edition that brings together data from four fleet sectors.",
-      "source": "Heavy Duty Trucking",
-      "date": "08 Dec 2026",
-      "url": "https://www.truckinginfo.com/news/whats-inside-the-2027-fleet-fact-book",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-1207-FleetFactBook_l221wp.png"
-    },
-    {
-      "category": "Road",
-      "title": "Reefer Report: Rates flatten after November run-up as truck supply tightens",
-      "description": "Reefer spot linehaul rates paid to carriers averaged $2.88 per mile last week, minus fuel, up 0.2%, or $0.01 per The post Reefer Report: Rates flatten after November run-up as truck supply tightens appeared first on DAT Freight & Analytics - Blog .",
-      "source": "DAT",
-      "date": "07 Dec 2026",
-      "url": "https://www.dat.com/blog/reefer-report-rates-flatten-after-november-run-up-as-truck-supply-tightens",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Flatbed Report: Factory orders climb while plants wait on inputs",
-      "description": "Flatbed spot linehaul rates paid to carriers averaged $2.71 per mile last week, minus fuel, up 3.9%, or $0.10 per The post Flatbed Report: Factory orders climb while plants wait on inputs appeared first on DAT Freight & Analytics - Blog .",
-      "source": "DAT",
-      "date": "07 Dec 2026",
-      "url": "https://www.dat.com/blog/flatbed-report-factory-orders-climb-while-plants-wait-on-inputs",
-      "image": ""
     }
   ]
 }
