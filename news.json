@@ -1,13 +1,94 @@
 {
-  "updated_at": "2026-12-16T12:25:12.544902+00:00",
+  "updated_at": "2026-12-16T13:39:11.463301+00:00",
   "articles": [
     {
       "category": "Shipping",
-      "title": "Return to ocean services, post Suez return, a threat to air cargo",
+      "title": "Gemini 2027 strategy cuts port calls to hit reliability target",
+      "description": "Gemini Cooperation partners Maersk and Hapag-Lloyd are to double-down on their transhipment-focused Asia-Europe strategy, further trimming European port calls as they continue to aim for the vaunted 90% schedule reliability target. “The second half of 2026 was",
+      "source": "The Loadstar",
+      "date": "16 Dec 2026",
+      "url": "https://theloadstar.com/gemini-2027-strategy-cuts-port-calls-to-hit-reliability-target",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "VOC Port expands DPE and DPD facilities to speed up cargo clearance",
+      "description": "V.O. Chidambaranar Port Authority (VOC Port) in Tuticorin has expanded its Direct Port Entry (DPE) and Direct Port Delivery (DPD) facilities to reduce logistics costs, speed up cargo clearance and improve trade competitiveness for exporters and importers acros",
+      "source": "Indian Transport & Logistics News",
+      "date": "16 Dec 2026",
+      "url": "https://www.itln.in/shipping/voc-port-expands-dpe-and-dpd-facilities-to-speed-up-cargo-clearance-12915829",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/whatsapp-image-2026-2026-12-16-18-56-31.jpeg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Allcargo opens logistics school with ₹150 million investment",
+      "description": "Allcargo Group has inaugurated the Allcargo School of Logistics at the FUEL SkillTech & Entrepreneurship University (FSU) campus in Pune, with a ₹150 million philanthropic contribution aimed at developing industry-ready talent for India's logistics and supply ",
+      "source": "Indian Transport & Logistics News",
+      "date": "16 Dec 2026",
+      "url": "https://www.itln.in/logistics/allcargo-opens-logistics-school-with-150-million-investment-12915788",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/6085c03f-d719-4fab-b030-f46ba55f673f-2026-12-16-18-28-01.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Bhopal railway division detects 3.7 lakh ticketing violations in eight months",
+      "description": "Senior Divisional Commercial Manager Saurabh Kataria appealed to passengers to travel only with valid and proper tickets and to avoid ticketless or irregular travel. He urged travellers to follow railway regulations and keep a valid ticket to prevent inconveni",
+      "source": "ET Infra · Railways",
+      "date": "16 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/bhopal-railway-division-detects-3-7-lakh-ticketing-violations-in-eight-months/136783314",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-122022/136783314.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "Dangerous goods compliance exposed by undeclared shipments and training gaps",
+      "description": "The UK has around 10,000 IATA-certified dangerous goods professionals against a potential 220,000 airfreight consignors, highlighting significant gaps in training, compliance and the declaration of hazardous shipments. BADGP warns that lithium battery document",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/dangerous-goods-compliance-exposed-shipments",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbridgecargos-former-freighters-spare-parts-donors-or-potential-6.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "270 tonnes of oversized industrial equipment from Italy to US via LP Aero",
+      "description": "LP Aero, the UK branch and air charter wing of Logistics Plus, has completed the transportation of 18 oversized cooling distribution units (CDUs) from Italy to the United States. The project involved six consecutive dedicated Boeing 747F freighter charter flig",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/270-tonnes-of-oversized-industrial-equipment-from-italy-to-us-via-lp-aero",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/270-tonnes-of-oversized-industrial-equipment-from-italy-1080x810.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Six countries sign declaration to expand Trump Route trade link",
+      "description": "The United States, Azerbaijan, Armenia, Kazakhstan, Uzbekistan and Türkiye have signed a declaration to strengthen the Trump Route for International Peace and Prosperity (TRIPP), with a focus on improving trade and transport links between Central Asia, the Sou",
+      "source": "The STAT Trade Times",
+      "date": "16 Dec 2026",
+      "url": "https://www.stattimes.com/transport/six-countries-sign-declaration-to-expand-trump-route-trade-link-12915689",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/33cfd1dc1ef0cce3036b4898f80d7f5c_1614004-2026-12-16-17-59-55.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "US cargo giants eye Vietnam’s booming AI exports as local airlines play catch-up",
+      "description": "Vietnam’s AI-related airfreight exports to the US more than quadrupled year on year in October, despite its national airline having no long-haul freighters. And two US cargo giants spotted the opportunity – Atlas Air and FedEx have both signed memorandums of u",
+      "source": "The Loadstar",
+      "date": "16 Dec 2026",
+      "url": "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "TotalEnergies and Sembcorp launch Singapore LNG bunkering venture",
+      "description": "French energy major TotalEnergies and Singapore’s Sembcorp Fuels have agreed to establish a 50:50 joint venture to supply liquefied natural gas (LNG) as a marine fuel in Singapore. The new company, Sembcorp TotalEnergies LNG Bunkering, will deploy an 18,600 cu",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/totalenergies-and-sembcorp-launch-singapore-lng-bunkering-venture",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/TotalEnergies-LNG.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Return to ocean services, post Suez, a threat to air cargo",
       "description": "Air cargo demand could come under renewed pressure in Q2 27 as container shipping’s return to the Suez Canal threatens to reverse the modal shift that benefited the sector during the Red Sea crisis. In its December air and ocean freight market update, Ceva Log",
       "source": "The Loadstar",
       "date": "16 Dec 2026",
-      "url": "https://theloadstar.com/return-to-ocean-services-post-suez-return-a-threat-to-air-cargo",
+      "url": "https://theloadstar.com/return-to-ocean-services-post-suez-a-threat-to-air-cargo",
       "image": ""
     },
     {
@@ -35,7 +116,16 @@
       "source": "Indian Transport & Logistics News",
       "date": "16 Dec 2026",
       "url": "https://www.itln.in/trade/six-nations-sign-pact-to-strengthen-eurasian-trade-connectivity-12915478",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/33cfd1dc1ef0cce3036b4898f80d7f5c_1614004-2026-12-16-17-17-32.jpeg"
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/8f643cfb-d25c-4706-bb3b-31c7bee1423c-2026-12-16-18-07-28.webp"
+    },
+    {
+      "category": "Road",
+      "title": "Benesch dealmakers confab: logistics M&A landscape has shifted after ‘26",
+      "description": "New York–Some of the biggest dealmakers in trucking came together earlier this month at the annual New York gathering hosted by the Benesch law firm, just as logistics’ legal whirlwind of 2026 is likely to have a massive impact on getting deals done. A year ea",
+      "source": "FreightWaves",
+      "date": "16 Dec 2026",
+      "url": "https://www.freightwaves.com/news/benesch-dealmakers-confab-logistics-ma-landscape-has-shifted-after-26",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/IMG_9837-1.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -182,15 +272,6 @@
       "image": "https://splash247.com/wp-content/uploads/2022/06/HMM-Algeciras-24000-teu-Suez-Canal.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "Investigation exposes industrial-scale AIS fraud",
-      "description": "An investigation into tanker movements has exposed the industrial scale of AIS manipulation, with hundreds of ships broadcasting fabricated voyages, anchoring in fictitious locations and even assuming the identities of vessels scrapped years ago. Environmental",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/investigation-exposes-industrial-scale-ais-fraud",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/S-Prosper.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Freight Company: Bill Driegert’s $20m bet that a broker isn’t a broker",
       "description": "Uber Freight co-founder Bill Driegert emerges from stealth with $20m and a thesis the industry has heard before – but with a Supreme Court ruling that changes the math for everyone in the middle. Few people in American freight technology have had a better seat",
@@ -207,15 +288,6 @@
       "date": "16 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railways-nagpur-division-targets-better-safety-security-and-punctuality/136781498",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-55384/136781498.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "Shipping battered by fresh wave of Middle East attacks",
-      "description": "A tanker has been struck by drones off Iraq’s principal oil export hub as further attacks on merchant shipping in the Strait of Hormuz emerge and suspected pirates stage another boarding in the Gulf of Aden. The 2003-built, 49,511 dwt Pure Point was attacked o",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/shipping-battered-by-fresh-wave-of-middle-east-attacks",
-      "image": "https://splash247.com/wp-content/uploads/2026/05/CentCom.jpg"
     },
     {
       "category": "Supply Chain",
@@ -407,15 +479,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2025/04/Page-1-CHINA-vs-US-conflict-1080x720.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "AI-driven demand to sustain airfreight growth as fuel costs keep rates elevated in 2027",
-      "description": "Data centre hardware has overtaken e-commerce as the main driver of air cargo growth, with AI infrastructure investment expected to sustain technology-related shipments in 2027 despite potential US political opposition and tighter chip export controls. Airfrei",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/ai-demand-sustain-airfreight-growth-fuel-costs",
-      "image": "https://aircargoweek.com/wp-content/uploads/2025/02/Page-5-Artificial-Intelligence-AI-1080x608.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "Bulk Carrier Boarded Off Yemen as Crew Shelters in Citadel",
       "description": "Four unauthorized people have boarded a bulk carrier off Yemen, forcing its master and crew to shelter in the vessel’s citadel, according to a Tuesday update from United Kingdom Maritime...",
@@ -423,15 +486,6 @@
       "date": "15 Dec 2026",
       "url": "https://gcaptain.com/bulk-carrier-boarded-off-yemen-as-crew-shelters-in-citadel",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "UPS deploys RFID tech for packages across Europe",
-      "description": "UPS is pioneering the use of Radio Frequency Identification (RFID) technology for package delivery in Europe, with an initial focus on Germany and France. This rollout builds on UPS’s established use of RFID for specialized shipments in healthcare logistics an",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/ups-deploys-rfid-tech-for-packages-across-europe",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/02/Article-5-shutterstock_1033560787-1080x720.jpg"
     },
     {
       "category": "Shipping",
@@ -462,15 +516,6 @@
     },
     {
       "category": "Road",
-      "title": "OTR Solutions’ new majority owner is TJC, which also owns Echo Global",
-      "description": "OTR Solutions, one of the trucking industry’s largest factoring companies as well as providing other financial services, is getting a significant new owner that already has deep involvement in logistics. Much of the ownership stake that is now owned by Summit ",
-      "source": "FreightWaves",
-      "date": "15 Dec 2026",
-      "url": "https://www.freightwaves.com/news/otr-solutions-new-majority-owner-is-tjc-which-also-owns-echo-global",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/truck-money-4.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
       "title": "Thieves increasingly target trucks carrying AI, crypto gear",
       "description": "Trucking companies are deploying enhanced tracking, AI-enabled cameras and stricter driver verification as sophisticated cargo theft schemes challenge law enforcement.",
       "source": "Transport Topics",
@@ -485,24 +530,6 @@
       "source": "The Loadstar",
       "date": "15 Dec 2026",
       "url": "https://theloadstar.com/premier-alliance-unveils-2027-network-while-gemini-teases-changes",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Call for rules on charges as Australian stevedores rake in record profits",
-      "description": "Shipping lines and cargo owners are at odds over how container terminal access charges should be levied in Australia. It follows the country’s competition watchdog calling for regulatory intervention as stevedore profits hit record highs. The Australian Compet",
-      "source": "The Loadstar",
-      "date": "15 Dec 2026",
-      "url": "https://theloadstar.com/call-for-rules-on-charges-as-australian-stevedores-rake-in-record-profits",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027",
-      "description": "It is easy to get carried away judging Kuehne + Nagel (K+N) by its eye-catching performance on the stock market this year. M&A… In a town hall* at the start of the fourth quarter (Q4 26), Stefan Paul talked up the success of “Roadmap 2026: 7+ acquisitions”, mo",
-      "source": "The Loadstar",
-      "date": "15 Dec 2026",
-      "url": "https://theloadstar.com/one-year-with-kuehne-nagel-looking-forward-to-ai-driven-2027",
       "image": ""
     },
     {
@@ -692,33 +719,6 @@
       "source": "DAT",
       "date": "14 Dec 2026",
       "url": "https://www.dat.com/blog/flatbed-report-factory-orders-are-climbing-while-plants-wait-on-inputs",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Dry Van Report: Spot rates up 15% since Nov. 1, the biggest gain in 10 years",
-      "description": "Dry van spot linehaul rates paid to carriers averaged $2.53 per mile last week, minus fuel, up 3.1%, or $0.08 The post Dry Van Report: Spot rates up 15% since Nov. 1, the biggest gain in 10 years appeared first on DAT Freight & Analytics - Blog .",
-      "source": "DAT",
-      "date": "14 Dec 2026",
-      "url": "https://www.dat.com/blog/dry-van-report-rates-are-up-15-0-since-nov1-the-biggest-gain-in-10-years",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Busts uncover truck drivers without CDLs or driver's licenses",
-      "description": "Federal authorities are expanding investigations into CDL fraud, targeting unqualified drivers, fraudulent training schools and trucking companies evading enforcement.&nbsp;",
-      "source": "Transport Topics",
-      "date": "14 Dec 2026",
-      "url": "https://www.ttnews.com/articles/federal-efforts-cdl-fraud",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Major change to busy California truck route",
-      "description": "Truck traffic makes up as much as 30% of traffic on one California highway. An ongoing project is altering those routes.",
-      "source": "Land Line",
-      "date": "14 Dec 2026",
-      "url": "https://landline.media/major-change-to-busy-california-truck-route",
       "image": ""
     }
   ]
