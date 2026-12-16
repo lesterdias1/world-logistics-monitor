@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-16T11:27:42.477637+00:00",
+  "updated_at": "2026-12-16T12:25:12.544902+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Return to ocean services, post Suez return, a threat to air cargo",
+      "description": "Air cargo demand could come under renewed pressure in Q2 27 as container shipping’s return to the Suez Canal threatens to reverse the modal shift that benefited the sector during the Red Sea crisis. In its December air and ocean freight market update, Ceva Log",
+      "source": "The Loadstar",
+      "date": "16 Dec 2026",
+      "url": "https://theloadstar.com/return-to-ocean-services-post-suez-return-a-threat-to-air-cargo",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Hidden billions of pure value: DHL Supply Chain & DSV Contract Logistics",
+      "description": "In a DSV (mostly recap) note to investors today, Bernstein labelled the Danish forwarder’s contract logistics unit as “the division that can do no wrong”. That business, obviously bolstered by Schenker growth-wise both with regard to revenues and earnings, “ha",
+      "source": "The Loadstar",
+      "date": "16 Dec 2026",
+      "url": "https://theloadstar.com/hidden-billions-of-pure-value-dhl-supply-chain-dsv-contract-logistics",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Small parcel tax the death warrant for French cargo airport",
+      "description": "Vatry Airport in north-east France is to close after the introduction of small parcel taxes saw its air cargo volumes almost disappear. The airport could handle just 100 tonnes of freight this month – 95% less than its former monthly average of around 2,000 to",
+      "source": "The Loadstar",
+      "date": "16 Dec 2026",
+      "url": "https://theloadstar.com/small-parcel-tax-the-death-warrant-for-french-cargo-airport",
+      "image": ""
+    },
+    {
+      "category": "Rail",
+      "title": "Six nations sign pact to strengthen Eurasian trade connectivity",
+      "description": "The United States, Azerbaijan, Armenia, Kazakhstan, Uzbekistan and Türkiye have signed a declaration to expand the Trump Route for International Peace and Prosperity (TRIPP), strengthening transport and trade connectivity between Central Asia, the South Caucas",
+      "source": "Indian Transport & Logistics News",
+      "date": "16 Dec 2026",
+      "url": "https://www.itln.in/trade/six-nations-sign-pact-to-strengthen-eurasian-trade-connectivity-12915478",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/33cfd1dc1ef0cce3036b4898f80d7f5c_1614004-2026-12-16-17-17-32.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "South Korea to fund more Northern Sea Route box ship trials",
+      "description": "Undeterred by disappointing results this year, the South Korean government plans more Northern Sea Route (NSR) pilot voyages in 2027. After studying data from Panstar Line’s pilot trip, South Korea’s Ministry of Oceans and Fisheriesnlast week concluded that la",
+      "source": "The Loadstar",
+      "date": "16 Dec 2026",
+      "url": "https://theloadstar.com/south-korea-to-fund-more-northern-sea-route-box-ship-trials",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Bourbon expands offshore fleet with four PSV acquisitions",
+      "description": "French offshore vessel owner Bourbon has acquired four platform supply vessels (PSVs) and stepped up its vessel reactivation programme as it looks to capitalise on strengthening offshore support demand. The Marseille-based group has purchased two large PSVs, C",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/bourbon-expands-offshore-fleet-with-four-psv-acquisitions",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Eduardo-Rodrigues-Lima-CBO-Wiser.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Airbus adds second A350F to flight-test campaign",
@@ -83,6 +137,15 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/david_plas_69049-1-1-2026-12-16-15-14-59.jpg"
     },
     {
+      "category": "Shipping",
+      "title": "Splash Crew latest: The men who survived this burning tanker only to be robbed at sea",
+      "description": "Seafarers who escaped a burning LPG carrier in the Strait of Hormuz were subsequently robbed of their possessions, including identity documents, in an extraordinary account of survival featured on Splash Crew today. Survivors of the Tara Gas, attacked twice la",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/splash-crew-latest-the-men-who-survived-this-burning-tanker-only-to-be-robbed-at-sea",
+      "image": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg"
+    },
+    {
       "category": "Aviation",
       "title": "Kazakhstan’s Transit Cargo Volumes Rise",
       "description": "Kazakhstan handled 32.6 million tonnes of transit cargo in January–September 2026, up 13.1 percent year on year, as it works towards a target of 100 million tonnes annually by 2035. Rail and road freight also increased, by 3 percent and 5.6 percent respectivel",
@@ -101,6 +164,33 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2024/09/Page-10-Other-iStock-474834615-scaled-1-768x512.jpg.webp"
     },
     {
+      "category": "Shipping",
+      "title": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
+      "description": "The Baltic Exchange has won a landmark legal battle with Swiss commodities trading giant Mercuria over its continued publication of a key VLCC freight benchmark following the outbreak of war in the Middle East. London’s High Court on Tuesday dismissed Mercuria",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle",
+      "image": "https://splash247.com/wp-content/uploads/2019/08/High-Court-London.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Global box volumes tipped to top 200m teu this year for first time",
+      "description": "Global container volumes are on course to surpass 200m teu for the first time this year, capping a decade of extraordinary growth, according to Alphaliner. The analyst, citing Container Trades Statistics (CTS), reports that 17.89m teu moved in October, a new m",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/global-box-volumes-tipped-to-top-200m-teu-this-year-for-first-time",
+      "image": "https://splash247.com/wp-content/uploads/2022/06/HMM-Algeciras-24000-teu-Suez-Canal.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Investigation exposes industrial-scale AIS fraud",
+      "description": "An investigation into tanker movements has exposed the industrial scale of AIS manipulation, with hundreds of ships broadcasting fabricated voyages, anchoring in fictitious locations and even assuming the identities of vessels scrapped years ago. Environmental",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/investigation-exposes-industrial-scale-ais-fraud",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/S-Prosper.jpg"
+    },
+    {
       "category": "Supply Chain",
       "title": "Freight Company: Bill Driegert’s $20m bet that a broker isn’t a broker",
       "description": "Uber Freight co-founder Bill Driegert emerges from stealth with $20m and a thesis the industry has heard before – but with a Supreme Court ruling that changes the math for everyone in the middle. Few people in American freight technology have had a better seat",
@@ -117,6 +207,15 @@
       "date": "16 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railways-nagpur-division-targets-better-safety-security-and-punctuality/136781498",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-55384/136781498.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Shipping battered by fresh wave of Middle East attacks",
+      "description": "A tanker has been struck by drones off Iraq’s principal oil export hub as further attacks on merchant shipping in the Strait of Hormuz emerge and suspected pirates stage another boarding in the Gulf of Aden. The 2003-built, 49,511 dwt Pure Point was attacked o",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/shipping-battered-by-fresh-wave-of-middle-east-attacks",
+      "image": "https://splash247.com/wp-content/uploads/2026/05/CentCom.jpg"
     },
     {
       "category": "Supply Chain",
@@ -407,30 +506,12 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Bottlenecks fuel surge in freight rates across ex-Asia lanes",
-      "description": "The Shanghai Containerised Freight Index reached a two-year high on Friday, with Asia-Europe and Asia-Middle East rates rallying on the back of congestion in major ports in Asia, Europe, and the Middle East. Meanwhile, Linerlytica today reports tight vessel sp",
-      "source": "The Loadstar",
-      "date": "15 Dec 2026",
-      "url": "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "Loram Promotes Chad Rolstad to SVP, Global Supply Chain and Innovation",
       "description": "Chad Rolstad has been promoted to Senior Vice President, Global Supply Chain and Innovation at Loram Maintenance of Way, Inc. Effective January 1, 2027, Rolstad will have expanded leadership responsibilities across the The post Loram Promotes Chad Rolstad to S",
       "source": "Railway Track & Structures",
       "date": "15 Dec 2026",
       "url": "https://www.rtands.com/supplier-news/loram-promotes-chad-rolstad-to-svp-global-supply-chain-and-innovation",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "EXCLUSIVE: The Ceva Logistics reorg – here’s the latest update",
-      "description": "Rewind to the pre-Christmas days of 2025. And you may recall the headline story concerning a Ceva Logistics family that back then, with hindsight, had just started to look for its inner soul. Essentially, preparing for new leadership without ex-CEO Mathieu Fri",
-      "source": "The Loadstar",
-      "date": "15 Dec 2026",
-      "url": "https://theloadstar.com/exclusive-the-ceva-logistics-reorg-heres-the-latest-update",
       "image": ""
     },
     {
@@ -441,15 +522,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.truckinginfo.com/news/humble-advances-autonomous-electric-truck-plans",
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261214-Humble-Robotics-PR-Image_kqf1u7.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Contracts 2027: shippers need to weigh the price of unreliable shipping",
-      "description": "Shippers could enter 2027 with more room to negotiate ocean rates – but little assurance that their cargo will arrive when promised. Xeneta forecasts global average container spot rates 30% lower, and long-term rates 5% lower, than in the third quarter of 2026",
-      "source": "The Loadstar",
-      "date": "15 Dec 2026",
-      "url": "https://theloadstar.com/contracts-2027-shippers-need-to-weigh-the-price-of-unreliable-shipping",
-      "image": ""
     },
     {
       "category": "Aviation",
@@ -606,6 +678,15 @@
     },
     {
       "category": "Road",
+      "title": "Double brokering, nearly $400 million verdict rock TQL",
+      "description": "Two massive verdicts involving freight brokers have resulted in roughly $1 billion in damages. The latest comes with a double-brokering twist.",
+      "source": "Land Line",
+      "date": "14 Dec 2026",
+      "url": "https://landline.media/double-brokering-nearly-400-million-verdict-rock-tql",
+      "image": ""
+    },
+    {
+      "category": "Road",
       "title": "Flatbed Report: Factory orders are climbing while plants wait on inputs",
       "description": "Flatbed spot linehaul rates paid to carriers averaged $2.73 per mile last week, minus fuel, up 1.5%, or $0.04 per The post Flatbed Report: Factory orders are climbing while plants wait on inputs appeared first on DAT Freight & Analytics - Blog .",
       "source": "DAT",
@@ -633,92 +714,11 @@
     },
     {
       "category": "Road",
-      "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
-      "description": "The snack maker reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
-      "source": "Trucking Dive",
+      "title": "Major change to busy California truck route",
+      "description": "Truck traffic makes up as much as 30% of traffic on one California highway. An ongoing project is altering those routes.",
+      "source": "Land Line",
       "date": "14 Dec 2026",
-      "url": "https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Global GSA Group renews Turkish Cargo deals across Benelux",
-      "description": "Global GSA Group has retained its Turkish Cargo representation contract in the Netherlands and secured a three-year renewal of its Belgian contract, which also covers Luxembourg, extending its longstanding partnerships across the Benelux region. The Dutch part",
-      "source": "The STAT Trade Times",
-      "date": "14 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/global-gsa-group-renews-turkish-cargo-deals-across-benelux-12908965",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/global-gsa-group-extends-turkish-cargo-partnerships-in-the-benelux-2026-12-14-19-39-27.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "India-Canada CEPA talks conclude, Tariff cuts to expand trade access",
-      "description": "India and Canada have concluded negotiations for a Comprehensive Economic Partnership Agreement (CEPA), paving the way for expanded market access, investment and cooperation across goods, services and industrial sectors. The negotiations concluded on 12 Decemb",
-      "source": "Indian Transport & Logistics News",
-      "date": "14 Dec 2026",
-      "url": "https://www.itln.in/trade/india-canada-cepa-talks-conclude-tariff-cuts-to-expand-trade-access-12908963",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/india-canada-cepa-2026-12-14-19-43-09.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "House passes bill to map critical supply chain risks",
-      "description": "The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.",
-      "source": "Supply Chain Dive",
-      "date": "14 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044",
-      "image": "https://imgproxy.divecdn.com/DAzdM5U0RbmurXsIiWajrfadmeYPB5qVjDuOqI8KJJg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg0OTU5NTg5X0kwN1hOTjcuanBn.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "Philippine Airlines to resume India operations",
-      "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
-      "source": "Indian Transport & Logistics News",
-      "date": "14 Dec 2026",
-      "url": "https://www.itln.in/aviation/philippine-airlines-to-resume-india-operations-12907630",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-17-36-05.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "Central Railway recovers ₹100 crore in fines from 14 lakh ticketless travellers in Mumbai",
-      "description": "The figures, covering April 1 to December 12, 2026, highlight the scale of ticketless travel on the suburban network and the impact of intensified ticket-checking drives conducted daily across the division.",
-      "source": "ET Infra · Railways",
-      "date": "14 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-recovers-100-crore-in-fines-from-14-lakh-ticketless-travellers-in-mumbai/136724789",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-174208/136724789.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Northern Railway to run special train between Delhi-Katra to manage year-end rush",
-      "description": "Train No. 04081 (New Delhi-Katra) will operate five trips between December 18 and January 1, 2027, departing every Friday and Monday at 11:45 pm and reaching Katra at noon the following day, a railway spokesman said.",
-      "source": "ET Infra · Railways",
-      "date": "14 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-to-run-special-train-between-delhi-katra-to-manage-year-end-rush/136722758",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-296666/136722758.cms"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "GEODIS Completes Acquisition of Deret Group’s Logistics and Transport Operations",
-      "description": "The transaction adds 28 logistics sites, 13 transport branches and approximately 2,400 employees to GEODIS’s French operations, strengthening its contract logistics network and capabilities in key industry sectors. GEODIS has […]",
-      "source": "Cargo Newswire",
-      "date": "14 Dec 2026",
-      "url": "https://cargonewswire.com/geodis-completes-acquisition-of-deret-groups-logistics-and-transport-operations",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Cayman Airways Launches Direct Miami–Cayman Brac Freighter Service",
-      "description": "The temporary weekly operation, using a chartered Convair 5800 with approximately 8.5 tonnes of cargo capacity, will initially run for three flights as the airline evaluates demand for a longer-term […]",
-      "source": "Cargo Newswire",
-      "date": "14 Dec 2026",
-      "url": "https://cargonewswire.com/cayman-airways-launches-direct-miami-cayman-brac-freighter-service",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Air Canada Cargo Promotes Janik Gagne to Director of Revenue and Network Planning",
-      "description": "Gagne steps into the leadership role after four and a half years as senior manager in the same function, bringing more than 16 years of experience with Air Canada. Air […]",
-      "source": "Cargo Newswire",
-      "date": "14 Dec 2026",
-      "url": "https://cargonewswire.com/air-canada-cargo-promotes-janik-gagne-to-director-of-revenue-and-network-planning",
+      "url": "https://landline.media/major-change-to-busy-california-truck-route",
       "image": ""
     }
   ]
