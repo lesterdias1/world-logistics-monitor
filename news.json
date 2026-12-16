@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-16T22:44:46.041891+00:00",
+  "updated_at": "2026-12-16T23:14:30.993874+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "FMCSA faces pushback over broker transparency rule",
+      "description": "Federal regulators are facing pushback from freight intermediaries who view a proposed rule to increase broker transparency as misdirected and overly expansive.",
+      "source": "Transport Topics",
+      "date": "16 Dec 2026",
+      "url": "https://www.ttnews.com/articles/fmcsa-pushback-broker-transparency",
+      "image": ""
+    },
     {
       "category": "Road",
       "title": "Maria Cantwell to chair key Senate trucking committee",
@@ -9,6 +18,42 @@
       "date": "16 Dec 2026",
       "url": "https://www.ttnews.com/articles/cantwell-senate-trucking",
       "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Maersk Upgrades U.S.-Flag Fleet With Larger, Newer Ships",
+      "description": "Maersk is replacing older, smaller ships on its U.S.-flag MECL service with larger, newer vessels, increasing cargo capacity on a route connecting the United States with the Mediterranean, Middle East...",
+      "source": "gCaptain",
+      "date": "16 Dec 2026",
+      "url": "https://gcaptain.com/maersk-upgrades-u-s-flag-fleet-with-larger-newer-ships",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "LA Import Surge in December Could Stretch Peak Into Q1",
+      "description": "LA import demand is still hot in December, and that’s not normal. Bookings into Los Angeles and Long Beach are running above last year, Southern California truckload rejections have roughly doubled, and rail is taking the overflow. This breakdown covers what s",
+      "source": "FreightWaves",
+      "date": "16 Dec 2026",
+      "url": "https://www.freightwaves.com/news/la-import-surge-in-december-could-stretch-peak-into-q1",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/fwtv-vqa1wXUoWXY.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Why Daily Weather Forecasts Are Failing Truckers",
+      "description": "Standard weather forecasts fail logistics operations because average conditions do not reflect route-level risk. WeatherOptics Co-Founder Jared Goldberg breaks down how route-specific data and AI-driven forecasting prevent costly delays and protect carrier mar",
+      "source": "FreightWaves",
+      "date": "16 Dec 2026",
+      "url": "https://www.freightwaves.com/news/why-daily-weather-forecasts-are-failing-truckers",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/fwtv-GtLEEWkaVLY.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Rail",
+      "title": "Railcar Shortage Ahead? 200,000 Old Cars Face Replacement",
+      "description": "Rail freight is surging, but the railcar replacement math is getting tight. Trinity Rail says about 200,000 railcars are 40+ years old, while the industry expects only 30,000-35,000 new builds in 2027. In this FreightWaves Today segment, Bill Stephens breaks d",
+      "source": "FreightWaves",
+      "date": "16 Dec 2026",
+      "url": "https://www.freightwaves.com/news/railcar-shortage-ahead-200000-old-cars-face-replacement",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/fwtv-rQwn3SRHVjw.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Road",
@@ -578,15 +623,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/img_9605-768x494-2026-12-16-10-29-59.jpeg"
     },
     {
-      "category": "Supply Chain",
-      "title": "Freight tech shake-up: Trimble sells logistics unit for $2.2B",
-      "description": "Trimble is selling its transportation and logistics business for $2.2 billion. The post Freight tech shake-up: Trimble sells logistics unit for $2.2B appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "15 Dec 2026",
-      "url": "https://www.freightwaves.com/news/freight-tech-shake-up-trimble-sells-logistics-unit-for-2-2b",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/20266_DEC_sale_Trimble1.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Road",
       "title": "Kenworth, Peterbilt expand used truck warranty options",
       "description": "Paccar divisions Kenworth and Peterbilt each launched extended warranty coverage for used tractors and trucks in recent days.",
@@ -594,24 +630,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.ttnews.com/articles/kenworth-peterbilt-used-warranty",
       "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Bad brakes, busted tires and bogus credentials: Truck safety violations mount",
-      "description": "Commercial vehicle enforcement actions across six U.S. states and Ontario uncovered defective brakes, expired commercial driver's licenses, unauthorized operations and equipment violations. The post Bad brakes, busted tires and bogus credentials: Truck safety ",
-      "source": "FreightWaves",
-      "date": "15 Dec 2026",
-      "url": "https://www.freightwaves.com/news/bad-brakes-busted-tires-and-bogus-credentials-truck-safety-violations-mount",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/2Arizona-DPS.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "Holiday Capacity Squeeze: Tender Rejections Hit 4-Year Highs",
-      "description": "Holiday tender rejections are starting from the highest baseline in four years, signaling a severe capacity squeeze for shippers and rising spot rates. Watch the full market breakdown to protect your freight strategy before the end of the year. Show: FW Today ",
-      "source": "FreightWaves",
-      "date": "15 Dec 2026",
-      "url": "https://www.freightwaves.com/news/holiday-capacity-squeeze-tender-rejections-hit-4-year-highs",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/fwtv-3q0SAGHWK6Y_0b4969.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Aviation",
@@ -702,24 +720,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.itln.in/shipping/voc-port-to-invest-517-billion-in-third-container-terminal-12911604",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/img_2922-2026-12-15-16-44-10.png"
-    },
-    {
-      "category": "Aviation",
-      "title": "Delhi Airport's Terminal 1 faces glitch in baggage handling system",
-      "description": "A technical glitch disrupted Delhi Airport's Terminal 1 baggage system for an hour on Tuesday, leaving 110 bags behind even as seven IndiGo and Air India Express flights departed on schedule.",
-      "source": "ET Infra · Aviation",
-      "date": "15 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/aviation/delhi-airports-terminal-1-faces-glitch-in-baggage-handling-system/136755287",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-84804/136755287.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Southern Railway introduces 16-coach Ernakulam-Kollam MEMU service via Kottayam",
-      "description": "Southern Railway has announced a new sixteen-coach MEMU service from Ernakulam Junction to Kollam via Kottayam. The train will depart at 4:20pm, filling an afternoon gap and helping relieve pressure on the Venad Express.",
-      "source": "ET Infra · Railways",
-      "date": "15 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/southern-railway-introduces-16-coach-ernakulam-kollam-memu-service-via-kottayam/136754696",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-199260/136754696.cms"
     }
   ]
 }
