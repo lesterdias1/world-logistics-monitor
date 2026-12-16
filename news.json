@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-16T06:22:23.293735+00:00",
+  "updated_at": "2026-12-16T07:42:43.180229+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "Freight Company: Bill Driegert’s $20m bet that a broker isn’t a broker",
+      "description": "Uber Freight co-founder Bill Driegert emerges from stealth with $20m and a thesis the industry has heard before – but with a Supreme Court ruling that changes the math for everyone in the middle. Few people in American freight technology have had a better seat",
+      "source": "The Loadstar",
+      "date": "16 Dec 2026",
+      "url": "https://theloadstar.com/freight-company-bill-driegerts-20m-bet-that-a-broker-isnt-a-broker",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Global box volumes tipped to top 200m teu this year for first time",
+      "description": "Global container volumes are on course to surpass 200m teu for the first time this year, capping a decade of extraordinary growth, according to Alphaliner. The analyst, citing Container Trades Statistics (CTS), reports that 17.89m teu moved in October, a new m",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/global-box-volumes-tipped-to-top-200m-teu-this-year-for-first-time",
+      "image": "https://splash247.com/wp-content/uploads/2022/06/HMM-Algeciras-24000-teu-Suez-Canal.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Investigation exposes industrial-scale AIS fraud",
+      "description": "An investigation into tanker movements has exposed the industrial scale of AIS manipulation, with hundreds of ships broadcasting fabricated voyages, anchoring in fictitious locations and even assuming the identities of vessels scrapped years ago. Environmental",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/investigation-exposes-industrial-scale-ais-fraud",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/S-Prosper.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Sudan revives national shipping line after nine-year hiatus",
+      "description": "Sudan is returning to shipowning after a nine-year absence, with the country completing the legal transfer of its first vessel to the resurrected state-owned Sudan Shipping Line. The Arkaweet, a 1994-built tug, acquired under a deal announced in June, will for",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/sudan-revives-national-shipping-line-after-nine-year-hiatus",
+      "image": "https://splash247.com/wp-content/uploads/2025/05/Sudan-US-embassy.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Shipping battered by fresh wave of Middle East attacks",
+      "description": "A tanker has been struck by drones off Iraq’s principal oil export hub as further attacks on merchant shipping in the Strait of Hormuz emerge and suspected pirates stage another boarding in the Gulf of Aden. The 2003-built, 49,511 dwt Pure Point was attacked o",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/shipping-battered-by-fresh-wave-of-middle-east-attacks",
+      "image": "https://splash247.com/wp-content/uploads/2026/05/CentCom.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "M&A radar: Trimble, OTR Solutions…",
+      "description": "Nasdaq-listed Trimble yesterday announced definitive agreements to sell its entire transportation & logistics unit in two separate transactions for a combined $2.2bn in cash – Advent International and Generation Investment Management will acquire its Transpore",
+      "source": "The Loadstar",
+      "date": "16 Dec 2026",
+      "url": "https://theloadstar.com/ma-radar-trimble-otr-solutions",
+      "image": ""
+    },
     {
       "category": "Aviation",
       "title": "Atlas, Vietnam Airlines explore cargo tie-up",
@@ -9,6 +63,15 @@
       "date": "16 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/atlas-vietnam-airlines-explore-cargo-tie-up-12913351",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/img_9605-768x494-2026-12-16-10-29-59.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Perdana Petroleum sells two offshore accommodation barges",
+      "description": "Malaysian offshore support vessel owner Perdana Petroleum has sold two accommodation workbarges as part of a fleet renewal drive. The Kuala Lumpur-listed company confirmed in a filing with Bursa Malaysia that it had completed the sale of the 2013-built Perdana",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/perdana-petroleum-sells-two-offshore-accommodation-barges",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Perdana-Protector-Perdana-Petroleum.jpg"
     },
     {
       "category": "Supply Chain",
@@ -74,15 +137,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/fwtv-3q0SAGHWK6Y_0b4969.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Cosco and CNOOC venture picks GSI for $154m tanker pair",
-      "description": "Shanghai Beihai Shipping, the tanker venture backed by Chinese state-owned heavyweights CNOOC and Cosco, has selected Guangzhou Shipyard International (GSI) to build two LNG dual-fuel tankers in a deal worth RMB1.03bn ($154m). The CSSC-controlled shipbuilder e",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/cosco-and-cnooc-venture-picks-gsi-for-154m-tanker-pair",
-      "image": "https://splash247.com/wp-content/uploads/2023/08/GSI.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Rail Rates Up 10%? The 2027 Freight Market Warning",
       "description": "Rail contract rates are projected to jump 8% to 10% in 2027 even as service speeds slow down. Dr. David Correll breaks down the freight rail outlook, tariff pressures, and what shippers need to budget for the upcoming bid cycle. Show: FW Today Shippers negotia",
@@ -90,15 +144,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.freightwaves.com/news/rail-rates-up-10-the-2027-freight-market-warning",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/fwtv-giya2z4IqYE.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Klaveness Combination Carriers lines up $53m double ship deal",
-      "description": "Norwegian shipowner Klaveness Combination Carriers (KCC) has tapped the equity market to raise up to $60m to finance the acquisition of two combination carriers backed by long-term cargo commitments. The Oslo-listed company revealed in a filing that it was in ",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/klaveness-combination-carriers-lines-up-53m-double-ship-deal",
-      "image": "https://splash247.com/wp-content/uploads/2026/11/Cleanbu-Vessel-Klaveness-Combination-Carriers.jpg"
     },
     {
       "category": "Supply Chain",
@@ -119,15 +164,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/fwtv-1BP4vzpe7VQ.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Vafias-backed C3is locks in bumper rates for tanker duo",
-      "description": "Harry Vafias-backed C3is has secured fresh employment for two of its three tankers, locking in voyage charters at rates of up to $127,000 per day. The Nasdaq-listed Greek shipowner has fixed the 2010-built, 115,804 dwt aframax Afrapearl II at between $92,000 a",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/vafias-backed-c3is-locks-in-bumper-rates-for-tanker-duo",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Afrapearl-II-C3is.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Freight Company raises $20M for broker-free freight booking",
       "description": "Freight Company is a direct shipper-to-carrier marketplace, not a broker. Rates are visible to both sides, and the platform automates carrier vetting, tendering, and payment. The post Freight Company raises $20M for broker-free freight booking appeared first o",
@@ -135,15 +171,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/F35_7233-Enhanced-NR.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Hafnia and Cargill bunker venture reshuffles leadership",
-      "description": "Seascale Energy, the marine fuel procurement joint venture between commodities trading giant Cargill and product tanker heavyweight Hafnia, has reshuffled its senior management following the retirement of founding co-chief executive Olivier Josse. Gaetan Perre",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/hafnia-and-cargill-bunker-venture-reshuffles-leadership",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Seascale-Energy.jpg"
     },
     {
       "category": "Shipping",
@@ -470,33 +497,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-199260/136754696.cms"
     },
     {
-      "category": "Shipping",
-      "title": "Centrofin steps up tanker expansion with LR1 sextet",
-      "description": "Dimitris Procopiou’s Centrofin Management has returned to China’s Titan Wind Energy for six more tanker newbuilds, taking its reported commitments at the merchant shipbuilding newcomer to 12 vessels worth up to $830m. Athens-based Xclusiv Shipbrokers identifie",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/centrofin-steps-up-tanker-expansion-with-lr1-sextet",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Apanemo-LR1-tanker-Centrofin-Paul-Gerdes-Marine-Traffic.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Eidesvik lands triple vessel deal with Aker BP",
-      "description": "Norwegian offshore vessel owner Eidesvik Offshore has strengthened its contract backlog with a trio of deals with compatriot oil and gas player Aker BP, covering two platform supply vessels (PSVs) and a vessel currently operating in the offshore wind sector. T",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/eidesvik-bolsters-offshore-wind-backlog",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Viking-Wind-Power-Eidesvik.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Comninos’ Target Marine eyes up to 10 newbuilds in China",
-      "description": "Greek shipowner Anthony Comninos is making a fresh move into the newbuilding market, with his Target Marine linked to a programme spanning up to 10 bulkers and containerships in China. Shipping industry sources have identified the Piraeus-based outfit behind a",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/comninos-target-marine-eyes-up-to-10-newbuilds-in-china",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Leda-C-Target-Marine.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "DHL boosts Kenya–Europe air cargo capacity",
       "description": "DHL Global Forwarding has launched a weekly airfreight service connecting Nairobi, Kenya, with Liège, Belgium, adding capacity between East Africa and Europe. The service began operations on 3 November 2026 and offers around 100 tonnes of cargo capacity per fl",
@@ -551,15 +551,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-158764/136751029.cms"
     },
     {
-      "category": "Supply Chain",
-      "title": "Röhlig Logistics brings together ‘digital and technology teams under cargonerds’",
-      "description": "PRESS RELEASE Röhlig Logistics strengthens technology and AI capabilities by bringing together digital and technology teams under cargonerds cargonerds will take responsibility for Röhlig’s technology platform and work exclusively for the logistics group and i",
-      "source": "The Loadstar",
-      "date": "15 Dec 2026",
-      "url": "https://theloadstar.com/rohlig-logistics-brings-together-digital-and-technology-teams-under-cargonerds",
-      "image": ""
-    },
-    {
       "category": "Shipping",
       "title": "Karnataka pitches 17 maritime projects worth ₹11,343 crore to attract private investment",
       "description": "The Karnataka Maritime Board will hold roadshows in four cities in December to showcase opportunities across port infrastructure, shipbuilding, island development, tourism and coastal mobility.",
@@ -603,15 +594,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/fedex-and-vietnam-airlines-explore-cargo-partnership-12910061",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/download-2026-12-15-10-31-35.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Bill Driegert’s Freight Company, a direct shipper-to-carrier platform, launches from stealth with $20m",
-      "description": "PRESS RELEASE December 15, 2026 Freight Company Launches From Stealth With $20 Million to Let Shippers Effortlessly Expand Their Carrier Networks Ex-Uber Freight, Amazon Freight, Flexport leaders deliver AI-native freight platform that gives shippers direct ac",
-      "source": "The Loadstar",
-      "date": "15 Dec 2026",
-      "url": "https://theloadstar.com/bill-driegerts-freight-company-a-direct-shipper-to-carrier-platform-launches-from-stealth-with-20m",
-      "image": ""
     },
     {
       "category": "Road",
@@ -720,6 +702,24 @@
       "date": "14 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/global-gsa-group-renews-turkish-cargo-deals-across-benelux-12908965",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/global-gsa-group-extends-turkish-cargo-partnerships-in-the-benelux-2026-12-14-19-39-27.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "India-Canada CEPA talks conclude, Tariff cuts to expand trade access",
+      "description": "India and Canada have concluded negotiations for a Comprehensive Economic Partnership Agreement (CEPA), paving the way for expanded market access, investment and cooperation across goods, services and industrial sectors. The negotiations concluded on 12 Decemb",
+      "source": "Indian Transport & Logistics News",
+      "date": "14 Dec 2026",
+      "url": "https://www.itln.in/trade/india-canada-cepa-talks-conclude-tariff-cuts-to-expand-trade-access-12908963",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/india-canada-cepa-2026-12-14-19-43-09.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "House passes bill to map critical supply chain risks",
+      "description": "The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.",
+      "source": "Supply Chain Dive",
+      "date": "14 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044",
+      "image": "https://imgproxy.divecdn.com/DAzdM5U0RbmurXsIiWajrfadmeYPB5qVjDuOqI8KJJg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg0OTU5NTg5X0kwN1hOTjcuanBn.webp"
     }
   ]
 }
