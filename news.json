@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-16T21:49:03.401679+00:00",
+  "updated_at": "2026-12-16T22:44:46.041891+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Maria Cantwell to chair key Senate trucking committee",
+      "description": "Senate Minority Leader Chuck Schumer (D-N.Y.), who will be Senate majority leader in January, announced Cantwell’s spot on the committee on Dec. 16.",
+      "source": "Transport Topics",
+      "date": "16 Dec 2026",
+      "url": "https://www.ttnews.com/articles/cantwell-senate-trucking",
+      "image": ""
+    },
     {
       "category": "Road",
       "title": "Reefer Produce Report: California rates to the East Coast jump up to 27% as Chicago falls, and rates hold 5% to 48% above last year",
@@ -711,15 +720,6 @@
       "date": "15 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/southern-railway-introduces-16-coach-ernakulam-kollam-memu-service-via-kottayam/136754696",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-199260/136754696.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "DHL boosts Kenya–Europe air cargo capacity",
-      "description": "DHL Global Forwarding has launched a weekly airfreight service connecting Nairobi, Kenya, with Liège, Belgium, adding capacity between East Africa and Europe. The service began operations on 3 November 2026 and offers around 100 tonnes of cargo capacity per fl",
-      "source": "The STAT Trade Times",
-      "date": "15 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/dhl-boosts-kenyaeurope-air-cargo-capacity-12911217",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/dhl-nairobi-liege-connection-2026-12-15-14-29-32.jpg"
     }
   ]
 }
