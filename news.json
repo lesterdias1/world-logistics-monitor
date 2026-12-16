@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-16T15:24:51.196759+00:00",
+  "updated_at": "2026-12-16T16:16:40.192316+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Stolen truck leads police to $200 million in Nvidia chips",
+      "description": "Authorities near Los Angeles recovered an estimated $200 million in stolen Nvidia computing chips after chasing down a stolen tractor-trailer, investigators said Dec. 15.",
+      "source": "Transport Topics",
+      "date": "16 Dec 2026",
+      "url": "https://www.ttnews.com/articles/police-nvidia-chips-stolen-truck",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Schiphol Cargo reports volume growth despite challenging market",
+      "description": "Amsterdam Airport Schiphol (AMS) handled 127,521 tonnes of air cargo in November 2026, representing a slight 1.4 percent year on year (YoY) decrease. Inbound volumes mirrored similar developments at other major European gateways like Frankfurt (FRA) and decrea",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/schiphol-cargo-reports-volume-growth-despite-challenges-in-europe",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/01/Amsterdam_Schiphol_Airport_entrance-1080x723.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Freight boom unlikely in ’27, but no recession either",
+      "description": "The current supply-driven recovery will likely continue as signs point to more capacity contraction, according to ATA’s Bob Costello.",
+      "source": "Trucking Dive",
+      "date": "16 Dec 2026",
+      "url": "https://www.truckingdive.com/news/freight-boom-unlikely-in-27-but-no-recession-either/885991",
+      "image": "https://imgproxy.divecdn.com/r9C0Ai9WJKqN5RL32eCrOvCekgiU_ExAvJevOdC18TM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjkyMDU1MTg3LmpwZw==.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Nvidia to halt China AI chip shipments?",
+      "description": "On 15th December, Reuters reported that Nvidia had told Chinese customers it was suspending shipments of several AI chips that comply with US export controls Those speaking to Reuters did so on the condition of anonymity and this represents a reversal of fortu",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/nvidia-to-halt-china-ai-chip-shipments",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbridgecargos-former-freighters-spare-parts-donors-or-potential-5.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Korean Air absorbs Asiana as AirZeta takes on flag carrier",
+      "description": "From 17 December, Korean Air absorbs Asiana Airlines, and Asiana's belly cargo moves under the Korean Air brand, which will run all of the combined airline's cargo sales, bookings and handling worldwide. That leaves South Korea with two main cargo carriers. Ko",
+      "source": "The STAT Trade Times",
+      "date": "16 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/korean-air-absorbs-asiana-as-airzeta-takes-on-flag-carrier-12916165",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/air-zeta-2026-12-16-20-52-23.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Pitt Ohio LTL carrier Ross Express opens largest terminal",
+      "description": "Regional LTL carrier Ross Express opened its largest terminal in Boscawen, N.H., after outgrowing an existing facility and in response to an increase in business.",
+      "source": "Transport Topics",
+      "date": "16 Dec 2026",
+      "url": "https://www.ttnews.com/articles/pitt-ohio-ltl-ross-express",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "FedEx’s peak season operations receive a helping hand from robots",
+      "description": "The carrier is looking to scale its trailer loading and unloading systems after the holiday shipping rush, an executive told Supply Chain Dive.",
+      "source": "Supply Chain Dive",
+      "date": "16 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927",
+      "image": "https://imgproxy.divecdn.com/wlBlMfLPkQYxqS_kv19SpaVvW09u4pXl3Yssfi_Sn3I/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ibG9nLWZlZGV4LWhhZ2Vyc3Rvd24uanBn.webp"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "How a mindset shift helped Walgreens refine its micro-fulfillment strategy",
+      "description": "The drugstore chain is focused on increasing utilization and improving inventory management as it grows its centralized prescription fulfillment network.",
+      "source": "Supply Chain Dive",
+      "date": "16 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/how-a-mindset-shift-helped-walgreens-refine-its-micro-fulfillment-strategy/882439",
+      "image": "https://imgproxy.divecdn.com/MTG9zwo9jUWC9AgudPRBpHk_zeUD1cxc21j9fu1Fz2Y/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TdG9yZV9FeHRlcmlvcl9NYW5oYXR0ZW5CY2gtMjd4NTdfcmVzaXplZC5qcGc=.webp"
+    },
     {
       "category": "Aviation",
       "title": "Infinity 360 Group appoints AVICO as Official Partner and Reseller",
@@ -252,24 +324,6 @@
       "date": "16 Dec 2026",
       "url": "https://aircargoweek.com/india-epicentre-of-growth-group-concorde",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Ralph-van-Eijk-Group-Concorde-e1797418291593.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Virgin Atlantic Cargo and TCE demonstrate value of partnerships ahead of 2027",
-      "description": "Virgin Atlantic Cargo (Virgin) and TCE have publicly confirmed the value of their collaboration and partnership, especially in terms of Virgin’s operations across the European continent. What are the key features of this partnership and what have been the goal",
-      "source": "Air Cargo Week",
-      "date": "16 Dec 2026",
-      "url": "https://aircargoweek.com/virgin-atlantic-cargo-and-tce-demonstrate-value-of-partnerships-ahead-of-2027",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/TCE-and-Virgin-Atlantic-Cargo-connection-European-customers-tore-more-opportunities122-1080x810.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "AirBridgeCargo’s former freighters: Spare-parts donors or potential commercial assets",
-      "description": "The proposed return of two Boeing 747-400ERFs to commercial service through EAS Group raises questions over ownership, valuation, restoration costs and potential government-backed financing following years of sanctions-related disruption. Former AirBridgeCargo",
-      "source": "Air Cargo Week",
-      "date": "16 Dec 2026",
-      "url": "https://aircargoweek.com/abcs-former-freighters-spares-commercial-assets",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbridgecargos-former-freighters-spare-parts-donors-or-potential-2.jpg"
     },
     {
       "category": "Aviation",
@@ -632,15 +686,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/dp-world-chennai-approaching-quay-cranes-at-sunset-2026-12-15-14-40-48.jpeg"
     },
     {
-      "category": "Aviation",
-      "title": "Cargo iQ launches Smart Data platform",
-      "description": "Cargo iQ has launched its Smart Data platform, enabling members to benchmark operational performance against industry data and track data quality across the air cargo shipment lifecycle. Using data from the Cargo iQ Shipment Route Map, the platform provides me",
-      "source": "The STAT Trade Times",
-      "date": "15 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/cargo-iq-launches-smart-data-platform-12911066",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/member-scorecard-2-scaled-2026-12-15-14-05-00.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "Welspun One leases Nhava Sheva space to Bismarck World",
       "description": "Welspun One has leased 62,821 sq. ft. of space at Gateway, World Trade Center Nhava Sheva, located within the Jawaharlal Nehru Port Authority (JNPA) Special Economic Zone (SEZ), to integrated logistics company Bismarck World for its Free Trade Warehousing Zone",
@@ -675,51 +720,6 @@
       "date": "15 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/planned-shipping-jv-between-sci-and-oil-refiners-loses-steam/136749683",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-680004/136749683.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "TIACA Reflects on a Year of Industry Resilience and Sets Priorities for 2027",
-      "description": "Roos Bakker highlights collaboration, sustainability, digital transformation and workforce development as key drivers of the global air cargo industry’s future, with Singapore and Abu Dhabi set to host major TIACA […]",
-      "source": "Cargo Newswire",
-      "date": "15 Dec 2026",
-      "url": "https://cargonewswire.com/tiaca-reflects-on-a-year-of-industry-resilience-and-sets-priorities-for-2027",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Northern Railway adds Lucknow-New Delhi special train after IndiGo flight cancellations",
-      "description": "Northern Railway arranged a reserved special train from Lucknow to New Delhi after IndiGo cancellations disrupted passengers’ plans, train 04203 was scheduled to leave Lucknow Monday night and reach New Delhi Tuesday morning.",
-      "source": "ET Infra · Railways",
-      "date": "15 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-adds-lucknow-new-delhi-special-train-after-indigo-flight-cancellations/136747893",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-126166/136747893.cms"
-    },
-    {
-      "category": "Road",
-      "title": "Kodiak Launches Driverless Highway Freight Service",
-      "description": "Trucks are hauling IKEA products daily between Dallas and Houston with nobody in the cab, following a Dec. 5 launch.",
-      "source": "Heavy Duty Trucking",
-      "date": "14 Dec 2026",
-      "url": "https://www.truckinginfo.com/news/kodiak-launches-driverless-highway-freight-service",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261214_Kodiak_Driverless_OnHighway_nrwz73.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "How Autonomous Trucking Advanced in 2026",
-      "description": "Driverless freight operations expanded, fleet agreements grew, and developers tackled inspections, customer facilities, and manufacturing. But deployment remained uneven, with important milestones still ahead.",
-      "source": "Heavy Duty Trucking",
-      "date": "14 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/how-autonomous-trucking-advanced-in-2026",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261214_TrackingtheTrends-HDT_jxad4v.png"
-    },
-    {
-      "category": "Road",
-      "title": "Reefer Report: Rates climb against the season as the load-to-truck ratio eases",
-      "description": "Reefer spot linehaul rates paid to carriers averaged $2.90 per mile last week, minus fuel, up 1.7%, or $0.05 per The post Reefer Report: Rates climb against the season as the load-to-truck ratio eases appeared first on DAT Freight & Analytics - Blog .",
-      "source": "DAT",
-      "date": "14 Dec 2026",
-      "url": "https://www.dat.com/blog/reefer-report-rates-climb-against-the-season-as-the-load-to-truck-ratio-eases",
-      "image": ""
     }
   ]
 }
