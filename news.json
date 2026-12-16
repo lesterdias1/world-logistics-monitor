@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-16T10:30:53.990509+00:00",
+  "updated_at": "2026-12-16T11:27:42.477637+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Airbus adds second A350F to flight-test campaign",
+      "description": "Airbus has expanded the A350F flight-test campaign with the first flight of its second test aircraft, MSN701, which will join MSN700 in supporting the freighter's certification programme. MSN700 completed its maiden flight in September 2026, while MSN701 has n",
+      "source": "The STAT Trade Times",
+      "date": "16 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/airbus-adds-second-a350f-to-flight-test-campaign-12915342",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/resize-2026-12-16-16-42-29.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Afghanistan’s Untapped Regional Connectivity Potential",
+      "description": "Afghanistan’s aviation market comprises 13 airlines, including two domestic carriers, Ariana Afghan Airlines and Kam Air, alongside 11 foreign operators, supported by a network of 27 airports. Five international airports, led by Kabul, provide the foundation f",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/afghanistans-untapped-connectivity-regional",
+      "image": "https://aircargoweek.com/wp-content/uploads/2025/11/Page-4-shutterstock_2483637095-1-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "India: The epicentre of growth",
+      "description": "India’s expanding trade volumes, particularly in pharmaceuticals and high-value cargo, are creating significant opportunities for GSAs, despite infrastructure and capacity constraints. Group Concorde is prioritising service reliability, digital integration and",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/india-epicentre-of-growth-group-concorde",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Ralph-van-Eijk-Group-Concorde-e1797418291593.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Virgin Atlantic Cargo and TCE demonstrate value of partnerships ahead of 2027",
+      "description": "Virgin Atlantic Cargo (Virgin) and TCE have publicly confirmed the value of their collaboration and partnership, especially in terms of Virgin’s operations across the European continent. What are the key features of this partnership and what have been the goal",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/virgin-atlantic-cargo-and-tce-demonstrate-value-of-partnerships-ahead-of-2027",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/TCE-and-Virgin-Atlantic-Cargo-connection-European-customers-tore-more-opportunities122-1080x810.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "AirBridgeCargo’s former freighters: Spare-parts donors or potential commercial assets",
+      "description": "The proposed return of two Boeing 747-400ERFs to commercial service through EAS Group raises questions over ownership, valuation, restoration costs and potential government-backed financing following years of sanctions-related disruption. Former AirBridgeCargo",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/abcs-former-freighters-spares-commercial-assets",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbridgecargos-former-freighters-spare-parts-donors-or-potential-2.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Hawaiian Air Cargo flies 200 animals to safety after hurricane",
@@ -38,15 +83,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/david_plas_69049-1-1-2026-12-16-15-14-59.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "Splash Crew latest: The men who survived this burning tanker only to be robbed at sea",
-      "description": "Seafarers who escaped a burning LPG carrier in the Strait of Hormuz were subsequently robbed of their possessions, including identity documents, in an extraordinary account of survival featured on Splash Crew today. Survivors of the Tara Gas, attacked twice la",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/splash-crew-latest-the-men-who-survived-this-burning-tanker-only-to-be-robbed-at-sea",
-      "image": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg"
-    },
-    {
       "category": "Aviation",
       "title": "Kazakhstan’s Transit Cargo Volumes Rise",
       "description": "Kazakhstan handled 32.6 million tonnes of transit cargo in January–September 2026, up 13.1 percent year on year, as it works towards a target of 100 million tonnes annually by 2035. Rail and road freight also increased, by 3 percent and 5.6 percent respectivel",
@@ -63,33 +99,6 @@
       "date": "16 Dec 2026",
       "url": "https://aircargoweek.com/air-cargo-rates-rise-demand-growth-slows-xeneta",
       "image": "https://aircargoweek.com/wp-content/uploads/2024/09/Page-10-Other-iStock-474834615-scaled-1-768x512.jpg.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
-      "description": "The Baltic Exchange has won a landmark legal battle with Swiss commodities trading giant Mercuria over its continued publication of a key VLCC freight benchmark following the outbreak of war in the Middle East. London’s High Court on Tuesday dismissed Mercuria",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle",
-      "image": "https://splash247.com/wp-content/uploads/2019/08/High-Court-London.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Global box volumes tipped to top 200m teu this year for first time",
-      "description": "Global container volumes are on course to surpass 200m teu for the first time this year, capping a decade of extraordinary growth, according to Alphaliner. The analyst, citing Container Trades Statistics (CTS), reports that 17.89m teu moved in October, a new m",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/global-box-volumes-tipped-to-top-200m-teu-this-year-for-first-time",
-      "image": "https://splash247.com/wp-content/uploads/2022/06/HMM-Algeciras-24000-teu-Suez-Canal.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Investigation exposes industrial-scale AIS fraud",
-      "description": "An investigation into tanker movements has exposed the industrial scale of AIS manipulation, with hundreds of ships broadcasting fabricated voyages, anchoring in fictitious locations and even assuming the identities of vessels scrapped years ago. Environmental",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/investigation-exposes-industrial-scale-ais-fraud",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/S-Prosper.jpg"
     },
     {
       "category": "Supply Chain",
@@ -110,24 +119,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-55384/136781498.cms"
     },
     {
-      "category": "Shipping",
-      "title": "Shipping battered by fresh wave of Middle East attacks",
-      "description": "A tanker has been struck by drones off Iraq’s principal oil export hub as further attacks on merchant shipping in the Strait of Hormuz emerge and suspected pirates stage another boarding in the Gulf of Aden. The 2003-built, 49,511 dwt Pure Point was attacked o",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/shipping-battered-by-fresh-wave-of-middle-east-attacks",
-      "image": "https://splash247.com/wp-content/uploads/2026/05/CentCom.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Sudan revives national shipping line after nine-year hiatus",
-      "description": "Sudan is returning to shipowning after a nine-year absence, with the country completing the legal transfer of its first vessel to the resurrected state-owned Sudan Shipping Line. The Arkaweet, a 1994-built tug, acquired under a deal announced in June, will for",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/sudan-revives-national-shipping-line-after-nine-year-hiatus",
-      "image": "https://splash247.com/wp-content/uploads/2025/05/Sudan-US-embassy.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "M&A radar: Trimble, OTR Solutions…",
       "description": "Nasdaq-listed Trimble yesterday announced definitive agreements to sell its entire transportation & logistics unit in two separate transactions for a combined $2.2bn in cash – Advent International and Generation Investment Management will acquire its Transpore",
@@ -137,15 +128,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "COSCO and CNOOC venture picks GSI for $154m tanker pair",
-      "description": "Shanghai Beihai Shipping, the tanker venture backed by Chinese state-owned heavyweights CNOOC and Cosco, has selected Guangzhou Shipyard International (GSI) to build two LNG dual-fuel tankers in a deal worth RMB1.03bn ($154m). The CSSC-controlled shipbuilder e",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/cosco-and-cnooc-venture-picks-gsi-for-154m-tanker-pair",
-      "image": "https://splash247.com/wp-content/uploads/2023/08/GSI.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "Atlas, Vietnam Airlines explore cargo tie-up",
       "description": "Atlas Air Worldwide and Vietnam Airlines have signed a memorandum of understanding (MoU) to explore strategic cooperation across aircraft operations, fleet development and air cargo services. Vietnam’s General Secretary of the Communist Party and President, To",
@@ -153,15 +135,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/atlas-vietnam-airlines-explore-cargo-tie-up-12913351",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/img_9605-768x494-2026-12-16-10-29-59.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Women gain ground on pay but lose ground in the boardroom",
-      "description": "New gender pay gap research from Spinnaker reveals encouraging signs of progress on pay equity, yet women remain significantly underrepresented in maritime leadership roles across the globe. Daryna Rozum, a maritime gender pay specialist at Spinnaker, reports.",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/women-gain-ground-on-pay-but-lose-ground-in-the-boardroom",
-      "image": "https://splash247.com/wp-content/uploads/2019/02/Boardroom-e1648726227850.jpg"
     },
     {
       "category": "Supply Chain",
@@ -398,15 +371,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/truck-money-4.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Aviation",
-      "title": "Airfreight rates rise as jet fuel cost continues to ease",
-      "description": "Global airfreight rates continued to rise last week, extending their traditional peak season gains for a second full week after Black Friday according to the latest data from TAC Index, leading price reporting agency on air freight markets. The global Baltic A",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/airfreight-rates-rise-as-jet-fuel-cost-continues-to-ease",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/11/shutterstock_2340083283-1080x720.jpg"
-    },
-    {
       "category": "Road",
       "title": "Thieves increasingly target trucks carrying AI, crypto gear",
       "description": "Trucking companies are deploying enhanced tracking, AI-enabled cameras and stricter driver verification as sophisticated cargo theft schemes challenge law enforcement.",
@@ -452,15 +416,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "G20 India and Vietnam deals could shake-up airfreight options",
-      "description": "‘Interim’ trade agreements with India and Vietnam have been announced at the G20 summit in Miami, Florida, by US President Donald Trump. Both of these deals are reported to involve Boeing aircraft, which given the momentum in both the Indian and Vietnamese air",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/g20-india-and-vietnam-deals-could-shake-up-airfreight-options",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/330848_SQ6_7779_Phu_Quoc_rendering-1080x608.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Loram Promotes Chad Rolstad to SVP, Global Supply Chain and Innovation",
       "description": "Chad Rolstad has been promoted to Senior Vice President, Global Supply Chain and Innovation at Loram Maintenance of Way, Inc. Effective January 1, 2027, Rolstad will have expanded leadership responsibilities across the The post Loram Promotes Chad Rolstad to S",
@@ -479,15 +434,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "Air cargo market intelligence for informed decision making",
-      "description": "For over 20 years, WorldACD Market Data has been providing its customers with access to the most complete, detailed and reliable database in the air cargo industry. We deliver accurate weekly and monthly insights based on primary-source data from 200+ airlines",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/air-cargo-market-intelligence-informed-decision",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/WorldACD-main-illustration-copy-1080x540.webp"
-    },
-    {
       "category": "Road",
       "title": "Humble Advances Autonomous Electric Truck Plans",
       "description": "A California testing permit and $51 million funding round move Humble Robotics toward its goal of electric, driverless freight service on regional routes.",
@@ -504,15 +450,6 @@
       "date": "15 Dec 2026",
       "url": "https://theloadstar.com/contracts-2027-shippers-need-to-weigh-the-price-of-unreliable-shipping",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Qatar Airways first airline to achieve IATA ISP Sustainability Performance Certification",
-      "description": "Qatar Airways has become the first airline to receive the International Air Transport Association (IATA) Integrated Sustainability Program (ISP) – Sustainability Performance certification. The Sustainability Performance standard provides the aviation industry ",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/qatar-airways-first-airline-to-achieve-iata-isp-sustainability-performance-certification",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/01/Qatar_1-doha.webp"
     },
     {
       "category": "Aviation",
@@ -659,39 +596,12 @@
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261214_TrackingtheTrends-HDT_jxad4v.png"
     },
     {
-      "category": "Shipping",
-      "title": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
-      "description": "Britoil Offshore Services has agreed to acquire SEACOR Marine in an all-cash transaction valued at approximately $501.9 million, including debt, expanding the Singapore-based offshore vessel operator’s fleet and reach into...",
-      "source": "gCaptain",
-      "date": "14 Dec 2026",
-      "url": "https://gcaptain.com/britoil-to-take-seacor-marine-private-in-502-million-deal",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
-      "description": "Captain Thomas Michael Leaf and the crew of the tanker Stena Immaculate received an IMO Certificate of Commendation in London on Monday for their response to the collision and fire that forced...",
-      "source": "gCaptain",
-      "date": "14 Dec 2026",
-      "url": "https://gcaptain.com/stena-immaculate-crew-receives-imo-bravery-honor-for-response-to-tanker-inferno",
-      "image": ""
-    },
-    {
       "category": "Road",
       "title": "Reefer Report: Rates climb against the season as the load-to-truck ratio eases",
       "description": "Reefer spot linehaul rates paid to carriers averaged $2.90 per mile last week, minus fuel, up 1.7%, or $0.05 per The post Reefer Report: Rates climb against the season as the load-to-truck ratio eases appeared first on DAT Freight & Analytics - Blog .",
       "source": "DAT",
       "date": "14 Dec 2026",
       "url": "https://www.dat.com/blog/reefer-report-rates-climb-against-the-season-as-the-load-to-truck-ratio-eases",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Double brokering, nearly $400 million verdict rock TQL",
-      "description": "Two massive verdicts involving freight brokers have resulted in roughly $1 billion in damages. The latest comes with a double-brokering twist.",
-      "source": "Land Line",
-      "date": "14 Dec 2026",
-      "url": "https://landline.media/double-brokering-nearly-400-million-verdict-rock-tql",
       "image": ""
     },
     {
@@ -719,6 +629,96 @@
       "source": "Transport Topics",
       "date": "14 Dec 2026",
       "url": "https://www.ttnews.com/articles/federal-efforts-cdl-fraud",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
+      "description": "The snack maker reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
+      "source": "Trucking Dive",
+      "date": "14 Dec 2026",
+      "url": "https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Global GSA Group renews Turkish Cargo deals across Benelux",
+      "description": "Global GSA Group has retained its Turkish Cargo representation contract in the Netherlands and secured a three-year renewal of its Belgian contract, which also covers Luxembourg, extending its longstanding partnerships across the Benelux region. The Dutch part",
+      "source": "The STAT Trade Times",
+      "date": "14 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/global-gsa-group-renews-turkish-cargo-deals-across-benelux-12908965",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/global-gsa-group-extends-turkish-cargo-partnerships-in-the-benelux-2026-12-14-19-39-27.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "India-Canada CEPA talks conclude, Tariff cuts to expand trade access",
+      "description": "India and Canada have concluded negotiations for a Comprehensive Economic Partnership Agreement (CEPA), paving the way for expanded market access, investment and cooperation across goods, services and industrial sectors. The negotiations concluded on 12 Decemb",
+      "source": "Indian Transport & Logistics News",
+      "date": "14 Dec 2026",
+      "url": "https://www.itln.in/trade/india-canada-cepa-talks-conclude-tariff-cuts-to-expand-trade-access-12908963",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/india-canada-cepa-2026-12-14-19-43-09.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "House passes bill to map critical supply chain risks",
+      "description": "The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.",
+      "source": "Supply Chain Dive",
+      "date": "14 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044",
+      "image": "https://imgproxy.divecdn.com/DAzdM5U0RbmurXsIiWajrfadmeYPB5qVjDuOqI8KJJg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg0OTU5NTg5X0kwN1hOTjcuanBn.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Philippine Airlines to resume India operations",
+      "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
+      "source": "Indian Transport & Logistics News",
+      "date": "14 Dec 2026",
+      "url": "https://www.itln.in/aviation/philippine-airlines-to-resume-india-operations-12907630",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-17-36-05.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Central Railway recovers ₹100 crore in fines from 14 lakh ticketless travellers in Mumbai",
+      "description": "The figures, covering April 1 to December 12, 2026, highlight the scale of ticketless travel on the suburban network and the impact of intensified ticket-checking drives conducted daily across the division.",
+      "source": "ET Infra · Railways",
+      "date": "14 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-recovers-100-crore-in-fines-from-14-lakh-ticketless-travellers-in-mumbai/136724789",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-174208/136724789.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Northern Railway to run special train between Delhi-Katra to manage year-end rush",
+      "description": "Train No. 04081 (New Delhi-Katra) will operate five trips between December 18 and January 1, 2027, departing every Friday and Monday at 11:45 pm and reaching Katra at noon the following day, a railway spokesman said.",
+      "source": "ET Infra · Railways",
+      "date": "14 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-to-run-special-train-between-delhi-katra-to-manage-year-end-rush/136722758",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-296666/136722758.cms"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "GEODIS Completes Acquisition of Deret Group’s Logistics and Transport Operations",
+      "description": "The transaction adds 28 logistics sites, 13 transport branches and approximately 2,400 employees to GEODIS’s French operations, strengthening its contract logistics network and capabilities in key industry sectors. GEODIS has […]",
+      "source": "Cargo Newswire",
+      "date": "14 Dec 2026",
+      "url": "https://cargonewswire.com/geodis-completes-acquisition-of-deret-groups-logistics-and-transport-operations",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Cayman Airways Launches Direct Miami–Cayman Brac Freighter Service",
+      "description": "The temporary weekly operation, using a chartered Convair 5800 with approximately 8.5 tonnes of cargo capacity, will initially run for three flights as the airline evaluates demand for a longer-term […]",
+      "source": "Cargo Newswire",
+      "date": "14 Dec 2026",
+      "url": "https://cargonewswire.com/cayman-airways-launches-direct-miami-cayman-brac-freighter-service",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Air Canada Cargo Promotes Janik Gagne to Director of Revenue and Network Planning",
+      "description": "Gagne steps into the leadership role after four and a half years as senior manager in the same function, bringing more than 16 years of experience with Air Canada. Air […]",
+      "source": "Cargo Newswire",
+      "date": "14 Dec 2026",
+      "url": "https://cargonewswire.com/air-canada-cargo-promotes-janik-gagne-to-director-of-revenue-and-network-planning",
       "image": ""
     }
   ]
