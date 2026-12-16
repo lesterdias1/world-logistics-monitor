@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-15T23:28:31.282485+00:00",
+  "updated_at": "2026-12-16T00:42:14.009430+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "Freight tech shake-up: Trimble sells logistics unit for $2.2B",
+      "description": "Trimble is selling its transportation and logistics business for $2.2 billion. The post Freight tech shake-up: Trimble sells logistics unit for $2.2B appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "15 Dec 2026",
+      "url": "https://www.freightwaves.com/news/freight-tech-shake-up-trimble-sells-logistics-unit-for-2-2b",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/20266_DEC_sale_Trimble1.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Road",
       "title": "Kenworth, Peterbilt expand used truck warranty options",
@@ -594,15 +603,6 @@
       "date": "15 Dec 2026",
       "url": "https://theloadstar.com/bill-driegerts-freight-company-a-direct-shipper-to-carrier-platform-launches-from-stealth-with-20m",
       "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Deputies recover $4.2M in stolen rail cargo, sheriff links four arrested to Sinaloa Cartel",
-      "description": "A San Bernardino storage facility search uncovered millions in stolen merchandise, including Nike footwear, electronics and Lululemon clothing. Investigators link the recovery to an organized cargo theft network with suspected ties to the Sinaloa Cartel. The p",
-      "source": "FreightWaves",
-      "date": "14 Dec 2026",
-      "url": "https://www.freightwaves.com/news/deputies-recover-4-2m-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/rail_yard_cover_1200x628_keep_logo.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Road",
