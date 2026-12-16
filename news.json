@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-16T20:51:41.161607+00:00",
+  "updated_at": "2026-12-16T21:49:03.401679+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Reefer Produce Report: California rates to the East Coast jump up to 27% as Chicago falls, and rates hold 5% to 48% above last year",
+      "description": "Destination decided who won the produce rate board this week. California lanes to the Northeast jumped as much as 27% The post Reefer Produce Report: California rates to the East Coast jump up to 27% as Chicago falls, and rates hold 5% to 48% above last year a",
+      "source": "DAT",
+      "date": "16 Dec 2026",
+      "url": "https://www.dat.com/blog/reefer-produce-report-california-rates-to-the-east-coast-jump-up-to-27-as-chicago-falls-and-rates-hold-5-to-48-above-last-year",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Air cargo spot rates spike 32% YoY in November",
+      "description": "Although Xeneta reported cooling volumes might signal a weakening market, shippers may be in a stronger negotiating position heading into 2027.",
+      "source": "Supply Chain Dive",
+      "date": "16 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939",
+      "image": "https://imgproxy.divecdn.com/UW46u7s3mptVMaONJNwhKvRbrLxwi1Fzzay4G3QmVh0/g:nowe:547:0/c:1297:733/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9RYXRhcl9BaXJ3YXlzX0NhcmdvLnBuZw==.webp"
+    },
     {
       "category": "Supply Chain",
       "title": "Trending Topics: Once worth $2.1bn, Berlin logistics unicorn Forto files for insolvency",
@@ -27,6 +45,15 @@
       "date": "16 Dec 2026",
       "url": "https://www.freightwaves.com/news/florida-truck-broker-sentenced-to-prison-for-1m-no-show-usps-jobs",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/USPS-truck-fraud_1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
+      "description": "Georgia Ports Authority has ordered four additional electric ship-to-shore cranes from Finland’s Konecranes for Savannah’s Ocean Terminal, expanding its ability to work large containerships as a $1.6 billion redevelopment moves...",
+      "source": "gCaptain",
+      "date": "16 Dec 2026",
+      "url": "https://gcaptain.com/georgia-ports-orders-four-more-giant-cranes-for-savannahs-ocean-terminal",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -110,6 +137,15 @@
       "image": ""
     },
     {
+      "category": "Aviation",
+      "title": "Schiphol Cargo reports volume growth despite challenging market",
+      "description": "Amsterdam Airport Schiphol (AMS) handled 127,521 tonnes of air cargo in November 2026, representing a slight 1.4 percent year on year (YoY) decrease. Inbound volumes mirrored similar developments at other major European gateways like Frankfurt (FRA) and decrea",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/schiphol-cargo-reports-volume-growth-despite-challenges-in-europe",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/01/Amsterdam_Schiphol_Airport_entrance-1080x723.jpg"
+    },
+    {
       "category": "Road",
       "title": "Freight boom unlikely in ’27, but no recession either",
       "description": "The current supply-driven recovery will likely continue as signs point to more capacity contraction, according to ATA’s Bob Costello.",
@@ -126,6 +162,15 @@
       "date": "16 Dec 2026",
       "url": "https://gcaptain.com/maersk-and-hapag-lloyd-revamp-gemini-network-as-disruptions-test-reliability",
       "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Nvidia to halt China AI chip shipments?",
+      "description": "On 15th December, Reuters reported that Nvidia had told Chinese customers it was suspending shipments of several AI chips that comply with US export controls Those speaking to Reuters did so on the condition of anonymity and this represents a reversal of fortu",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/nvidia-to-halt-china-ai-chip-shipments",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbridgecargos-former-freighters-spare-parts-donors-or-potential-5.jpg"
     },
     {
       "category": "Aviation",
@@ -161,7 +206,7 @@
       "source": "Supply Chain Dive",
       "date": "16 Dec 2026",
       "url": "https://www.supplychaindive.com/news/how-a-mindset-shift-helped-walgreens-refine-its-micro-fulfillment-strategy/882439",
-      "image": "https://imgproxy.divecdn.com/MTG9zwo9jUWC9AgudPRBpHk_zeUD1cxc21j9fu1Fz2Y/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TdG9yZV9FeHRlcmlvcl9NYW5oYXR0ZW5CY2gtMjd4NTdfcmVzaXplZC5qcGc=.webp"
+      "image": ""
     },
     {
       "category": "Aviation",
@@ -182,6 +227,24 @@
       "image": ""
     },
     {
+      "category": "Aviation",
+      "title": "Infinity 360 Group appoints AVICO as Official Partner and Reseller",
+      "description": "Infinity 360 Group has signed an Official Partner and Reseller Agreement with AVICO UK, bringing its aviation training, behavioural assessment and learning technology solutions to AVICO’s international customer network. The partnership covers the Unity Mentor ",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/infinity-360-avico-official-partner-reseller",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/infinity-360-group-appoints-avico-as-official-partner-1080x810.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "eBL adoption reaches critical juncture says FIT Alliance",
+      "description": "The FIT Alliance, co-founded by BIMCO, DCSA, FIATA, ICC DSI, and Swift, has announced the results of its latest survey on electronic Bills of Lading (eBL). Conducted in partnership with the Digital Supply Chain Institute (DSCI) the 2026 FIT Alliance survey fin",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/ebl-adoption-reaches-critical-says-fit-alliance",
+      "image": "https://aircargoweek.com/wp-content/uploads/2025/10/Page-1-Digital-shutterstock_1416399956-1080x634.jpg"
+    },
+    {
       "category": "Road",
       "title": "US Postal Service rejects trucking safety recommendations after watchdog audit",
       "description": "A U.S. Postal Service watchdog audit found widespread deficiencies in contract trucking oversight, including instances of drivers with invalid credentials. The post US Postal Service rejects trucking safety recommendations after watchdog audit appeared first o",
@@ -189,6 +252,24 @@
       "date": "16 Dec 2026",
       "url": "https://www.freightwaves.com/news/us-postal-service-rejects-trucking-safety-recommendations-after-watchdog-audit",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/4Truck_tractor_audit2026.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Aviation",
+      "title": "Frankfurt Airport cargo volumes take e-commerce hit in November",
+      "description": "Frankfurt Airport (FRA) operated by the Fraport group has attributed declining cargo volumes and movements in November to declining e-commerce volumes. Cargo volumes at Frankfurt Airport declined by 3.4 percent in the reporting month to 180,268 metric tons. Th",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/frankfurt-airport-cargo-volumes-take-e-commerce-hit-in-november",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Page-1-shutterstock_4227387921-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Latin American and Caribbean air traffic falls",
+      "description": "Latin American and Caribbean passenger traffic fell 0.4 percent year-on-year in October 2026 to 38.3 million, driven by a 2 percent decline in domestic traffic, despite 1.5 percent growth in demand. Peru, Panama and the Dominican Republic recorded the stronges",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/latin-american-and-caribbean-air-traffic-falls",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/latin-american-and-caribbean-air-traffic-falls.jpg"
     },
     {
       "category": "Aviation",
@@ -254,6 +335,24 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-122022/136783314.cms"
     },
     {
+      "category": "Aviation",
+      "title": "Dangerous goods compliance exposed by undeclared shipments and training gaps",
+      "description": "The UK has around 10,000 IATA-certified dangerous goods professionals against a potential 220,000 airfreight consignors, highlighting significant gaps in training, compliance and the declaration of hazardous shipments. BADGP warns that lithium battery document",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/dangerous-goods-compliance-exposed-shipments",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbridgecargos-former-freighters-spare-parts-donors-or-potential-6.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "270 tonnes of oversized industrial equipment from Italy to US via LP Aero",
+      "description": "LP Aero, the UK branch and air charter wing of Logistics Plus, has completed the transportation of 18 oversized cooling distribution units (CDUs) from Italy to the United States. The project involved six consecutive dedicated Boeing 747F freighter charter flig",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/270-tonnes-of-oversized-industrial-equipment-from-italy-to-us-via-lp-aero",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/270-tonnes-of-oversized-industrial-equipment-from-italy-1080x810.jpg"
+    },
+    {
       "category": "Rail",
       "title": "Six countries sign declaration to expand Trump Route trade link",
       "description": "The United States, Azerbaijan, Armenia, Kazakhstan, Uzbekistan and Türkiye have signed a declaration to strengthen the Trump Route for International Peace and Prosperity (TRIPP), with a focus on improving trade and transport links between Central Asia, the Sou",
@@ -270,6 +369,15 @@
       "date": "16 Dec 2026",
       "url": "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up",
       "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "TotalEnergies and Sembcorp launch Singapore LNG bunkering venture",
+      "description": "French energy major TotalEnergies and Singapore’s Sembcorp Fuels have agreed to establish a 50:50 joint venture to supply liquefied natural gas (LNG) as a marine fuel in Singapore. The new company, Sembcorp TotalEnergies LNG Bunkering, will deploy an 18,600 cu",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/totalenergies-and-sembcorp-launch-singapore-lng-bunkering-venture",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/TotalEnergies-LNG.jpg"
     },
     {
       "category": "Shipping",
@@ -335,6 +443,15 @@
       "image": ""
     },
     {
+      "category": "Shipping",
+      "title": "Bourbon expands offshore fleet with four PSV acquisitions",
+      "description": "French offshore vessel owner Bourbon has acquired four platform supply vessels (PSVs) and stepped up its vessel reactivation programme as it looks to capitalise on strengthening offshore support demand. The Marseille-based group has purchased two large PSVs, C",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/bourbon-expands-offshore-fleet-with-four-psv-acquisitions",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Eduardo-Rodrigues-Lima-CBO-Wiser.jpg"
+    },
+    {
       "category": "Aviation",
       "title": "Airbus adds second A350F to flight-test campaign",
       "description": "Airbus has expanded the A350F flight-test campaign with the first flight of its second test aircraft, MSN701, which will join MSN700 in supporting the freighter's certification programme. MSN700 completed its maiden flight in September 2026, while MSN701 has n",
@@ -342,6 +459,24 @@
       "date": "16 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/airbus-adds-second-a350f-to-flight-test-campaign-12915342",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/resize-2026-12-16-16-42-29.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Afghanistan’s Untapped Regional Connectivity Potential",
+      "description": "Afghanistan’s aviation market comprises 13 airlines, including two domestic carriers, Ariana Afghan Airlines and Kam Air, alongside 11 foreign operators, supported by a network of 27 airports. Five international airports, led by Kabul, provide the foundation f",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/afghanistans-untapped-connectivity-regional",
+      "image": "https://aircargoweek.com/wp-content/uploads/2025/11/Page-4-shutterstock_2483637095-1-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "India: The epicentre of growth",
+      "description": "India’s expanding trade volumes, particularly in pharmaceuticals and high-value cargo, are creating significant opportunities for GSAs, despite infrastructure and capacity constraints. Group Concorde is prioritising service reliability, digital integration and",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/india-epicentre-of-growth-group-concorde",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Ralph-van-Eijk-Group-Concorde-e1797418291593.jpeg"
     },
     {
       "category": "Aviation",
@@ -369,6 +504,33 @@
       "date": "16 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/brussels-airport-cargo-volumes-rise-93-in-november-12914932",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/david_plas_69049-1-1-2026-12-16-15-14-59.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Splash Crew latest: The men who survived this burning tanker only to be robbed at sea",
+      "description": "Seafarers who escaped a burning LPG carrier in the Strait of Hormuz were subsequently robbed of their possessions, including identity documents, in an extraordinary account of survival featured on Splash Crew today. Survivors of the Tara Gas, attacked twice la",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/splash-crew-latest-the-men-who-survived-this-burning-tanker-only-to-be-robbed-at-sea",
+      "image": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
+      "description": "The Baltic Exchange has won a landmark legal battle with Swiss commodities trading giant Mercuria over its continued publication of a key VLCC freight benchmark following the outbreak of war in the Middle East. London’s High Court on Tuesday dismissed Mercuria",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle",
+      "image": "https://splash247.com/wp-content/uploads/2019/08/High-Court-London.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Global box volumes tipped to top 200m teu this year for first time",
+      "description": "Global container volumes are on course to surpass 200m teu for the first time this year, capping a decade of extraordinary growth, according to Alphaliner. The analyst, citing Container Trades Statistics (CTS), reports that 17.89m teu moved in October, a new m",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/global-box-volumes-tipped-to-top-200m-teu-this-year-for-first-time",
+      "image": "https://splash247.com/wp-content/uploads/2022/06/HMM-Algeciras-24000-teu-Suez-Canal.jpg"
     },
     {
       "category": "Supply Chain",
@@ -443,15 +605,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/fwtv-3q0SAGHWK6Y_0b4969.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Tanker rates on key route hit 3-month low despite attacks",
-      "description": "Daily earnings for very large crude carriers on the Gulf of Oman-to-China route, among the worst hit by recent tanker attacks, plunged to $274,000 on Dec. 14 from a peak of $913,000 in early October.",
-      "source": "Transport Topics",
-      "date": "15 Dec 2026",
-      "url": "https://www.ttnews.com/articles/tanker-rates-key-route-low",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "DAT and Xeneta partner to help shippers benchmark truck and ocean freight",
       "description": "DAT just announced a partnership with Xeneta, the AI-driven ocean and air freight intelligence platform behind the world’s biggest shippers. The post DAT and Xeneta partner to help shippers benchmark truck and ocean freight appeared first on DAT Freight & Anal",
@@ -463,7 +616,7 @@
     {
       "category": "Supply Chain",
       "title": "Toyota taps chief supply chain officer for North America",
-      "description": "Kevin Austin will also serve in the role of chief quality officer and SVP of supply chain when he takes the mantle from Chris Nielson in January.",
+      "description": "Kevin Austin will also serve in the role of chief quality officer and SVP of supply chain when he takes the mantle from Chris Nielsen in January.",
       "source": "Supply Chain Dive",
       "date": "15 Dec 2026",
       "url": "https://www.supplychaindive.com/news/toyota-taps-chief-supply-chain-officer-for-north-america/877267",
@@ -567,159 +720,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/dhl-boosts-kenyaeurope-air-cargo-capacity-12911217",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/dhl-nairobi-liege-connection-2026-12-15-14-29-32.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "DP World Chennai records highest monthly container throughput",
-      "description": "DP World Chennai Container Terminal handled 93,804 twenty-foot equivalent units (TEUs) in October 2026, its highest-ever monthly container throughput. The figure represents a 4.5% month-on-month increase, or 4,061 TEUs more than the 89,743 TEUs handled in Sept",
-      "source": "Indian Transport & Logistics News",
-      "date": "15 Dec 2026",
-      "url": "https://www.itln.in/shipping/dp-world-chennai-records-highest-monthly-container-throughput-12911231",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/dp-world-chennai-approaching-quay-cranes-at-sunset-2026-12-15-14-40-48.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Welspun One leases Nhava Sheva space to Bismarck World",
-      "description": "Welspun One has leased 62,821 sq. ft. of space at Gateway, World Trade Center Nhava Sheva, located within the Jawaharlal Nehru Port Authority (JNPA) Special Economic Zone (SEZ), to integrated logistics company Bismarck World for its Free Trade Warehousing Zone",
-      "source": "Indian Transport & Logistics News",
-      "date": "15 Dec 2026",
-      "url": "https://www.itln.in/shipping/welspun-one-leases-nhava-sheva-space-to-bismarck-world-12910984",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/welspun-one-signs-strategic-partnership-with-bismarck-world-2026-12-15-13-44-32.jpeg"
-    },
-    {
-      "category": "Rail",
-      "title": "Southern Railway adds Chennai-Bengaluru Vande Bharat specials on Dec 15 and 16 after IndiGo cancellations",
-      "description": "Southern Railway will operate Vande Bharat special trains between Chennai and Bengaluru on December 15 and 16. The services aim to accommodate passengers affected by IndiGo flight cancellations, according to a Southern Railway release.",
-      "source": "ET Infra · Railways",
-      "date": "15 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/southern-railway-adds-chennai-bengaluru-vande-bharat-specials-on-dec-15-and-16-after-indigo-cancellations/136751029",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-158764/136751029.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "Karnataka pitches 17 maritime projects worth ₹11,343 crore to attract private investment",
-      "description": "The Karnataka Maritime Board will hold roadshows in four cities in December to showcase opportunities across port infrastructure, shipbuilding, island development, tourism and coastal mobility.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "15 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/karnataka-pitches-17-maritime-projects-worth-11343-crore-to-attract-private-investment/136749868",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-72882/136749868.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "Planned shipping JV between SCI and oil refiners loses steam",
-      "description": "State-run oil companies are now independently eyeing tanker purchases on their own without Shipping Corporation of India’s involvement",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "15 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/planned-shipping-jv-between-sci-and-oil-refiners-loses-steam/136749683",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-680004/136749683.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Northern Railway adds Lucknow-New Delhi special train after IndiGo flight cancellations",
-      "description": "Northern Railway arranged a reserved special train from Lucknow to New Delhi after IndiGo cancellations disrupted passengers’ plans, train 04203 was scheduled to leave Lucknow Monday night and reach New Delhi Tuesday morning.",
-      "source": "ET Infra · Railways",
-      "date": "15 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-adds-lucknow-new-delhi-special-train-after-indigo-flight-cancellations/136747893",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-126166/136747893.cms"
-    },
-    {
-      "category": "Road",
-      "title": "Kodiak Launches Driverless Highway Freight Service",
-      "description": "Trucks are hauling IKEA products daily between Dallas and Houston with nobody in the cab, following a Dec. 5 launch.",
-      "source": "Heavy Duty Trucking",
-      "date": "14 Dec 2026",
-      "url": "https://www.truckinginfo.com/news/kodiak-launches-driverless-highway-freight-service",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261214_Kodiak_Driverless_OnHighway_nrwz73.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "How Autonomous Trucking Advanced in 2026",
-      "description": "Driverless freight operations expanded, fleet agreements grew, and developers tackled inspections, customer facilities, and manufacturing. But deployment remained uneven, with important milestones still ahead.",
-      "source": "Heavy Duty Trucking",
-      "date": "14 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/how-autonomous-trucking-advanced-in-2026",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261214_TrackingtheTrends-HDT_jxad4v.png"
-    },
-    {
-      "category": "Road",
-      "title": "Reefer Report: Rates climb against the season as the load-to-truck ratio eases",
-      "description": "Reefer spot linehaul rates paid to carriers averaged $2.90 per mile last week, minus fuel, up 1.7%, or $0.05 per The post Reefer Report: Rates climb against the season as the load-to-truck ratio eases appeared first on DAT Freight & Analytics - Blog .",
-      "source": "DAT",
-      "date": "14 Dec 2026",
-      "url": "https://www.dat.com/blog/reefer-report-rates-climb-against-the-season-as-the-load-to-truck-ratio-eases",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Flatbed Report: Factory orders are climbing while plants wait on inputs",
-      "description": "Flatbed spot linehaul rates paid to carriers averaged $2.73 per mile last week, minus fuel, up 1.5%, or $0.04 per The post Flatbed Report: Factory orders are climbing while plants wait on inputs appeared first on DAT Freight & Analytics - Blog .",
-      "source": "DAT",
-      "date": "14 Dec 2026",
-      "url": "https://www.dat.com/blog/flatbed-report-factory-orders-are-climbing-while-plants-wait-on-inputs",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Dry Van Report: Spot rates up 15% since Nov. 1, the biggest gain in 10 years",
-      "description": "Dry van spot linehaul rates paid to carriers averaged $2.53 per mile last week, minus fuel, up 3.1%, or $0.08 The post Dry Van Report: Spot rates up 15% since Nov. 1, the biggest gain in 10 years appeared first on DAT Freight & Analytics - Blog .",
-      "source": "DAT",
-      "date": "14 Dec 2026",
-      "url": "https://www.dat.com/blog/dry-van-report-rates-are-up-15-0-since-nov1-the-biggest-gain-in-10-years",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
-      "description": "The snack maker reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
-      "source": "Trucking Dive",
-      "date": "14 Dec 2026",
-      "url": "https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "India-Canada CEPA talks conclude, Tariff cuts to expand trade access",
-      "description": "India and Canada have concluded negotiations for a Comprehensive Economic Partnership Agreement (CEPA), paving the way for expanded market access, investment and cooperation across goods, services and industrial sectors. The negotiations concluded on 12 Decemb",
-      "source": "Indian Transport & Logistics News",
-      "date": "14 Dec 2026",
-      "url": "https://www.itln.in/trade/india-canada-cepa-talks-conclude-tariff-cuts-to-expand-trade-access-12908963",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/india-canada-cepa-2026-12-14-19-43-09.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Philippine Airlines to resume India operations",
-      "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
-      "source": "Indian Transport & Logistics News",
-      "date": "14 Dec 2026",
-      "url": "https://www.itln.in/aviation/philippine-airlines-to-resume-india-operations-12907630",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-17-36-05.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "Central Railway recovers ₹100 crore in fines from 14 lakh ticketless travellers in Mumbai",
-      "description": "The figures, covering April 1 to December 12, 2026, highlight the scale of ticketless travel on the suburban network and the impact of intensified ticket-checking drives conducted daily across the division.",
-      "source": "ET Infra · Railways",
-      "date": "14 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-recovers-100-crore-in-fines-from-14-lakh-ticketless-travellers-in-mumbai/136724789",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-174208/136724789.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Northern Railway to run special train between Delhi-Katra to manage year-end rush",
-      "description": "Train No. 04081 (New Delhi-Katra) will operate five trips between December 18 and January 1, 2027, departing every Friday and Monday at 11:45 pm and reaching Katra at noon the following day, a railway spokesman said.",
-      "source": "ET Infra · Railways",
-      "date": "14 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-to-run-special-train-between-delhi-katra-to-manage-year-end-rush/136722758",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-296666/136722758.cms"
-    },
-    {
-      "category": "Road",
-      "title": "What’s Next for AI Truck Cameras? With Chris Cabrera [Podcast]",
-      "description": "Artificial intelligence is moving fast. Listen to Lytx's Chris Cabrera and HDT's Deb Lockridge discuss the latest developments and trends in camera-based safety technology.",
-      "source": "Heavy Duty Trucking",
-      "date": "11 Dec 2026",
-      "url": "https://www.truckinginfo.com/podcasts/whats-next-for-ai-truck-cameras-with-chris-cabrera-podcast",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-December-HDT-Talks-Trucking-Lytx-Cabrera_tzabek.png"
     }
   ]
 }
