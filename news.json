@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-16T13:39:11.463301+00:00",
+  "updated_at": "2026-12-16T14:15:05.327990+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "EFW secures EASA approval for additional A321 freighter fuel tanks",
+      "description": "EFW (Elbe Flugzeugwerke) has received approval from the European Union Aviation Safety Agency (EASA) to install up to two additional fuel tanks on Airbus A321 freighter aircraft, increasing the range of its A321 passenger-to-freighter (P2F) aircraft by more th",
+      "source": "The STAT Trade Times",
+      "date": "16 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/efw-secures-easa-approval-for-additional-a321-freighter-fuel-tanks-12915988",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/efw-2026-12-16-19-26-58.webp"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Interroll starts domestic production of RollerDrive and Drum Motors in Bengaluru",
+      "description": "Interroll has started domestic production of Industrial Rollers, RollerDrive and Drum Motors at its manufacturing facility in Bengaluru, India, allowing customers in the Indian market to source these products locally instead of relying on imports. Interroll Gr",
+      "source": "Indian Transport & Logistics News",
+      "date": "16 Dec 2026",
+      "url": "https://www.itln.in/logistics/interroll-starts-domestic-production-of-rollerdrive-and-drum-motors-in-bengaluru-12915960",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/mc-s-narrow-belt-sorter-1-2026-12-16-19-13-01.webp"
+    },
     {
       "category": "Shipping",
       "title": "Gemini 2027 strategy cuts port calls to hit reliability target",
@@ -18,6 +36,15 @@
       "date": "16 Dec 2026",
       "url": "https://www.itln.in/shipping/voc-port-expands-dpe-and-dpd-facilities-to-speed-up-cargo-clearance-12915829",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/whatsapp-image-2026-2026-12-16-18-56-31.jpeg"
+    },
+    {
+      "category": "Road",
+      "title": "Feds arrest four in alleged $3.4M cargo theft scheme involving $10K demand",
+      "description": "A co-conspirator claimed a truck broke down in Florida while $1.72 million in stolen vape products sat inside California warehouses. The post Feds arrest four in alleged $3.4M cargo theft scheme involving $10K demand appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "16 Dec 2026",
+      "url": "https://www.freightwaves.com/news/feds-arrest-four-in-alleged-3-4m-cargo-theft-scheme-involving-10k-demand",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/warehouse_cargo_theft_1200x628-1.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Supply Chain",
@@ -452,15 +479,6 @@
       "image": ""
     },
     {
-      "category": "Road",
-      "title": "SONAR PPI Outlook Rises to 79 on Tightening Truckload Capacity",
-      "description": "Spot rates held at $3.78 a mile, within $0.02 of the all-time daily high of $3.80 set on July 5, while the rejection rate climbed to 14.18%—its highest since late September—and the spot-to-contract spread held firmly positive at $0.17 a mile in the weekly seri",
-      "source": "FreightWaves",
-      "date": "15 Dec 2026",
-      "url": "https://www.freightwaves.com/news/sonar-ppi-outlook-rises-to-79-on-tightening-truckload-capacity",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/10/13/SONAR-PPI-Header-1200x628-1.png?w=300&h=300&crop=1"
-    },
-    {
       "category": "Shipping",
       "title": "Long Beach port set to surge past 10M containers in 2026",
       "description": "Read the original report from the publisher.",
@@ -668,15 +686,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-126166/136747893.cms"
     },
     {
-      "category": "Aviation",
-      "title": "FedEx and Vietnam Airlines explore cargo partnership",
-      "description": "FedEx and Vietnam Airlines have signed a non-binding Memorandum of Understanding (MoU) to explore opportunities to strengthen Vietnam’s cargo and logistics infrastructure, including the potential development of express cargo terminal services. The agreement pr",
-      "source": "The STAT Trade Times",
-      "date": "15 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/fedex-and-vietnam-airlines-explore-cargo-partnership-12910061",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/download-2026-12-15-10-31-35.webp"
-    },
-    {
       "category": "Road",
       "title": "Kodiak Launches Driverless Highway Freight Service",
       "description": "Trucks are hauling IKEA products daily between Dallas and Houston with nobody in the cab, following a Dec. 5 launch.",
@@ -710,15 +719,6 @@
       "source": "Land Line",
       "date": "14 Dec 2026",
       "url": "https://landline.media/double-brokering-nearly-400-million-verdict-rock-tql",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Flatbed Report: Factory orders are climbing while plants wait on inputs",
-      "description": "Flatbed spot linehaul rates paid to carriers averaged $2.73 per mile last week, minus fuel, up 1.5%, or $0.04 per The post Flatbed Report: Factory orders are climbing while plants wait on inputs appeared first on DAT Freight & Analytics - Blog .",
-      "source": "DAT",
-      "date": "14 Dec 2026",
-      "url": "https://www.dat.com/blog/flatbed-report-factory-orders-are-climbing-while-plants-wait-on-inputs",
       "image": ""
     }
   ]
