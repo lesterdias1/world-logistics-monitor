@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-16T18:17:22.807954+00:00",
+  "updated_at": "2026-12-16T19:01:07.262964+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "UK Vows to Keep Smyrtos Detained to Raise Cost of Russian Oil Trade",
+      "description": "Britain will continue holding the shadow fleet tanker Smyrtos, Transport Secretary Heidi Alexander said, estimating that six months of detention have cost its owners £24 million in lost earnings. In a written...",
+      "source": "gCaptain",
+      "date": "16 Dec 2026",
+      "url": "https://gcaptain.com/uk-vows-to-keep-smyrtos-detained-to-raise-cost-of-russian-oil-trade",
+      "image": ""
+    },
     {
       "category": "Road",
       "title": "Stolen truck leads police to $200 million in Nvidia chips",
@@ -8,6 +17,51 @@
       "source": "Transport Topics",
       "date": "16 Dec 2026",
       "url": "https://www.ttnews.com/articles/police-nvidia-chips-stolen-truck",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Rush Enterprises targets growth through AI, aftermarket",
+      "description": "Heading into 2027, the company is contending with an uneven freight market and uncertainty over upcoming emissions rules that cloud the outlook for truck sales.",
+      "source": "Transport Topics",
+      "date": "16 Dec 2026",
+      "url": "https://www.ttnews.com/articles/rush-targets-ai-growth-2027",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Oil shipments defy Iran attacks near Strait of Hormuz",
+      "description": "Iran launched a broad attack on merchant shipping in the Middle East, though oil flows from the region remain robust despite increased targeting of ship-to-ship transfers.",
+      "source": "Transport Topics",
+      "date": "16 Dec 2026",
+      "url": "https://www.ttnews.com/articles/oil-shipments-defy-iran-attacks",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "U.S. Center for Maritime Innovation Convenes Regulators and Stakeholders to Derisk Approval Pathways for Maritime Advanced Nuclear Applications",
+      "description": "From November 17–19, the Maritime Administration through the U.S. Center for Maritime Innovation (USCMI) held an Interactive Exercise to Derisk Regulatory Approval Pathways for Maritime Advanced Nuclear Applications. The three-day event...",
+      "source": "gCaptain",
+      "date": "16 Dec 2026",
+      "url": "https://gcaptain.com/u-s-center-for-maritime-innovation-convenes-regulators-and-stakeholders-to-derisk-approval-pathways-for-maritime-advanced-nuclear-applications",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+      "description": "A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations (UKMTO) said. UKMTO said a verified...",
+      "source": "gCaptain",
+      "date": "16 Dec 2026",
+      "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "TotalEnergies, Sembcorp Plan Singapore LNG Bunkering Venture With New Vessel",
+      "description": "TotalEnergies and Sembcorp Fuels have agreed to establish a 50:50 LNG bunkering joint venture in Singapore, with a new 18,600-cubic-meter bunker vessel scheduled to begin operating in January 2027. The...",
+      "source": "gCaptain",
+      "date": "16 Dec 2026",
+      "url": "https://gcaptain.com/totalenergies-sembcorp-plan-singapore-lng-bunkering-venture-with-new-vessel",
       "image": ""
     },
     {
@@ -479,15 +533,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/2Arizona-DPS.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Exclusive: Panama Canal Sells Out Long-Term Slots Through Early April as Drought Risks Mount",
-      "description": "The Panama Canal has sold all 558 transit slots offered through its long-term allocation programs for January 3 through April 3, 2027, an ACP official told gCaptain, as shipping companies secure access ahead of a dry season complicated by a powerful El Niño.",
-      "source": "gCaptain",
-      "date": "15 Dec 2026",
-      "url": "https://gcaptain.com/exclusive-panama-canal-sells-out-long-term-slots-through-early-april-as-drought-risks-mount",
-      "image": ""
-    },
-    {
       "category": "Road",
       "title": "Holiday Capacity Squeeze: Tender Rejections Hit 4-Year Highs",
       "description": "Holiday tender rejections are starting from the highest baseline in four years, signaling a severe capacity squeeze for shippers and rising spot rates. Watch the full market breakdown to protect your freight strategy before the end of the year. Show: FW Today ",
@@ -522,15 +567,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.freightwaves.com/news/diesel-drops-7-weeks-straight-what-it-means",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/fwtv-1BP4vzpe7VQ.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Judge Rejects Mercuria’s Tanker Rate Challenge Despite Flaws in Baltic Benchmark",
-      "description": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate in the wake of the Iran war, even as a London judge rebuked senior executives at the benchmark’s publisher over their handling of a rate they knew to be out of touch",
-      "source": "gCaptain",
-      "date": "15 Dec 2026",
-      "url": "https://gcaptain.com/judge-rejects-mercurias-tanker-rate-challenge-despite-flaws-in-baltic-benchmark",
-      "image": ""
     },
     {
       "category": "Shipping",
@@ -684,42 +720,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.itln.in/shipping/dp-world-chennai-records-highest-monthly-container-throughput-12911231",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/dp-world-chennai-approaching-quay-cranes-at-sunset-2026-12-15-14-40-48.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Welspun One leases Nhava Sheva space to Bismarck World",
-      "description": "Welspun One has leased 62,821 sq. ft. of space at Gateway, World Trade Center Nhava Sheva, located within the Jawaharlal Nehru Port Authority (JNPA) Special Economic Zone (SEZ), to integrated logistics company Bismarck World for its Free Trade Warehousing Zone",
-      "source": "Indian Transport & Logistics News",
-      "date": "15 Dec 2026",
-      "url": "https://www.itln.in/shipping/welspun-one-leases-nhava-sheva-space-to-bismarck-world-12910984",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/welspun-one-signs-strategic-partnership-with-bismarck-world-2026-12-15-13-44-32.jpeg"
-    },
-    {
-      "category": "Rail",
-      "title": "Southern Railway adds Chennai-Bengaluru Vande Bharat specials on Dec 15 and 16 after IndiGo cancellations",
-      "description": "Southern Railway will operate Vande Bharat special trains between Chennai and Bengaluru on December 15 and 16. The services aim to accommodate passengers affected by IndiGo flight cancellations, according to a Southern Railway release.",
-      "source": "ET Infra · Railways",
-      "date": "15 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/southern-railway-adds-chennai-bengaluru-vande-bharat-specials-on-dec-15-and-16-after-indigo-cancellations/136751029",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-158764/136751029.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "Karnataka pitches 17 maritime projects worth ₹11,343 crore to attract private investment",
-      "description": "The Karnataka Maritime Board will hold roadshows in four cities in December to showcase opportunities across port infrastructure, shipbuilding, island development, tourism and coastal mobility.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "15 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/karnataka-pitches-17-maritime-projects-worth-11343-crore-to-attract-private-investment/136749868",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-72882/136749868.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "Planned shipping JV between SCI and oil refiners loses steam",
-      "description": "State-run oil companies are now independently eyeing tanker purchases on their own without Shipping Corporation of India’s involvement",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "15 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/planned-shipping-jv-between-sci-and-oil-refiners-loses-steam/136749683",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-680004/136749683.cms"
     }
   ]
 }
