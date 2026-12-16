@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-16T17:44:39.833103+00:00",
+  "updated_at": "2026-12-16T18:17:22.807954+00:00",
   "articles": [
-    {
-      "category": "Shipping",
-      "title": "DP World Adds Four Methanol Dual-Fuel Feeders to European Network",
-      "description": "DP World has deployed four methanol dual-fuel container ships across its European shipping network, adding a combined 5,000 TEU of capacity to regional services in Northern Europe and the Mediterranean....",
-      "source": "gCaptain",
-      "date": "16 Dec 2026",
-      "url": "https://gcaptain.com/dp-world-adds-four-methanol-dual-fuel-feeders-to-european-network",
-      "image": ""
-    },
     {
       "category": "Road",
       "title": "Stolen truck leads police to $200 million in Nvidia chips",
@@ -17,6 +8,15 @@
       "source": "Transport Topics",
       "date": "16 Dec 2026",
       "url": "https://www.ttnews.com/articles/police-nvidia-chips-stolen-truck",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "DP World Adds Four Methanol Dual-Fuel Feeders to European Network",
+      "description": "DP World has deployed four methanol dual-fuel container ships across its European shipping network, adding a combined 5,000 TEU of capacity to regional services in Northern Europe and the Mediterranean....",
+      "source": "gCaptain",
+      "date": "16 Dec 2026",
+      "url": "https://gcaptain.com/dp-world-adds-four-methanol-dual-fuel-feeders-to-european-network",
       "image": ""
     },
     {
