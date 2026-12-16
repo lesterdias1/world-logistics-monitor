@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-16T19:01:07.262964+00:00",
+  "updated_at": "2026-12-16T19:47:51.647774+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Florida truck broker sentenced to prison for $1M no-show USPS jobs",
+      "description": "A truck broker is headed to prison for a wire fraud and money laundering scheme against the U.S. Postal Service. The post Florida truck broker sentenced to prison for $1M no-show USPS jobs appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "16 Dec 2026",
+      "url": "https://www.freightwaves.com/news/florida-truck-broker-sentenced-to-prison-for-1m-no-show-usps-jobs",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/USPS-truck-fraud_1.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Shipping",
       "title": "UK Vows to Keep Smyrtos Detained to Raise Cost of Russian Oil Trade",
@@ -560,15 +569,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/fwtv-AtKqAAxujyY.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Road",
-      "title": "Diesel Drops 7 Weeks Straight: What It Means",
-      "description": "Diesel prices just posted their seventh consecutive weekly drop, falling below $5.05. FreightWaves’ John Kingston breaks down what seven straight weeks of double-digit declines mean for fleets, fuel surcharges, and the broader supply chain outlook. Show: FW To",
-      "source": "FreightWaves",
-      "date": "15 Dec 2026",
-      "url": "https://www.freightwaves.com/news/diesel-drops-7-weeks-straight-what-it-means",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/fwtv-1BP4vzpe7VQ.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Shipping",
       "title": "Tanker rates on key route hit 3-month low despite attacks",
       "description": "Daily earnings for very large crude carriers on the Gulf of Oman-to-China route, among the worst hit by recent tanker attacks, plunged to $274,000 on Dec. 14 from a peak of $913,000 in early October.",
@@ -630,15 +630,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.supplychaindive.com/news/helly-hansen-to-close-washington-distribution-center/877159",
       "image": "https://imgproxy.divecdn.com/TOzaClVhoriZt_37f0fRLCUZS4fmt3q3xIww72cnRxw/g:nowe:0:210/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9fQzVBODU0MV8xLmpwZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Thieves increasingly target trucks carrying AI, crypto gear",
-      "description": "Trucking companies are deploying enhanced tracking, AI-enabled cameras and stricter driver verification as sophisticated cargo theft schemes challenge law enforcement.",
-      "source": "Transport Topics",
-      "date": "15 Dec 2026",
-      "url": "https://www.ttnews.com/articles/trucking-ai-hardware-thefts",
-      "image": ""
     },
     {
       "category": "Shipping",
@@ -720,6 +711,15 @@
       "date": "15 Dec 2026",
       "url": "https://www.itln.in/shipping/dp-world-chennai-records-highest-monthly-container-throughput-12911231",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/dp-world-chennai-approaching-quay-cranes-at-sunset-2026-12-15-14-40-48.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Welspun One leases Nhava Sheva space to Bismarck World",
+      "description": "Welspun One has leased 62,821 sq. ft. of space at Gateway, World Trade Center Nhava Sheva, located within the Jawaharlal Nehru Port Authority (JNPA) Special Economic Zone (SEZ), to integrated logistics company Bismarck World for its Free Trade Warehousing Zone",
+      "source": "Indian Transport & Logistics News",
+      "date": "15 Dec 2026",
+      "url": "https://www.itln.in/shipping/welspun-one-leases-nhava-sheva-space-to-bismarck-world-12910984",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/15/welspun-one-signs-strategic-partnership-with-bismarck-world-2026-12-15-13-44-32.jpeg"
     }
   ]
 }
