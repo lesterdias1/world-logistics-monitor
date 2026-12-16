@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-16T09:35:35.682671+00:00",
+  "updated_at": "2026-12-16T10:30:53.990509+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Hawaiian Air Cargo flies 200 animals to safety after hurricane",
+      "description": "Hawaiian Air Cargo has transported more than 200 animals from Kauaʻi to mainland US cities over the past 40 days, supporting efforts to ease overcrowding at the Kauaʻi Humane Society (KHS) following Hurricane Lowell in September. The animals were flown from Lī",
+      "source": "The STAT Trade Times",
+      "date": "16 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-12915002",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/hac-cat_111226-2026-12-16-15-28-02.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Sical Logistics secures Rs 1.15 billion coal handling contract",
+      "description": "Sical Logistics has secured a contract worth Rs 1.15 billion from Mahanadi Coalfield Limited (MCL) for the hiring of pay loaders and tippers for the mechanical transfer of coal at Bharatpur Open Cast Project (OCP) in Bharatpur Area, Odisha. The company receive",
+      "source": "Indian Transport & Logistics News",
+      "date": "16 Dec 2026",
+      "url": "https://www.itln.in/logistics/sical-logistics-secures-rs-115-billion-coal-handling-contract-12914607",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/sicslide11900-2026-12-16-15-32-20.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "AP Moller Capital completes Globex Investissement majority stake acquisition",
+      "description": "AP Moller Capital has announced that the AP Moller Capital – Emerging Markets Infrastructure Fund II and APM Capital Morocco Fund (the Funds) have completed their acquisition of a majority stake in Globex Investissement (Globex). Globex is the Moroccan logisti",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/ap-moller-capital-completes-globex-investissement-majority-stake-acquisition",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/03/Page-10-shutterstock_2724108591.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Brussels Airport cargo volumes rise 9.3% in November",
+      "description": "Brussels Airport handled 75,500 tonnes of cargo in November, representing a 9.3% increase compared with the same month last year, supported by growth in both flown and trucked cargo. Flown cargo volumes rose by 9%, while trucked cargo increased by 10%. Growth ",
+      "source": "The STAT Trade Times",
+      "date": "16 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/brussels-airport-cargo-volumes-rise-93-in-november-12914932",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/david_plas_69049-1-1-2026-12-16-15-14-59.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Splash Crew latest: The men who survived this burning tanker only to be robbed at sea",
+      "description": "Seafarers who escaped a burning LPG carrier in the Strait of Hormuz were subsequently robbed of their possessions, including identity documents, in an extraordinary account of survival featured on Splash Crew today. Survivors of the Tara Gas, attacked twice la",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/splash-crew-latest-the-men-who-survived-this-burning-tanker-only-to-be-robbed-at-sea",
+      "image": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg"
+    },
     {
       "category": "Aviation",
       "title": "Kazakhstan’s Transit Cargo Volumes Rise",
@@ -18,6 +63,33 @@
       "date": "16 Dec 2026",
       "url": "https://aircargoweek.com/air-cargo-rates-rise-demand-growth-slows-xeneta",
       "image": "https://aircargoweek.com/wp-content/uploads/2024/09/Page-10-Other-iStock-474834615-scaled-1-768x512.jpg.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
+      "description": "The Baltic Exchange has won a landmark legal battle with Swiss commodities trading giant Mercuria over its continued publication of a key VLCC freight benchmark following the outbreak of war in the Middle East. London’s High Court on Tuesday dismissed Mercuria",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle",
+      "image": "https://splash247.com/wp-content/uploads/2019/08/High-Court-London.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Global box volumes tipped to top 200m teu this year for first time",
+      "description": "Global container volumes are on course to surpass 200m teu for the first time this year, capping a decade of extraordinary growth, according to Alphaliner. The analyst, citing Container Trades Statistics (CTS), reports that 17.89m teu moved in October, a new m",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/global-box-volumes-tipped-to-top-200m-teu-this-year-for-first-time",
+      "image": "https://splash247.com/wp-content/uploads/2022/06/HMM-Algeciras-24000-teu-Suez-Canal.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Investigation exposes industrial-scale AIS fraud",
+      "description": "An investigation into tanker movements has exposed the industrial scale of AIS manipulation, with hundreds of ships broadcasting fabricated voyages, anchoring in fictitious locations and even assuming the identities of vessels scrapped years ago. Environmental",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/investigation-exposes-industrial-scale-ais-fraud",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/S-Prosper.jpg"
     },
     {
       "category": "Supply Chain",
@@ -38,6 +110,24 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-55384/136781498.cms"
     },
     {
+      "category": "Shipping",
+      "title": "Shipping battered by fresh wave of Middle East attacks",
+      "description": "A tanker has been struck by drones off Iraq’s principal oil export hub as further attacks on merchant shipping in the Strait of Hormuz emerge and suspected pirates stage another boarding in the Gulf of Aden. The 2003-built, 49,511 dwt Pure Point was attacked o",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/shipping-battered-by-fresh-wave-of-middle-east-attacks",
+      "image": "https://splash247.com/wp-content/uploads/2026/05/CentCom.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Sudan revives national shipping line after nine-year hiatus",
+      "description": "Sudan is returning to shipowning after a nine-year absence, with the country completing the legal transfer of its first vessel to the resurrected state-owned Sudan Shipping Line. The Arkaweet, a 1994-built tug, acquired under a deal announced in June, will for",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/sudan-revives-national-shipping-line-after-nine-year-hiatus",
+      "image": "https://splash247.com/wp-content/uploads/2025/05/Sudan-US-embassy.jpg"
+    },
+    {
       "category": "Supply Chain",
       "title": "M&A radar: Trimble, OTR Solutions…",
       "description": "Nasdaq-listed Trimble yesterday announced definitive agreements to sell its entire transportation & logistics unit in two separate transactions for a combined $2.2bn in cash – Advent International and Generation Investment Management will acquire its Transpore",
@@ -47,6 +137,15 @@
       "image": ""
     },
     {
+      "category": "Shipping",
+      "title": "COSCO and CNOOC venture picks GSI for $154m tanker pair",
+      "description": "Shanghai Beihai Shipping, the tanker venture backed by Chinese state-owned heavyweights CNOOC and Cosco, has selected Guangzhou Shipyard International (GSI) to build two LNG dual-fuel tankers in a deal worth RMB1.03bn ($154m). The CSSC-controlled shipbuilder e",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/cosco-and-cnooc-venture-picks-gsi-for-154m-tanker-pair",
+      "image": "https://splash247.com/wp-content/uploads/2023/08/GSI.jpg"
+    },
+    {
       "category": "Aviation",
       "title": "Atlas, Vietnam Airlines explore cargo tie-up",
       "description": "Atlas Air Worldwide and Vietnam Airlines have signed a memorandum of understanding (MoU) to explore strategic cooperation across aircraft operations, fleet development and air cargo services. Vietnam’s General Secretary of the Communist Party and President, To",
@@ -54,6 +153,15 @@
       "date": "16 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/atlas-vietnam-airlines-explore-cargo-tie-up-12913351",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/img_9605-768x494-2026-12-16-10-29-59.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Women gain ground on pay but lose ground in the boardroom",
+      "description": "New gender pay gap research from Spinnaker reveals encouraging signs of progress on pay equity, yet women remain significantly underrepresented in maritime leadership roles across the globe. Daryna Rozum, a maritime gender pay specialist at Spinnaker, reports.",
+      "source": "Splash247",
+      "date": "16 Dec 2026",
+      "url": "https://splash247.com/women-gain-ground-on-pay-but-lose-ground-in-the-boardroom",
+      "image": "https://splash247.com/wp-content/uploads/2019/02/Boardroom-e1648726227850.jpg"
     },
     {
       "category": "Supply Chain",
@@ -408,15 +516,6 @@
     },
     {
       "category": "Aviation",
-      "title": "Royal Air Maroc almost doubles tonnage on Beijing-Casablanca lane",
-      "description": "Royal Air Maroc has reported that it has almost doubled tonnage on its direct Beijing-Casablanca service, first introduced in early 2025. This year, the airline trimmed 2 hours off the flight time and recently added a fourth weekly flight to the routing, signi",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/royal-air-maroc-almost-doubles-tonnage-on-beijing-casablanca-lane",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/08/Royal-Air-Maroc-premieres-Casablanca–Los-Angeles-service-copy.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "GAC China boosts Royal Air Maroc cargo volumes",
       "description": "ECS Group subsidiary Globe Air Cargo China (GAC China) has nearly doubled the cargo tonnage carried on Royal Air Maroc’s direct Beijing–Casablanca service since its launch in early 2025. The increase follows improvements to the route, including a two-hour redu",
       "source": "The STAT Trade Times",
@@ -515,6 +614,15 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-680004/136749683.cms"
     },
     {
+      "category": "Aviation",
+      "title": "TIACA Reflects on a Year of Industry Resilience and Sets Priorities for 2027",
+      "description": "Roos Bakker highlights collaboration, sustainability, digital transformation and workforce development as key drivers of the global air cargo industry’s future, with Singapore and Abu Dhabi set to host major TIACA […]",
+      "source": "Cargo Newswire",
+      "date": "15 Dec 2026",
+      "url": "https://cargonewswire.com/tiaca-reflects-on-a-year-of-industry-resilience-and-sets-priorities-for-2027",
+      "image": ""
+    },
+    {
       "category": "Rail",
       "title": "Northern Railway adds Lucknow-New Delhi special train after IndiGo flight cancellations",
       "description": "Northern Railway arranged a reserved special train from Lucknow to New Delhi after IndiGo cancellations disrupted passengers’ plans, train 04203 was scheduled to leave Lucknow Monday night and reach New Delhi Tuesday morning.",
@@ -579,6 +687,15 @@
     },
     {
       "category": "Road",
+      "title": "Double brokering, nearly $400 million verdict rock TQL",
+      "description": "Two massive verdicts involving freight brokers have resulted in roughly $1 billion in damages. The latest comes with a double-brokering twist.",
+      "source": "Land Line",
+      "date": "14 Dec 2026",
+      "url": "https://landline.media/double-brokering-nearly-400-million-verdict-rock-tql",
+      "image": ""
+    },
+    {
+      "category": "Road",
       "title": "Flatbed Report: Factory orders are climbing while plants wait on inputs",
       "description": "Flatbed spot linehaul rates paid to carriers averaged $2.73 per mile last week, minus fuel, up 1.5%, or $0.04 per The post Flatbed Report: Factory orders are climbing while plants wait on inputs appeared first on DAT Freight & Analytics - Blog .",
       "source": "DAT",
@@ -603,123 +720,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.ttnews.com/articles/federal-efforts-cdl-fraud",
       "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
-      "description": "The snack maker reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
-      "source": "Trucking Dive",
-      "date": "14 Dec 2026",
-      "url": "https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Global GSA Group renews Turkish Cargo deals across Benelux",
-      "description": "Global GSA Group has retained its Turkish Cargo representation contract in the Netherlands and secured a three-year renewal of its Belgian contract, which also covers Luxembourg, extending its longstanding partnerships across the Benelux region. The Dutch part",
-      "source": "The STAT Trade Times",
-      "date": "14 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/global-gsa-group-renews-turkish-cargo-deals-across-benelux-12908965",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/global-gsa-group-extends-turkish-cargo-partnerships-in-the-benelux-2026-12-14-19-39-27.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "India-Canada CEPA talks conclude, Tariff cuts to expand trade access",
-      "description": "India and Canada have concluded negotiations for a Comprehensive Economic Partnership Agreement (CEPA), paving the way for expanded market access, investment and cooperation across goods, services and industrial sectors. The negotiations concluded on 12 Decemb",
-      "source": "Indian Transport & Logistics News",
-      "date": "14 Dec 2026",
-      "url": "https://www.itln.in/trade/india-canada-cepa-talks-conclude-tariff-cuts-to-expand-trade-access-12908963",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/india-canada-cepa-2026-12-14-19-43-09.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "House passes bill to map critical supply chain risks",
-      "description": "The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.",
-      "source": "Supply Chain Dive",
-      "date": "14 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044",
-      "image": "https://imgproxy.divecdn.com/DAzdM5U0RbmurXsIiWajrfadmeYPB5qVjDuOqI8KJJg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg0OTU5NTg5X0kwN1hOTjcuanBn.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "Philippine Airlines to resume India operations",
-      "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
-      "source": "Indian Transport & Logistics News",
-      "date": "14 Dec 2026",
-      "url": "https://www.itln.in/aviation/philippine-airlines-to-resume-india-operations-12907630",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-17-36-05.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Oman Air and Astral Aviation sign deal on Oman-Africa air cargo links",
-      "description": "Oman Air has signed a Memorandum of Understanding (MoU) with Astral Aviation, a leading Kenyan cargo airline, to strengthen air cargo connectivity between Oman and Africa. The partnership also aims to explore new opportunities for commercial cooperation. The a",
-      "source": "The STAT Trade Times",
-      "date": "14 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/oman-air-and-astral-aviation-sign-deal-on-oman-africa-air-cargo-links-12907537",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/oman-air-and-astral-aviation-mou-scaled-2026-12-14-17-07-58.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "Central Railway recovers ₹100 crore in fines from 14 lakh ticketless travellers in Mumbai",
-      "description": "The figures, covering April 1 to December 12, 2026, highlight the scale of ticketless travel on the suburban network and the impact of intensified ticket-checking drives conducted daily across the division.",
-      "source": "ET Infra · Railways",
-      "date": "14 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-recovers-100-crore-in-fines-from-14-lakh-ticketless-travellers-in-mumbai/136724789",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-174208/136724789.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Northern Railway to run special train between Delhi-Katra to manage year-end rush",
-      "description": "Train No. 04081 (New Delhi-Katra) will operate five trips between December 18 and January 1, 2027, departing every Friday and Monday at 11:45 pm and reaching Katra at noon the following day, a railway spokesman said.",
-      "source": "ET Infra · Railways",
-      "date": "14 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-to-run-special-train-between-delhi-katra-to-manage-year-end-rush/136722758",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-296666/136722758.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "Philippine Airlines resumes India flights",
-      "description": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating add",
-      "source": "The STAT Trade Times",
-      "date": "14 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/philippine-airlines-resumes-india-flights-12906759",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/14341577-7e21-4ad1-8060-fba65538c0fd-2026-12-14-13-48-11.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Afcom expands India network with new Ahmedabad-Dubai service",
-      "description": "Afcom Holdings has launched a twice-weekly freighter service connecting Ahmedabad Airport with Dubai World Central (DWC), expanding its international air cargo network and strengthening connectivity between India and the UAE. Raveesh Mohan Vashistha, Chief Car",
-      "source": "The STAT Trade Times",
-      "date": "14 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/afcom-expands-india-network-with-new-ahmedabad-dubai-service-12906519",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/1797015670237-2026-12-14-12-46-04.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Afcom launches twice-weekly freighter service between Ahmedabad and Dubai",
-      "description": "Afcom Holdings has launched a twice-weekly freighter service connecting Ahmedabad Airport with Dubai World Central (DWC), expanding its international air cargo network and strengthening connectivity between India and the UAE. Raveesh Mohan Vashistha, chief car",
-      "source": "Indian Transport & Logistics News",
-      "date": "14 Dec 2026",
-      "url": "https://www.itln.in/aviation/afcom-launches-twice-weekly-freighter-service-between-ahmedabad-and-dubai-12906462",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/1797015670237-2026-12-14-12-30-12.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "EU backs three Alang Ship Recycling facilities for approved list",
-      "description": "India has moved closer to gaining access to the European ship recycling market after EU member states backed the inclusion of three facilities at Alang-Sosiya in Gujarat in the European List of Approved Ship Recycling Facilities. The proposed inclusion covers ",
-      "source": "Indian Transport & Logistics News",
-      "date": "14 Dec 2026",
-      "url": "https://www.itln.in/shipping/eu-backs-three-alang-ship-recycling-facilities-for-approved-list-12906169",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/ship-recyling-yard-2026-12-14-11-06-08.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "Vijayawada Railway Station bags Sarvottam Station Shield",
-      "description": "Vijayawada railway station has received the Sarvottam Station Shield at the 2026 rail service awards, with the honour to be presented in Jaipur on Saturday.",
-      "source": "ET Infra · Railways",
-      "date": "12 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/vijayawada-railway-station-bags-sarvottam-station-shield/136676120",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-984636/136676120.cms"
     }
   ]
 }
