@@ -104,3 +104,7 @@
 .status-corroborated{background:#e7eff2;color:#496879}
 .status-official{background:#e6f0e9;color:#37634f}
 @media(max-width:650px){.verification-heading{display:block}.verification-policy{display:inline-block;margin-top:12px}.verification-levels{grid-template-columns:1fr}.verification-desk{padding:16px}}
+
+.historical-data-warning{margin-top:14px;padding:12px 14px;border-left:3px solid #b78335;background:#f7f1e7;color:#6d522b;font-size:12px;line-height:1.6}
+.historical-data-warning[hidden]{display:none}
+.historical-data-warning strong{display:block;margin-bottom:3px;color:#59411f;font-size:11px;letter-spacing:.06em;text-transform:uppercase}

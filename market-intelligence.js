@@ -121,12 +121,12 @@ async function loadExternalMarketData(){
   if(!moveRows.length){movesEl.textContent="No rate-movement data is currently available.";return}
   const table=document.createElement("table");table.className="rate-table";
   const thead=document.createElement("thead"),tr=document.createElement("tr");
-  ["Trade lane","Benchmark rate","Weekly change","Data date"].forEach(x=>{const th=document.createElement("th");th.textContent=x;tr.append(th)});
+  ["Trade lane","Latest benchmark","Change","Comparison period"].forEach(x=>{const th=document.createElement("th");th.textContent=x;tr.append(th)});
   thead.append(tr);table.append(thead);
   const tbody=document.createElement("tbody");
   moveRows.slice(0,10).forEach(item=>{
    const r=document.createElement("tr");
-   [safe(item.name||item.lane),item.latest_usd===undefined?"Not available":"US$"+fmt(item.latest_usd),safe(item.pct_change)=== "Not available"?"Not available":(item.pct_change>0?"+":"")+fmt(item.pct_change)+"%",safe(item.latest_date)].forEach(v=>{const td=document.createElement("td");td.textContent=v;r.append(td)});
+   [safe(item.name||item.lane),item.latest_usd===undefined?"Not available":"US$"+fmt(item.latest_usd),safe(item.pct_change)=== "Not available"?"Not available":(item.pct_change>0?"+":"")+fmt(item.pct_change)+"%",WLMMarketData.formatComparisonPeriod(item.base_date,item.latest_date)].forEach(v=>{const td=document.createElement("td");td.textContent=v;r.append(td)});
    tbody.append(r);
   });
   table.append(tbody);movesEl.append(table);
@@ -139,7 +139,7 @@ async function loadExternalMarketData(){
   const overview=get("overview"),lanes=get("lanes"),moves=get("rate_moves"),fresh=get("freshness");
   portRows=Array.isArray(overview?.ranking)?overview.ranking.filter(p=>p.name&&p.calls_12m!==undefined):[];
   laneRows=Array.isArray(lanes?.data)?lanes.data.filter(x=>x.fbx_name||x.trade_lane):[];
-  moveRows=Array.isArray(moves?.data)?moves.data:[];
+  moveRows=WLMMarketData.normalizeRateMoves(moves);
   portSelect.innerHTML="";portRows.forEach(p=>{const o=document.createElement("option");o.value=p.port_id;o.textContent=portName(p);portSelect.append(o)});
   laneSelect.innerHTML="";laneRows.forEach(l=>{const o=document.createElement("option");o.value=l.trade_lane;o.textContent=l.fbx_name||l.trade_lane;laneSelect.append(o)});
   if(!portRows.length){portSelect.innerHTML='<option value="">No port data available</option>'}
@@ -154,7 +154,12 @@ async function loadExternalMarketData(){
   const lmiUsa=sources.lmi?.USA||"not reported";
   const teuDate=sources.teu?.last_quarter||"not reported";
   const checked=payload.updated_at?new Date(payload.updated_at).toLocaleString():"timestamp unavailable";
-  stamp.textContent=available+" of "+datasets.length+" endpoints responded · IMF PortWatch complete month "+portDate+" · FBX benchmark date "+rateDate+" · LinerIndex EUR activity "+lmiEur+" · USA activity "+lmiUsa+" (historical; over 12 months old) · TEU dataset latest quarter "+teuDate+" · collected "+checked;
+  const warning=$("historicalDataWarning");
+  const usaDate=sources.lmi?.USA||"";
+  const ageDays=usaDate?Math.floor((Date.now()-new Date(usaDate+"T00:00:00Z").getTime())/86400000):null;
+  if(warning&&Number.isFinite(ageDays)&&ageDays>365){warning.hidden=false;warning.innerHTML="";const heading=document.createElement("strong");heading.textContent="Historical indicator · not current activity";const detail=document.createElement("span");detail.textContent="USA Maritime Activity Index: latest underlying observation "+usaDate+" ("+Math.floor(ageDays/365)+" years old). The collection endpoint responded, but this observation is historical and should not be interpreted as a current market reading.";warning.append(heading,detail)}
+  else if(warning){warning.hidden=true;warning.textContent=""}
+  stamp.textContent=available+" of "+datasets.length+" endpoints responded · IMF PortWatch complete month "+portDate+" · FBX benchmark date "+rateDate+" · LinerIndex EUR activity "+lmiEur+" · USA activity "+(usaDate||lmiUsa)+" · TEU dataset latest quarter "+teuDate+" · collected "+checked;
  }catch(error){
   portPanel.innerHTML='<div class="panel-kicker">PORT ACTIVITY</div><p class="intel-note">Port intelligence is temporarily unavailable. Please check again after the next scheduled update.</p>';
   lanePanel.innerHTML='<div class="panel-kicker">SHIPPING LANE</div><p class="intel-note">Lane intelligence is temporarily unavailable. Please check again after the next scheduled update.</p>';
