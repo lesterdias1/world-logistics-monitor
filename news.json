@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-16T04:24:23.931712+00:00",
+  "updated_at": "2026-12-16T05:23:50.743098+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Atlas, Vietnam Airlines explore cargo tie-up",
+      "description": "Atlas Air Worldwide and Vietnam Airlines have signed a memorandum of understanding (MoU) to explore strategic cooperation across aircraft operations, fleet development and air cargo services. Vietnam’s General Secretary of the Communist Party and President, To",
+      "source": "The STAT Trade Times",
+      "date": "16 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/atlas-vietnam-airlines-explore-cargo-tie-up-12913351",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/img_9605-768x494-2026-12-16-10-29-59.jpeg"
+    },
     {
       "category": "Supply Chain",
       "title": "Freight tech shake-up: Trimble sells logistics unit for $2.2B",
@@ -711,15 +720,6 @@
       "date": "14 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/global-gsa-group-renews-turkish-cargo-deals-across-benelux-12908965",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/14/global-gsa-group-extends-turkish-cargo-partnerships-in-the-benelux-2026-12-14-19-39-27.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "India-Canada CEPA talks conclude, Tariff cuts to expand trade access",
-      "description": "India and Canada have concluded negotiations for a Comprehensive Economic Partnership Agreement (CEPA), paving the way for expanded market access, investment and cooperation across goods, services and industrial sectors. The negotiations concluded on 12 Decemb",
-      "source": "Indian Transport & Logistics News",
-      "date": "14 Dec 2026",
-      "url": "https://www.itln.in/trade/india-canada-cepa-talks-conclude-tariff-cuts-to-expand-trade-access-12908963",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/india-canada-cepa-2026-12-14-19-43-09.jpg"
     }
   ]
 }
