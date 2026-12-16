@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-16T14:29:56.067819+00:00",
+  "updated_at": "2026-12-16T15:24:51.196759+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Infinity 360 Group appoints AVICO as Official Partner and Reseller",
+      "description": "Infinity 360 Group has signed an Official Partner and Reseller Agreement with AVICO UK, bringing its aviation training, behavioural assessment and learning technology solutions to AVICO’s international customer network. The partnership covers the Unity Mentor ",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/infinity-360-avico-official-partner-reseller",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/infinity-360-group-appoints-avico-as-official-partner-1080x810.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "eBL adoption reaches critical juncture says FIT Alliance",
+      "description": "The FIT Alliance, co-founded by BIMCO, DCSA, FIATA, ICC DSI, and Swift, has announced the results of its latest survey on electronic Bills of Lading (eBL). Conducted in partnership with the Digital Supply Chain Institute (DSCI) the 2026 FIT Alliance survey fin",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/ebl-adoption-reaches-critical-says-fit-alliance",
+      "image": "https://aircargoweek.com/wp-content/uploads/2025/10/Page-1-Digital-shutterstock_1416399956-1080x634.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "US Postal Service rejects trucking safety recommendations after watchdog audit",
+      "description": "A U.S. Postal Service watchdog audit found widespread deficiencies in contract trucking oversight, including instances of drivers with invalid credentials. The post US Postal Service rejects trucking safety recommendations after watchdog audit appeared first o",
+      "source": "FreightWaves",
+      "date": "16 Dec 2026",
+      "url": "https://www.freightwaves.com/news/us-postal-service-rejects-trucking-safety-recommendations-after-watchdog-audit",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/4Truck_tractor_audit2026.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Aviation",
       "title": "Frankfurt Airport cargo volumes take e-commerce hit in November",
@@ -146,6 +173,15 @@
       "image": ""
     },
     {
+      "category": "Supply Chain",
+      "title": "Hormel renegotiates freight rates, taps productivity to curb costs",
+      "description": "The Spam and Skippy peanut butter maker faces the greatest risk from higher logistics costs in the first quarter of the current fiscal year, EVP and CFO Ash Bhumbla said.",
+      "source": "Supply Chain Dive",
+      "date": "16 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933",
+      "image": "https://imgproxy.divecdn.com/9SSXU3tJc-znXbG2ZkkXocXKcFcGLAhoVZo2kFuZsWk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNTg5MTQ0NzQuanBn.webp"
+    },
+    {
       "category": "Aviation",
       "title": "Small parcel tax the death warrant for French cargo airport",
       "description": "Vatry Airport in north-east France is to close after the introduction of small parcel taxes saw its air cargo volumes almost disappear. The airport could handle just 100 tonnes of freight this month – 95% less than its former monthly average of around 2,000 to",
@@ -170,7 +206,7 @@
       "source": "FreightWaves",
       "date": "16 Dec 2026",
       "url": "https://www.freightwaves.com/news/benesch-dealmakers-confab-logistics-ma-landscape-has-shifted-after-26",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/IMG_9837-1.jpg?w=300&h=300&crop=1"
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/Insurance-photo.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -255,15 +291,6 @@
     },
     {
       "category": "Aviation",
-      "title": "AP Moller Capital completes Globex Investissement majority stake acquisition",
-      "description": "AP Moller Capital has announced that the AP Moller Capital – Emerging Markets Infrastructure Fund II and APM Capital Morocco Fund (the Funds) have completed their acquisition of a majority stake in Globex Investissement (Globex). Globex is the Moroccan logisti",
-      "source": "Air Cargo Week",
-      "date": "16 Dec 2026",
-      "url": "https://aircargoweek.com/ap-moller-capital-completes-globex-investissement-majority-stake-acquisition",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/03/Page-10-shutterstock_2724108591.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "Brussels Airport cargo volumes rise 9.3% in November",
       "description": "Brussels Airport handled 75,500 tonnes of cargo in November, representing a 9.3% increase compared with the same month last year, supported by growth in both flown and trucked cargo. Flown cargo volumes rose by 9%, while trucked cargo increased by 10%. Growth ",
       "source": "The STAT Trade Times",
@@ -279,15 +306,6 @@
       "date": "16 Dec 2026",
       "url": "https://splash247.com/splash-crew-latest-the-men-who-survived-this-burning-tanker-only-to-be-robbed-at-sea",
       "image": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Kazakhstan’s Transit Cargo Volumes Rise",
-      "description": "Kazakhstan handled 32.6 million tonnes of transit cargo in January–September 2026, up 13.1 percent year on year, as it works towards a target of 100 million tonnes annually by 2035. Rail and road freight also increased, by 3 percent and 5.6 percent respectivel",
-      "source": "Air Cargo Week",
-      "date": "16 Dec 2026",
-      "url": "https://aircargoweek.com/kazakhstans-transit-cargo-volumes-rise",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Page-6-Top-story-Kazaksthan.jpg"
     },
     {
       "category": "Shipping",
@@ -432,15 +450,6 @@
       "date": "15 Dec 2026",
       "url": "https://gcaptain.com/judge-rejects-mercurias-tanker-rate-challenge-despite-flaws-in-baltic-benchmark",
       "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Global container ship schedule reliability falls to 22%, lowest since June 2022",
-      "description": "Xeneta scorecard shows November on-time arrivals at 22%; the trans-Atlantic lost 15 points in a month. The post Global container ship schedule reliability falls to 22%, lowest since June 2022 appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "15 Dec 2026",
-      "url": "https://www.freightwaves.com/news/global-container-ship-schedule-reliability-falls-to-22-lowest-since-june-2022",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/Screenshot-2026-12-15-at-12.39.37-PM.png?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -710,15 +719,6 @@
       "source": "DAT",
       "date": "14 Dec 2026",
       "url": "https://www.dat.com/blog/reefer-report-rates-climb-against-the-season-as-the-load-to-truck-ratio-eases",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Double brokering, nearly $400 million verdict rock TQL",
-      "description": "Two massive verdicts involving freight brokers have resulted in roughly $1 billion in damages. The latest comes with a double-brokering twist.",
-      "source": "Land Line",
-      "date": "14 Dec 2026",
-      "url": "https://landline.media/double-brokering-nearly-400-million-verdict-rock-tql",
       "image": ""
     }
   ]
