@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-16T16:16:40.192316+00:00",
+  "updated_at": "2026-12-16T16:57:49.069242+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "DP World Adds Four Methanol Dual-Fuel Feeders to European Network",
+      "description": "DP World has deployed four methanol dual-fuel container ships across its European shipping network, adding a combined 5,000 TEU of capacity to regional services in Northern Europe and the Mediterranean....",
+      "source": "gCaptain",
+      "date": "16 Dec 2026",
+      "url": "https://gcaptain.com/dp-world-adds-four-methanol-dual-fuel-feeders-to-european-network",
+      "image": ""
+    },
     {
       "category": "Road",
       "title": "Stolen truck leads police to $200 million in Nvidia chips",
@@ -27,6 +36,15 @@
       "date": "16 Dec 2026",
       "url": "https://www.truckingdive.com/news/freight-boom-unlikely-in-27-but-no-recession-either/885991",
       "image": "https://imgproxy.divecdn.com/r9C0Ai9WJKqN5RL32eCrOvCekgiU_ExAvJevOdC18TM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjkyMDU1MTg3LmpwZw==.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "Maersk and Hapag-Lloyd Revamp Gemini Network as Disruptions Test Reliability",
+      "description": "Maersk and Hapag-Lloyd will revise their Gemini Cooperation network after severe weather, port congestion and inland transport constraints disrupted operations in the second half of 2026. The changes will cover...",
+      "source": "gCaptain",
+      "date": "16 Dec 2026",
+      "url": "https://gcaptain.com/maersk-and-hapag-lloyd-revamp-gemini-network-as-disruptions-test-reliability",
+      "image": ""
     },
     {
       "category": "Aviation",
@@ -72,6 +90,24 @@
       "date": "16 Dec 2026",
       "url": "https://www.supplychaindive.com/news/how-a-mindset-shift-helped-walgreens-refine-its-micro-fulfillment-strategy/882439",
       "image": "https://imgproxy.divecdn.com/MTG9zwo9jUWC9AgudPRBpHk_zeUD1cxc21j9fu1Fz2Y/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TdG9yZV9FeHRlcmlvcl9NYW5oYXR0ZW5CY2gtMjd4NTdfcmVzaXplZC5qcGc=.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "FedEx, Atlas Air to help Vietnam Airlines develop air cargo business",
+      "description": "FedEx and Atlas Air have agreed to help Vietnam Airlines unlock air cargo opportunities, which could lead to more air freight business in business for the U.S. carriers. The post FedEx, Atlas Air to help Vietnam Airlines develop air cargo business appeared fir",
+      "source": "FreightWaves",
+      "date": "16 Dec 2026",
+      "url": "https://www.freightwaves.com/news/fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-business",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/Atlas-Air-and-Vietnam_1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "U.S. Army Puts Autonomous Shipping to the Test With Real Cargo",
+      "description": "The U.S. Army has launched a 90-day cargo mission with Saronic’s autonomous ship Marauder, testing whether the vessel can reliably move military supplies between the continental United States and ports in...",
+      "source": "gCaptain",
+      "date": "16 Dec 2026",
+      "url": "https://gcaptain.com/u-s-army-puts-autonomous-shipping-to-the-test-with-real-cargo",
+      "image": ""
     },
     {
       "category": "Aviation",
@@ -488,15 +524,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/fwtv-1BP4vzpe7VQ.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Supply Chain",
-      "title": "Freight Company raises $20M for broker-free freight booking",
-      "description": "Freight Company is a direct shipper-to-carrier marketplace, not a broker. Rates are visible to both sides, and the platform automates carrier vetting, tendering, and payment. The post Freight Company raises $20M for broker-free freight booking appeared first o",
-      "source": "FreightWaves",
-      "date": "15 Dec 2026",
-      "url": "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/F35_7233-Enhanced-NR.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Shipping",
       "title": "Judge Rejects Mercuria’s Tanker Rate Challenge Despite Flaws in Baltic Benchmark",
       "description": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate in the wake of the Iran war, even as a London judge rebuked senior executives at the benchmark’s publisher over their handling of a rate they knew to be out of touch",
@@ -533,15 +560,6 @@
       "image": "https://imgproxy.divecdn.com/qhOMSiSKmgs2rheCZeaGGrZqI8SHdqkYI50-X94xV58/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjYtMTEtMDVfYXRfMS4yMS4xMVBNLnBuZw==.webp"
     },
     {
-      "category": "Shipping",
-      "title": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
-      "description": "A Qatari liquefied natural gas carrier has been damaged in the Strait of Hormuz as UK maritime authorities reported attacks involving an LNG tanker, another tanker and a bulk carrier...",
-      "source": "gCaptain",
-      "date": "15 Dec 2026",
-      "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping",
-      "image": ""
-    },
-    {
       "category": "Road",
       "title": "How 3 truck makers are navigating the Class 8 order rebound",
       "description": "Paccar, Volvo and Daimler Truck North America all saw demand build in Q3, but emissions-rule uncertainty and supplier constraints shaped how each one handled it.",
@@ -557,24 +575,6 @@
       "source": "Progressive Railroading",
       "date": "15 Dec 2026",
       "url": "https://www.progressiverailroading.com/intermodal/news/Long-Beach-port-set-to-surge-past-10M-containers-in-2026--78266",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Bulk Carrier Boarded Off Yemen as Crew Shelters in Citadel",
-      "description": "Four unauthorized people have boarded a bulk carrier off Yemen, forcing its master and crew to shelter in the vessel’s citadel, according to a Tuesday update from United Kingdom Maritime...",
-      "source": "gCaptain",
-      "date": "15 Dec 2026",
-      "url": "https://gcaptain.com/bulk-carrier-boarded-off-yemen-as-crew-shelters-in-citadel",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles",
-      "description": "Responders removed a container involved in a methyl bromide release from the Maersk Yosemite at the Port of Los Angeles Monday, moving it to a secure location for further mitigation, the U.S....",
-      "source": "gCaptain",
-      "date": "15 Dec 2026",
-      "url": "https://gcaptain.com/hazardous-container-removed-from-maersk-ship-after-chemical-release-at-port-of-los-angeles",
       "image": ""
     },
     {
