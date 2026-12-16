@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:42:14.009430+00:00",
+  "updated_at": "2026-12-16T01:48:10.766606+00:00",
   "articles": [
     {
       "category": "Supply Chain",
@@ -569,15 +569,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-680004/136749683.cms"
     },
     {
-      "category": "Aviation",
-      "title": "TIACA Reflects on a Year of Industry Resilience and Sets Priorities for 2027",
-      "description": "Roos Bakker highlights collaboration, sustainability, digital transformation and workforce development as key drivers of the global air cargo industry’s future, with Singapore and Abu Dhabi set to host major TIACA […]",
-      "source": "Cargo Newswire",
-      "date": "15 Dec 2026",
-      "url": "https://cargonewswire.com/tiaca-reflects-on-a-year-of-industry-resilience-and-sets-priorities-for-2027",
-      "image": ""
-    },
-    {
       "category": "Rail",
       "title": "Northern Railway adds Lucknow-New Delhi special train after IndiGo flight cancellations",
       "description": "Northern Railway arranged a reserved special train from Lucknow to New Delhi after IndiGo cancellations disrupted passengers’ plans, train 04203 was scheduled to leave Lucknow Monday night and reach New Delhi Tuesday morning.",
@@ -720,6 +711,15 @@
       "date": "14 Dec 2026",
       "url": "https://www.itln.in/trade/india-canada-cepa-talks-conclude-tariff-cuts-to-expand-trade-access-12908963",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/14/india-canada-cepa-2026-12-14-19-43-09.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "House passes bill to map critical supply chain risks",
+      "description": "The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.",
+      "source": "Supply Chain Dive",
+      "date": "14 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044",
+      "image": "https://imgproxy.divecdn.com/DAzdM5U0RbmurXsIiWajrfadmeYPB5qVjDuOqI8KJJg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg0OTU5NTg5X0kwN1hOTjcuanBn.webp"
     }
   ]
 }
