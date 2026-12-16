@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-16T14:15:05.327990+00:00",
+  "updated_at": "2026-12-16T14:29:56.067819+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Frankfurt Airport cargo volumes take e-commerce hit in November",
+      "description": "Frankfurt Airport (FRA) operated by the Fraport group has attributed declining cargo volumes and movements in November to declining e-commerce volumes. Cargo volumes at Frankfurt Airport declined by 3.4 percent in the reporting month to 180,268 metric tons. Th",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/frankfurt-airport-cargo-volumes-take-e-commerce-hit-in-november",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Page-1-shutterstock_4227387921-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Latin American and Caribbean air traffic falls",
+      "description": "Latin American and Caribbean passenger traffic fell 0.4 percent year-on-year in October 2026 to 38.3 million, driven by a 2 percent decline in domestic traffic, despite 1.5 percent growth in demand. Peru, Panama and the Dominican Republic recorded the stronges",
+      "source": "Air Cargo Week",
+      "date": "16 Dec 2026",
+      "url": "https://aircargoweek.com/latin-american-and-caribbean-air-traffic-falls",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/latin-american-and-caribbean-air-traffic-falls.jpg"
+    },
     {
       "category": "Aviation",
       "title": "EFW secures EASA approval for additional A321 freighter fuel tanks",
@@ -272,15 +290,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Page-6-Top-story-Kazaksthan.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "Air cargo rates rise as demand growth slows ahead of uncertain 2027",
-      "description": "Global air cargo spot rates rose 32 percent year-on-year in November 2026, despite demand growth slowing to 3 percent, as capacity constraints pushed up prices on major trade lanes, particularly Asia–North America and Europe–North America. AI-related shipments",
-      "source": "Air Cargo Week",
-      "date": "16 Dec 2026",
-      "url": "https://aircargoweek.com/air-cargo-rates-rise-demand-growth-slows-xeneta",
-      "image": "https://aircargoweek.com/wp-content/uploads/2024/09/Page-10-Other-iStock-474834615-scaled-1-768x512.jpg.webp"
-    },
-    {
       "category": "Shipping",
       "title": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
       "description": "The Baltic Exchange has won a landmark legal battle with Swiss commodities trading giant Mercuria over its continued publication of a key VLCC freight benchmark following the outbreak of war in the Middle East. London’s High Court on Tuesday dismissed Mercuria",
@@ -486,15 +495,6 @@
       "date": "15 Dec 2026",
       "url": "https://www.progressiverailroading.com/intermodal/news/Long-Beach-port-set-to-surge-past-10M-containers-in-2026--78266",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "US–China trade truce faces growing pressure as G20 leaders meet in Florida",
-      "description": "US lawmakers have included competing measures to tighten restrictions on China’s access to advanced semiconductor technology in both versions of the National Defence Authorisation Act, complicating President Trump’s efforts to extend the US–China trade truce a",
-      "source": "Air Cargo Week",
-      "date": "15 Dec 2026",
-      "url": "https://aircargoweek.com/us-china-trade-truce-620-meeting-florida",
-      "image": "https://aircargoweek.com/wp-content/uploads/2025/04/Page-1-CHINA-vs-US-conflict-1080x720.jpg"
     },
     {
       "category": "Shipping",
