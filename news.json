@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:42:43.180229+00:00",
+  "updated_at": "2026-12-16T08:35:37.083386+00:00",
   "articles": [
     {
       "category": "Supply Chain",
@@ -9,6 +9,15 @@
       "date": "16 Dec 2026",
       "url": "https://theloadstar.com/freight-company-bill-driegerts-20m-bet-that-a-broker-isnt-a-broker",
       "image": ""
+    },
+    {
+      "category": "Rail",
+      "title": "Central Railway's Nagpur division targets better safety, security and punctuality",
+      "description": "Nagpur Division is working to strengthen security, safety and punctuality, currently about 86 per cent. Dihana said train services remain a priority, pending approvals, coaches and sufficient station maintenance capacity.",
+      "source": "ET Infra · Railways",
+      "date": "16 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railways-nagpur-division-targets-better-safety-security-and-punctuality/136781498",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-55384/136781498.cms"
     },
     {
       "category": "Shipping",
@@ -117,15 +126,6 @@
       "date": "15 Dec 2026",
       "url": "https://splash247.com/women-gain-ground-on-pay-but-lose-ground-in-the-boardroom",
       "image": "https://splash247.com/wp-content/uploads/2019/02/Boardroom-e1648726227850.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
-      "description": "The Baltic Exchange has won a landmark legal battle with Swiss commodities trading giant Mercuria over its continued publication of a key VLCC freight benchmark following the outbreak of war in the Middle East. London’s High Court on Tuesday dismissed Mercuria",
-      "source": "Splash247",
-      "date": "15 Dec 2026",
-      "url": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle",
-      "image": "https://splash247.com/wp-content/uploads/2019/08/High-Court-London.jpg"
     },
     {
       "category": "Road",
