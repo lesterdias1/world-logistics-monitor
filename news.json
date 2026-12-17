@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-17T11:48:42.702729+00:00",
+  "updated_at": "2026-12-17T13:00:16.781323+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Brussels Airport pays tribute to departing CEO Arnaud Feist",
+      "description": "Brussels Airport organised a water salute in honour of its departing CEO, Arnaud Feist, who will officially step down on 31 December. It stated it ‘wanted to give him a memorable and well-deserved farewell.’ In addition to the water salute, it also inaugurated",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/brussels-airport-pays-tribute-to-departing-ceo-arnaud-feist",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/BxlAirport-PortretFeist-NP-18_pressroom-1080x540.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Paradip Port declares India's highest major port draft at 18.2 metres",
+      "description": "Paradip Port Authority (PPA) has declared a maximum permissible draft of 18.2 metres at two of its berths, achieving the highest declared draft among India's major ports. The enhanced draft has been declared at Berth No. 19 (Western Dock-1) and Berth No. 23 (W",
+      "source": "Indian Transport & Logistics News",
+      "date": "17 Dec 2026",
+      "url": "https://www.itln.in/shipping/paradip-port-declares-indias-highest-major-port-draft-at-182-metres-12918965",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/paradip-port-2-2026-12-17-18-09-44.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "MSC port switch ends its direct UK-US box shipping connection",
+      "description": "The world’s largest box shipping line, MSC, appears to be retreating from the oldest container shipping routes – the westbound transatlantic – revealing today that it will no longer offer a direct call for UK exporters to the US. Currently, MSC offers a Felixs",
+      "source": "The Loadstar",
+      "date": "17 Dec 2026",
+      "url": "https://theloadstar.com/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Pharma’s shifting focus: From supply to patient access",
+      "description": "Pharmaceutical supply chains must move beyond cost and transit-time optimisation towards resilience, with greater redundancy, proactive disruption management and qualified transport corridors. Digitalisation and AI offer opportunities to improve visibility and",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/pharmas-shifting-focus-supply-to-patient-access",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/09/Page-11-Frank-Van-Gelder-headshot-1-e1789312951593-1080x756.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Triple holiday overlap may spark new year air cargo capacity squeeze",
+      "description": "Air cargo operators could face competition for capacity early next year as the build-ups to Chinese New Year (CNY), Ramadan, and Valentine’s Day overlap for the first time since the mid-1990s. With CNY beginning on 6 February and Ramadan expected to begin two ",
+      "source": "The Loadstar",
+      "date": "17 Dec 2026",
+      "url": "https://theloadstar.com/triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squeeze",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Emirates SkyCargo expands freighter network to 68 destinations",
+      "description": "Emirates SkyCargo is expanding its global freighter network with new services across Africa, Europe and Asia in December, taking its network coverage to 68 destinations from just over 40 in March 2026. The expansion follows the induction of 10 freighters into ",
+      "source": "The STAT Trade Times",
+      "date": "17 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/emirates-skycargo-expands-freighter-network-to-68-destinations-12918861",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/pi7-image-cropper-5-2026-12-17-17-43-34.jpeg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "US brokers feeling the heat from nuclear liability verdicts",
+      "description": "US freight brokers are under the threat of ruinous litigation after a second nuclear verdict hit Total Quality Logistics (TQL) with the lion’s share of a $396m fine, including the full $300m in punitive damages. And this was even though the load it had assigne",
+      "source": "The Loadstar",
+      "date": "17 Dec 2026",
+      "url": "https://theloadstar.com/us-brokers-feeling-the-heat-from-nuclear-liability-verdicts",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Air cargo’s resilience and fragility: TIACA Chair Roos Bakker’s 2026 reflection",
+      "description": "The air cargo industry demonstrated considerable resilience in 2026 despite Gulf airspace closures, rising fuel costs, capacity constraints and geopolitical disruption, with high-value goods, particularly AI-related hardware, supporting demand. TIACA Chair Roo",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/resilience-fragility-tiaca-chair-roos-bakker-2026",
+      "image": "https://aircargoweek.com/wp-content/uploads/2025/05/cargoteam_roos-e1790252235104.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "Wood secures fresh work on three Irish Sea gas fields",
+      "description": "Aberdeen-based engineering contractor Wood has secured a $68m deal from Spirit Energy covering three gas fields in the East Irish Sea and the terminal that processes their output. The three-year award covers North Morecambe, South Morecambe and Rhyl, as well a",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/wood-secures-fresh-work-on-three-irish-sea-gas-fields",
+      "image": "https://splash247.com/wp-content/uploads/2024/05/Wood-workers.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Pharmaceutical airfreight puts reliability front and centre",
@@ -57,6 +138,15 @@
     },
     {
       "category": "Shipping",
+      "title": "Kerala High Court allows Vizhinjam port expansion work at Pulinkudy beach under approved clearances",
+      "description": "The High Court disposed of a petition questioning construction at Pulinkudy beach near Vizhinjam port. The petitioner argued that the work was outside the port master plan and lacked environmental clearance.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "17 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-high-court-allows-vizhinjam-port-expansion-work-at-pulinkudy-beach-under-approved-clearances/136818517",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136818517.cms"
+    },
+    {
+      "category": "Shipping",
       "title": "Nordic American Tankers pockets more than $100m for 16-year-old suezmax",
       "description": "Herbjørn Hansson-led Nordic American Tankers (NAT) has netted more than $100m from the sale of a 16-year-old suezmax, providing another striking illustration of the strength of the secondhand tanker market. The New York-listed owner revealed that the 2010-buil",
       "source": "Splash247",
@@ -110,15 +200,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/fkfbawjhgmA/hqdefault-822804.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "Golar closes $960m refinancing for Argentina-bound FLNG",
-      "description": "Golar LNG has freed up around $472m by refinancing its floating LNG production unit Hilli Episeyo ahead of a 20-year charter off Argentina. The Nasdaq-listed owner has closed a $960m deal with an affiliate of CSSC Hong Kong Shipping, extending the existing sal",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/golar-closes-960m-refinancing-for-argentina-bound-flng",
-      "image": "https://splash247.com/wp-content/uploads/2025/08/FLNG-Hilli-Episeyo-Seatrium.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "LATAM receives landmark 400th aircraft",
       "description": "LATAM Airlines Group has reached a new milestone in its history with the addition of its 400th aircraft: an Embraer E195-E2 that arrived from São José dos Campos, Brazil, and will join LATAM Airlines Brasil’s operations in January 2027. During 2026, the group ",
@@ -126,15 +207,6 @@
       "date": "17 Dec 2026",
       "url": "https://aircargoweek.com/latam-receives-landmark-400th-aircraft",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/08/Latam-HighRes004-1080x719.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "PACTL security management uplift with IATA SeMS certification",
-      "description": "Shanghai Pudong International Airport Cargo Terminal Co., Ltd. (PACTL) and its subsidiary PACTL WEST have each obtained the IATA Security Management System (SeMS) Certification, becoming the first air cargo terminal operators on the Chinese mainland to achieve",
-      "source": "Air Cargo Week",
-      "date": "17 Dec 2026",
-      "url": "https://aircargoweek.com/pactl-security-management-uplift-with-iata-sems-certification",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/pactl-security-management-uplift-with-iata-sems-certification-1080x383.jpg"
     },
     {
       "category": "Shipping",
@@ -155,15 +227,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/LanLVcvpGnY/hqdefault-108907.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "ACS arranges AN-124 charter for heaviest ever piece of cargo to be flown from Hong Kong",
-      "description": "Heaviest ever single piece of air cargo at Hong Kong Airport airlifted in ACS operation. The charter to carry an oversized generator component weighing over 80 tonnes from Hong Kong to Gander, Canada. The airline provided dedicated aircraft loading equipment a",
-      "source": "Air Cargo Week",
-      "date": "17 Dec 2026",
-      "url": "https://aircargoweek.com/acs-arranges-an-124-charter-for-heaviest-ever-piece-of-cargo-to-be-flown-from-hong-kong",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Loading-in-HKG-1080x608.jpg"
-    },
-    {
       "category": "Road",
       "title": "Golar frees up $472m in $960m FLNG refinancing",
       "description": "Golar LNG has closed a $960m refinancing of its floating liquefied natural gas (FLNG) unit Hilli, unlocking around $472m in cash as it presses ahead with its fleet expansion programme. The Nasdaq-listed company has reworked its existing sale-and-leaseback arra",
@@ -180,15 +243,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.itln.in/shipping/dp-world-mundra-handles-record-149-mn-teus-through-november-12918126",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/mundra-terminal-2026-12-17-14-45-11.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Flying the Slim Corridor: The Cost of Rerouting Cargo Around Closed Airspace",
-      "description": "Russian airspace restrictions and renewed uncertainty over Gulf overflight routes are pushing Asia-Europe cargo flights into a narrow Central Asian corridor, increasing flight times, fuel consumption and operational costs. Widebody freighter operators face par",
-      "source": "Air Cargo Week",
-      "date": "17 Dec 2026",
-      "url": "https://aircargoweek.com/cost-of-rerouting-cargo-closed-airspace",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/06/Page-12-shutterstock_2343952751.jpg"
     },
     {
       "category": "Aviation",
@@ -225,15 +279,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.itln.in/warehousing/edgistify-opens-fourth-bengaluru-warehouse-in-nelamangala-12917863",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/bengaluru-warehouse-image-2026-12-17-13-24-57.png"
-    },
-    {
-      "category": "Shipping",
-      "title": "EU demands safe Black Sea shipping",
-      "description": "European leaders have called for the immediate restoration of safe passage for merchant shipping in the Black Sea as Russia claims another cargo vessel strike off Odesa and Brussels prepares fresh sanctions against Moscow’s shadow fleet. The European Council, ",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/eu-demands-safe-black-sea-shipping",
-      "image": "https://splash247.com/wp-content/uploads/2026/08/TurkUkra.jpeg"
     },
     {
       "category": "Supply Chain",
@@ -641,24 +686,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Return to ocean services, post Suez, a threat to air cargo",
-      "description": "Air cargo demand could come under renewed pressure in Q2 27 as container shipping’s return to the Suez Canal threatens to reverse the modal shift that benefited the sector during the Red Sea crisis. In its December air and ocean freight market update, Ceva Log",
-      "source": "The Loadstar",
-      "date": "16 Dec 2026",
-      "url": "https://theloadstar.com/return-to-ocean-services-post-suez-a-threat-to-air-cargo",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Hidden billions of pure value: DHL Supply Chain & DSV Contract Logistics",
-      "description": "In a DSV (mostly recap) note to investors today, Bernstein labelled the Danish forwarder’s contract logistics unit as “the division that can do no wrong”. That business, obviously bolstered by Schenker growth-wise both with regard to revenues and earnings, “ha",
-      "source": "The Loadstar",
-      "date": "16 Dec 2026",
-      "url": "https://theloadstar.com/hidden-billions-of-pure-value-dhl-supply-chain-dsv-contract-logistics",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "Hormel renegotiates freight rates, taps productivity to curb costs",
       "description": "The Spam and Skippy peanut butter maker faces the greatest risk from higher logistics costs in the first quarter of the current fiscal year, EVP and CFO Ash Bhumbla said.",
@@ -666,15 +693,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933",
       "image": "https://imgproxy.divecdn.com/9SSXU3tJc-znXbG2ZkkXocXKcFcGLAhoVZo2kFuZsWk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNTg5MTQ0NzQuanBn.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "Small parcel tax the death warrant for French cargo airport",
-      "description": "Vatry Airport in north-east France is to close after the introduction of small parcel taxes saw its air cargo volumes almost disappear. The airport could handle just 100 tonnes of freight this month – 95% less than its former monthly average of around 2,000 to",
-      "source": "The Loadstar",
-      "date": "16 Dec 2026",
-      "url": "https://theloadstar.com/small-parcel-tax-the-death-warrant-for-french-cargo-airport",
-      "image": ""
     },
     {
       "category": "Rail",
@@ -695,15 +713,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/Insurance-photo.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "South Korea to fund more Northern Sea Route box ship trials",
-      "description": "Undeterred by disappointing results this year, the South Korean government plans more Northern Sea Route (NSR) pilot voyages in 2027. After studying data from Panstar Line’s pilot trip, South Korea’s Ministry of Oceans and Fisheriesnlast week concluded that la",
-      "source": "The Loadstar",
-      "date": "16 Dec 2026",
-      "url": "https://theloadstar.com/south-korea-to-fund-more-northern-sea-route-box-ship-trials",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "Airbus adds second A350F to flight-test campaign",
       "description": "Airbus has expanded the A350F flight-test campaign with the first flight of its second test aircraft, MSN701, which will join MSN700 in supporting the freighter's certification programme. MSN700 completed its maiden flight in September 2026, while MSN701 has n",
@@ -711,15 +720,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/airbus-adds-second-a350f-to-flight-test-campaign-12915342",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/resize-2026-12-16-16-42-29.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "Hawaiian Air Cargo flies 200 animals to safety after hurricane",
-      "description": "Hawaiian Air Cargo has transported more than 200 animals from Kauaʻi to mainland US cities over the past 40 days, supporting efforts to ease overcrowding at the Kauaʻi Humane Society (KHS) following Hurricane Lowell in September. The animals were flown from Lī",
-      "source": "The STAT Trade Times",
-      "date": "16 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-12915002",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/hac-cat_111226-2026-12-16-15-28-02.jpg"
     }
   ]
 }
