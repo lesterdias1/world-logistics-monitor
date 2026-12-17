@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-17T15:49:40.425044+00:00",
+  "updated_at": "2026-12-17T16:52:29.693589+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Industry group welcomes revised cargo packing code",
+      "description": "A newly revised edition of the Code of Practice for the Packing of Cargo Transport Units, the CTU Code, has today been approved for publication by the International Maritime Organization (IMO). This intersects airfreight in terms of sea-air, air-sea and other ",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/industry-group-welcomes-revised-cargo-packing-code",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/11/SG-1080x965.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Renee Graves takes over Senior Vice President Cargo for the Americas at Chapman Freeborn",
+      "description": "Chapman Freeborn has announced Renee Graves is taking over as Senior Vice President Cargo for the Americas Throughout her career, she has held senior positions at companies including Shipco Transport, Air Menzies International and Air Logistics Group, developi",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/renee-graves-takes-over-senior-vice-president-cargo-for-the-americas-at-chapman-freeborn",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Renee-Graves-Chapman-Freeborn.png"
+    },
+    {
+      "category": "Rail",
+      "title": "Freight-rail traffic continues upward climb in week 49",
+      "description": "Read the original report from the publisher.",
+      "source": "Progressive Railroading",
+      "date": "17 Dec 2026",
+      "url": "https://www.progressiverailroading.com/rail_industry_trends/news/Freightrail-traffic-continues-upward-climb-in-week-49--78275",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Airlines cannot buy fuel that does not exist",
+      "description": "IAG has welcomed the UK Government’s decision to delay and reduce advanced SAF obligations between 2028 and 2031, citing slower-than-expected production development, particularly for power-to-liquid fuels. The revised requirements retain the overall SAF mandat",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/airlines-cannot-buy-fuel-that-does-not-exist",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/04/SAF_IAG_Cargo-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Airlines face SAF premium as direct procurement comes under scrutiny",
+      "description": "Airlines in the EU and UK are paying up to US$4,055 per tonne for sustainable aviation fuel (SAF), around US$1,300 above market-assessed prices, with IATA estimating US$3.6 billion in additional mandate-related costs during 2026. Limited production, underused ",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/airlines-face-saf-premium-procurement-scrutiny",
+      "image": "https://aircargoweek.com/wp-content/uploads/2025/05/Page-4-copy-1080x809.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
+      "description": "Boeing and UPS announced that the US carrier is buying 20 Boeing freighters to expand UPS’s long-range cargo capacity and global reach. UPS becomes the newest Boeing 777 customer with its order for the current generation 777 Freighter and future 777-8 Freighte",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/ups-orders-20-boeing-777-and-777-8-freighters",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Boeing-UPS-freighters.webp"
+    },
     {
       "category": "Road",
       "title": "Class 8 truck sales surge 60% despite monthly decline",
@@ -146,6 +200,15 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-92360/136822254.cms"
     },
     {
+      "category": "Supply Chain",
+      "title": "2026’s top supply chain executive hires",
+      "description": "Companies including Target, Nordstrom, Toyota and Hershey welcomed new logistics, procurement and operations leaders to manage their supply chain strategies.",
+      "source": "Supply Chain Dive",
+      "date": "17 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091",
+      "image": "https://imgproxy.divecdn.com/dOYO8ZgagKkgY7L6Y_EVtRH2TrzwuIRvUk6ng5q_VK4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BZGRsLUltYWdlX1RNTUtfSW52ZXN0bWVudC1SZWxlYXNlLTMuMjMuMjZfUkVTSVpFRC5qcGc=.webp"
+    },
+    {
       "category": "Aviation",
       "title": "Brussels Airport pays tribute to departing CEO Arnaud Feist",
       "description": "Brussels Airport organised a water salute in honour of its departing CEO, Arnaud Feist, who will officially step down on 31 December. It stated it ‘wanted to give him a memorable and well-deserved farewell.’ In addition to the water salute, it also inaugurated",
@@ -272,33 +335,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "Airbus A350F second test flight as journey to certification continues",
-      "description": "Airbus’s second A350F aircraft has joined its flight-test campaign as MSN701 took to the skies. This aircraft joins MSN700 which first flew in September 2026. Going forward, these two aircraft will work in tandem towards EASA certification in 2027. Airbus have",
-      "source": "Air Cargo Week",
-      "date": "17 Dec 2026",
-      "url": "https://aircargoweek.com/airbus-a350f-second-test-flight-reveals-more-operational-capabilities-tested",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbus-a350f-second-test-flight-reveals-more-operational-1-1080x720.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "Airfreight growth faces a tougher economic environment",
-      "description": "Global air cargo volumes are forecast to grow 3.1 percent in 2027, down from 5.3 percent in 2026, as AI-related shipments continue to support demand but maritime disruption and exceptional market conditions ease. Rising fuel prices, maintenance constraints, fi",
-      "source": "Air Cargo Week",
-      "date": "17 Dec 2026",
-      "url": "https://aircargoweek.com/air-cargo-growth-tougher-economic-environment",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Page-8-shutterstock_1797466045-1.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "German pilot’s union calls ‘warning strike’ on DHL subsidiary EAT",
-      "description": "The Vereinigung Cockpit (VC), Germany’s largest dedicated pilots’ union, is calling on its members at European Air Transport Leipzig GmbH (EAT) to strike. The industrial action is set to begin on Thursday, 17th December 2026, at 20:00 and ends on Friday, 18th ",
-      "source": "Air Cargo Week",
-      "date": "17 Dec 2026",
-      "url": "https://aircargoweek.com/german-pilots-union-calls-warning-strike-on-dhl-subsidiary-eat",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Daily-2-Page-1011-Option-3.jpeg"
-    },
-    {
       "category": "Shipping",
       "title": "Kerala High Court allows Vizhinjam port expansion work at Pulinkudy beach under approved clearances",
       "description": "The High Court disposed of a petition questioning construction at Pulinkudy beach near Vizhinjam port. The petitioner argued that the work was outside the port master plan and lacked environmental clearance.",
@@ -317,15 +353,6 @@
       "image": "https://splash247.com/wp-content/uploads/2026/12/Nordic-Vega-suezmax-Brian-Kushner-Marine-Traffic.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "Advanced therapies raise the stakes for pharmaceutical airfreight",
-      "description": "Pharmaceutical logistics providers are using AI, forecasting and real-time data to anticipate disruption, improve equipment positioning and strengthen shipment visibility across fragmented supply chains. Advanced therapies are driving demand for product-specif",
-      "source": "Air Cargo Week",
-      "date": "17 Dec 2026",
-      "url": "https://aircargoweek.com/advanced-therapies-stakes-pharmaceutical-airfreight",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/RKNs-on-Tug-copy-2.jpg"
-    },
-    {
       "category": "Road",
       "title": "From ISRO to cargo boxes: The case against steel in EVs and logistics",
       "description": "If we can make a rocket light, why are cars, trucks, cargo boxes and containers still made of steel? At the Auto SCM Summit in Chennai, Reji John, Editor, STAT Publishing Group, speaks one-on-one with Gagan Agrawal, Co-Founder and CEO of Planet Material Labs. ",
@@ -342,15 +369,6 @@
       "date": "17 Dec 2026",
       "url": "https://splash247.com/alberta-shipmanagement-adds-ultramax-to-japanese-orderbook",
       "image": "https://splash247.com/wp-content/uploads/2025/06/Imabari-shipyard-DryDel-Shipping.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "How is Emirates SkyCargo’s freighter network expansion shaping up ahead of 2027?",
-      "description": "Emirates SkyCargo (Emirates), the cargo division of Emirates, is accelerating the expansion of its global freighter network introducing new freighter services across multiple regions this December. It would appear to mark rapid growth for the carrier this cale",
-      "source": "Air Cargo Week",
-      "date": "17 Dec 2026",
-      "url": "https://aircargoweek.com/how-is-emirates-skycargos-freighter-network-expansion-shaping-up-ahead-of-2027",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Page-16_17-emiratesskycargocooldollies1-142768-1080x740.jpg"
     },
     {
       "category": "Supply Chain",
@@ -702,24 +720,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.itln.in/logistics/interroll-starts-domestic-production-of-rollerdrive-and-drum-motors-in-bengaluru-12915960",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/mc-s-narrow-belt-sorter-1-2026-12-16-19-13-01.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "Gemini 2027 strategy cuts port calls to hit reliability target",
-      "description": "Gemini Cooperation partners Maersk and Hapag-Lloyd are to double-down on their transhipment-focused Asia-Europe strategy, further trimming European port calls as they continue to aim for the vaunted 90% schedule reliability target. “The second half of 2026 was",
-      "source": "The Loadstar",
-      "date": "16 Dec 2026",
-      "url": "https://theloadstar.com/gemini-2027-strategy-cuts-port-calls-to-hit-reliability-target",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "VOC Port expands DPE and DPD facilities to speed up cargo clearance",
-      "description": "V.O. Chidambaranar Port Authority (VOC Port) in Tuticorin has expanded its Direct Port Entry (DPE) and Direct Port Delivery (DPD) facilities to reduce logistics costs, speed up cargo clearance and improve trade competitiveness for exporters and importers acros",
-      "source": "Indian Transport & Logistics News",
-      "date": "16 Dec 2026",
-      "url": "https://www.itln.in/shipping/voc-port-expands-dpe-and-dpd-facilities-to-speed-up-cargo-clearance-12915829",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/whatsapp-image-2026-2026-12-16-18-56-31.jpeg"
     }
   ]
 }
