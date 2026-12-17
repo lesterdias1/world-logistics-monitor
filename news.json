@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-17T10:52:22.311902+00:00",
+  "updated_at": "2026-12-17T11:48:42.702729+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Pharmaceutical airfreight puts reliability front and centre",
+      "description": "Pharmaceutical manufacturers are prioritising supply chain resilience, with greater emphasis on disruption planning, predictive AI, equipment availability and temperature integrity. Advanced therapies, including cell and gene treatments, are increasing transpo",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/pharmaceutical-airfreight-reliability-front-centre",
+      "image": "https://aircargoweek.com/wp-content/uploads/2024/04/Page-9-Envirotainer-scaled-1-1080x513.jpeg"
+    },
+    {
+      "category": "Road",
+      "title": "Eastern Pacific linked to Wallenius Wilhelmsen’s six-ship deal",
+      "description": "Idan Ofer-controlled Eastern Pacific Shipping (EPS) has emerged as the counterparty behind Norwegian car carrier giant Wallenius Wilhelmsen’s latest fleet expansion deal involving six newbuilds. The Singapore-based shipowner has been linked to the sale of thre",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/eastern-pacific-linked-to-wallenius-wilhelmsens-six-ship-deal",
+      "image": "https://splash247.com/wp-content/uploads/2023/06/Wallenius-Wilhelmsen.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "US sanctions can catch freight forwarders – even after screening",
+      "description": "Freight forwarders could face severe financial penalties for breaching US sanctions, even if their screening checks turn up no match. California-based Pegasus Worldwide Logistics agreed in October to pay $175,015 to settle apparent US sanctions and reporting v",
+      "source": "The Loadstar",
+      "date": "17 Dec 2026",
+      "url": "https://theloadstar.com/us-sanctions-can-catch-freight-forwarders-even-after-screening",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Airbus A350F second test flight as journey to certification continues",
+      "description": "Airbus’s second A350F aircraft has joined its flight-test campaign as MSN701 took to the skies. This aircraft joins MSN700 which first flew in September 2026. Going forward, these two aircraft will work in tandem towards EASA certification in 2027. Airbus have",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/airbus-a350f-second-test-flight-reveals-more-operational-capabilities-tested",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbus-a350f-second-test-flight-reveals-more-operational-1-1080x720.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Airfreight growth faces a tougher economic environment",
+      "description": "Global air cargo volumes are forecast to grow 3.1 percent in 2027, down from 5.3 percent in 2026, as AI-related shipments continue to support demand but maritime disruption and exceptional market conditions ease. Rising fuel prices, maintenance constraints, fi",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/air-cargo-growth-tougher-economic-environment",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Page-8-shutterstock_1797466045-1.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "German pilot’s union calls ‘warning strike’ on DHL subsidiary EAT",
+      "description": "The Vereinigung Cockpit (VC), Germany’s largest dedicated pilots’ union, is calling on its members at European Air Transport Leipzig GmbH (EAT) to strike. The industrial action is set to begin on Thursday, 17th December 2026, at 20:00 and ends on Friday, 18th ",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/german-pilots-union-calls-warning-strike-on-dhl-subsidiary-eat",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Daily-2-Page-1011-Option-3.jpeg"
+    },
     {
       "category": "Shipping",
       "title": "Nordic American Tankers pockets more than $100m for 16-year-old suezmax",
@@ -147,15 +201,6 @@
     },
     {
       "category": "Aviation",
-      "title": "Global air cargo demand rises 4.4 percent as fuel costs push up freight rates",
-      "description": "Global air cargo demand increased 4.4 percent year on year in August 2026, while capacity fell 0.1 percent, pushing the cargo load factor up to 46 percent. Asia-North America traffic led growth, rising 13.2 percent. Higher fuel costs are driving up freight rat",
-      "source": "Air Cargo Week",
-      "date": "17 Dec 2026",
-      "url": "https://aircargoweek.com/global-air-cargo-demand-fuel-costs",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Daily-1-Page-1415-Option-3.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "Royal Air Maroc Records Strong Cargo Growth on Beijing–Casablanca Route",
       "description": "Royal Air Maroc has reported that it has almost doubled tonnage on its direct Beijing-Casablanca service, first introduced in early 2025.This year, the airline trimmed 2 hours off the flight […]",
       "source": "Cargo Newswire",
@@ -200,15 +245,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/hzrsxxrb0aa_-c2-2026-12-17-12-50-55.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "Eastern Pacific brings Hanwha Ocean back into midsize gas carrier market",
-      "description": "Idan Ofer-controlled Eastern Pacific Shipping (EPS) has been linked to a pair of midsize gas carrier newbuilds at Hanwha Ocean, bringing the South Korean shipbuilder back into the segment after a 22-year absence. The former Daewoo Shipbuilding & Marine Enginee",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/eastern-pacific-brings-hanwha-ocean-back-into-midsize-gas-carrier-market",
-      "image": "https://splash247.com/wp-content/uploads/2024/04/Hanwha-Ocean.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "Brussels Airport Records 9.3% Cargo Growth Despite E-commerce Market Pressures",
       "description": "Belgian hub handles 75,477 tonnes in November 2026, with stronger integrator and freighter volumes offsetting a marginal decline in belly cargo. Brussels Airport recorded a strong increase in air cargo […]",
@@ -216,15 +252,6 @@
       "date": "17 Dec 2026",
       "url": "https://cargonewswire.com/brussels-airport-records-9-3-cargo-growth-despite-e-commerce-market-pressures",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Greek owner Andriaki reveals suezmax pair at Hengli",
-      "description": "Greece’s Andriaki Shipping has emerged with a pair of suezmax newbuildings at China’s Hengli Shipbuilding, taking its tanker orderbook to four vessels. The NJ Goulandris Maritime group company has revealed on its website that it has booked two 158,000 dwt crud",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/greek-owner-andriaki-reveals-suezmax-pair-at-hengli",
-      "image": "https://splash247.com/wp-content/uploads/2026/01/Hengli-Shipbuilding.jpg"
     },
     {
       "category": "Supply Chain",
@@ -452,15 +479,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "Schiphol Cargo reports volume growth despite challenging market",
-      "description": "Amsterdam Airport Schiphol (AMS) handled 127,521 tonnes of air cargo in November 2026, representing a slight 1.4 percent year on year (YoY) decrease. Inbound volumes mirrored similar developments at other major European gateways like Frankfurt (FRA) and decrea",
-      "source": "Air Cargo Week",
-      "date": "16 Dec 2026",
-      "url": "https://aircargoweek.com/schiphol-cargo-reports-volume-growth-despite-challenges-in-europe",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/01/Amsterdam_Schiphol_Airport_entrance-1080x723.jpg"
-    },
-    {
       "category": "Road",
       "title": "Freight boom unlikely in ’27, but no recession either",
       "description": "The current supply-driven recovery will likely continue as signs point to more capacity contraction, according to ATA’s Bob Costello.",
@@ -477,15 +495,6 @@
       "date": "16 Dec 2026",
       "url": "https://gcaptain.com/maersk-and-hapag-lloyd-revamp-gemini-network-as-disruptions-test-reliability",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Nvidia to halt China AI chip shipments?",
-      "description": "On 15th December, Reuters reported that Nvidia had told Chinese customers it was suspending shipments of several AI chips that comply with US export controls Those speaking to Reuters did so on the condition of anonymity and this represents a reversal of fortu",
-      "source": "Air Cargo Week",
-      "date": "16 Dec 2026",
-      "url": "https://aircargoweek.com/nvidia-to-halt-china-ai-chip-shipments",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbridgecargos-former-freighters-spare-parts-donors-or-potential-5.jpg"
     },
     {
       "category": "Aviation",
@@ -540,15 +549,6 @@
       "date": "16 Dec 2026",
       "url": "https://gcaptain.com/u-s-army-puts-autonomous-shipping-to-the-test-with-real-cargo",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Infinity 360 Group appoints AVICO as Official Partner and Reseller",
-      "description": "Infinity 360 Group has signed an Official Partner and Reseller Agreement with AVICO UK, bringing its aviation training, behavioural assessment and learning technology solutions to AVICO’s international customer network. The partnership covers the Unity Mentor ",
-      "source": "Air Cargo Week",
-      "date": "16 Dec 2026",
-      "url": "https://aircargoweek.com/infinity-360-avico-official-partner-reseller",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/infinity-360-group-appoints-avico-as-official-partner-1080x810.jpg"
     },
     {
       "category": "Road",
