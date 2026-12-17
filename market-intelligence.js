@@ -108,7 +108,7 @@ async function loadExternalMarketData(){
   const period=document.createElement("div");period.className="intel-period";period.textContent="Benchmark date: "+safe(lane.rate_date);lanePanel.append(period);
   const grid=document.createElement("div");grid.className="intel-stat-grid";
   addStat(grid,"Benchmark rate",lane.rate_usd===null||lane.rate_usd===undefined?"Not available":"US$"+fmt(lane.rate_usd),"per 40-foot container (FEU), as reported");
-  addStat(grid,"Weekly movement",safe(lane.rate_change),"published change");
+  addStat(grid,"Published movement",safe(lane.rate_change),"provider-supplied change");
   addStat(grid,"Observed transits",lane.n_transits_ais===undefined?"Not available":fmt(lane.n_transits_ais),"AIS observations in this dataset");
   if(lane.avg_transit_time_h!==undefined&&lane.avg_transit_time_h!==null)addStat(grid,"Average observed transit",fmt(lane.avg_transit_time_h/24)+" days","based on observed transits; not a schedule promise");
   lanePanel.append(grid);
