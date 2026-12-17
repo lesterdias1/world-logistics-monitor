@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-17T05:51:46.405851+00:00",
+  "updated_at": "2026-12-17T07:09:03.502069+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Brussels Airport Records 9.3% Cargo Growth Despite E-commerce Market Pressures",
+      "description": "Belgian hub handles 75,477 tonnes in November 2026, with stronger integrator and freighter volumes offsetting a marginal decline in belly cargo. Brussels Airport recorded a strong increase in air cargo […]",
+      "source": "Cargo Newswire",
+      "date": "17 Dec 2026",
+      "url": "https://cargonewswire.com/brussels-airport-records-9-3-cargo-growth-despite-e-commerce-market-pressures",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "EU demands safe Black Sea shipping",
+      "description": "European leaders have called for the immediate restoration of safe passage for merchant shipping in the Black Sea as Russia claims another cargo vessel strike off Odesa and Brussels prepares fresh sanctions against Moscow’s shadow fleet. The European Council, ",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/eu-demands-safe-black-sea-shipping",
+      "image": "https://splash247.com/wp-content/uploads/2026/08/TurkUkra.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "ShipVet: AI, human judgement and the shadow fleet",
+      "description": "James Stairmand, the new CEO of ShipVet, discusses the changing demands of vessel vetting, the challenges posed by the shadow fleet and why artificial intelligence will never entirely replace experienced marine assurance specialists. Vessel vetting is becoming",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/shipvet-ai-human-judgement-and-the-shadow-fleet",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/ShipVet_CEO_James_Stairmand_1920x1080-copy.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Greek owner Andriaki reveals suezmax pair at Hengli",
+      "description": "Greece’s Andriaki Shipping has emerged with a pair of suezmax newbuildings at China’s Hengli Shipbuilding, taking its tanker orderbook to four vessels. The NJ Goulandris Maritime group company has revealed on its website that it has booked two 158,000 dwt crud",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/greek-owner-andriaki-reveals-suezmax-pair-at-hengli",
+      "image": "https://splash247.com/wp-content/uploads/2026/01/Hengli-Shipbuilding.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Mark O’Neil returns with maritime advisory venture",
+      "description": "Former Columbia Group president and CEO Mark O’Neil is making his return to the maritime industry with the launch of Argus Maritime Advisors, an independent consultancy targeting shipping, logistics, energy and leisure businesses. The new venture, officially l",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/mark-oneil-returns-with-maritime-advisory-venture",
+      "image": "https://splash247.com/wp-content/uploads/2023/06/Maritime-CEO-Mark-ONeil.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Middle East shipping crisis deepens with tanker sinking and missing crews",
+      "description": "A Saudi-linked tanker has been sunk off Djibouti, leaving four seafarers missing, as a fresh wave of attacks on commercial shipping spreads across the Persian Gulf and Gulf of Oman. The Dominica-flagged, 5,581 gt Lilac, built in 2009, was struck by an unidenti",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews",
+      "image": "https://splash247.com/wp-content/uploads/2026/03/US-Navy-Epic-Fury-Iran.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Fresh charter row hits Hunter Group",
+      "description": "Norwegian maritime investment company Hunter Group is facing a fresh contractual dispute after receiving a redelivery notice for one of the two VLCCs underpinning its tanker trading business. The Erik Mathiesen-led company said in an Oslo stock exchange filing",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/fresh-charter-row-hits-hunter-group",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/DHT-Puma-Steve-j-Henderson.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "DHL Supply Chain realigns Asia Pacific leadership structure",
+      "description": "DHL Supply Chain has announced six senior leadership appointments across Asia Pacific, effective 1 January 2027, as the company prepares for the retirement of two long-serving executives at the end of this year. Fanny Huang will become Senior Vice President of",
+      "source": "Indian Transport & Logistics News",
+      "date": "17 Dec 2026",
+      "url": "https://www.itln.in/supply-chain/dhl-supply-chain-realigns-asia-pacific-leadership-structure-12917367",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/sg-core-pr-12152026-2-2026-12-17-11-26-45.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Eastern Pacific brings Hanwha Ocean back into midsize gas carrier market",
+      "description": "Idan Ofer-controlled Eastern Pacific Shipping (EPS) has been linked to a pair of midsize gas carrier newbuilds at Hanwha Ocean, bringing the South Korean shipbuilder back into the segment after a 22-year absence. The former Daewoo Shipbuilding & Marine Enginee",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/eastern-pacific-brings-hanwha-ocean-back-into-midsize-gas-carrier-market",
+      "image": "https://splash247.com/wp-content/uploads/2024/04/Hanwha-Ocean.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "DHL Supply Chain announces six leadership changes across Asia Pacific",
+      "description": "DHL Supply Chain has announced six senior leadership appointments across Asia Pacific, effective 1 January 2027, as the company prepares for the retirement of two long-serving executives at the end of this year. Fanny Huang will become Senior Vice President of",
+      "source": "The STAT Trade Times",
+      "date": "17 Dec 2026",
+      "url": "https://www.stattimes.com/supply-chain/dhl-supply-chain-announces-six-leadership-changes-across-asia-pacific-12917329",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/sg-core-pr-12152026-2-2026-12-17-11-16-55.jpeg"
+    },
     {
       "category": "Shipping",
       "title": "Low revenue share for Ramayapatnam port privatisation deal baffles experts",
@@ -515,15 +605,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Bourbon expands offshore fleet with four PSV acquisitions",
-      "description": "French offshore vessel owner Bourbon has acquired four platform supply vessels (PSVs) and stepped up its vessel reactivation programme as it looks to capitalise on strengthening offshore support demand. The Marseille-based group has purchased two large PSVs, C",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/bourbon-expands-offshore-fleet-with-four-psv-acquisitions",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Eduardo-Rodrigues-Lima-CBO-Wiser.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "Airbus adds second A350F to flight-test campaign",
       "description": "Airbus has expanded the A350F flight-test campaign with the first flight of its second test aircraft, MSN701, which will join MSN700 in supporting the freighter's certification programme. MSN700 completed its maiden flight in September 2026, while MSN701 has n",
@@ -578,33 +659,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/david_plas_69049-1-1-2026-12-16-15-14-59.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "Splash Crew latest: The men who survived this burning tanker only to be robbed at sea",
-      "description": "Seafarers who escaped a burning LPG carrier in the Strait of Hormuz were subsequently robbed of their possessions, including identity documents, in an extraordinary account of survival featured on Splash Crew today. Survivors of the Tara Gas, attacked twice la",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/splash-crew-latest-the-men-who-survived-this-burning-tanker-only-to-be-robbed-at-sea",
-      "image": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
-      "description": "The Baltic Exchange has won a landmark legal battle with Swiss commodities trading giant Mercuria over its continued publication of a key VLCC freight benchmark following the outbreak of war in the Middle East. London’s High Court on Tuesday dismissed Mercuria",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle",
-      "image": "https://splash247.com/wp-content/uploads/2019/08/High-Court-London.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Global box volumes tipped to top 200m teu this year for first time",
-      "description": "Global container volumes are on course to surpass 200m teu for the first time this year, capping a decade of extraordinary growth, according to Alphaliner. The analyst, citing Container Trades Statistics (CTS), reports that 17.89m teu moved in October, a new m",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/global-box-volumes-tipped-to-top-200m-teu-this-year-for-first-time",
-      "image": "https://splash247.com/wp-content/uploads/2022/06/HMM-Algeciras-24000-teu-Suez-Canal.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Freight Company: Bill Driegert’s $20m bet that a broker isn’t a broker",
       "description": "Uber Freight co-founder Bill Driegert emerges from stealth with $20m and a thesis the industry has heard before – but with a Supreme Court ruling that changes the math for everyone in the middle. Few people in American freight technology have had a better seat",
@@ -633,93 +687,39 @@
     },
     {
       "category": "Aviation",
+      "title": "IATA forecasts moderation in AI-driven air cargo growth in 2027",
+      "description": "Growth in global air cargo demand fuelled by the artificial intelligence (AI) investment boom is expected to moderate in 2027, although technology-related shipments will remain an important source of business […]",
+      "source": "Cargo Newswire",
+      "date": "16 Dec 2026",
+      "url": "https://cargonewswire.com/iata-forecasts-moderation-in-ai-driven-air-cargo-growth-in-2027",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "IATA forecasts slower air cargo growth in 2027 as exceptional market drivers ease",
+      "description": "Global air cargo demand is expected to continue expanding in 2027, but growth is forecast to moderate as the exceptional factors supporting the market during 2026 begin to ease, according […]",
+      "source": "Cargo Newswire",
+      "date": "16 Dec 2026",
+      "url": "https://cargonewswire.com/iata-forecasts-slower-air-cargo-growth-in-2027-as-exceptional-market-drivers-ease",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "RMP Avia Group acquires three Antonov An-124s to enter heavy-lift cargo market",
+      "description": "UAE-based investment company RMP Avia Group L.L.C-FZ has acquired three Antonov An-124 Ruslan heavy-lift aircraft previously held by the Netherlands-based unit of the Volga-Dnepr Group, marking its entry into the […]",
+      "source": "Cargo Newswire",
+      "date": "16 Dec 2026",
+      "url": "https://cargonewswire.com/rmp-avia-group-acquires-three-antonov-an-124s-to-enter-heavy-lift-cargo-market",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
       "title": "Atlas, Vietnam Airlines explore cargo tie-up",
       "description": "Atlas Air Worldwide and Vietnam Airlines have signed a memorandum of understanding (MoU) to explore strategic cooperation across aircraft operations, fleet development and air cargo services. Vietnam’s General Secretary of the Communist Party and President, To",
       "source": "The STAT Trade Times",
       "date": "16 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/atlas-vietnam-airlines-explore-cargo-tie-up-12913351",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/img_9605-768x494-2026-12-16-10-29-59.jpeg"
-    },
-    {
-      "category": "Road",
-      "title": "Kenworth, Peterbilt expand used truck warranty options",
-      "description": "Paccar divisions Kenworth and Peterbilt each launched extended warranty coverage for used tractors and trucks in recent days.",
-      "source": "Transport Topics",
-      "date": "15 Dec 2026",
-      "url": "https://www.ttnews.com/articles/kenworth-peterbilt-used-warranty",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "DAT and Xeneta partner to help shippers benchmark truck and ocean freight",
-      "description": "DAT just announced a partnership with Xeneta, the AI-driven ocean and air freight intelligence platform behind the world’s biggest shippers. The post DAT and Xeneta partner to help shippers benchmark truck and ocean freight appeared first on DAT Freight & Anal",
-      "source": "DAT",
-      "date": "15 Dec 2026",
-      "url": "https://www.dat.com/blog/dat-and-xeneta-partner-to-help-shippers-benchmark-truck-and-ocean-freight",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Toyota taps chief supply chain officer for North America",
-      "description": "Kevin Austin will also serve in the role of chief quality officer and SVP of supply chain when he takes the mantle from Chris Nielsen in January.",
-      "source": "Supply Chain Dive",
-      "date": "15 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/toyota-taps-chief-supply-chain-officer-for-north-america/877267",
-      "image": "https://imgproxy.divecdn.com/qhOMSiSKmgs2rheCZeaGGrZqI8SHdqkYI50-X94xV58/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjYtMTEtMDVfYXRfMS4yMS4xMVBNLnBuZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "How 3 truck makers are navigating the Class 8 order rebound",
-      "description": "Paccar, Volvo and Daimler Truck North America all saw demand build in Q3, but emissions-rule uncertainty and supplier constraints shaped how each one handled it.",
-      "source": "Trucking Dive",
-      "date": "15 Dec 2026",
-      "url": "https://www.truckingdive.com/news/how-3-truck-makers-are-navigating-the-class-8-order-rebound/877195",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Long Beach port set to surge past 10M containers in 2026",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "15 Dec 2026",
-      "url": "https://www.progressiverailroading.com/intermodal/news/Long-Beach-port-set-to-surge-past-10M-containers-in-2026--78266",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Freight Company enters freight market with $20m seed funding",
-      "description": "Freight Company has emerged from stealth with $20 million in seed funding to develop its AI-enabled freight platform, which connects shippers directly with carriers and automates the entire freight booking process. The funding round was led by Eclipse, with pa",
-      "source": "The STAT Trade Times",
-      "date": "15 Dec 2026",
-      "url": "https://www.stattimes.com/transport/freight-company-enters-freight-market-with-20m-seed-funding-12912499",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/15/vp1r9tbwcmhmgxro5zlwdvq7f585gshrcd4uazffilzncwjwvr-2026-12-15-21-06-52.jpeg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Helly Hansen to close Washington distribution center",
-      "description": "The phased closure will take place between March and August next year even after parent company Kontoor Brands called the banner its “growth engine.”",
-      "source": "Supply Chain Dive",
-      "date": "15 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/helly-hansen-to-close-washington-distribution-center/877159",
-      "image": "https://imgproxy.divecdn.com/TOzaClVhoriZt_37f0fRLCUZS4fmt3q3xIww72cnRxw/g:nowe:0:210/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9fQzVBODU0MV8xLmpwZw==.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Loram Promotes Chad Rolstad to SVP, Global Supply Chain and Innovation",
-      "description": "Chad Rolstad has been promoted to Senior Vice President, Global Supply Chain and Innovation at Loram Maintenance of Way, Inc. Effective January 1, 2027, Rolstad will have expanded leadership responsibilities across the The post Loram Promotes Chad Rolstad to S",
-      "source": "Railway Track & Structures",
-      "date": "15 Dec 2026",
-      "url": "https://www.rtands.com/supplier-news/loram-promotes-chad-rolstad-to-svp-global-supply-chain-and-innovation",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Humble Advances Autonomous Electric Truck Plans",
-      "description": "A California testing permit and $51 million funding round move Humble Robotics toward its goal of electric, driverless freight service on regional routes.",
-      "source": "Heavy Duty Trucking",
-      "date": "15 Dec 2026",
-      "url": "https://www.truckinginfo.com/news/humble-advances-autonomous-electric-truck-plans",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261214-Humble-Robotics-PR-Image_kqf1u7.jpg"
     }
   ]
 }
