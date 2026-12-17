@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-17T07:09:03.502069+00:00",
+  "updated_at": "2026-12-17T08:07:53.082770+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "Edgistify opens fourth Bengaluru warehouse in Nelamangala",
+      "description": "Edgistify has opened a 40,000 sq ft Grade A fulfilment centre in Nelamangala, Bengaluru, taking its total number of warehouses in the city to four. The facility became operational in November and is already handling shipments for customers. The company said th",
+      "source": "Indian Transport & Logistics News",
+      "date": "17 Dec 2026",
+      "url": "https://www.itln.in/warehousing/edgistify-opens-fourth-bengaluru-warehouse-in-nelamangala-12917863",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/bengaluru-warehouse-image-2026-12-17-13-24-57.png"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "India-EU FTA sets stage for wider trade and investment links",
+      "description": "India and the European Union have welcomed the signing of their Free Trade Agreement (FTA), alongside new initiatives to strengthen customs cooperation, maritime security, industrial investment and trade connectivity. Prime Minister Narendra Modi, European Cou",
+      "source": "Indian Transport & Logistics News",
+      "date": "17 Dec 2026",
+      "url": "https://www.itln.in/trade/india-eu-fta-sets-stage-for-wider-trade-and-investment-links-12917672",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/hzrsxxrb0aa_-c2-2026-12-17-12-50-55.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Brussels Airport Records 9.3% Cargo Growth Despite E-commerce Market Pressures",
@@ -534,15 +552,6 @@
     },
     {
       "category": "Shipping",
-      "title": "TotalEnergies and Sembcorp launch Singapore LNG bunkering venture",
-      "description": "French energy major TotalEnergies and Singapore’s Sembcorp Fuels have agreed to establish a 50:50 joint venture to supply liquefied natural gas (LNG) as a marine fuel in Singapore. The new company, Sembcorp TotalEnergies LNG Bunkering, will deploy an 18,600 cu",
-      "source": "Splash247",
-      "date": "16 Dec 2026",
-      "url": "https://splash247.com/totalenergies-and-sembcorp-launch-singapore-lng-bunkering-venture",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/TotalEnergies-LNG.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "Return to ocean services, post Suez, a threat to air cargo",
       "description": "Air cargo demand could come under renewed pressure in Q2 27 as container shipping’s return to the Suez Canal threatens to reverse the modal shift that benefited the sector during the Red Sea crisis. In its December air and ocean freight market update, Ceva Log",
       "source": "The Loadstar",
@@ -660,11 +669,38 @@
     },
     {
       "category": "Supply Chain",
+      "title": "A.P. Moller Capital Completes Majority Acquisition of Morocco’s Globex Investissement",
+      "description": "The investment marks a new phase for the Moroccan logistics group, with founder and CEO Omar El Kadiri retaining leadership as the company targets sustainable growth and expansion in the […]",
+      "source": "Cargo Newswire",
+      "date": "16 Dec 2026",
+      "url": "https://cargonewswire.com/a-p-moller-capital-completes-majority-acquisition-of-moroccos-globex-investissement",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "BCUBE Completes €100m-Plus Acquisition of ALHA Group, Expanding Italian Air Cargo Handling Network",
+      "description": "Italian logistics group BCUBE has completed its acquisition of air cargo handling specialist ALHA Group in a transaction valued at more than €100 million. The deal creates a combined business […]",
+      "source": "Cargo Newswire",
+      "date": "16 Dec 2026",
+      "url": "https://cargonewswire.com/bcube-completes-e100m-plus-acquisition-of-alha-group-expanding-italian-air-cargo-handling-network",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
       "title": "Freight Company: Bill Driegert’s $20m bet that a broker isn’t a broker",
       "description": "Uber Freight co-founder Bill Driegert emerges from stealth with $20m and a thesis the industry has heard before – but with a Supreme Court ruling that changes the math for everyone in the middle. Few people in American freight technology have had a better seat",
       "source": "The Loadstar",
       "date": "16 Dec 2026",
       "url": "https://theloadstar.com/freight-company-bill-driegerts-20m-bet-that-a-broker-isnt-a-broker",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Frankfurt Airport Cargo Volumes Decline 3.4% as E-commerce Slowdown Hits Freighter Traffic",
+      "description": "Frankfurt Airport (FRA) operated by the Fraport group has attributed declining cargo volumes and movements in November to declining e-commerce volumes.Cargo volumes at Frankfurt Airport declined by 3.4 percent in […]",
+      "source": "Cargo Newswire",
+      "date": "16 Dec 2026",
+      "url": "https://cargonewswire.com/frankfurt-airport-cargo-volumes-decline-3-4-as-e-commerce-slowdown-hits-freighter-traffic",
       "image": ""
     },
     {
@@ -677,49 +713,13 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-55384/136781498.cms"
     },
     {
-      "category": "Supply Chain",
-      "title": "M&A radar: Trimble, OTR Solutions…",
-      "description": "Nasdaq-listed Trimble yesterday announced definitive agreements to sell its entire transportation & logistics unit in two separate transactions for a combined $2.2bn in cash – Advent International and Generation Investment Management will acquire its Transpore",
-      "source": "The Loadstar",
-      "date": "16 Dec 2026",
-      "url": "https://theloadstar.com/ma-radar-trimble-otr-solutions",
-      "image": ""
-    },
-    {
       "category": "Aviation",
-      "title": "IATA forecasts moderation in AI-driven air cargo growth in 2027",
-      "description": "Growth in global air cargo demand fuelled by the artificial intelligence (AI) investment boom is expected to moderate in 2027, although technology-related shipments will remain an important source of business […]",
+      "title": "Schiphol Cargo Maintains Year-to-Date Growth Despite November Slowdown",
+      "description": "Amsterdam Airport Schiphol (AMS) handled 127,521 tonnes of air cargo in November 2026, representing a slight 1.4 percent year on year (YoY) decrease.Inbound volumes mirrored similar developments at other major […]",
       "source": "Cargo Newswire",
       "date": "16 Dec 2026",
-      "url": "https://cargonewswire.com/iata-forecasts-moderation-in-ai-driven-air-cargo-growth-in-2027",
+      "url": "https://cargonewswire.com/schiphol-cargo-maintains-year-to-date-growth-despite-november-slowdown",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "IATA forecasts slower air cargo growth in 2027 as exceptional market drivers ease",
-      "description": "Global air cargo demand is expected to continue expanding in 2027, but growth is forecast to moderate as the exceptional factors supporting the market during 2026 begin to ease, according […]",
-      "source": "Cargo Newswire",
-      "date": "16 Dec 2026",
-      "url": "https://cargonewswire.com/iata-forecasts-slower-air-cargo-growth-in-2027-as-exceptional-market-drivers-ease",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "RMP Avia Group acquires three Antonov An-124s to enter heavy-lift cargo market",
-      "description": "UAE-based investment company RMP Avia Group L.L.C-FZ has acquired three Antonov An-124 Ruslan heavy-lift aircraft previously held by the Netherlands-based unit of the Volga-Dnepr Group, marking its entry into the […]",
-      "source": "Cargo Newswire",
-      "date": "16 Dec 2026",
-      "url": "https://cargonewswire.com/rmp-avia-group-acquires-three-antonov-an-124s-to-enter-heavy-lift-cargo-market",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Atlas, Vietnam Airlines explore cargo tie-up",
-      "description": "Atlas Air Worldwide and Vietnam Airlines have signed a memorandum of understanding (MoU) to explore strategic cooperation across aircraft operations, fleet development and air cargo services. Vietnam’s General Secretary of the Communist Party and President, To",
-      "source": "The STAT Trade Times",
-      "date": "16 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/atlas-vietnam-airlines-explore-cargo-tie-up-12913351",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/img_9605-768x494-2026-12-16-10-29-59.jpeg"
     }
   ]
 }
