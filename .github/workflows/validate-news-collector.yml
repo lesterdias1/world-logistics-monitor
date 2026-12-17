@@ -6,6 +6,8 @@ on:
       - "scripts/market-data-utils.js"
       - "market-intelligence.js"
       - "market-intelligence.html"
+      - "incident-register.html"
+      - "index.html"
       - "tests/**"
       - ".github/workflows/validate-news-collector.yml"
   workflow_dispatch:
