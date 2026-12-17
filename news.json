@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:52:29.693589+00:00",
+  "updated_at": "2026-12-17T17:45:54.955867+00:00",
   "articles": [
     {
       "category": "Aviation",
@@ -9,6 +9,24 @@
       "date": "17 Dec 2026",
       "url": "https://aircargoweek.com/industry-group-welcomes-revised-cargo-packing-code",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/11/SG-1080x965.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
+      "description": "The Indian Navy is participating in search and rescue operations following the December 16 attack on the tanker Lilac off Djibouti, with two Indian nationals feared missing and officials issuing differing accounts...",
+      "source": "gCaptain",
+      "date": "17 Dec 2026",
+      "url": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Iran Hits at Least Eight Oil Tankers in a Day",
+      "description": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday.",
+      "source": "gCaptain",
+      "date": "17 Dec 2026",
+      "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day",
+      "image": ""
     },
     {
       "category": "Aviation",
@@ -47,6 +65,24 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2025/05/Page-4-copy-1080x809.jpeg"
     },
     {
+      "category": "Shipping",
+      "title": "Port Hedland Completes Bypass to Guard Against Channel Blockages",
+      "description": "Australia’s Port Hedland has completed dredging of a 14-kilometer bypass channel designed to keep lightly loaded ships moving if a grounding blocks part of the main shipping route at one...",
+      "source": "gCaptain",
+      "date": "17 Dec 2026",
+      "url": "https://gcaptain.com/port-hedland-completes-bypass-to-guard-against-channel-blockages",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Enterprise Abandons SPOT Offshore Oil Export Project, Surrenders Federal License",
+      "description": "Enterprise Products Partners has abandoned its proposed Sea Port Oil Terminal off Texas, surrendering the federal license for a facility designed to export up to 2 million barrels of crude...",
+      "source": "gCaptain",
+      "date": "17 Dec 2026",
+      "url": "https://gcaptain.com/enterprise-abandons-spot-offshore-oil-export-project-surrenders-federal-license",
+      "image": ""
+    },
+    {
       "category": "Aviation",
       "title": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
       "description": "Boeing and UPS announced that the US carrier is buying 20 Boeing freighters to expand UPS’s long-range cargo capacity and global reach. UPS becomes the newest Boeing 777 customer with its order for the current generation 777 Freighter and future 777-8 Freighte",
@@ -54,6 +90,15 @@
       "date": "17 Dec 2026",
       "url": "https://aircargoweek.com/ups-orders-20-boeing-777-and-777-8-freighters",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Boeing-UPS-freighters.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "UPS orders 20 Boeing 777 freighters to expand air cargo fleet",
+      "description": "The order includes eight legacy freighters and 12 of the yet-to-be-certified member of the 777X widebody family, which is facing a recently disclosed engine durability issue.",
+      "source": "Transport Topics",
+      "date": "17 Dec 2026",
+      "url": "https://www.ttnews.com/articles/ups-orders-boeing-airfreight",
+      "image": ""
     },
     {
       "category": "Road",
@@ -174,15 +219,6 @@
     },
     {
       "category": "Shipping",
-      "title": "Shearwater adds more time to TotalEnergies seismic campaign off Angola",
-      "description": "Norwegian seismic specialist Shearwater has secured additional work from TotalEnergies offshore Angola, extending its previously announced 4D seismic acquisition campaign by approximately two months. The latest award covers two surveys in Block 32, which the s",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/shearwater-adds-more-time-to-totalenergies-seismic-campaign-off-angola",
-      "image": "https://splash247.com/wp-content/uploads/2023/05/Amazon-Conqueror.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "EXCLUSIVE: “Conflict of interest” in Panama terminal bidding, says former FMC chief",
       "description": "The former chief U.S. regulator of ocean shipping charged a conflict of interest as European companies were shortlisted for Panama container terminal contracts. The post EXCLUSIVE: “Conflict of interest” in Panama terminal bidding, says former FMC chief appear",
       "source": "FreightWaves",
@@ -198,15 +234,6 @@
       "date": "17 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/cochin-port-authority-puts-channel-deepening-plan-for-dp-world-run-ictt-on-hold/136822254",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-92360/136822254.cms"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "2026’s top supply chain executive hires",
-      "description": "Companies including Target, Nordstrom, Toyota and Hershey welcomed new logistics, procurement and operations leaders to manage their supply chain strategies.",
-      "source": "Supply Chain Dive",
-      "date": "17 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091",
-      "image": "https://imgproxy.divecdn.com/dOYO8ZgagKkgY7L6Y_EVtRH2TrzwuIRvUk6ng5q_VK4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BZGRsLUltYWdlX1RNTUtfSW52ZXN0bWVudC1SZWxlYXNlLTMuMjMuMjZfUkVTSVpFRC5qcGc=.webp"
     },
     {
       "category": "Aviation",
@@ -299,15 +326,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/Screenshot-2026-12-16-at-3.47.08-PM.png?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Wood secures fresh work on three Irish Sea gas fields",
-      "description": "Aberdeen-based engineering contractor Wood has secured a $68m deal from Spirit Energy covering three gas fields in the East Irish Sea and the terminal that processes their output. The three-year award covers North Morecambe, South Morecambe and Rhyl, as well a",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/wood-secures-fresh-work-on-three-irish-sea-gas-fields",
-      "image": "https://splash247.com/wp-content/uploads/2024/05/Wood-workers.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "Pharmaceutical airfreight puts reliability front and centre",
       "description": "Pharmaceutical manufacturers are prioritising supply chain resilience, with greater emphasis on disruption planning, predictive AI, equipment availability and temperature integrity. Advanced therapies, including cell and gene treatments, are increasing transpo",
@@ -315,15 +333,6 @@
       "date": "17 Dec 2026",
       "url": "https://aircargoweek.com/pharmaceutical-airfreight-reliability-front-centre",
       "image": "https://aircargoweek.com/wp-content/uploads/2024/04/Page-9-Envirotainer-scaled-1-1080x513.jpeg"
-    },
-    {
-      "category": "Road",
-      "title": "Eastern Pacific linked to Wallenius Wilhelmsen’s six-ship deal",
-      "description": "Idan Ofer-controlled Eastern Pacific Shipping (EPS) has emerged as the counterparty behind Norwegian car carrier giant Wallenius Wilhelmsen’s latest fleet expansion deal involving six newbuilds. The Singapore-based shipowner has been linked to the sale of thre",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/eastern-pacific-linked-to-wallenius-wilhelmsens-six-ship-deal",
-      "image": "https://splash247.com/wp-content/uploads/2023/06/Wallenius-Wilhelmsen.jpg"
     },
     {
       "category": "Supply Chain",
@@ -344,15 +353,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136818517.cms"
     },
     {
-      "category": "Shipping",
-      "title": "Nordic American Tankers pockets more than $100m for 16-year-old suezmax",
-      "description": "Herbjørn Hansson-led Nordic American Tankers (NAT) has netted more than $100m from the sale of a 16-year-old suezmax, providing another striking illustration of the strength of the secondhand tanker market. The New York-listed owner revealed that the 2010-buil",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/nordic-american-tankers-pockets-more-than-100m-for-16-year-old-suezmax",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Nordic-Vega-suezmax-Brian-Kushner-Marine-Traffic.jpg"
-    },
-    {
       "category": "Road",
       "title": "From ISRO to cargo boxes: The case against steel in EVs and logistics",
       "description": "If we can make a rocket light, why are cars, trucks, cargo boxes and containers still made of steel? At the Auto SCM Summit in Chennai, Reji John, Editor, STAT Publishing Group, speaks one-on-one with Gagan Agrawal, Co-Founder and CEO of Planet Material Labs. ",
@@ -360,15 +360,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.stattimes.com/videos/from-isro-to-cargo-boxes-the-case-against-steel-in-evs-and-logistics-12918423",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/4QJ6jpUVEgA/hqdefault-121752.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Alberta Shipmanagement adds ultramax to Japanese orderbook",
-      "description": "Nicholas Inglessis-led Alberta Shipmanagement has added dry bulk tonnage to its newbuilding programme with an ultramax order in Japan. The Athens-based owner has revealed a 64,000 dwt bulker on order at Imabari Shipbuilding, with delivery scheduled for Februar",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/alberta-shipmanagement-adds-ultramax-to-japanese-orderbook",
-      "image": "https://splash247.com/wp-content/uploads/2025/06/Imabari-shipyard-DryDel-Shipping.jpg"
     },
     {
       "category": "Supply Chain",
@@ -380,15 +371,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/fkfbawjhgmA/hqdefault-822804.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "CMA CGM’s CEVA strikes triple acquisition deal in Chile",
-      "description": "CMA CGM’s logistics arm CEVA is expanding its automotive transport business in Latin America through a string of acquisitions in Chile. The French shipping giant’s subsidiary has bought out its partners in Transauto BSM Logística, acquiring the remaining 50% o",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/cma-cgms-ceva-strikes-triple-acquisition-deal-in-chile",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/CMA-CGM-car-carrier.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "India has the trade deals. Can its auto supply chains deliver?",
       "description": "India now has the trade deals. But can its automotive supply chains turn better market access into real export orders? The opening panel of the 10th Auto SCM Summit in Chennai, \"Global Gearshift: India's Journey to Global Manufacturing Leadership\", tested that",
@@ -396,15 +378,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.stattimes.com/videos/india-has-the-trade-deals-can-its-auto-supply-chains-deliver-12918174",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/LanLVcvpGnY/hqdefault-108907.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "Golar frees up $472m in $960m FLNG refinancing",
-      "description": "Golar LNG has closed a $960m refinancing of its floating liquefied natural gas (FLNG) unit Hilli, unlocking around $472m in cash as it presses ahead with its fleet expansion programme. The Nasdaq-listed company has reworked its existing sale-and-leaseback arra",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/golar-frees-up-472m-in-960m-flng-refinancing",
-      "image": "https://splash247.com/wp-content/uploads/2023/02/Hilli-FLNG.jpg"
     },
     {
       "category": "Shipping",
@@ -425,15 +398,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/02-photo-2026-12-17-14-40-29.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "Royal Air Maroc Records Strong Cargo Growth on Beijing–Casablanca Route",
-      "description": "Royal Air Maroc has reported that it has almost doubled tonnage on its direct Beijing-Casablanca service, first introduced in early 2025.This year, the airline trimmed 2 hours off the flight […]",
-      "source": "Cargo Newswire",
-      "date": "17 Dec 2026",
-      "url": "https://cargonewswire.com/royal-air-maroc-records-strong-cargo-growth-on-beijing-casablanca-route",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "Edgistify opens fourth Bengaluru warehouse in Nelamangala",
       "description": "Edgistify has opened a 40,000 sq ft Grade A fulfilment centre in Nelamangala, Bengaluru, taking its total number of warehouses in the city to four. The facility became operational in November and is already handling shipments for customers. The company said th",
@@ -450,15 +414,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.itln.in/trade/india-eu-fta-sets-stage-for-wider-trade-and-investment-links-12917672",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/hzrsxxrb0aa_-c2-2026-12-17-12-50-55.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Brussels Airport Records 9.3% Cargo Growth Despite E-commerce Market Pressures",
-      "description": "Belgian hub handles 75,477 tonnes in November 2026, with stronger integrator and freighter volumes offsetting a marginal decline in belly cargo. Brussels Airport recorded a strong increase in air cargo […]",
-      "source": "Cargo Newswire",
-      "date": "17 Dec 2026",
-      "url": "https://cargonewswire.com/brussels-airport-records-9-3-cargo-growth-despite-e-commerce-market-pressures",
-      "image": ""
     },
     {
       "category": "Supply Chain",
@@ -659,24 +614,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "TotalEnergies, Sembcorp Plan Singapore LNG Bunkering Venture With New Vessel",
-      "description": "TotalEnergies and Sembcorp Fuels have agreed to establish a 50:50 LNG bunkering joint venture in Singapore, with a new 18,600-cubic-meter bunker vessel scheduled to begin operating in January 2027. The...",
-      "source": "gCaptain",
-      "date": "16 Dec 2026",
-      "url": "https://gcaptain.com/totalenergies-sembcorp-plan-singapore-lng-bunkering-venture-with-new-vessel",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "DP World Adds Four Methanol Dual-Fuel Feeders to European Network",
-      "description": "DP World has deployed four methanol dual-fuel container ships across its European shipping network, adding a combined 5,000 TEU of capacity to regional services in Northern Europe and the Mediterranean....",
-      "source": "gCaptain",
-      "date": "16 Dec 2026",
-      "url": "https://gcaptain.com/dp-world-adds-four-methanol-dual-fuel-feeders-to-european-network",
-      "image": ""
-    },
-    {
       "category": "Road",
       "title": "Freight boom unlikely in ’27, but no recession either",
       "description": "The current supply-driven recovery will likely continue as signs point to more capacity contraction, according to ATA’s Bob Costello.",
@@ -720,6 +657,69 @@
       "date": "16 Dec 2026",
       "url": "https://www.itln.in/logistics/interroll-starts-domestic-production-of-rollerdrive-and-drum-motors-in-bengaluru-12915960",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/mc-s-narrow-belt-sorter-1-2026-12-16-19-13-01.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "Gemini 2027 strategy cuts port calls to hit reliability target",
+      "description": "Gemini Cooperation partners Maersk and Hapag-Lloyd are to double-down on their transhipment-focused Asia-Europe strategy, further trimming European port calls as they continue to aim for the vaunted 90% schedule reliability target. “The second half of 2026 was",
+      "source": "The Loadstar",
+      "date": "16 Dec 2026",
+      "url": "https://theloadstar.com/gemini-2027-strategy-cuts-port-calls-to-hit-reliability-target",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "VOC Port expands DPE and DPD facilities to speed up cargo clearance",
+      "description": "V.O. Chidambaranar Port Authority (VOC Port) in Tuticorin has expanded its Direct Port Entry (DPE) and Direct Port Delivery (DPD) facilities to reduce logistics costs, speed up cargo clearance and improve trade competitiveness for exporters and importers acros",
+      "source": "Indian Transport & Logistics News",
+      "date": "16 Dec 2026",
+      "url": "https://www.itln.in/shipping/voc-port-expands-dpe-and-dpd-facilities-to-speed-up-cargo-clearance-12915829",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/whatsapp-image-2026-2026-12-16-18-56-31.jpeg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Allcargo opens logistics school with ₹150 million investment",
+      "description": "Allcargo Group has inaugurated the Allcargo School of Logistics at the FUEL SkillTech & Entrepreneurship University (FSU) campus in Pune, with a ₹150 million philanthropic contribution aimed at developing industry-ready talent for India's logistics and supply ",
+      "source": "Indian Transport & Logistics News",
+      "date": "16 Dec 2026",
+      "url": "https://www.itln.in/logistics/allcargo-opens-logistics-school-with-150-million-investment-12915788",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/6085c03f-d719-4fab-b030-f46ba55f673f-2026-12-16-18-28-01.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Bhopal railway division detects 3.7 lakh ticketing violations in eight months",
+      "description": "Senior Divisional Commercial Manager Saurabh Kataria appealed to passengers to travel only with valid and proper tickets and to avoid ticketless or irregular travel. He urged travellers to follow railway regulations and keep a valid ticket to prevent inconveni",
+      "source": "ET Infra · Railways",
+      "date": "16 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/bhopal-railway-division-detects-3-7-lakh-ticketing-violations-in-eight-months/136783314",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-122022/136783314.cms"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Hormel renegotiates freight rates, taps productivity to curb costs",
+      "description": "The Spam and Skippy peanut butter maker faces the greatest risk from higher logistics costs in the first quarter of the current fiscal year, EVP and CFO Ash Bhumbla said.",
+      "source": "Supply Chain Dive",
+      "date": "16 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933",
+      "image": "https://imgproxy.divecdn.com/9SSXU3tJc-znXbG2ZkkXocXKcFcGLAhoVZo2kFuZsWk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNTg5MTQ0NzQuanBn.webp"
+    },
+    {
+      "category": "Rail",
+      "title": "Six nations sign pact to strengthen Eurasian trade connectivity",
+      "description": "The United States, Azerbaijan, Armenia, Kazakhstan, Uzbekistan and Türkiye have signed a declaration to expand the Trump Route for International Peace and Prosperity (TRIPP), strengthening transport and trade connectivity between Central Asia, the South Caucas",
+      "source": "Indian Transport & Logistics News",
+      "date": "16 Dec 2026",
+      "url": "https://www.itln.in/trade/six-nations-sign-pact-to-strengthen-eurasian-trade-connectivity-12915478",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/8f643cfb-d25c-4706-bb3b-31c7bee1423c-2026-12-16-18-07-28.webp"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Sical Logistics secures Rs 1.15 billion coal handling contract",
+      "description": "Sical Logistics has secured a contract worth Rs 1.15 billion from Mahanadi Coalfield Limited (MCL) for the hiring of pay loaders and tippers for the mechanical transfer of coal at Bharatpur Open Cast Project (OCP) in Bharatpur Area, Odisha. The company receive",
+      "source": "Indian Transport & Logistics News",
+      "date": "16 Dec 2026",
+      "url": "https://www.itln.in/logistics/sical-logistics-secures-rs-115-billion-coal-handling-contract-12914607",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/sicslide11900-2026-12-16-15-32-20.jpg"
     }
   ]
 }
