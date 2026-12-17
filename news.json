@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:45:54.955867+00:00",
+  "updated_at": "2026-12-17T18:17:01.062349+00:00",
   "articles": [
     {
       "category": "Aviation",
@@ -83,6 +83,15 @@
       "image": ""
     },
     {
+      "category": "Supply Chain",
+      "title": "The Rail Shippers’ Guide to Choosing the Right TMS",
+      "description": "Most rail TMS evaluations go wrong the same way: the system tracks shipments but doesn’t understand rail. This 20-page guide shows you how to tell the difference before you select a vendor. Built for shippers moving bulk and break-bulk freight on Class I, regi",
+      "source": "FreightWaves",
+      "date": "17 Dec 2026",
+      "url": "https://www.freightwaves.com/news/the-rail-shippers-guide-to-choosing-the-right-tms",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/17/TMSGuideFWHeaderImage-1920x1080-1.png?w=300&h=300&crop=1"
+    },
+    {
       "category": "Aviation",
       "title": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
       "description": "Boeing and UPS announced that the US carrier is buying 20 Boeing freighters to expand UPS’s long-range cargo capacity and global reach. UPS becomes the newest Boeing 777 customer with its order for the current generation 777 Freighter and future 777-8 Freighte",
@@ -99,6 +108,15 @@
       "date": "17 Dec 2026",
       "url": "https://www.ttnews.com/articles/ups-orders-boeing-airfreight",
       "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "UPS orders Boeing 777 freighter aircraft for first time",
+      "description": "UPS has picked Boeing over Airbus to expand and modernize its cargo fleet, placing an order for 20 777 freighter aircraft. The post UPS orders Boeing 777 freighter aircraft for first time appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "17 Dec 2026",
+      "url": "https://www.freightwaves.com/news/ups-orders-boeing-777-freighter-aircraft-for-first-time",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/17/UPS-777-deal_1.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Road",
@@ -219,8 +237,8 @@
     },
     {
       "category": "Shipping",
-      "title": "EXCLUSIVE: “Conflict of interest” in Panama terminal bidding, says former FMC chief",
-      "description": "The former chief U.S. regulator of ocean shipping charged a conflict of interest as European companies were shortlisted for Panama container terminal contracts. The post EXCLUSIVE: “Conflict of interest” in Panama terminal bidding, says former FMC chief appear",
+      "title": "EXCLUSIVE: “Conflict of interest” for Panama terminal bidders, says former FMC chief",
+      "description": "The former chief U.S. regulator of ocean shipping charged a conflict of interest as European companies were shortlisted for Panama container terminal contracts. The post EXCLUSIVE: “Conflict of interest” for Panama terminal bidders, says former FMC chief appea",
       "source": "FreightWaves",
       "date": "17 Dec 2026",
       "url": "https://www.freightwaves.com/news/exclusive-conflict-of-interest-in-panama-terminal-bidding-says-former-fmc-chief",
@@ -533,15 +551,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/lapd_cargo_cover_1200x628-1.png?w=300&h=300&crop=1"
     },
     {
-      "category": "Road",
-      "title": "Florida truck broker sentenced to prison for $1M no-show USPS jobs",
-      "description": "A truck broker is headed to prison for a wire fraud and money laundering scheme against the U.S. Postal Service. The post Florida truck broker sentenced to prison for $1M no-show USPS jobs appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "16 Dec 2026",
-      "url": "https://www.freightwaves.com/news/florida-truck-broker-sentenced-to-prison-for-1m-no-show-usps-jobs",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/USPS-truck-fraud_1.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Shipping",
       "title": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
       "description": "Georgia Ports Authority has ordered four additional electric ship-to-shore cranes from Finland’s Konecranes for Savannah’s Ocean Terminal, expanding its ability to work large containerships as a $1.6 billion redevelopment moves...",
@@ -576,15 +585,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.ttnews.com/articles/rush-targets-ai-growth-2027",
       "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Weekly rail intermodal volume up 7% as steel, vehicles lead carload growth",
-      "description": "U.S. rail traffic rose 6.3% from a year earlier as eight of 10 carload commodity groups grew. The post Weekly rail intermodal volume up 7% as steel, vehicles lead carload growth appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "16 Dec 2026",
-      "url": "https://www.freightwaves.com/news/weekly-rail-intermodal-volume-up-7-as-steel-vehicles-lead-carload-growth",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2024/10/04/Containers-stacked-at-the-Port-of-LA-1.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
