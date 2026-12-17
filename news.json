@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-17T08:07:53.082770+00:00",
+  "updated_at": "2026-12-17T08:59:06.383772+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Royal Air Maroc Records Strong Cargo Growth on Beijing–Casablanca Route",
+      "description": "Royal Air Maroc has reported that it has almost doubled tonnage on its direct Beijing-Casablanca service, first introduced in early 2025.This year, the airline trimmed 2 hours off the flight […]",
+      "source": "Cargo Newswire",
+      "date": "17 Dec 2026",
+      "url": "https://cargonewswire.com/royal-air-maroc-records-strong-cargo-growth-on-beijing-casablanca-route",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Middle East shipping crisis deepens with tanker sinking and missing crews",
+      "description": "A Saudi-linked tanker has been sunk off Djibouti, leaving four seafarers missing, as a fresh wave of attacks on commercial shipping spreads across the Persian Gulf and Gulf of Oman. The Dominica-flagged, 5,581 gt Lilac, built in 2009, was struck by an unidenti",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews",
+      "image": "https://splash247.com/wp-content/uploads/2026/03/US-Navy-Epic-Fury-Iran.jpeg"
+    },
     {
       "category": "Supply Chain",
       "title": "Edgistify opens fourth Bengaluru warehouse in Nelamangala",
@@ -11,6 +29,15 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/bengaluru-warehouse-image-2026-12-17-13-24-57.png"
     },
     {
+      "category": "Shipping",
+      "title": "EU demands safe Black Sea shipping",
+      "description": "European leaders have called for the immediate restoration of safe passage for merchant shipping in the Black Sea as Russia claims another cargo vessel strike off Odesa and Brussels prepares fresh sanctions against Moscow’s shadow fleet. The European Council, ",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/eu-demands-safe-black-sea-shipping",
+      "image": "https://splash247.com/wp-content/uploads/2026/08/TurkUkra.jpeg"
+    },
+    {
       "category": "Supply Chain",
       "title": "India-EU FTA sets stage for wider trade and investment links",
       "description": "India and the European Union have welcomed the signing of their Free Trade Agreement (FTA), alongside new initiatives to strengthen customs cooperation, maritime security, industrial investment and trade connectivity. Prime Minister Narendra Modi, European Cou",
@@ -18,6 +45,15 @@
       "date": "17 Dec 2026",
       "url": "https://www.itln.in/trade/india-eu-fta-sets-stage-for-wider-trade-and-investment-links-12917672",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/hzrsxxrb0aa_-c2-2026-12-17-12-50-55.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Eastern Pacific brings Hanwha Ocean back into midsize gas carrier market",
+      "description": "Idan Ofer-controlled Eastern Pacific Shipping (EPS) has been linked to a pair of midsize gas carrier newbuilds at Hanwha Ocean, bringing the South Korean shipbuilder back into the segment after a 22-year absence. The former Daewoo Shipbuilding & Marine Enginee",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/eastern-pacific-brings-hanwha-ocean-back-into-midsize-gas-carrier-market",
+      "image": "https://splash247.com/wp-content/uploads/2024/04/Hanwha-Ocean.jpg"
     },
     {
       "category": "Aviation",
@@ -30,48 +66,12 @@
     },
     {
       "category": "Shipping",
-      "title": "EU demands safe Black Sea shipping",
-      "description": "European leaders have called for the immediate restoration of safe passage for merchant shipping in the Black Sea as Russia claims another cargo vessel strike off Odesa and Brussels prepares fresh sanctions against Moscow’s shadow fleet. The European Council, ",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/eu-demands-safe-black-sea-shipping",
-      "image": "https://splash247.com/wp-content/uploads/2026/08/TurkUkra.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "ShipVet: AI, human judgement and the shadow fleet",
-      "description": "James Stairmand, the new CEO of ShipVet, discusses the changing demands of vessel vetting, the challenges posed by the shadow fleet and why artificial intelligence will never entirely replace experienced marine assurance specialists. Vessel vetting is becoming",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/shipvet-ai-human-judgement-and-the-shadow-fleet",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/ShipVet_CEO_James_Stairmand_1920x1080-copy.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "Greek owner Andriaki reveals suezmax pair at Hengli",
       "description": "Greece’s Andriaki Shipping has emerged with a pair of suezmax newbuildings at China’s Hengli Shipbuilding, taking its tanker orderbook to four vessels. The NJ Goulandris Maritime group company has revealed on its website that it has booked two 158,000 dwt crud",
       "source": "Splash247",
       "date": "17 Dec 2026",
       "url": "https://splash247.com/greek-owner-andriaki-reveals-suezmax-pair-at-hengli",
       "image": "https://splash247.com/wp-content/uploads/2026/01/Hengli-Shipbuilding.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Mark O’Neil returns with maritime advisory venture",
-      "description": "Former Columbia Group president and CEO Mark O’Neil is making his return to the maritime industry with the launch of Argus Maritime Advisors, an independent consultancy targeting shipping, logistics, energy and leisure businesses. The new venture, officially l",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/mark-oneil-returns-with-maritime-advisory-venture",
-      "image": "https://splash247.com/wp-content/uploads/2023/06/Maritime-CEO-Mark-ONeil.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Middle East shipping crisis deepens with tanker sinking and missing crews",
-      "description": "A Saudi-linked tanker has been sunk off Djibouti, leaving four seafarers missing, as a fresh wave of attacks on commercial shipping spreads across the Persian Gulf and Gulf of Oman. The Dominica-flagged, 5,581 gt Lilac, built in 2009, was struck by an unidenti",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews",
-      "image": "https://splash247.com/wp-content/uploads/2026/03/US-Navy-Epic-Fury-Iran.jpeg"
     },
     {
       "category": "Shipping",
@@ -92,15 +92,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/sg-core-pr-12152026-2-2026-12-17-11-26-45.jpeg"
     },
     {
-      "category": "Shipping",
-      "title": "Eastern Pacific brings Hanwha Ocean back into midsize gas carrier market",
-      "description": "Idan Ofer-controlled Eastern Pacific Shipping (EPS) has been linked to a pair of midsize gas carrier newbuilds at Hanwha Ocean, bringing the South Korean shipbuilder back into the segment after a 22-year absence. The former Daewoo Shipbuilding & Marine Enginee",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/eastern-pacific-brings-hanwha-ocean-back-into-midsize-gas-carrier-market",
-      "image": "https://splash247.com/wp-content/uploads/2024/04/Hanwha-Ocean.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "DHL Supply Chain announces six leadership changes across Asia Pacific",
       "description": "DHL Supply Chain has announced six senior leadership appointments across Asia Pacific, effective 1 January 2027, as the company prepares for the retirement of two long-serving executives at the end of this year. Fanny Huang will become Senior Vice President of",
@@ -108,6 +99,24 @@
       "date": "17 Dec 2026",
       "url": "https://www.stattimes.com/supply-chain/dhl-supply-chain-announces-six-leadership-changes-across-asia-pacific-12917329",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/sg-core-pr-12152026-2-2026-12-17-11-16-55.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Mark O’Neil returns with maritime advisory venture",
+      "description": "Former Columbia Group president and CEO Mark O’Neil is making his return to the maritime industry with the launch of Argus Maritime Advisors, an independent consultancy targeting shipping, logistics, energy and leisure businesses. The new venture, officially l",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/mark-oneil-returns-with-maritime-advisory-venture",
+      "image": "https://splash247.com/wp-content/uploads/2023/06/Maritime-CEO-Mark-ONeil.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "ShipVet: AI, human judgement and the shadow fleet",
+      "description": "James Stairmand, the new CEO of ShipVet, discusses the changing demands of vessel vetting, the challenges posed by the shadow fleet and why artificial intelligence will never entirely replace experienced marine assurance specialists. Vessel vetting is becoming",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/shipvet-ai-human-judgement-and-the-shadow-fleet",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/ShipVet_CEO_James_Stairmand_1920x1080-copy.jpg"
     },
     {
       "category": "Shipping",
@@ -711,15 +720,6 @@
       "date": "16 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railways-nagpur-division-targets-better-safety-security-and-punctuality/136781498",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-55384/136781498.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "Schiphol Cargo Maintains Year-to-Date Growth Despite November Slowdown",
-      "description": "Amsterdam Airport Schiphol (AMS) handled 127,521 tonnes of air cargo in November 2026, representing a slight 1.4 percent year on year (YoY) decrease.Inbound volumes mirrored similar developments at other major […]",
-      "source": "Cargo Newswire",
-      "date": "16 Dec 2026",
-      "url": "https://cargonewswire.com/schiphol-cargo-maintains-year-to-date-growth-despite-november-slowdown",
-      "image": ""
     }
   ]
 }
