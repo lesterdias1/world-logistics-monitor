@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-17T13:00:16.781323+00:00",
+  "updated_at": "2026-12-17T14:05:05.853889+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Shearwater adds more time to TotalEnergies seismic campaign off Angola",
+      "description": "Norwegian seismic specialist Shearwater has secured additional work from TotalEnergies offshore Angola, extending its previously announced 4D seismic acquisition campaign by approximately two months. The latest award covers two surveys in Block 32, which the s",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/shearwater-adds-more-time-to-totalenergies-seismic-campaign-off-angola",
+      "image": "https://splash247.com/wp-content/uploads/2023/05/Amazon-Conqueror.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "EXCLUSIVE: “Conflict of interest” in Panama terminal bidding, says former FMC chief",
+      "description": "The former chief U.S. regulator of ocean shipping charged a conflict of interest as European companies were shortlisted for Panama container terminal contracts. The post EXCLUSIVE: “Conflict of interest” in Panama terminal bidding, says former FMC chief appear",
+      "source": "FreightWaves",
+      "date": "17 Dec 2026",
+      "url": "https://www.freightwaves.com/news/exclusive-conflict-of-interest-in-panama-terminal-bidding-says-former-fmc-chief",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2025/11/04/Panama_canal_interview.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Cochin Port Authority puts channel deepening plan for DP World-run ICTT on hold",
+      "description": "The channel deepening plan is tied to the second-phase expansion of ICTT, for which DP World is said to be reluctant to give a commitment.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "17 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/cochin-port-authority-puts-channel-deepening-plan-for-dp-world-run-ictt-on-hold/136822254",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-92360/136822254.cms"
+    },
     {
       "category": "Aviation",
       "title": "Brussels Airport pays tribute to departing CEO Arnaud Feist",
@@ -18,6 +45,15 @@
       "date": "17 Dec 2026",
       "url": "https://www.itln.in/shipping/paradip-port-declares-indias-highest-major-port-draft-at-182-metres-12918965",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/paradip-port-2-2026-12-17-18-09-44.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Motive’s AI turns waste truck safety cameras into accurate billing tools",
+      "description": "Motive is using the safety dashcams on garbage trucks to flag overfilled bins and prove pickups. Motive's Dan Green explains how haulers and cities use the footage and what comes next. The post Motive’s AI turns waste truck safety cameras into accurate billing",
+      "source": "FreightWaves",
+      "date": "17 Dec 2026",
+      "url": "https://www.freightwaves.com/news/motive-waste-overage-detection-routeware",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/Routeware-refuse-truck-image.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -72,6 +108,15 @@
       "date": "17 Dec 2026",
       "url": "https://aircargoweek.com/resilience-fragility-tiaca-chair-roos-bakker-2026",
       "image": "https://aircargoweek.com/wp-content/uploads/2025/05/cargoteam_roos-e1790252235104.webp"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency",
+      "description": "Forto, the formerly high-flying digital forwarder, filed for insolvency in Germany. The post Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "17 Dec 2026",
+      "url": "https://www.freightwaves.com/news/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-files-for-insolvency",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/Screenshot-2026-12-16-at-3.47.08-PM.png?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -261,15 +306,6 @@
       "date": "17 Dec 2026",
       "url": "https://cargonewswire.com/royal-air-maroc-records-strong-cargo-growth-on-beijing-casablanca-route",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Middle East shipping crisis deepens with tanker sinking and missing crews",
-      "description": "A Saudi-linked tanker has been sunk off Djibouti, leaving four seafarers missing, as a fresh wave of attacks on commercial shipping spreads across the Persian Gulf and Gulf of Oman. The Dominica-flagged, 5,581 gt Lilac, built in 2009, was struck by an unidenti",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews",
-      "image": "https://splash247.com/wp-content/uploads/2026/03/US-Navy-Epic-Fury-Iran.jpeg"
     },
     {
       "category": "Supply Chain",
@@ -596,15 +632,6 @@
       "image": ""
     },
     {
-      "category": "Road",
-      "title": "US Postal Service rejects trucking safety recommendations after watchdog audit",
-      "description": "A U.S. Postal Service watchdog audit found widespread deficiencies in contract trucking oversight, including instances of drivers with invalid credentials. The post US Postal Service rejects trucking safety recommendations after watchdog audit appeared first o",
-      "source": "FreightWaves",
-      "date": "16 Dec 2026",
-      "url": "https://www.freightwaves.com/news/us-postal-service-rejects-trucking-safety-recommendations-after-watchdog-audit",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/4Truck_tractor_audit2026.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Aviation",
       "title": "EFW secures EASA approval for additional A321 freighter fuel tanks",
       "description": "EFW (Elbe Flugzeugwerke) has received approval from the European Union Aviation Safety Agency (EASA) to install up to two additional fuel tanks on Airbus A321 freighter aircraft, increasing the range of its A321 passenger-to-freighter (P2F) aircraft by more th",
@@ -639,15 +666,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.itln.in/shipping/voc-port-expands-dpe-and-dpd-facilities-to-speed-up-cargo-clearance-12915829",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/whatsapp-image-2026-2026-12-16-18-56-31.jpeg"
-    },
-    {
-      "category": "Road",
-      "title": "Feds arrest four in alleged $3.4M cargo theft scheme involving $10K demand",
-      "description": "A co-conspirator claimed a truck broke down in Florida while $1.72 million in stolen vape products sat inside California warehouses. The post Feds arrest four in alleged $3.4M cargo theft scheme involving $10K demand appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "16 Dec 2026",
-      "url": "https://www.freightwaves.com/news/feds-arrest-four-in-alleged-3-4m-cargo-theft-scheme-involving-10k-demand",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/warehouse_cargo_theft_1200x628-1.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Supply Chain",
@@ -702,24 +720,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.itln.in/trade/six-nations-sign-pact-to-strengthen-eurasian-trade-connectivity-12915478",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/8f643cfb-d25c-4706-bb3b-31c7bee1423c-2026-12-16-18-07-28.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Benesch dealmakers confab: logistics M&A landscape has shifted after ‘26",
-      "description": "New York–Some of the biggest dealmakers in trucking came together earlier this month at the annual New York gathering hosted by the Benesch law firm, just as logistics’ legal whirlwind of 2026 is likely to have a massive impact on getting deals done. A year ea",
-      "source": "FreightWaves",
-      "date": "16 Dec 2026",
-      "url": "https://www.freightwaves.com/news/benesch-dealmakers-confab-logistics-ma-landscape-has-shifted-after-26",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/Insurance-photo.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Aviation",
-      "title": "Airbus adds second A350F to flight-test campaign",
-      "description": "Airbus has expanded the A350F flight-test campaign with the first flight of its second test aircraft, MSN701, which will join MSN700 in supporting the freighter's certification programme. MSN700 completed its maiden flight in September 2026, while MSN701 has n",
-      "source": "The STAT Trade Times",
-      "date": "16 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/airbus-adds-second-a350f-to-flight-test-campaign-12915342",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/resize-2026-12-16-16-42-29.webp"
     }
   ]
 }
