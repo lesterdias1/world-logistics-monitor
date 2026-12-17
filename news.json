@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-17T09:56:54.178559+00:00",
+  "updated_at": "2026-12-17T10:52:22.311902+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Nordic American Tankers pockets more than $100m for 16-year-old suezmax",
+      "description": "Herbjørn Hansson-led Nordic American Tankers (NAT) has netted more than $100m from the sale of a 16-year-old suezmax, providing another striking illustration of the strength of the secondhand tanker market. The New York-listed owner revealed that the 2010-buil",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/nordic-american-tankers-pockets-more-than-100m-for-16-year-old-suezmax",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Nordic-Vega-suezmax-Brian-Kushner-Marine-Traffic.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Advanced therapies raise the stakes for pharmaceutical airfreight",
+      "description": "Pharmaceutical logistics providers are using AI, forecasting and real-time data to anticipate disruption, improve equipment positioning and strengthen shipment visibility across fragmented supply chains. Advanced therapies are driving demand for product-specif",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/advanced-therapies-stakes-pharmaceutical-airfreight",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/RKNs-on-Tug-copy-2.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "From ISRO to cargo boxes: The case against steel in EVs and logistics",
+      "description": "If we can make a rocket light, why are cars, trucks, cargo boxes and containers still made of steel? At the Auto SCM Summit in Chennai, Reji John, Editor, STAT Publishing Group, speaks one-on-one with Gagan Agrawal, Co-Founder and CEO of Planet Material Labs. ",
+      "source": "The STAT Trade Times",
+      "date": "17 Dec 2026",
+      "url": "https://www.stattimes.com/videos/from-isro-to-cargo-boxes-the-case-against-steel-in-evs-and-logistics-12918423",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/4QJ6jpUVEgA/hqdefault-121752.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Alberta Shipmanagement adds ultramax to Japanese orderbook",
+      "description": "Nicholas Inglessis-led Alberta Shipmanagement has added dry bulk tonnage to its newbuilding programme with an ultramax order in Japan. The Athens-based owner has revealed a 64,000 dwt bulker on order at Imabari Shipbuilding, with delivery scheduled for Februar",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/alberta-shipmanagement-adds-ultramax-to-japanese-orderbook",
+      "image": "https://splash247.com/wp-content/uploads/2025/06/Imabari-shipyard-DryDel-Shipping.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "How is Emirates SkyCargo’s freighter network expansion shaping up ahead of 2027?",
+      "description": "Emirates SkyCargo (Emirates), the cargo division of Emirates, is accelerating the expansion of its global freighter network introducing new freighter services across multiple regions this December. It would appear to mark rapid growth for the carrier this cale",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/how-is-emirates-skycargos-freighter-network-expansion-shaping-up-ahead-of-2027",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Page-16_17-emiratesskycargocooldollies1-142768-1080x740.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Under the bonnet:India's auto manufacturing ambition",
+      "description": "India's auto component industry closed FY26 at a record ₹7.6 lakh crore (about $86 billion), and exports hit a record $24 billion. But imports are growing faster, and China now supplies more than a third of them. Is India building an export industry or an asse",
+      "source": "The STAT Trade Times",
+      "date": "17 Dec 2026",
+      "url": "https://www.stattimes.com/videos/under-the-bonnetindias-auto-manufacturing-ambition-12918288",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/fkfbawjhgmA/hqdefault-822804.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Golar closes $960m refinancing for Argentina-bound FLNG",
+      "description": "Golar LNG has freed up around $472m by refinancing its floating LNG production unit Hilli Episeyo ahead of a 20-year charter off Argentina. The Nasdaq-listed owner has closed a $960m deal with an affiliate of CSSC Hong Kong Shipping, extending the existing sal",
+      "source": "Splash247",
+      "date": "17 Dec 2026",
+      "url": "https://splash247.com/golar-closes-960m-refinancing-for-argentina-bound-flng",
+      "image": "https://splash247.com/wp-content/uploads/2025/08/FLNG-Hilli-Episeyo-Seatrium.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "LATAM receives landmark 400th aircraft",
+      "description": "LATAM Airlines Group has reached a new milestone in its history with the addition of its 400th aircraft: an Embraer E195-E2 that arrived from São José dos Campos, Brazil, and will join LATAM Airlines Brasil’s operations in January 2027. During 2026, the group ",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/latam-receives-landmark-400th-aircraft",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/08/Latam-HighRes004-1080x719.jpg"
+    },
     {
       "category": "Aviation",
       "title": "PACTL security management uplift with IATA SeMS certification",
@@ -83,6 +155,15 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Daily-1-Page-1415-Option-3.jpg"
     },
     {
+      "category": "Aviation",
+      "title": "Royal Air Maroc Records Strong Cargo Growth on Beijing–Casablanca Route",
+      "description": "Royal Air Maroc has reported that it has almost doubled tonnage on its direct Beijing-Casablanca service, first introduced in early 2025.This year, the airline trimmed 2 hours off the flight […]",
+      "source": "Cargo Newswire",
+      "date": "17 Dec 2026",
+      "url": "https://cargonewswire.com/royal-air-maroc-records-strong-cargo-growth-on-beijing-casablanca-route",
+      "image": ""
+    },
+    {
       "category": "Shipping",
       "title": "Middle East shipping crisis deepens with tanker sinking and missing crews",
       "description": "A Saudi-linked tanker has been sunk off Djibouti, leaving four seafarers missing, as a fresh wave of attacks on commercial shipping spreads across the Persian Gulf and Gulf of Oman. The Dominica-flagged, 5,581 gt Lilac, built in 2009, was struck by an unidenti",
@@ -128,6 +209,15 @@
       "image": "https://splash247.com/wp-content/uploads/2024/04/Hanwha-Ocean.jpg"
     },
     {
+      "category": "Aviation",
+      "title": "Brussels Airport Records 9.3% Cargo Growth Despite E-commerce Market Pressures",
+      "description": "Belgian hub handles 75,477 tonnes in November 2026, with stronger integrator and freighter volumes offsetting a marginal decline in belly cargo. Brussels Airport recorded a strong increase in air cargo […]",
+      "source": "Cargo Newswire",
+      "date": "17 Dec 2026",
+      "url": "https://cargonewswire.com/brussels-airport-records-9-3-cargo-growth-despite-e-commerce-market-pressures",
+      "image": ""
+    },
+    {
       "category": "Shipping",
       "title": "Greek owner Andriaki reveals suezmax pair at Hengli",
       "description": "Greece’s Andriaki Shipping has emerged with a pair of suezmax newbuildings at China’s Hengli Shipbuilding, taking its tanker orderbook to four vessels. The NJ Goulandris Maritime group company has revealed on its website that it has booked two 158,000 dwt crud",
@@ -135,15 +225,6 @@
       "date": "17 Dec 2026",
       "url": "https://splash247.com/greek-owner-andriaki-reveals-suezmax-pair-at-hengli",
       "image": "https://splash247.com/wp-content/uploads/2026/01/Hengli-Shipbuilding.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Fresh charter row hits Hunter Group",
-      "description": "Norwegian maritime investment company Hunter Group is facing a fresh contractual dispute after receiving a redelivery notice for one of the two VLCCs underpinning its tanker trading business. The Erik Mathiesen-led company said in an Oslo stock exchange filing",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/fresh-charter-row-hits-hunter-group",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/DHT-Puma-Steve-j-Henderson.jpg"
     },
     {
       "category": "Supply Chain",
@@ -162,24 +243,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.stattimes.com/supply-chain/dhl-supply-chain-announces-six-leadership-changes-across-asia-pacific-12917329",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/sg-core-pr-12152026-2-2026-12-17-11-16-55.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Mark O’Neil returns with maritime advisory venture",
-      "description": "Former Columbia Group president and CEO Mark O’Neil is making his return to the maritime industry with the launch of Argus Maritime Advisors, an independent consultancy targeting shipping, logistics, energy and leisure businesses. The new venture, officially l",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/mark-oneil-returns-with-maritime-advisory-venture",
-      "image": "https://splash247.com/wp-content/uploads/2023/06/Maritime-CEO-Mark-ONeil.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "ShipVet: AI, human judgement and the shadow fleet",
-      "description": "James Stairmand, the new CEO of ShipVet, discusses the changing demands of vessel vetting, the challenges posed by the shadow fleet and why artificial intelligence will never entirely replace experienced marine assurance specialists. Vessel vetting is becoming",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/shipvet-ai-human-judgement-and-the-shadow-fleet",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/ShipVet_CEO_James_Stairmand_1920x1080-copy.jpg"
     },
     {
       "category": "Shipping",
@@ -488,15 +551,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/infinity-360-group-appoints-avico-as-official-partner-1080x810.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "eBL adoption reaches critical juncture says FIT Alliance",
-      "description": "The FIT Alliance, co-founded by BIMCO, DCSA, FIATA, ICC DSI, and Swift, has announced the results of its latest survey on electronic Bills of Lading (eBL). Conducted in partnership with the Digital Supply Chain Institute (DSCI) the 2026 FIT Alliance survey fin",
-      "source": "Air Cargo Week",
-      "date": "16 Dec 2026",
-      "url": "https://aircargoweek.com/ebl-adoption-reaches-critical-says-fit-alliance",
-      "image": "https://aircargoweek.com/wp-content/uploads/2025/10/Page-1-Digital-shutterstock_1416399956-1080x634.jpg"
-    },
-    {
       "category": "Road",
       "title": "US Postal Service rejects trucking safety recommendations after watchdog audit",
       "description": "A U.S. Postal Service watchdog audit found widespread deficiencies in contract trucking oversight, including instances of drivers with invalid credentials. The post US Postal Service rejects trucking safety recommendations after watchdog audit appeared first o",
@@ -504,24 +558,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.freightwaves.com/news/us-postal-service-rejects-trucking-safety-recommendations-after-watchdog-audit",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/4Truck_tractor_audit2026.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Aviation",
-      "title": "Frankfurt Airport cargo volumes take e-commerce hit in November",
-      "description": "Frankfurt Airport (FRA) operated by the Fraport group has attributed declining cargo volumes and movements in November to declining e-commerce volumes. Cargo volumes at Frankfurt Airport declined by 3.4 percent in the reporting month to 180,268 metric tons. Th",
-      "source": "Air Cargo Week",
-      "date": "16 Dec 2026",
-      "url": "https://aircargoweek.com/frankfurt-airport-cargo-volumes-take-e-commerce-hit-in-november",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Page-1-shutterstock_4227387921-1080x720.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Latin American and Caribbean air traffic falls",
-      "description": "Latin American and Caribbean passenger traffic fell 0.4 percent year-on-year in October 2026 to 38.3 million, driven by a 2 percent decline in domestic traffic, despite 1.5 percent growth in demand. Peru, Panama and the Dominican Republic recorded the stronges",
-      "source": "Air Cargo Week",
-      "date": "16 Dec 2026",
-      "url": "https://aircargoweek.com/latin-american-and-caribbean-air-traffic-falls",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/latin-american-and-caribbean-air-traffic-falls.jpg"
     },
     {
       "category": "Aviation",
@@ -684,42 +720,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-12915002",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/hac-cat_111226-2026-12-16-15-28-02.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Sical Logistics secures Rs 1.15 billion coal handling contract",
-      "description": "Sical Logistics has secured a contract worth Rs 1.15 billion from Mahanadi Coalfield Limited (MCL) for the hiring of pay loaders and tippers for the mechanical transfer of coal at Bharatpur Open Cast Project (OCP) in Bharatpur Area, Odisha. The company receive",
-      "source": "Indian Transport & Logistics News",
-      "date": "16 Dec 2026",
-      "url": "https://www.itln.in/logistics/sical-logistics-secures-rs-115-billion-coal-handling-contract-12914607",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/sicslide11900-2026-12-16-15-32-20.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Brussels Airport cargo volumes rise 9.3% in November",
-      "description": "Brussels Airport handled 75,500 tonnes of cargo in November, representing a 9.3% increase compared with the same month last year, supported by growth in both flown and trucked cargo. Flown cargo volumes rose by 9%, while trucked cargo increased by 10%. Growth ",
-      "source": "The STAT Trade Times",
-      "date": "16 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/brussels-airport-cargo-volumes-rise-93-in-november-12914932",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/david_plas_69049-1-1-2026-12-16-15-14-59.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Freight Company: Bill Driegert’s $20m bet that a broker isn’t a broker",
-      "description": "Uber Freight co-founder Bill Driegert emerges from stealth with $20m and a thesis the industry has heard before – but with a Supreme Court ruling that changes the math for everyone in the middle. Few people in American freight technology have had a better seat",
-      "source": "The Loadstar",
-      "date": "16 Dec 2026",
-      "url": "https://theloadstar.com/freight-company-bill-driegerts-20m-bet-that-a-broker-isnt-a-broker",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Central Railway's Nagpur division targets better safety, security and punctuality",
-      "description": "Nagpur Division is working to strengthen security, safety and punctuality, currently about 86 per cent. Dihana said train services remain a priority, pending approvals, coaches and sufficient station maintenance capacity.",
-      "source": "ET Infra · Railways",
-      "date": "16 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railways-nagpur-division-targets-better-safety-security-and-punctuality/136781498",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-55384/136781498.cms"
     }
   ]
 }
