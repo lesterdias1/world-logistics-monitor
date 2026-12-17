@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-17T14:55:56.391621+00:00",
+  "updated_at": "2026-12-17T15:49:40.425044+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Class 8 truck sales surge 60% despite monthly decline",
+      "description": "Omdia Automotive data showed sales increased 60.3% to 20,001 units from 12,479 during the prior-year period. But sales fell 14.7% from October.",
+      "source": "Transport Topics",
+      "date": "17 Dec 2026",
+      "url": "https://www.ttnews.com/articles/class-8-sales-november-2026",
+      "image": ""
+    },
+    {
+      "category": "Rail",
+      "title": "Pennsylvania awards grants for 27 freight-rail projects",
+      "description": "Read the original report from the publisher.",
+      "source": "Progressive Railroading",
+      "date": "17 Dec 2026",
+      "url": "https://www.progressiverailroading.com/short_lines_regionals/news/Pennsylvania-awards-grants-for-27-freightrail-projects--78274",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "IAG Cargo adds daily Melbourne service to Australian network",
+      "description": "IAG Cargo will launch a new daily cargo service between London Heathrow and Melbourne via Kuala Lumpur from 10 January 2027, doubling its weekly services to Australia to 14. The new service will complement the company's existing daily service to Sydney via Sin",
+      "source": "The STAT Trade Times",
+      "date": "17 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/iag-cargo-adds-daily-melbourne-service-to-australian-network-12919416",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/iag-cargo-livery-plane-14-900kb-2026-12-17-20-58-10.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "UPS orders 20 Boeing freighters to expand global air fleet",
+      "description": "UPS has ordered 20 Boeing freighters, comprising eight 777 Freighters and 12 next-generation 777-8 Freighters, to expand its long-range cargo capacity and strengthen its global air network. The agreement also includes options for eight additional 777-8F aircra",
+      "source": "The STAT Trade Times",
+      "date": "17 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/ups-orders-20-boeing-freighters-to-expand-global-air-fleet-12919389",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/aboutdesktop-1440x752-offset-ups777-2026-12-17-20-48-27.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "3 trucking business file year-end bankruptcies in California, Illinois and Pennsylvania",
+      "description": "Empire Freight Systems, J & L Trucking Service and Tafoya & Sons Transport filed voluntary petitions in court.",
+      "source": "Trucking Dive",
+      "date": "17 Dec 2026",
+      "url": "https://www.truckingdive.com/news/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-and/877370",
+      "image": "https://imgproxy.divecdn.com/X9LbSpGiYEBY1pvancafeyOCremzqCNPHUb3iHF43HU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc2MjI4MDk0LmpwZw==.webp"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "How AI could level the playing field for smaller freight forwarders",
+      "description": "As smaller freight forwarders face increasing pressure from carriers and larger competitors, could AI give them the competitive edge they need? In this clip from The Loadstar’s News in Brief Podcast, Freightmate CEO and co-founder Bryan Lacaillade explores how",
+      "source": "The Loadstar",
+      "date": "17 Dec 2026",
+      "url": "https://theloadstar.com/how-ai-could-level-the-playing-field-for-smaller-freight-forwarders",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Airfreight technology becomes a strategic lever",
+      "description": "SmartKargo is positioning technology as a global trade enabler rather than simply an automation tool, using real-time data, analytics and integrated platforms to help airlines increase revenues, optimise capacity and expand their service offerings. The rapid g",
+      "source": "Air Cargo Week",
+      "date": "17 Dec 2026",
+      "url": "https://aircargoweek.com/airfreight-technology-strategic-lever-automation",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbridgecargos-former-freighters-spare-parts-donors-or-potential-5.jpg"
+    },
     {
       "category": "Road",
       "title": "Maria Cantwell to chair key Senate trucking committee",
@@ -45,6 +108,15 @@
       "date": "17 Dec 2026",
       "url": "https://www.freightwaves.com/news/8-trucking-logistics-firms-file-for-bankruptcy-ahead-of-holidays",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/19Trucking_bankruptcies_DEC2026.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries",
+      "description": "The European Union has reimposed sanctions on three LNG carriers previously removed from its blacklist after their former owner, Japanese shipping company Mitsui O.S.K. Lines (MOL), assured Brussels they would no longer transport Russian gas.",
+      "source": "gCaptain",
+      "date": "17 Dec 2026",
+      "url": "https://gcaptain.com/eu-reimposes-sanctions-on-three-lng-tankers-after-russian-gas-deliveries",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -288,15 +360,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.stattimes.com/videos/under-the-bonnetindias-auto-manufacturing-ambition-12918288",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/fkfbawjhgmA/hqdefault-822804.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "LATAM receives landmark 400th aircraft",
-      "description": "LATAM Airlines Group has reached a new milestone in its history with the addition of its 400th aircraft: an Embraer E195-E2 that arrived from São José dos Campos, Brazil, and will join LATAM Airlines Brasil’s operations in January 2027. During 2026, the group ",
-      "source": "Air Cargo Week",
-      "date": "17 Dec 2026",
-      "url": "https://aircargoweek.com/latam-receives-landmark-400th-aircraft",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/08/Latam-HighRes004-1080x719.jpg"
     },
     {
       "category": "Shipping",
@@ -605,15 +668,6 @@
       "image": "https://imgproxy.divecdn.com/r9C0Ai9WJKqN5RL32eCrOvCekgiU_ExAvJevOdC18TM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjkyMDU1MTg3LmpwZw==.webp"
     },
     {
-      "category": "Shipping",
-      "title": "Maersk and Hapag-Lloyd Revamp Gemini Network as Disruptions Test Reliability",
-      "description": "Maersk and Hapag-Lloyd will revise their Gemini Cooperation network after severe weather, port congestion and inland transport constraints disrupted operations in the second half of 2026. The changes will cover...",
-      "source": "gCaptain",
-      "date": "16 Dec 2026",
-      "url": "https://gcaptain.com/maersk-and-hapag-lloyd-revamp-gemini-network-as-disruptions-test-reliability",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "Korean Air absorbs Asiana as AirZeta takes on flag carrier",
       "description": "From 17 December, Korean Air absorbs Asiana Airlines, and Asiana's belly cargo moves under the Korean Air brand, which will run all of the combined airline's cargo sales, bookings and handling worldwide. That leaves South Korea with two main cargo carriers. Ko",
@@ -621,15 +675,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/korean-air-absorbs-asiana-as-airzeta-takes-on-flag-carrier-12916165",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/air-zeta-2026-12-16-20-52-23.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "Pitt Ohio LTL carrier Ross Express opens largest terminal",
-      "description": "Regional LTL carrier Ross Express opened its largest terminal in Boscawen, N.H., after outgrowing an existing facility and in response to an increase in business.",
-      "source": "Transport Topics",
-      "date": "16 Dec 2026",
-      "url": "https://www.ttnews.com/articles/pitt-ohio-ltl-ross-express",
-      "image": ""
     },
     {
       "category": "Supply Chain",
@@ -648,24 +693,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.supplychaindive.com/news/how-a-mindset-shift-helped-walgreens-refine-its-micro-fulfillment-strategy/882439",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "U.S. Army Puts Autonomous Shipping to the Test With Real Cargo",
-      "description": "The U.S. Army has launched a 90-day cargo mission with Saronic’s autonomous ship Marauder, testing whether the vessel can reliably move military supplies between the continental United States and ports in...",
-      "source": "gCaptain",
-      "date": "16 Dec 2026",
-      "url": "https://gcaptain.com/u-s-army-puts-autonomous-shipping-to-the-test-with-real-cargo",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "EFW secures EASA approval for additional A321 freighter fuel tanks",
-      "description": "EFW (Elbe Flugzeugwerke) has received approval from the European Union Aviation Safety Agency (EASA) to install up to two additional fuel tanks on Airbus A321 freighter aircraft, increasing the range of its A321 passenger-to-freighter (P2F) aircraft by more th",
-      "source": "The STAT Trade Times",
-      "date": "16 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/efw-secures-easa-approval-for-additional-a321-freighter-fuel-tanks-12915988",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/efw-2026-12-16-19-26-58.webp"
     },
     {
       "category": "Supply Chain",
@@ -693,33 +720,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.itln.in/shipping/voc-port-expands-dpe-and-dpd-facilities-to-speed-up-cargo-clearance-12915829",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/whatsapp-image-2026-2026-12-16-18-56-31.jpeg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Allcargo opens logistics school with ₹150 million investment",
-      "description": "Allcargo Group has inaugurated the Allcargo School of Logistics at the FUEL SkillTech & Entrepreneurship University (FSU) campus in Pune, with a ₹150 million philanthropic contribution aimed at developing industry-ready talent for India's logistics and supply ",
-      "source": "Indian Transport & Logistics News",
-      "date": "16 Dec 2026",
-      "url": "https://www.itln.in/logistics/allcargo-opens-logistics-school-with-150-million-investment-12915788",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/6085c03f-d719-4fab-b030-f46ba55f673f-2026-12-16-18-28-01.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "Bhopal railway division detects 3.7 lakh ticketing violations in eight months",
-      "description": "Senior Divisional Commercial Manager Saurabh Kataria appealed to passengers to travel only with valid and proper tickets and to avoid ticketless or irregular travel. He urged travellers to follow railway regulations and keep a valid ticket to prevent inconveni",
-      "source": "ET Infra · Railways",
-      "date": "16 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/bhopal-railway-division-detects-3-7-lakh-ticketing-violations-in-eight-months/136783314",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-122022/136783314.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Six countries sign declaration to expand Trump Route trade link",
-      "description": "The United States, Azerbaijan, Armenia, Kazakhstan, Uzbekistan and Türkiye have signed a declaration to strengthen the Trump Route for International Peace and Prosperity (TRIPP), with a focus on improving trade and transport links between Central Asia, the Sou",
-      "source": "The STAT Trade Times",
-      "date": "16 Dec 2026",
-      "url": "https://www.stattimes.com/transport/six-countries-sign-declaration-to-expand-trump-route-trade-link-12915689",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/33cfd1dc1ef0cce3036b4898f80d7f5c_1614004-2026-12-16-17-59-55.jpeg"
     }
   ]
 }
