@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-17T22:46:43.131500+00:00",
+  "updated_at": "2026-12-17T23:14:07.979268+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
+      "description": "The Port of Los Angeles surpassed 10 million TEUs in just 11 months for the first time, as a record November capped the busiest six-month stretch in its history and...",
+      "source": "gCaptain",
+      "date": "17 Dec 2026",
+      "url": "https://gcaptain.com/port-of-los-angeles-tops-10-million-teus-as-record-cargo-surge-rolls-on",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
+      "description": "CMA CGM and Fenix Marine Services on Thursday unveiled a proposed $1 billion modernization of the Pier 300 terminal at the Port of Los Angeles that would add a new...",
+      "source": "gCaptain",
+      "date": "17 Dec 2026",
+      "url": "https://gcaptain.com/cma-cgm-unveils-1-billion-plan-to-expand-pier-300-at-port-of-los-angeles",
+      "image": ""
+    },
     {
       "category": "Shipping",
       "title": "2026: The year shipping monetised mayhem",
@@ -569,6 +587,15 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/02-photo-2026-12-17-14-40-29.jpg"
     },
     {
+      "category": "Aviation",
+      "title": "Royal Air Maroc Records Strong Cargo Growth on Beijing–Casablanca Route",
+      "description": "Royal Air Maroc has reported that it has almost doubled tonnage on its direct Beijing-Casablanca service, first introduced in early 2025.This year, the airline trimmed 2 hours off the flight […]",
+      "source": "Cargo Newswire",
+      "date": "17 Dec 2026",
+      "url": "https://cargonewswire.com/royal-air-maroc-records-strong-cargo-growth-on-beijing-casablanca-route",
+      "image": ""
+    },
+    {
       "category": "Supply Chain",
       "title": "Edgistify opens fourth Bengaluru warehouse in Nelamangala",
       "description": "Edgistify has opened a 40,000 sq ft Grade A fulfilment centre in Nelamangala, Bengaluru, taking its total number of warehouses in the city to four. The facility became operational in November and is already handling shipments for customers. The company said th",
@@ -585,6 +612,15 @@
       "date": "17 Dec 2026",
       "url": "https://www.itln.in/trade/india-eu-fta-sets-stage-for-wider-trade-and-investment-links-12917672",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/hzrsxxrb0aa_-c2-2026-12-17-12-50-55.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Brussels Airport Records 9.3% Cargo Growth Despite E-commerce Market Pressures",
+      "description": "Belgian hub handles 75,477 tonnes in November 2026, with stronger integrator and freighter volumes offsetting a marginal decline in belly cargo. Brussels Airport recorded a strong increase in air cargo […]",
+      "source": "Cargo Newswire",
+      "date": "17 Dec 2026",
+      "url": "https://cargonewswire.com/brussels-airport-records-9-3-cargo-growth-despite-e-commerce-market-pressures",
+      "image": ""
     },
     {
       "category": "Supply Chain",
@@ -633,15 +669,6 @@
     },
     {
       "category": "Road",
-      "title": "Maersk Upgrades U.S.-Flag Fleet With Larger, Newer Ships",
-      "description": "Maersk is replacing older, smaller ships on its U.S.-flag MECL service with larger, newer vessels, increasing cargo capacity on a route connecting the United States with the Mediterranean, Middle East...",
-      "source": "gCaptain",
-      "date": "16 Dec 2026",
-      "url": "https://gcaptain.com/maersk-upgrades-u-s-flag-fleet-with-larger-newer-ships",
-      "image": ""
-    },
-    {
-      "category": "Road",
       "title": "LA Import Surge in December Could Stretch Peak Into Q1",
       "description": "LA import demand is still hot in December, and that’s not normal. Bookings into Los Angeles and Long Beach are running above last year, Southern California truckload rejections have roughly doubled, and rail is taking the overflow. This breakdown covers what s",
       "source": "FreightWaves",
@@ -666,15 +693,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939",
       "image": "https://imgproxy.divecdn.com/UW46u7s3mptVMaONJNwhKvRbrLxwi1Fzzay4G3QmVh0/g:nowe:547:0/c:1297:733/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9RYXRhcl9BaXJ3YXlzX0NhcmdvLnBuZw==.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
-      "description": "Georgia Ports Authority has ordered four additional electric ship-to-shore cranes from Finland’s Konecranes for Savannah’s Ocean Terminal, expanding its ability to work large containerships as a $1.6 billion redevelopment moves...",
-      "source": "gCaptain",
-      "date": "16 Dec 2026",
-      "url": "https://gcaptain.com/georgia-ports-orders-four-more-giant-cranes-for-savannahs-ocean-terminal",
-      "image": ""
     },
     {
       "category": "Road",
@@ -702,24 +720,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927",
       "image": "https://imgproxy.divecdn.com/wlBlMfLPkQYxqS_kv19SpaVvW09u4pXl3Yssfi_Sn3I/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ibG9nLWZlZGV4LWhhZ2Vyc3Rvd24uanBn.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "How a mindset shift helped Walgreens refine its micro-fulfillment strategy",
-      "description": "The drugstore chain is focused on increasing utilization and improving inventory management as it grows its centralized prescription fulfillment network.",
-      "source": "Supply Chain Dive",
-      "date": "16 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/how-a-mindset-shift-helped-walgreens-refine-its-micro-fulfillment-strategy/882439",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Interroll starts domestic production of RollerDrive and Drum Motors in Bengaluru",
-      "description": "Interroll has started domestic production of Industrial Rollers, RollerDrive and Drum Motors at its manufacturing facility in Bengaluru, India, allowing customers in the Indian market to source these products locally instead of relying on imports. Interroll Gr",
-      "source": "Indian Transport & Logistics News",
-      "date": "16 Dec 2026",
-      "url": "https://www.itln.in/logistics/interroll-starts-domestic-production-of-rollerdrive-and-drum-motors-in-bengaluru-12915960",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/mc-s-narrow-belt-sorter-1-2026-12-16-19-13-01.webp"
     }
   ]
 }
