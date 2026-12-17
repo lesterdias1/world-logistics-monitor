@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-17T14:05:05.853889+00:00",
+  "updated_at": "2026-12-17T14:55:56.391621+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Maria Cantwell to chair key Senate trucking committee",
+      "description": "Senate Minority Leader Chuck Schumer (D-N.Y.), who will be Senate majority leader in January, announced Cantwell’s spot on the committee on Dec. 16.",
+      "source": "Transport Topics",
+      "date": "17 Dec 2026",
+      "url": "https://www.ttnews.com/articles/cantwell-senate-trucking",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Atlas Air to operate two more 747-400 freighters for Nippon Cargo",
+      "description": "Atlas Air Worldwide and Nippon Cargo Airlines (NCA) have extended their crew, maintenance and insurance (CMI) services agreement with the addition of two Boeing 747-400 freighters. The agreement will increase the number of aircraft Atlas operates for NCA to se",
+      "source": "The STAT Trade Times",
+      "date": "17 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/atlas-air-to-operate-two-more-747-400-freighters-for-nippon-cargo-12919273",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/nca-747-400f-taking-off-from-everett-2026-12-17-20-00-50.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Waabi autonomous trucks delivering cement for Crusoe data center project",
+      "description": "The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.",
+      "source": "Trucking Dive",
+      "date": "17 Dec 2026",
+      "url": "https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168",
+      "image": ""
+    },
+    {
+      "category": "Rail",
+      "title": "Pennsylvania Awards $44MM for 27 Rail Infrastructure Projects",
+      "description": "The Pennsylvania Department of Transportation (PennDOT) is investing $44 million in 27 rail freight improvement projects statewide, supporting an estimated 220 jobs and upgrading freight infrastructure. Announced Dec. 16, the funding is The post Pennsylvania A",
+      "source": "Railway Track & Structures",
+      "date": "17 Dec 2026",
+      "url": "https://www.rtands.com/freight/shortline-regional/pennsylvania-awards-44mm-for-27-rail-infrastructure-projects",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
+      "description": "Eight trucking and logistics companies across eight states have recently filed for bankruptcy, underscoring continued financial distress in the freight industry. The post 8 trucking, logistics firms file for bankruptcy ahead of holidays appeared first on Freig",
+      "source": "FreightWaves",
+      "date": "17 Dec 2026",
+      "url": "https://www.freightwaves.com/news/8-trucking-logistics-firms-file-for-bankruptcy-ahead-of-holidays",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/19Trucking_bankruptcies_DEC2026.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Shipping",
       "title": "Shearwater adds more time to TotalEnergies seismic campaign off Angola",
@@ -381,15 +426,6 @@
     },
     {
       "category": "Road",
-      "title": "Maria Cantwell to chair key Senate trucking committee",
-      "description": "Senate Minority Leader Chuck Schumer (D-N.Y.), who will be Senate majority leader in January, announced Cantwell’s spot on the committee on Dec. 16.",
-      "source": "Transport Topics",
-      "date": "16 Dec 2026",
-      "url": "https://www.ttnews.com/articles/cantwell-senate-trucking",
-      "image": ""
-    },
-    {
-      "category": "Road",
       "title": "Maersk Upgrades U.S.-Flag Fleet With Larger, Newer Ships",
       "description": "Maersk is replacing older, smaller ships on its U.S.-flag MECL service with larger, newer vessels, increasing cargo capacity on a route connecting the United States with the Mediterranean, Middle East...",
       "source": "gCaptain",
@@ -614,15 +650,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "FedEx, Atlas Air to help Vietnam Airlines develop air cargo business",
-      "description": "FedEx and Atlas Air have agreed to help Vietnam Airlines unlock air cargo opportunities, which could lead to more air freight business in business for the U.S. carriers. The post FedEx, Atlas Air to help Vietnam Airlines develop air cargo business appeared fir",
-      "source": "FreightWaves",
-      "date": "16 Dec 2026",
-      "url": "https://www.freightwaves.com/news/fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-business",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/Atlas-Air-and-Vietnam_1.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Shipping",
       "title": "U.S. Army Puts Autonomous Shipping to the Test With Real Cargo",
       "description": "The U.S. Army has launched a 90-day cargo mission with Saronic’s autonomous ship Marauder, testing whether the vessel can reliably move military supplies between the continental United States and ports in...",
@@ -693,33 +720,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.stattimes.com/transport/six-countries-sign-declaration-to-expand-trump-route-trade-link-12915689",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/33cfd1dc1ef0cce3036b4898f80d7f5c_1614004-2026-12-16-17-59-55.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "US cargo giants eye Vietnam’s booming AI exports as local airlines play catch-up",
-      "description": "Vietnam’s AI-related airfreight exports to the US more than quadrupled year on year in October, despite its national airline having no long-haul freighters. And two US cargo giants spotted the opportunity – Atlas Air and FedEx have both signed memorandums of u",
-      "source": "The Loadstar",
-      "date": "16 Dec 2026",
-      "url": "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Hormel renegotiates freight rates, taps productivity to curb costs",
-      "description": "The Spam and Skippy peanut butter maker faces the greatest risk from higher logistics costs in the first quarter of the current fiscal year, EVP and CFO Ash Bhumbla said.",
-      "source": "Supply Chain Dive",
-      "date": "16 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933",
-      "image": "https://imgproxy.divecdn.com/9SSXU3tJc-znXbG2ZkkXocXKcFcGLAhoVZo2kFuZsWk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNTg5MTQ0NzQuanBn.webp"
-    },
-    {
-      "category": "Rail",
-      "title": "Six nations sign pact to strengthen Eurasian trade connectivity",
-      "description": "The United States, Azerbaijan, Armenia, Kazakhstan, Uzbekistan and Türkiye have signed a declaration to expand the Trump Route for International Peace and Prosperity (TRIPP), strengthening transport and trade connectivity between Central Asia, the South Caucas",
-      "source": "Indian Transport & Logistics News",
-      "date": "16 Dec 2026",
-      "url": "https://www.itln.in/trade/six-nations-sign-pact-to-strengthen-eurasian-trade-connectivity-12915478",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/16/8f643cfb-d25c-4706-bb3b-31c7bee1423c-2026-12-16-18-07-28.webp"
     }
   ]
 }
