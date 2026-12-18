@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-18T18:56:17.535093+00:00",
+  "updated_at": "2026-12-18T19:51:38.784407+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "EPA finalizes emissions requirements for heavy-duty truck engines",
+      "description": "The long-awaited action provides carriers, OEMs with clarity that could generate an estimated $18 billion in savings for the trucking industry.",
+      "source": "Trucking Dive",
+      "date": "18 Dec 2026",
+      "url": "https://www.truckingdive.com/news/epa-finalizes-emissions-requirements-for-heavy-duty-truck-engines/886318",
+      "image": "https://imgproxy.divecdn.com/vsNuoJchDOxTKRdPdL1sWi8RkxzP7nmalWZDBh9e-a4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg1NzQxMzIyXzEuanBn.webp"
+    },
+    {
+      "category": "Road",
+      "title": "EPA finalizes heavy-duty truck NOx emissions rule",
+      "description": "The final rule spells out the nonconformance penalties manufacturers must pay for selling engines that exceed the tighter NOx standard.",
+      "source": "Transport Topics",
+      "date": "18 Dec 2026",
+      "url": "https://www.ttnews.com/articles/epa-final-nox-rule-2027",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection",
+      "description": "American Rheinmetall and Port Tampa Bay announced an agreement Friday to pursue a new Florida shipyard for GMF140 frigates, with development dependent on procurement decisions and the design’s selection by...",
+      "source": "gCaptain",
+      "date": "18 Dec 2026",
+      "url": "https://gcaptain.com/rheinmetall-eyes-tampa-frigate-shipyard-contingent-on-u-s-navy-selection",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Moody’s lifts PS Logistics outlook to positive on flatbed rate strength",
+      "description": "Moody’s has upgraded its outlook for flatbed carrier PS Logistics to positive, supported by favorable pricing dynamics and a modest pickup in demand. The post Moody’s lifts PS Logistics outlook to positive on flatbed rate strength appeared first on FreightWave",
+      "source": "FreightWaves",
+      "date": "18 Dec 2026",
+      "url": "https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/18/flatbed-trailer-with-lumber-on-a-highway.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Shipping",
       "title": "CMA CGM in $1 billion Pier 300 Expansion at Port of Los Angeles",
@@ -18,6 +54,15 @@
       "date": "18 Dec 2026",
       "url": "https://www.freightwaves.com/news/beyondtrucks-galland-fleets-tms-dispatch",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/18/TCA_2019-209.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden",
+      "description": "European Union naval forces boarded the sanctioned tanker MD Miranda in the Gulf of Aden on December 16 and confirmed it was operating without nationality, marking Operation Atalanta’s second flag-verification boarding this...",
+      "source": "gCaptain",
+      "date": "18 Dec 2026",
+      "url": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -524,39 +569,12 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
-      "description": "The Indian Navy is participating in search and rescue operations following the December 16 attack on the tanker Lilac off Djibouti, with two Indian nationals feared missing and officials issuing differing accounts...",
-      "source": "gCaptain",
-      "date": "17 Dec 2026",
-      "url": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Iran Hits at Least Eight Oil Tankers in a Day",
-      "description": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday.",
-      "source": "gCaptain",
-      "date": "17 Dec 2026",
-      "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day",
-      "image": ""
-    },
-    {
       "category": "Rail",
       "title": "Freight-rail traffic continues upward climb in week 49",
       "description": "Read the original report from the publisher.",
       "source": "Progressive Railroading",
       "date": "17 Dec 2026",
       "url": "https://www.progressiverailroading.com/rail_industry_trends/news/Freightrail-traffic-continues-upward-climb-in-week-49--78275",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Port Hedland Completes Bypass to Guard Against Channel Blockages",
-      "description": "Australia’s Port Hedland has completed dredging of a 14-kilometer bypass channel designed to keep lightly loaded ships moving if a grounding blocks part of the main shipping route at one...",
-      "source": "gCaptain",
-      "date": "17 Dec 2026",
-      "url": "https://gcaptain.com/port-hedland-completes-bypass-to-guard-against-channel-blockages",
       "image": ""
     },
     {
@@ -632,15 +650,6 @@
       "image": "https://imgproxy.divecdn.com/X9LbSpGiYEBY1pvancafeyOCremzqCNPHUb3iHF43HU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc2MjI4MDk0LmpwZw==.webp"
     },
     {
-      "category": "Road",
-      "title": "Maria Cantwell to chair key Senate trucking committee",
-      "description": "Senate Minority Leader Chuck Schumer (D-N.Y.), who will be Senate majority leader in January, announced Cantwell’s spot on the committee on Dec. 16.",
-      "source": "Transport Topics",
-      "date": "17 Dec 2026",
-      "url": "https://www.ttnews.com/articles/cantwell-senate-trucking",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "Atlas Air to operate two more 747-400 freighters for Nippon Cargo",
       "description": "Atlas Air Worldwide and Nippon Cargo Airlines (NCA) have extended their crew, maintenance and insurance (CMI) services agreement with the addition of two Boeing 747-400 freighters. The agreement will increase the number of aircraft Atlas operates for NCA to se",
@@ -666,15 +675,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.rtands.com/freight/shortline-regional/pennsylvania-awards-44mm-for-27-rail-infrastructure-projects",
       "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
-      "description": "Eight trucking and logistics companies across eight states have recently filed for bankruptcy, underscoring continued financial distress in the freight industry. The post 8 trucking, logistics firms file for bankruptcy ahead of holidays appeared first on Freig",
-      "source": "FreightWaves",
-      "date": "17 Dec 2026",
-      "url": "https://www.freightwaves.com/news/8-trucking-logistics-firms-file-for-bankruptcy-ahead-of-holidays",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/19Trucking_bankruptcies_DEC2026.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
