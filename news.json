@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-18T07:09:46.114890+00:00",
+  "updated_at": "2026-12-18T08:14:05.419777+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "IAG Cargo Anticipates New Freight Opportunities from British Airways’ London–Melbourne Service",
+      "description": "IAG Cargo is anticipating new air freight opportunities between the United Kingdom and Australia following British Airways’ return to Melbourne with a new daily service connecting London Heathrow to the […]",
+      "source": "Cargo Newswire",
+      "date": "18 Dec 2026",
+      "url": "https://cargonewswire.com/iag-cargo-anticipates-new-freight-opportunities-from-british-airways-london-melbourne-service",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Splash Wrap: A dangerous end to a tumultuous year",
+      "description": "It is a sobering way to round off the shipping year. Iranian attacks on merchant shipping reached a wartime high this week, while our Black Sea coverage was equally bleak. War-related seafarer deaths this year have been the highest recorded since the so-called",
+      "source": "Splash247",
+      "date": "18 Dec 2026",
+      "url": "https://splash247.com/splash-wrap-a-dangerous-end-to-a-tumultuous-year",
+      "image": "https://splash247.com/wp-content/uploads/2026/11/Pugh-Hormuz2.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "PACTL and PACTL WEST Secure IATA SeMS Certification, Strengthening Air Cargo Security in China",
+      "description": "Shanghai Pudong International Airport Cargo Terminal Co Ltd (PACTL) and its subsidiary PACTLWEST have each obtained IATA’s Security Management System (SeMS) certification, becoming thefirst air cargo terminal operators on the […]",
+      "source": "Cargo Newswire",
+      "date": "18 Dec 2026",
+      "url": "https://cargonewswire.com/pactl-and-pactl-west-secure-iata-sems-certification-strengthening-air-cargo-security-in-china",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "2026: The year shipping monetised mayhem",
+      "description": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China’s",
+      "source": "Splash247",
+      "date": "18 Dec 2026",
+      "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Picture-of-the-year-2026.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Germany threatens shadow fleet boardings",
+      "description": "Germany has signalled its willingness to board uncooperative Russian shadow fleet vessels as European countries weigh measures to slow Moscow’s maritime trade through the Baltic Sea, while uncertainty surrounds whether planned Christmas ceasefires between Russ",
+      "source": "Splash247",
+      "date": "18 Dec 2026",
+      "url": "https://splash247.com/germany-threatens-shadow-fleet-boardings",
+      "image": "https://splash247.com/wp-content/uploads/2025/02/Risk-Greenpeace.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Eight tankers hit as Iran escalates Hormuz campaign",
+      "description": "Merchant shipping is enduring its darkest period since the outbreak of the war with Iran in February, with maritime security sources reporting strikes on at least eight oil tankers across the Middle East in the space of 24 hours. Iran’s Islamic Revolutionary G",
+      "source": "Splash247",
+      "date": "18 Dec 2026",
+      "url": "https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign",
+      "image": "https://splash247.com/wp-content/uploads/2026/06/Hormuz-IMO.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "HD Hyundai expands into commercial shipbuilding in Peru",
+      "description": "South Korea’s HD Hyundai Heavy Industries is expanding its shipbuilding ambitions in Latin America, signing an agreement to develop commercial vessel construction in Peru alongside an extension of its naval cooperation with state-owned shipbuilder SIMA. The ag",
+      "source": "Splash247",
+      "date": "18 Dec 2026",
+      "url": "https://splash247.com/hd-hyundai-expands-into-commercial-shipbuilding-in-peru",
+      "image": "https://splash247.com/wp-content/uploads/2024/04/Hyundai.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Turkish Cargo Takes Penguin Transportation to New Heights with IATA CEIV-Certified Live-Animal Operations",
@@ -48,6 +111,15 @@
     },
     {
       "category": "Shipping",
+      "title": "Canada overhauls port investment and governance rules",
+      "description": "Canada has enacted legislation that will give port authorities greater financial and commercial flexibility while significantly expanding government oversight of port-related acquisitions and investments. The Building Canada Strong Act received royal assent on",
+      "source": "Splash247",
+      "date": "18 Dec 2026",
+      "url": "https://splash247.com/canada-overhauls-port-investment-and-governance-rules",
+      "image": "https://splash247.com/wp-content/uploads/2021/04/Port-of-Montreal.jpg"
+    },
+    {
+      "category": "Shipping",
       "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
       "description": "The Port of Los Angeles surpassed 10 million TEUs in just 11 months for the first time, as a record November capped the busiest six-month stretch in its history and...",
       "source": "gCaptain",
@@ -65,33 +137,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "2026: The year shipping monetised mayhem",
-      "description": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China’s",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Picture-of-the-year-2026.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Precious Shipping ramps up tanker push",
-      "description": "Thailand’s Precious Shipping has stepped up its diversification into the tanker market in a big way, snapping up four modern MR product carriers for a combined $182.4m. The Khalid Hashim-led dry bulk owner revealed in a stock exchange filing that it has struck",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/precious-shipping-ramps-up-tanker-push",
-      "image": "https://splash247.com/wp-content/uploads/2024/11/Khalid-Hashim.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "BW LPG moves to buy chartered-in VLGC",
-      "description": "Singapore-based gas shipping giant BW LPG is taking ownership of a chartered-in VLGC in a $74m deal with South Korea’s KSS Line. The Seoul-listed shipowner said that BW LPG Product Services had exercised an early purchase option on an 84,000 cu m gas carrier u",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/bw-lpg-moves-to-buy-chartered-in-vlgc",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Gas-Gabriela-KSS-Line.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
       "description": "Manufacturers continue expanding in Mexico, but tariff uncertainty and unresolved trade issues could discourage new companies from entering the market, trade experts say. The post No deal at G20: US-Mexico freight braces for more trade uncertainty appeared fir",
@@ -99,24 +144,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.freightwaves.com/news/no-deal-at-g20-us-mexico-freight-braces-for-more-trade-uncertainty",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/17/G20_Mexico_US2026.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Seacon orders $42m chemical tanker pair in China",
-      "description": "Hong Kong-listed Seacon Shipping is adding more chemical tanker tonnage to its fleet with a RMB279m ($41.6m) newbuilding deal in China. The Qingdao-based shipowner’s Singapore subsidiary has signed contracts with Qidong Jisheng Shipbuilding for two 7,000 dwt c",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/seacon-orders-42m-chemical-tanker-pair-in-china",
-      "image": "https://splash247.com/wp-content/uploads/2026/06/Seacon.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Former Eagle Bulk chairman lands top boardroom role at Pangaea",
-      "description": "Nasdaq-listed dry bulk shipping and logistics group Pangaea Logistics Solutions has picked shipping finance veteran and former Eagle Bulk Shipping chairman Paul Leand to head its board. The chief executive of maritime investment banking specialist AMA Capital ",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/former-eagle-bulk-chairman-lands-top-boardroom-role-at-pangaea",
-      "image": "https://splash247.com/wp-content/uploads/2026/03/Pangaea-Logistics-Bulker-sunset.jpg"
     },
     {
       "category": "Shipping",
@@ -336,7 +363,7 @@
     },
     {
       "category": "Road",
-      "title": "3 trucking businesses file year-end bankruptcies in California, Illinois and Pennsylvania",
+      "title": "3 trucking business file year-end bankruptcies in California, Illinois and Pennsylvania",
       "description": "Empire Freight Systems, J & L Trucking Service and Tafoya & Sons Transport filed voluntary petitions in court.",
       "source": "Trucking Dive",
       "date": "17 Dec 2026",
@@ -414,15 +441,6 @@
       "date": "17 Dec 2026",
       "url": "https://gcaptain.com/eu-reimposes-sanctions-on-three-lng-tankers-after-russian-gas-deliveries",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Shearwater adds more time to TotalEnergies seismic campaign off Angola",
-      "description": "Norwegian seismic specialist Shearwater has secured additional work from TotalEnergies offshore Angola, extending its previously announced 4D seismic acquisition campaign by approximately two months. The latest award covers two surveys in Block 32, which the s",
-      "source": "Splash247",
-      "date": "17 Dec 2026",
-      "url": "https://splash247.com/shearwater-adds-more-time-to-totalenergies-seismic-campaign-off-angola",
-      "image": "https://splash247.com/wp-content/uploads/2023/05/Amazon-Conqueror.jpg"
     },
     {
       "category": "Shipping",
@@ -623,6 +641,24 @@
       "image": ""
     },
     {
+      "category": "Aviation",
+      "title": "Hong Kong airport cargo volumes decline 4.3% in November",
+      "description": "Cargo throughput at Hong Kong International Airport (HKIA) declined by 4.3% year on year to 465,000 tonnes in November 2026, as weaker export demand, particularly on Europe-linked trade lanes, weighed […]",
+      "source": "Cargo Newswire",
+      "date": "17 Dec 2026",
+      "url": "https://cargonewswire.com/hong-kong-airport-cargo-volumes-decline-4-3-in-november",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "ACS arranges record-breaking 84.1-tonne air cargo charter from Hong Kong",
+      "description": "Air Charter Service (ACS) has organised a record-breaking cargo charter from Hong Kong International Airport, transporting an oversized generator component weighing 84.1 tonnes to Gander, Canada, aboard an Antonov An-124. […]",
+      "source": "Cargo Newswire",
+      "date": "17 Dec 2026",
+      "url": "https://cargonewswire.com/acs-arranges-record-breaking-84-1-tonne-air-cargo-charter-from-hong-kong",
+      "image": ""
+    },
+    {
       "category": "Supply Chain",
       "title": "Edgistify opens fourth Bengaluru warehouse in Nelamangala",
       "description": "Edgistify has opened a 40,000 sq ft Grade A fulfilment centre in Nelamangala, Bengaluru, taking its total number of warehouses in the city to four. The facility became operational in November and is already handling shipments for customers. The company said th",
@@ -641,39 +677,21 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/hzrsxxrb0aa_-c2-2026-12-17-12-50-55.jpg"
     },
     {
+      "category": "Supply Chain",
+      "title": "Industry Welcomes Revised CTU Code to Strengthen Cargo Safety Across Global Supply Chains",
+      "description": "The global cargo and logistics industry has welcomed the approval of a revised edition of the Code of Practice for Packing of Cargo Transport Units (CTU Code), marking an important […]",
+      "source": "Cargo Newswire",
+      "date": "17 Dec 2026",
+      "url": "https://cargonewswire.com/industry-welcomes-revised-ctu-code-to-strengthen-cargo-safety-across-global-supply-chains",
+      "image": ""
+    },
+    {
       "category": "Aviation",
       "title": "Brussels Airport Records 9.3% Cargo Growth Despite E-commerce Market Pressures",
       "description": "Belgian hub handles 75,477 tonnes in November 2026, with stronger integrator and freighter volumes offsetting a marginal decline in belly cargo. Brussels Airport recorded a strong increase in air cargo […]",
       "source": "Cargo Newswire",
       "date": "17 Dec 2026",
       "url": "https://cargonewswire.com/brussels-airport-records-9-3-cargo-growth-despite-e-commerce-market-pressures",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Emirates SkyCargo scales global freighter network backed by expanding fleet",
-      "description": "Emirates SkyCargo, the cargo division of Emirates, is accelerating the expansion of its global freighter network introducing new freighter services across multiple geographies in December. The network expansion marks another […]",
-      "source": "Cargo Newswire",
-      "date": "17 Dec 2026",
-      "url": "https://cargonewswire.com/emirates-skycargo-scales-global-freighter-network-backed-by-expanding-fleet",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Airforwarders Association Elects Lisley Davenport and Tom Paciello to Board of Directors",
-      "description": "Senior executives from Aeronet Worldwide and Kuehne+Nagel bring expertise in cargo security, fraud prevention, and regulatory compliance The Airforwarders Association (AfA) has elected Lisley Davenport of Aeronet Worldwide and Tom […]",
-      "source": "Cargo Newswire",
-      "date": "17 Dec 2026",
-      "url": "https://cargonewswire.com/airforwarders-association-elects-lisley-davenport-and-tom-paciello-to-board-of-directors",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Chapman Freeborn promotes Renee Graves to Senior Vice President Cargo – Americas",
-      "description": "Global air charter specialist Chapman Freeborn has announced the promotion of Renee Graves to Senior Vice President Cargo – Americas. In her new role, Renee will lead the company’s cargo […]",
-      "source": "Cargo Newswire",
-      "date": "17 Dec 2026",
-      "url": "https://cargonewswire.com/chapman-freeborn-promotes-renee-graves-to-senior-vice-president-cargo-americas",
       "image": ""
     },
     {
@@ -702,24 +720,6 @@
       "date": "17 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/low-revenue-share-for-ramayapatnam-port-privatisation-deal-baffles-experts/136807134",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-90366/136807134.cms"
-    },
-    {
-      "category": "Road",
-      "title": "The Trends That Shaped Trucking in 2026",
-      "description": "Freight rates improved, diesel costs surged, and fleets faced changing rules and new technology. Explore the developments that defined trucking in 2026 — and the questions carrying into 2027.",
-      "source": "Heavy Duty Trucking",
-      "date": "17 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/the-trends-that-shaped-trucking-in-2026",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-12-15-Tracking-the-trends-cover_ceg19f.png"
-    },
-    {
-      "category": "Road",
-      "title": "FMCSA faces pushback over broker transparency rule",
-      "description": "Federal regulators are facing pushback from freight intermediaries who view a proposed rule to increase broker transparency as misdirected and overly expansive.",
-      "source": "Transport Topics",
-      "date": "16 Dec 2026",
-      "url": "https://www.ttnews.com/articles/fmcsa-pushback-broker-transparency",
-      "image": ""
     }
   ]
 }
