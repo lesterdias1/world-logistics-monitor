@@ -16,3 +16,7 @@ Enable GitHub Pages for the `main` branch, root folder. The workflow updates the
 
 ## Editorial methodology
 The public methodology and editorial standards page is available at `methodology.html`. It explains news collection, incident-review levels, market-data limitations, corrections and human review requirements.
+
+## Public Incident Register
+
+The public register is available at `incident-register.html`. It displays only incident notices that have completed human editorial review and received publication approval. The private evidence log and review workbook are not published to the website.
