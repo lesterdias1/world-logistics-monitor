@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-18T10:52:31.862597+00:00",
+  "updated_at": "2026-12-18T11:49:56.152082+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Schmidt bags Freja’s better-margin network to make K+N Road matter",
+      "description": "Kuehne + Nagel’s purchase of Freja, a Danish road freight group with Sfr715m of revenue, adds a business with clearly better margins than its own road unit, and arrives while its largest rival’s European road business is still recovering from integration probl",
+      "source": "The Loadstar",
+      "date": "18 Dec 2026",
+      "url": "https://theloadstar.com/schmidt-bags-frejas-better-margin-network-to-make-kn-road-matter",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Avilease doubles revolving credit to US $3 billion",
+      "description": "AviLease, the global aircraft lessor headquartered in Saudi Arabia, today announced that it has doubled its unsecured revolving credit facility (RCF) from US$ 1.5 billion to US $3 billion. The conventional, four‑year facility attracted commitments from 26 lead",
+      "source": "Air Cargo Week",
+      "date": "18 Dec 2026",
+      "url": "https://aircargoweek.com/avilease-doubles-revolving-credit-to-us-3-billion",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/06/Page-2-shutterstock_2199157107.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "CBP delays ACAS enforcement to May 2027",
+      "description": "US Customs and Border Protection has extended the enforcement discretion period for its Enhanced Air Cargo Advance Screening (ACAS) rule from 21 November 2026 to 1 May 2027, giving air carriers, freight forwarders and other filers more time to integrate system",
+      "source": "Air Cargo Week",
+      "date": "18 Dec 2026",
+      "url": "https://aircargoweek.com/cbp-delays-acas-enforcement-to-may-2027",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbridgecargos-former-freighters-spare-parts-donors-or-potential.png"
+    },
+    {
+      "category": "Aviation",
+      "title": "Inaugural edition of Global Aviation Africa (GAA 2027) Morocco bound",
+      "description": "Morocco is preparing to host the inaugural edition of Global Aviation Africa (GAA 2027), an international event dedicated to the development of air transport, airport infrastructure, aviation technologies and investment opportunities across the African contine",
+      "source": "Air Cargo Week",
+      "date": "18 Dec 2026",
+      "url": "https://aircargoweek.com/inaugural-edition-of-global-aviation-africa-gaa-2027-morocco-bound",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Daily-3-Page-1213-Option-2-1080x508.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Chapman Freeborn promotes Renee Graves to SVP Cargo – Americas",
@@ -353,15 +389,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/04/SAF_IAG_Cargo-1080x720.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "Airlines face SAF premium as direct procurement comes under scrutiny",
-      "description": "Airlines in the EU and UK are paying up to US$4,055 per tonne for sustainable aviation fuel (SAF), around US$1,300 above market-assessed prices, with IATA estimating US$3.6 billion in additional mandate-related costs during 2026. Limited production, underused ",
-      "source": "Air Cargo Week",
-      "date": "17 Dec 2026",
-      "url": "https://aircargoweek.com/airlines-face-saf-premium-procurement-scrutiny",
-      "image": "https://aircargoweek.com/wp-content/uploads/2025/05/Page-4-copy-1080x809.jpeg"
-    },
-    {
       "category": "Shipping",
       "title": "Port Hedland Completes Bypass to Guard Against Channel Blockages",
       "description": "Australia’s Port Hedland has completed dredging of a 14-kilometer bypass channel designed to keep lightly loaded ships moving if a grounding blocks part of the main shipping route at one...",
@@ -387,15 +414,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.freightwaves.com/news/the-rail-shippers-guide-to-choosing-the-right-tms",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/17/TMSGuideFWHeaderImage-1920x1080-1.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Aviation",
-      "title": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
-      "description": "Boeing and UPS announced that the US carrier is buying 20 Boeing freighters to expand UPS’s long-range cargo capacity and global reach. UPS becomes the newest Boeing 777 customer with its order for the current generation 777 Freighter and future 777-8 Freighte",
-      "source": "Air Cargo Week",
-      "date": "17 Dec 2026",
-      "url": "https://aircargoweek.com/ups-orders-20-boeing-777-and-777-8-freighters",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Boeing-UPS-freighters.webp"
     },
     {
       "category": "Aviation",
@@ -468,15 +486,6 @@
       "date": "17 Dec 2026",
       "url": "https://theloadstar.com/how-ai-could-level-the-playing-field-for-smaller-freight-forwarders",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Airfreight technology becomes a strategic lever",
-      "description": "SmartKargo is positioning technology as a global trade enabler rather than simply an automation tool, using real-time data, analytics and integrated platforms to help airlines increase revenues, optimise capacity and expand their service offerings. The rapid g",
-      "source": "Air Cargo Week",
-      "date": "17 Dec 2026",
-      "url": "https://aircargoweek.com/airfreight-technology-strategic-lever-automation",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbridgecargos-former-freighters-spare-parts-donors-or-potential-5.jpg"
     },
     {
       "category": "Road",
@@ -621,15 +630,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.freightwaves.com/news/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-files-for-insolvency",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/Screenshot-2026-12-16-at-3.47.08-PM.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "US sanctions can catch freight forwarders – even after screening",
-      "description": "Freight forwarders could face severe financial penalties for breaching US sanctions, even if their screening checks turn up no match. California-based Pegasus Worldwide Logistics agreed in October to pay $175,015 to settle apparent US sanctions and reporting v",
-      "source": "The Loadstar",
-      "date": "17 Dec 2026",
-      "url": "https://theloadstar.com/us-sanctions-can-catch-freight-forwarders-even-after-screening",
-      "image": ""
     },
     {
       "category": "Shipping",
