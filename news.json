@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:46:28.506835+00:00",
+  "updated_at": "2026-12-18T21:17:55.988537+00:00",
   "articles": [
     {
       "category": "Road",
@@ -17,6 +17,24 @@
       "source": "Transport Topics",
       "date": "18 Dec 2026",
       "url": "https://www.ttnews.com/articles/epa-final-nox-rule-2027",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "COSCO Approves Construction of Nine Giant Car Carriers",
+      "description": "COSCO Shipping Specialized Carriers has approved plans to build nine LNG dual-fuel car carriers, each capable of transporting 11,000 vehicles, in an investment of up to 8.1 billion yuan. Guangzhou...",
+      "source": "gCaptain",
+      "date": "18 Dec 2026",
+      "url": "https://gcaptain.com/cosco-approves-construction-of-nine-giant-car-carriers",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
+      "description": "Greek shipmanager Interunity Management Company was fined $2 million and placed on four years’ probation Thursday after pleading guilty to concealing oily waste discharges from the tanker Symi, the U.S. Justice...",
+      "source": "gCaptain",
+      "date": "18 Dec 2026",
+      "url": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges",
       "image": ""
     },
     {
@@ -533,15 +551,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/FW_GAL_T7-144.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Mercuria Demands Tanker Back After Losing Baltic Exchange Court Battle",
-      "description": "Norwegian shipping firm Hunter Group ASA has been asked to return a supertanker to Mercuria Energy Group, the latest twist in a financial dispute now worth more than $100 million.",
-      "source": "gCaptain",
-      "date": "17 Dec 2026",
-      "url": "https://gcaptain.com/mercuria-demands-tanker-back-after-losing-baltic-exchange-court-battle",
-      "image": ""
-    },
-    {
       "category": "Road",
       "title": "TQL disputes $396M verdict in fatal truck crash",
       "description": "The broker says it never chose the carrier involved, and the award has renewed concerns over broker liability and nuclear verdicts in Santa Fe, N.M.",
@@ -711,15 +720,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/emirates-skycargo-expands-freighter-network-to-68-destinations-12918861",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/pi7-image-cropper-5-2026-12-17-17-43-34.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Kerala High Court allows Vizhinjam port expansion work at Pulinkudy beach under approved clearances",
-      "description": "The High Court disposed of a petition questioning construction at Pulinkudy beach near Vizhinjam port. The petitioner argued that the work was outside the port master plan and lacked environmental clearance.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "17 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-high-court-allows-vizhinjam-port-expansion-work-at-pulinkudy-beach-under-approved-clearances/136818517",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136818517.cms"
     }
   ]
 }
