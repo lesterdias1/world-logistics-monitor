@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-18T04:55:25.148764+00:00",
+  "updated_at": "2026-12-18T05:51:40.413770+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "TVS ILP acquires 24 acres in Haridwar for logistics park",
+      "description": "TVS Industrial & Logistics Parks (TVS ILP) has acquired 24 acres of land in Dhanpura, Haridwar, to develop a 600,000 sq. ft. industrial and logistics park, marking its entry into North India. The proposed development is expected to be Uttarakhand's first Grade",
+      "source": "Indian Transport & Logistics News",
+      "date": "18 Dec 2026",
+      "url": "https://www.itln.in/logistics/tvs-ilp-acquires-24-acres-in-haridwar-for-logistics-park-12920444",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/tvs-ilp-haridwar-2026-12-18-10-41-21.png"
+    },
     {
       "category": "Shipping",
       "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
@@ -711,15 +720,6 @@
       "date": "16 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/korean-air-absorbs-asiana-as-airzeta-takes-on-flag-carrier-12916165",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/16/air-zeta-2026-12-16-20-52-23.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "FedEx’s peak season operations receive a helping hand from robots",
-      "description": "The carrier is looking to scale its trailer loading and unloading systems after the holiday shipping rush, an executive told Supply Chain Dive.",
-      "source": "Supply Chain Dive",
-      "date": "16 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927",
-      "image": "https://imgproxy.divecdn.com/wlBlMfLPkQYxqS_kv19SpaVvW09u4pXl3Yssfi_Sn3I/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ibG9nLWZlZGV4LWhhZ2Vyc3Rvd24uanBn.webp"
     }
   ]
 }
