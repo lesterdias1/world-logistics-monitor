@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-18T17:17:41.227972+00:00",
+  "updated_at": "2026-12-18T18:12:22.911445+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "CMA CGM in $1 billion Pier 300 Expansion at Port of Los Angeles",
+      "description": "CMA CGM and Fenix Marine Services unveiled a $1 billion plan for fully electric terminal expansion at the Port of Los Angeles. The post CMA CGM in $1 billion Pier 300 Expansion at Port of Los Angeles appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "18 Dec 2026",
+      "url": "https://www.freightwaves.com/news/cma-cgm-in-1-billion-pier-300-expansion-at-port-of-los-angeles",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/18/CMA-CGM-Image.jpeg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Why trucking fleets keep a TMS their dispatchers bypass",
+      "description": "Fleets rarely leave a TMS without a disruptive event, Hans Galland says, because buyers rate the software they know over the work it should do, even as AI pitches multiply The post Why trucking fleets keep a TMS their dispatchers bypass appeared first on Freig",
+      "source": "FreightWaves",
+      "date": "18 Dec 2026",
+      "url": "https://www.freightwaves.com/news/beyondtrucks-galland-fleets-tms-dispatch",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/18/TCA_2019-209.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Shipping",
       "title": "Gulf Shipping Attacks Reach Wartime High",
@@ -660,15 +678,6 @@
     },
     {
       "category": "Shipping",
-      "title": "EXCLUSIVE: “Conflict of interest” for Panama terminal bidders, says former FMC chief",
-      "description": "The former chief U.S. regulator of ocean shipping charged a conflict of interest as European companies were shortlisted for Panama container terminal contracts. The post EXCLUSIVE: “Conflict of interest” for Panama terminal bidders, says former FMC chief appea",
-      "source": "FreightWaves",
-      "date": "17 Dec 2026",
-      "url": "https://www.freightwaves.com/news/exclusive-conflict-of-interest-in-panama-terminal-bidding-says-former-fmc-chief",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2025/11/04/Panama_canal_interview.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
       "title": "Cochin Port Authority puts channel deepening plan for DP World-run ICTT on hold",
       "description": "The channel deepening plan is tied to the second-phase expansion of ICTT, for which DP World is said to be reluctant to give a commitment.",
       "source": "ET Infra · Ports & Shipping",
@@ -693,15 +702,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.itln.in/shipping/paradip-port-declares-indias-highest-major-port-draft-at-182-metres-12918965",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/paradip-port-2-2026-12-17-18-09-44.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "Motive’s AI turns waste truck safety cameras into accurate billing tools",
-      "description": "Motive is using the safety dashcams on garbage trucks to flag overfilled bins and prove pickups. Motive's Dan Green explains how haulers and cities use the footage and what comes next. The post Motive’s AI turns waste truck safety cameras into accurate billing",
-      "source": "FreightWaves",
-      "date": "17 Dec 2026",
-      "url": "https://www.freightwaves.com/news/motive-waste-overage-detection-routeware",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/16/Routeware-refuse-truck-image.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Aviation",
