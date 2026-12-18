@@ -17,6 +17,10 @@ Enable GitHub Pages for the `main` branch, root folder. The workflow updates the
 ## Editorial methodology
 The public methodology and editorial standards page is available at `methodology.html`. It explains news collection, incident-review levels, market-data limitations, corrections and human review requirements.
 
+## Public Incident Register
+
+The public register is available at `incident-register.html`. It displays only incident notices that have completed human editorial review and received publication approval. The private evidence log and review workbook are not published to the website.
+
 ## Search visibility
 
-The root `sitemap.xml` lists the canonical public pages and `robots.txt` points crawlers to that sitemap. Search Console ownership, crawl status and indexing requests must still be checked in the verified Google Search Console property; sitemap publication does not guarantee indexing.
+The root `sitemap.xml` lists canonical public pages and `robots.txt` points crawlers to that sitemap. Search Console ownership, crawl status and indexing requests must still be checked in the verified Google Search Console property; sitemap publication does not guarantee indexing.
