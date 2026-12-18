@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:12:39.042947+00:00",
+  "updated_at": "2026-12-18T22:43:43.330345+00:00",
   "articles": [
     {
       "category": "Road",
@@ -614,15 +614,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/17/UPS-777-deal_1.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Road",
-      "title": "Class 8 truck sales surge 60% despite monthly decline",
-      "description": "Omdia Automotive data showed sales increased 60.3% to 20,001 units from 12,479 during the prior-year period. But sales fell 14.7% from October.",
-      "source": "Transport Topics",
-      "date": "17 Dec 2026",
-      "url": "https://www.ttnews.com/articles/class-8-sales-november-2026",
-      "image": ""
-    },
-    {
       "category": "Rail",
       "title": "Pennsylvania awards grants for 27 freight-rail projects",
       "description": "Read the original report from the publisher.",
@@ -720,6 +711,15 @@
       "date": "17 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/emirates-skycargo-expands-freighter-network-to-68-destinations-12918861",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/pi7-image-cropper-5-2026-12-17-17-43-34.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Kerala High Court allows Vizhinjam port expansion work at Pulinkudy beach under approved clearances",
+      "description": "The High Court disposed of a petition questioning construction at Pulinkudy beach near Vizhinjam port. The petitioner argued that the work was outside the port master plan and lacked environmental clearance.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "17 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-high-court-allows-vizhinjam-port-expansion-work-at-pulinkudy-beach-under-approved-clearances/136818517",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136818517.cms"
     }
   ]
 }
