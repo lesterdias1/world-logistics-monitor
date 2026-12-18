@@ -30,7 +30,19 @@
     .empty-state{margin-top:24px;background:#fff;border:1px solid var(--line);padding:50px 28px;text-align:center}
     .empty-icon{width:48px;height:48px;border:1px solid #d9c9a8;color:#a27e45;border-radius:50%;display:grid;place-items:center;margin:0 auto 18px;font:700 20px Manrope}
     .empty-state h2{font-size:23px;color:var(--navy);margin:0 0 9px}.empty-state p{font-size:13px;color:var(--muted);max-width:620px;margin:0 auto}
-    .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+
+    .incident-list{display:grid;gap:18px;margin-top:24px}
+    .incident-card{background:#fff;border:1px solid var(--line);padding:28px 30px;box-shadow:0 8px 24px #0a203008}
+    .incident-card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:12px}
+    .incident-card h2{font-size:22px;line-height:1.25;color:var(--navy);margin:7px 0 10px}
+    .incident-card p{font-size:13px;color:#596873;margin:8px 0;max-width:900px}
+    .incident-status{display:inline-block;border:1px solid #d9d2c4;background:#f8f5ef;color:#80643b;padding:7px 10px;font-size:9px;letter-spacing:.8px;font-weight:700;text-transform:uppercase}
+    .incident-meta{font-size:10px;color:#87939a;letter-spacing:.5px;text-transform:uppercase}
+    .source-links{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:15px;padding-top:13px;border-top:1px solid var(--line);font-size:11px}
+    .source-links a{color:#7a6038;text-decoration:underline;text-underline-offset:3px}
+    .source-links a:hover{color:var(--navy)}
+    @media(max-width:760px){.incident-card{padding:22px 18px}.incident-card-head{flex-direction:column}.incident-card h2{font-size:19px}}
+\n    .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
     .principle{background:#eeece6;border-top:2px solid var(--gold);padding:22px}.principle b{display:block;color:var(--navy);font:700 14px Manrope;margin-bottom:8px}.principle p{font-size:11px;color:#697780;margin:0}
     .note{margin-top:28px;padding:18px 20px;border-left:3px solid var(--gold);background:#ece9e1;color:#68757d;font-size:11px}
     footer{background:#051421;color:#fff;padding:26px 0}.footer{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer p{font-size:10px;color:#9ba8b0;margin:0}.footer-links{display:flex;gap:18px;font-size:10px;color:#d3dce2}.footer-links a:hover{color:var(--gold)}
@@ -50,13 +62,45 @@
   </div></section>
   <main class="wrap">
     <section class="status-card" aria-labelledby="register-status">
-      <div><div class="status-label">Public register status</div><h2 id="register-status">No incident notices currently approved for publication</h2><p>The private review desk contains research candidates and source-level evidence. Those working records are not public incident notices. This page will list only summaries that have completed editorial review and received publication approval.</p></div>
-      <div class="status-pill">PUBLIC RECORD · EMPTY</div>
+      <div><div class="status-label">Public register status</div><h2 id="register-status">3 incident notices approved for publication</h2><p>These summaries have completed source review and received editorial approval. Each entry shows the latest checked status, source links and known limitations. They are not live operational alerts.</p></div>
+      <div class="status-pill">3 NOTICES · UPDATED 18 DEC 2026</div>
     </section>
-    <section class="empty-state" aria-live="polite">
+    <section class="empty-state" aria-live="polite" hidden>
       <div class="empty-icon" aria-hidden="true">—</div>
       <h2>No approved notices to display</h2>
       <p>WLM will add an incident here only when its scope, source links, current status and public wording have been checked. An expired notice or an automated news match is not, by itself, evidence that an incident has ended or that an entry is ready to publish.</p>
+    </section>
+    <section class="incident-list" aria-label="Approved incident notices">
+      <article class="incident-card" id="gru-dry-import">
+        <div class="incident-card-head"><div>
+          <div class="incident-meta">AIR CARGO · SÃO PAULO–GUARULHOS, BRAZIL · WLM-20261207-001</div>
+          <h2>Temporary restriction on dry-import cargo acceptance at Guarulhos Airport</h2>
+        </div><span class="incident-status">Acceptance resumed · processing cap reported</span></div>
+        <p>DECEA NOTAM J1199/26 (origin F7330/26) recorded a temporary suspension of international dry-cargo arrivals from 7 to 11 December 2026. The restriction has expired. GEODIS reported on 16 December that dry-import cargo acceptance had resumed, while a daily processing limit of 500 tonnes remained in place under Brazilian Customs requirements.</p>
+        <p><b>What remains uncertain:</b> the available update does not establish that the accumulated cargo backlog has been cleared or that throughput has returned to normal. This was a cargo-acceptance restriction, not an airport closure or a suspension of all cargo operations.</p>
+        <div class="incident-meta">Last checked: 18 December 2026 · Status is based on the latest cited update, not a live terminal feed.</div>
+        <div class="source-links"><a href="https://aisweb.decea.mil.br/index.cfm?i=notam&notam_id=13495630&view=single" target="_blank" rel="noopener noreferrer">DECEA AISWEB NOTAM J1199/26 ↗</a><a href="https://geodis.com/blog-resources/customer-advisory" target="_blank" rel="noopener noreferrer">GEODIS operational update · 16 Dec ↗</a></div>
+      </article>
+      <article class="incident-card" id="transnet-cyber">
+        <div class="incident-card-head"><div>
+          <div class="incident-meta">PORT OPERATIONS · SOUTH AFRICA · WLM-20261204-001</div>
+          <h2>Cybersecurity threat disrupted Transnet Port Terminals’ NAVIS system</h2>
+        </div><span class="incident-status">Force majeure lifted · recovery work ongoing</span></div>
+        <p>Transnet Port Terminals said on 17 December that force majeure had been lifted for all customers in the container sector, all container terminals were fully operational and external communication links had been restored following the cybersecurity threat affecting its NAVIS operating system.</p>
+        <p><b>What remains uncertain:</b> TPT says operational teams are continuing work to clear accumulated volumes and that its cybersecurity investigation is still seeking to establish the initial point of entry and root cause. TPT stated that no data had been compromised. Backlog clearance and investigation completion have not been established.</p>
+        <div class="incident-meta">Last checked: 18 December 2026 · Company statements are attributed to Transnet Port Terminals.</div>
+        <div class="source-links"><a href="https://www.transnet.net/getFile.ashx?id=37099" target="_blank" rel="noopener noreferrer">Transnet Port Terminals media statement · 17 Dec ↗</a></div>
+      </article>
+      <article class="incident-card" id="changi-data">
+        <div class="incident-card-head"><div>
+          <div class="incident-meta">AVIATION CYBERSECURITY · SINGAPORE · WLM-20261206-001</div>
+          <h2>Changi Airport Group confirms passenger booking-data breach</h2>
+        </div><span class="incident-status">Data breach confirmed · investigation ongoing</span></div>
+        <p>Changi Airport Group confirmed unauthorised access to a cloud-based computing environment hosting support systems, detected on 6 December 2026. The operator said personal data linked to flight bookings, including passport information, had been exfiltrated for about 1.7 million passengers. Its 15 December update says the affected data related to flights completed before 1 August 2026; flights completed on or after that date were not affected, and the stolen data did not contain image files.</p>
+        <p><b>Operational scope:</b> CAG said no credit-card or banking details were compromised and no critical airport systems were affected. The Civil Aviation Authority of Singapore said flight operations continued normally, with no impact on flight safety or passenger travel. The investigation continues. This is a data-compromise incident, not an airport-operational outage.</p>
+        <div class="incident-meta">Last checked: 18 December 2026 · Scope reflects CAG’s 15 Dec update.</div>
+        <div class="source-links"><a href="https://www.changiairport.com/en/corporate/our-media-hub/newsroom/2026/cybersecurity-incident.html" target="_blank" rel="noopener noreferrer">Changi Airport Group statement · 10 & 15 Dec ↗</a><a href="https://www.caas.gov.sg/resources/media-and-publication/newsroom/statement-on-recent-cybersecurity-incident-in-aviation-sector/" target="_blank" rel="noopener noreferrer">Civil Aviation Authority of Singapore · 10 Dec ↗</a></div>
+      </article>
     </section>
     <section class="principles" aria-label="Publication standards">
       <article class="principle"><b>Source-led verification</b><p>Primary notices and operator statements are preferred. Secondary reporting is labelled and its limitations are made clear.</p></article>
