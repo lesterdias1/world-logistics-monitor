@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:38:52.681421+00:00",
+  "updated_at": "2026-12-19T18:06:51.501089+00:00",
   "articles": [
     {
       "category": "Aviation",
@@ -209,24 +209,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/18/PortofLAdec2026.jpeg?w=300&h=300&crop=1"
     },
     {
-      "category": "Road",
-      "title": "Cross-border truck freight is booming. Where are the trucks?",
-      "description": "Cross-border truck freight jumped in value, yet fewer trucks crossed either border. What’s driving the disconnect, and who stands to benefit?",
-      "source": "Land Line",
-      "date": "18 Dec 2026",
-      "url": "https://landline.media/cross-border-truck-freight-is-booming-where-are-the-trucks",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Transition Trucking program selects 11th winner",
-      "description": "An award honoring military veterans in trucking was recently handed out and the winner received a new Kenworth truck.",
-      "source": "Land Line",
-      "date": "18 Dec 2026",
-      "url": "https://landline.media/transition-trucking-program-selects-11th-winner",
-      "image": ""
-    },
-    {
       "category": "Shipping",
       "title": "Eight Nations Discuss Shipping Security in Berlin",
       "description": "Foreign ministers from eight countries will meet in Berlin on Friday to discuss diplomatic efforts to end conflicts threatening vital shipping routes and driving up energy and food prices.",
@@ -371,15 +353,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/kirsten-de-bruijn-headshot-1080x1062.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "2026: The year shipping monetised mayhem",
-      "description": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China’s",
-      "source": "Splash247",
-      "date": "18 Dec 2026",
-      "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Picture-of-the-year-2026.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "Cargo Shots by The STAT Trade Times presented by HACTL - 18 December 2026",
       "description": "Cargo Shots by The STAT Trade Times presented by HACTL - 18 December 2026",
@@ -405,24 +378,6 @@
       "date": "18 Dec 2026",
       "url": "https://aircargoweek.com/delta-cargo-widens-its-reach",
       "image": "https://aircargoweek.com/wp-content/uploads/2025/11/Delta-cargo-implements-iCargo--1080x723.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "DOF adds subsea installation job to 2027 backlog",
-      "description": "Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer. The 137.6 m subsea construction vessel is set to start work in March 2027 for a firm 110 days, with options for a",
-      "source": "Splash247",
-      "date": "18 Dec 2026",
-      "url": "https://splash247.com/dof-adds-subsea-installation-job-to-2027-backlog",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Kjell-Randa-Skandi-Installer-DOF.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Chinese railway engineering giant lands four-ship offshore order",
-      "description": "China Railway Science and Industry Group has secured an order for four offshore support vessels from Tianjin Xingzhou International Shipping as the Chinese industrial group expands its marine equipment business. The two companies signed contracts yesterday in ",
-      "source": "Splash247",
-      "date": "18 Dec 2026",
-      "url": "https://splash247.com/chinese-railway-engineering-giant-lands-four-ship-offshore-order",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/MPSV-sunset.jpg"
     },
     {
       "category": "Supply Chain",
@@ -461,15 +416,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/apeda-rice-variety-export-2026-12-18-13-45-06.jpg"
     },
     {
-      "category": "Road",
-      "title": "Germany threatens shadow fleet boardings",
-      "description": "Germany has signalled its willingness to board uncooperative Russian shadow fleet vessels as European countries weigh measures to slow Moscow’s maritime trade through the Baltic Sea, while uncertainty surrounds whether planned Christmas ceasefires between Russ",
-      "source": "Splash247",
-      "date": "18 Dec 2026",
-      "url": "https://splash247.com/germany-threatens-shadow-fleet-boardings",
-      "image": "https://splash247.com/wp-content/uploads/2025/02/Risk-Greenpeace.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "IAG Cargo Anticipates New Freight Opportunities from British Airways’ London–Melbourne Service",
       "description": "IAG Cargo is anticipating new air freight opportunities between the United Kingdom and Australia following British Airways’ return to Melbourne with a new daily service connecting London Heathrow to the […]",
@@ -479,15 +425,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Eight tankers hit as Iran escalates Hormuz campaign",
-      "description": "Merchant shipping is enduring its darkest period since the outbreak of the war with Iran in February, with maritime security sources reporting strikes on at least eight oil tankers across the Middle East in the space of 24 hours. Iran’s Islamic Revolutionary G",
-      "source": "Splash247",
-      "date": "18 Dec 2026",
-      "url": "https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign",
-      "image": "https://splash247.com/wp-content/uploads/2026/06/Hormuz-IMO.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "PACTL and PACTL WEST Secure IATA SeMS Certification, Strengthening Air Cargo Security in China",
       "description": "Shanghai Pudong International Airport Cargo Terminal Co Ltd (PACTL) and its subsidiary PACTLWEST have each obtained IATA’s Security Management System (SeMS) certification, becoming thefirst air cargo terminal operators on the […]",
@@ -495,15 +432,6 @@
       "date": "18 Dec 2026",
       "url": "https://cargonewswire.com/pactl-and-pactl-west-secure-iata-sems-certification-strengthening-air-cargo-security-in-china",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Wan Hai adds six feeders to swelling orderbook",
-      "description": "Taiwanese liner Wan Hai Lines has returned to China’s Huangpu Wenchong Shipbuilding for six feeder containerships in a deal worth up to $285m. The Taipei-headquartered carrier said in a stock exchange filing that its board had approved the purchase of six 2,50",
-      "source": "Splash247",
-      "date": "18 Dec 2026",
-      "url": "https://splash247.com/wan-hai-adds-six-feeders-to-swelling-orderbook",
-      "image": "https://splash247.com/wp-content/uploads/2021/07/Wan-Hai-Singapore-pollution.jpg"
     },
     {
       "category": "Aviation",
@@ -594,15 +522,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.freightwaves.com/news/all-nippon-airways-bringing-freighter-operations-under-one-roof",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/17/Nippon-Cargo_2.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "A joint mistake: trucking company gets surprising delivery",
-      "description": "A Florida trucking company got more than they bargained for with a recent load. What they found prompted them to call the cops.",
-      "source": "Land Line",
-      "date": "17 Dec 2026",
-      "url": "https://landline.media/a-joint-mistake-trucking-company-gets-surprising-delivery",
-      "image": ""
     },
     {
       "category": "Rail",
@@ -720,6 +639,87 @@
       "date": "17 Dec 2026",
       "url": "https://www.itln.in/shipping/paradip-port-declares-indias-highest-major-port-draft-at-182-metres-12918965",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/paradip-port-2-2026-12-17-18-09-44.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Emirates SkyCargo expands freighter network to 68 destinations",
+      "description": "Emirates SkyCargo is expanding its global freighter network with new services across Africa, Europe and Asia in December, taking its network coverage to 68 destinations from just over 40 in March 2026. The expansion follows the induction of 10 freighters into ",
+      "source": "The STAT Trade Times",
+      "date": "17 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/emirates-skycargo-expands-freighter-network-to-68-destinations-12918861",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/pi7-image-cropper-5-2026-12-17-17-43-34.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Kerala High Court allows Vizhinjam port expansion work at Pulinkudy beach under approved clearances",
+      "description": "The High Court disposed of a petition questioning construction at Pulinkudy beach near Vizhinjam port. The petitioner argued that the work was outside the port master plan and lacked environmental clearance.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "17 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-high-court-allows-vizhinjam-port-expansion-work-at-pulinkudy-beach-under-approved-clearances/136818517",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136818517.cms"
+    },
+    {
+      "category": "Road",
+      "title": "From ISRO to cargo boxes: The case against steel in EVs and logistics",
+      "description": "If we can make a rocket light, why are cars, trucks, cargo boxes and containers still made of steel? At the Auto SCM Summit in Chennai, Reji John, Editor, STAT Publishing Group, speaks one-on-one with Gagan Agrawal, Co-Founder and CEO of Planet Material Labs. ",
+      "source": "The STAT Trade Times",
+      "date": "17 Dec 2026",
+      "url": "https://www.stattimes.com/videos/from-isro-to-cargo-boxes-the-case-against-steel-in-evs-and-logistics-12918423",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/4QJ6jpUVEgA/hqdefault-121752.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "DP World Mundra handles record 1.49 mn TEUs through November",
+      "description": "DP World's Mundra International Container Terminal (MICT) handled approximately 1.49 million TEUs between January and November 2026, recording its highest-ever year-to-date throughput. The terminal also achieved a monthly record of 161,509 TEUs in October, sur",
+      "source": "Indian Transport & Logistics News",
+      "date": "17 Dec 2026",
+      "url": "https://www.itln.in/shipping/dp-world-mundra-handles-record-149-mn-teus-through-november-12918126",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/mundra-terminal-2026-12-17-14-45-11.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Cathay Cargo launches first scheduled freighter service to Wuhan",
+      "description": "Dedicated freighter service operated by wholly owned subsidiary Air Hong Kong connects Hubei exporters to global markets via Hong Kong Cathay Cargo has expanded its cargo network in the Chinese […]",
+      "source": "Cargo Newswire",
+      "date": "17 Dec 2026",
+      "url": "https://cargonewswire.com/cathay-cargo-launches-first-scheduled-freighter-service-to-wuhan",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Royal Air Maroc Records Strong Cargo Growth on Beijing–Casablanca Route",
+      "description": "Royal Air Maroc has reported that it has almost doubled tonnage on its direct Beijing-Casablanca service, first introduced in early 2025.This year, the airline trimmed 2 hours off the flight […]",
+      "source": "Cargo Newswire",
+      "date": "17 Dec 2026",
+      "url": "https://cargonewswire.com/royal-air-maroc-records-strong-cargo-growth-on-beijing-casablanca-route",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Atlas Air Worldwide and Nippon Cargo Airlines Expand Strategic Partnership with Two Additional Boeing 747-400 Freighters",
+      "description": "Extended agreement supports NCA’s planned international cargo network expansion in 2027 Atlas Air Worldwide and Nippon Cargo Airlines have announced an extension of their existing crew, maintenance and insurance (CMI) […]",
+      "source": "Cargo Newswire",
+      "date": "17 Dec 2026",
+      "url": "https://cargonewswire.com/atlas-air-worldwide-and-nippon-cargo-airlines-expand-strategic-partnership-with-two-additional-boeing-747-400-freighters",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Hong Kong airport cargo volumes decline 4.3% in November",
+      "description": "Cargo throughput at Hong Kong International Airport (HKIA) declined by 4.3% year on year to 465,000 tonnes in November 2026, as weaker export demand, particularly on Europe-linked trade lanes, weighed […]",
+      "source": "Cargo Newswire",
+      "date": "17 Dec 2026",
+      "url": "https://cargonewswire.com/hong-kong-airport-cargo-volumes-decline-4-3-in-november",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Edgistify opens fourth Bengaluru warehouse in Nelamangala",
+      "description": "Edgistify has opened a 40,000 sq ft Grade A fulfilment centre in Nelamangala, Bengaluru, taking its total number of warehouses in the city to four. The facility became operational in November and is already handling shipments for customers. The company said th",
+      "source": "Indian Transport & Logistics News",
+      "date": "17 Dec 2026",
+      "url": "https://www.itln.in/warehousing/edgistify-opens-fourth-bengaluru-warehouse-in-nelamangala-12917863",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/bengaluru-warehouse-image-2026-12-17-13-24-57.png"
     }
   ]
 }
