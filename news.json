@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:07:32.971870+00:00",
+  "updated_at": "2026-12-19T07:54:21.296248+00:00",
   "articles": [
     {
       "category": "Road",
@@ -407,15 +407,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-453298/136845672.cms"
     },
     {
-      "category": "Aviation",
-      "title": "New leadership at Avianca Cargo:",
-      "description": "Eduardo Arenas to lead the business effective December 1 Eduardo Arenas took over as head of Avianca Cargo on December 1, 2026, succeeding Diogo Elias, who moved to become chief […]",
-      "source": "Cargo Newswire",
-      "date": "18 Dec 2026",
-      "url": "https://cargonewswire.com/new-leadership-at-avianca-cargo",
-      "image": ""
-    },
-    {
       "category": "Shipping",
       "title": "APEDA facilitates first export of Bengal's GI-tagged rice to USA",
       "description": "The Agricultural and Processed Food Products Export Development Authority (APEDA) has facilitated the first-ever export of two traditional, GI-tagged rice varieties from West Bengal to the United States. The consignment comprises 5 metric tonnes (MT) of Tulaip",
@@ -434,15 +425,6 @@
       "image": "https://splash247.com/wp-content/uploads/2025/02/Risk-Greenpeace.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "IAG Cargo Anticipates New Freight Opportunities from British Airways’ London–Melbourne Service",
-      "description": "IAG Cargo is anticipating new air freight opportunities between the United Kingdom and Australia following British Airways’ return to Melbourne with a new daily service connecting London Heathrow to the […]",
-      "source": "Cargo Newswire",
-      "date": "18 Dec 2026",
-      "url": "https://cargonewswire.com/iag-cargo-anticipates-new-freight-opportunities-from-british-airways-london-melbourne-service",
-      "image": ""
-    },
-    {
       "category": "Shipping",
       "title": "Eight tankers hit as Iran escalates Hormuz campaign",
       "description": "Merchant shipping is enduring its darkest period since the outbreak of the war with Iran in February, with maritime security sources reporting strikes on at least eight oil tankers across the Middle East in the space of 24 hours. Iran’s Islamic Revolutionary G",
@@ -452,15 +434,6 @@
       "image": "https://splash247.com/wp-content/uploads/2026/06/Hormuz-IMO.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "PACTL and PACTL WEST Secure IATA SeMS Certification, Strengthening Air Cargo Security in China",
-      "description": "Shanghai Pudong International Airport Cargo Terminal Co Ltd (PACTL) and its subsidiary PACTLWEST have each obtained IATA’s Security Management System (SeMS) certification, becoming thefirst air cargo terminal operators on the […]",
-      "source": "Cargo Newswire",
-      "date": "18 Dec 2026",
-      "url": "https://cargonewswire.com/pactl-and-pactl-west-secure-iata-sems-certification-strengthening-air-cargo-security-in-china",
-      "image": ""
-    },
-    {
       "category": "Shipping",
       "title": "Wan Hai adds six feeders to swelling orderbook",
       "description": "Taiwanese liner Wan Hai Lines has returned to China’s Huangpu Wenchong Shipbuilding for six feeder containerships in a deal worth up to $285m. The Taipei-headquartered carrier said in a stock exchange filing that its board had approved the purchase of six 2,50",
@@ -468,15 +441,6 @@
       "date": "18 Dec 2026",
       "url": "https://splash247.com/wan-hai-adds-six-feeders-to-swelling-orderbook",
       "image": "https://splash247.com/wp-content/uploads/2021/07/Wan-Hai-Singapore-pollution.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Turkish Cargo Takes Penguin Transportation to New Heights with IATA CEIV-Certified Live-Animal Operations",
-      "description": "From species-specific journey planning to 24/7 veterinary supervision, Turkish Cargo highlights the specialist expertise and infrastructure required to transport penguins safely by air. Penguins may be natural swimmers, but transporting […]",
-      "source": "Cargo Newswire",
-      "date": "18 Dec 2026",
-      "url": "https://cargonewswire.com/turkish-cargo-takes-penguin-transportation-to-new-heights-with-iata-ceiv-certified-live-animal-operations",
-      "image": ""
     },
     {
       "category": "Supply Chain",
@@ -720,6 +684,42 @@
       "date": "17 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-high-court-allows-vizhinjam-port-expansion-work-at-pulinkudy-beach-under-approved-clearances/136818517",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136818517.cms"
+    },
+    {
+      "category": "Road",
+      "title": "From ISRO to cargo boxes: The case against steel in EVs and logistics",
+      "description": "If we can make a rocket light, why are cars, trucks, cargo boxes and containers still made of steel? At the Auto SCM Summit in Chennai, Reji John, Editor, STAT Publishing Group, speaks one-on-one with Gagan Agrawal, Co-Founder and CEO of Planet Material Labs. ",
+      "source": "The STAT Trade Times",
+      "date": "17 Dec 2026",
+      "url": "https://www.stattimes.com/videos/from-isro-to-cargo-boxes-the-case-against-steel-in-evs-and-logistics-12918423",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/4QJ6jpUVEgA/hqdefault-121752.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Under the bonnet:India's auto manufacturing ambition",
+      "description": "India's auto component industry closed FY26 at a record ₹7.6 lakh crore (about $86 billion), and exports hit a record $24 billion. But imports are growing faster, and China now supplies more than a third of them. Is India building an export industry or an asse",
+      "source": "The STAT Trade Times",
+      "date": "17 Dec 2026",
+      "url": "https://www.stattimes.com/videos/under-the-bonnetindias-auto-manufacturing-ambition-12918288",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/fkfbawjhgmA/hqdefault-822804.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "DP World Mundra handles record 1.49 mn TEUs through November",
+      "description": "DP World's Mundra International Container Terminal (MICT) handled approximately 1.49 million TEUs between January and November 2026, recording its highest-ever year-to-date throughput. The terminal also achieved a monthly record of 161,509 TEUs in October, sur",
+      "source": "Indian Transport & Logistics News",
+      "date": "17 Dec 2026",
+      "url": "https://www.itln.in/shipping/dp-world-mundra-handles-record-149-mn-teus-through-november-12918126",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/mundra-terminal-2026-12-17-14-45-11.jpeg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Edgistify opens fourth Bengaluru warehouse in Nelamangala",
+      "description": "Edgistify has opened a 40,000 sq ft Grade A fulfilment centre in Nelamangala, Bengaluru, taking its total number of warehouses in the city to four. The facility became operational in November and is already handling shipments for customers. The company said th",
+      "source": "Indian Transport & Logistics News",
+      "date": "17 Dec 2026",
+      "url": "https://www.itln.in/warehousing/edgistify-opens-fourth-bengaluru-warehouse-in-nelamangala-12917863",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/bengaluru-warehouse-image-2026-12-17-13-24-57.png"
     }
   ]
 }
