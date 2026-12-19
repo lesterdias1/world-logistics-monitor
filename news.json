@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:49:39.831679+00:00",
+  "updated_at": "2026-12-19T19:43:22.184626+00:00",
   "articles": [
     {
       "category": "Aviation",
@@ -551,15 +551,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
-      "description": "CMA CGM and Fenix Marine Services on Thursday unveiled a proposed $1 billion modernization of the Pier 300 terminal at the Port of Los Angeles that would add a new...",
-      "source": "gCaptain",
-      "date": "17 Dec 2026",
-      "url": "https://gcaptain.com/cma-cgm-unveils-1-billion-plan-to-expand-pier-300-at-port-of-los-angeles",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
       "description": "Manufacturers continue expanding in Mexico, but tariff uncertainty and unresolved trade issues could discourage new companies from entering the market, trade experts say. The post No deal at G20: US-Mexico freight braces for more trade uncertainty appeared fir",
@@ -567,15 +558,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.freightwaves.com/news/no-deal-at-g20-us-mexico-freight-braces-for-more-trade-uncertainty",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/17/G20_Mexico_US2026.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
-      "description": "An American Heritage crew member who says she was forced to jump from the riverboat after last month’s tanker collision is suing her employer, American Cruise Lines, along with the tanker’s owner...",
-      "source": "gCaptain",
-      "date": "17 Dec 2026",
-      "url": "https://gcaptain.com/american-heritage-crew-member-sues-her-employer-after-new-orleans-tanker-collision",
-      "image": ""
     },
     {
       "category": "Supply Chain",
@@ -720,6 +702,24 @@
       "date": "17 Dec 2026",
       "url": "https://www.itln.in/shipping/paradip-port-declares-indias-highest-major-port-draft-at-182-metres-12918965",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/paradip-port-2-2026-12-17-18-09-44.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Emirates SkyCargo expands freighter network to 68 destinations",
+      "description": "Emirates SkyCargo is expanding its global freighter network with new services across Africa, Europe and Asia in December, taking its network coverage to 68 destinations from just over 40 in March 2026. The expansion follows the induction of 10 freighters into ",
+      "source": "The STAT Trade Times",
+      "date": "17 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/emirates-skycargo-expands-freighter-network-to-68-destinations-12918861",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/pi7-image-cropper-5-2026-12-17-17-43-34.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Kerala High Court allows Vizhinjam port expansion work at Pulinkudy beach under approved clearances",
+      "description": "The High Court disposed of a petition questioning construction at Pulinkudy beach near Vizhinjam port. The petitioner argued that the work was outside the port master plan and lacked environmental clearance.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "17 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-high-court-allows-vizhinjam-port-expansion-work-at-pulinkudy-beach-under-approved-clearances/136818517",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136818517.cms"
     }
   ]
 }
