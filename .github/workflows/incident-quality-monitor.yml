@@ -35,5 +35,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: wlm-incident-quality-report
-          path: |\n            incident-quality-report.json\n            incident-review-dashboard.md
+          path: |
+            incident-quality-report.json
+            incident-review-dashboard.md
           retention-days: 30
