@@ -3,6 +3,16 @@ on:
   schedule:
     - cron: "35 2 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "incident-register.html"
+      - "scripts/incident_quality_monitor.py"
+      - "scripts/render_incident_review_dashboard.py"
+      - "tests/test_incident_quality_monitor.py"
+      - "tests/test_incident_review_dashboard.py"
+      - ".github/workflows/incident-quality-monitor.yml"
   pull_request:
     paths:
       - "incident-register.html"
