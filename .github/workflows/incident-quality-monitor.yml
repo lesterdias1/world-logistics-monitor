@@ -29,19 +29,7 @@ jobs:
         if: always()
         run: |
           if [ -f incident-quality-report.json ]; then
-            python - <<'PY'
-            import json
-            report=json.load(open("incident-quality-report.json", encoding="utf-8"))
-            print("## WLM Incident Quality Monitor")
-            print(f"- Result: **{report['result']}**")
-            print(f"- Notices checked: {report['incident_count']}")
-            print(f"- Source links checked: {report['source_link_count']}")
-            print(f"- Structural errors: {len(report['errors'])}")
-            print(f"- Warnings: {len(report['warnings'])}")
-            for item in report["errors"] + report["warnings"]:
-                print(f"- {item}")
-            print("- Editorial approval: not assessed; human approval remains mandatory")
-            PY
+            python -c "import json,os; r=json.load(open('incident-quality-report.json',encoding='utf-8')); print('## WLM Incident Quality Monitor'); print('- Result: **'+r['result']+'**'); print('- Notices checked: '+str(r['incident_count'])); print('- Source links checked: '+str(r['source_link_count'])); print('- Structural errors: '+str(len(r['errors']))); print('- Warnings: '+str(len(r['warnings']))); print('- Editorial approval: not assessed; human approval remains mandatory')" >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Upload machine-readable report
         if: always() && hashFiles('incident-quality-report.json') != ''
