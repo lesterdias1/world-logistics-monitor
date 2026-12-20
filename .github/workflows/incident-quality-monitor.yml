@@ -8,6 +8,8 @@ on:
       - "incident-register.html"
       - "scripts/incident_quality_monitor.py"
       - "tests/test_incident_quality_monitor.py"
+      - "scripts/render_incident_review_dashboard.py"
+      - "tests/test_incident_review_dashboard.py"
       - ".github/workflows/incident-quality-monitor.yml"
 permissions:
   contents: read
@@ -22,19 +24,16 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run incident monitor tests
-        run: python -m unittest discover -s tests -p 'test_incident_quality_monitor.py' -v
+        run: python -m unittest discover -s tests -p 'test_incident_*.py' -v
       - name: Check public incident register
         run: python scripts/incident_quality_monitor.py
-      - name: Publish report in workflow summary
-        if: always()
-        run: |
-          if [ -f incident-quality-report.json ]; then
-            python -c "import json,os; r=json.load(open('incident-quality-report.json',encoding='utf-8')); print('## WLM Incident Quality Monitor'); print('- Result: **'+r['result']+'**'); print('- Notices checked: '+str(r['incident_count'])); print('- Source links checked: '+str(r['source_link_count'])); print('- Structural errors: '+str(len(r['errors']))); print('- Warnings: '+str(len(r['warnings']))); print('- Editorial approval: not assessed; human approval remains mandatory')" >> "$GITHUB_STEP_SUMMARY"
-          fi
+      - name: Build private evidence review dashboard
+        if: always() && hashFiles('incident-quality-report.json') != ''
+        run: python scripts/render_incident_review_dashboard.py
       - name: Upload machine-readable report
         if: always() && hashFiles('incident-quality-report.json') != ''
         uses: actions/upload-artifact@v4
         with:
           name: wlm-incident-quality-report
-          path: incident-quality-report.json
+          path: |\n            incident-quality-report.json\n            incident-review-dashboard.md
           retention-days: 30
