@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-20T02:49:38.582326+00:00",
+  "updated_at": "2026-12-20T03:49:56.880237+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
+      "description": "Dec 19 (Reuters) – Yemen’s Iran-aligned Houthis threatened to strike Saudi Arabia’s Red Sea ports on Saturday after Saudi-led forces targeted Yemen’s port of Ras Isa. The Saudi-led coalition said it took action against three...",
+      "source": "gCaptain",
+      "date": "20 Dec 2026",
+      "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation",
+      "image": ""
+    },
     {
       "category": "Road",
       "title": "Why truckload capacity didn’t recover in 2026",
@@ -549,15 +558,6 @@
       "date": "18 Dec 2026",
       "url": "https://www.itln.in/logistics/tvs-ilp-acquires-24-acres-in-haridwar-for-logistics-park-12920444",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/tvs-ilp-haridwar-2026-12-18-10-41-21.png"
-    },
-    {
-      "category": "Shipping",
-      "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
-      "description": "The Port of Los Angeles surpassed 10 million TEUs in just 11 months for the first time, as a record November capped the busiest six-month stretch in its history and...",
-      "source": "gCaptain",
-      "date": "17 Dec 2026",
-      "url": "https://gcaptain.com/port-of-los-angeles-tops-10-million-teus-as-record-cargo-surge-rolls-on",
-      "image": ""
     },
     {
       "category": "Supply Chain",
