@@ -26,6 +26,9 @@ class PublicIncidentRegisterPageTests(unittest.TestCase):
     def test_human_editorial_control_remains_explicit(self):
         page = (ROOT / "incident-register.html").read_text(encoding="utf-8")
         self.assertIn("human editorial review and approval", page)
+        self.assertIn("a:focus-visible", page)
+        self.assertIn("color:#65737c", page)
+        self.assertIn("prefers-reduced-motion:reduce", page)
         self.assertIn("Automated collection supports research only", page)
 
 if __name__ == "__main__":
