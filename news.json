@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-20T19:25:15.848561+00:00",
+  "updated_at": "2026-12-20T20:17:54.614319+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "COSCO moves to pool multipurpose fleets",
+      "description": "China’s COSCO Shipping Group is moving to consolidate the commercial operations of its multipurpose fleets through a new shipping pool that could eventually bring third-party owners into the fold. Shanghai-listed COSCO Shipping Specialized Carriers has secured",
+      "source": "Splash247",
+      "date": "20 Dec 2026",
+      "url": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets",
+      "image": "https://splash247.com/wp-content/uploads/2025/06/COSCO-Shipping-Specialized-Carriers.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Karpowership lands two-vessel deal in Venezuela",
+      "description": "Turkey’s Karpowership has secured a deal to deploy two of its floating power plants in Venezuela, expanding its presence in South America. The Istanbul-based outfit, part of Karadeniz Holding, has signed agreements with Venezuelan state-owned electricity utili",
+      "source": "Splash247",
+      "date": "20 Dec 2026",
+      "url": "https://splash247.com/karpowership-lands-two-vessel-deal-in-venezuela",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Karpowership-Venezuela.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Peter Döhle picks up modern handy bulker",
+      "description": "German shipowner Peter Döhle Schiffahrts has emerged as the buyer of a modern Japanese-built handymax previously operated by Greece’s DryDel Shipping, according to shipping market reports. The Hamburg-based outfit has taken over the 2026-built Super Dry, now t",
+      "source": "Splash247",
+      "date": "20 Dec 2026",
+      "url": "https://splash247.com/peter-dohle-picks-up-modern-handy-bulker",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Super-Dry-handy-bulker-David-Mathew-Marine-Traffic.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "COSCO lines up $1.2bn car carrier spree",
+      "description": "China’s COSCO Shipping Specialized Carriers has set aside up to RMB8.1bn ($1.21bn) for nine of the largest car carriers on the market. The Shanghai-listed arm of state-owned shipping giant COSCO has secured board approval for a series of LNG dual-fuel 11,000 c",
+      "source": "Splash247",
+      "date": "20 Dec 2026",
+      "url": "https://splash247.com/cosco-lines-up-1-2bn-car-carrier-spree",
+      "image": "https://splash247.com/wp-content/uploads/2017/01/COSCO-car-carrier-e1658904096186.jpg"
+    },
     {
       "category": "Shipping",
       "title": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
@@ -207,6 +243,15 @@
       "date": "18 Dec 2026",
       "url": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192",
       "image": "https://imgproxy.divecdn.com/5qqbHIrFzG_hW62NEjckgDdvFZlWZtjjBx-C6b-wIzQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Bc3NldC0xLUoyMDE1NDQ4LUdCLTA0OS1Hcm91cC5qcGc=.webp"
+    },
+    {
+      "category": "Rail",
+      "title": "Georgia Ports orders more cranes for Ocean Terminal",
+      "description": "Read the original report from the publisher.",
+      "source": "Progressive Railroading",
+      "date": "18 Dec 2026",
+      "url": "https://www.progressiverailroading.com/intermodal/news/Georgia-Ports-orders-more-cranes-for-Ocean-Terminal--78277",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -461,24 +506,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2025/11/Delta-cargo-implements-iCargo--1080x723.jpeg"
     },
     {
-      "category": "Shipping",
-      "title": "DOF adds subsea installation job to 2027 backlog",
-      "description": "Norwegian offshore vessel owner DOF has picked up a construction support contract worth between $25m and $50m for its 2017-built Skandi Installer. The 137.6 m subsea construction vessel is set to start work in March 2027 for a firm 110 days, with options for a",
-      "source": "Splash247",
-      "date": "18 Dec 2026",
-      "url": "https://splash247.com/dof-adds-subsea-installation-job-to-2027-backlog",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/MarineTraffic-Kjell-Randa-Skandi-Installer-DOF.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Chinese railway engineering giant lands four-ship offshore order",
-      "description": "China Railway Science and Industry Group has secured an order for four offshore support vessels from Tianjin Xingzhou International Shipping as the Chinese industrial group expands its marine equipment business. The two companies signed contracts yesterday in ",
-      "source": "Splash247",
-      "date": "18 Dec 2026",
-      "url": "https://splash247.com/chinese-railway-engineering-giant-lands-four-ship-offshore-order",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/MPSV-sunset.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "India’s roadmap to global automotive leadership",
       "description": "At the 10th Auto SCM Summit, Vineet Mishra, Executive Officer at Suzuki Motorcycle, India, highlighted India’s potential to emerge as a global automotive manufacturing hub, emphasising the need to strengthen domestic capabilities while preparing for the transi",
@@ -515,15 +542,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/apeda-rice-variety-export-2026-12-18-13-45-06.jpg"
     },
     {
-      "category": "Road",
-      "title": "Germany threatens shadow fleet boardings",
-      "description": "Germany has signalled its willingness to board uncooperative Russian shadow fleet vessels as European countries weigh measures to slow Moscow’s maritime trade through the Baltic Sea, while uncertainty surrounds whether planned Christmas ceasefires between Russ",
-      "source": "Splash247",
-      "date": "18 Dec 2026",
-      "url": "https://splash247.com/germany-threatens-shadow-fleet-boardings",
-      "image": "https://splash247.com/wp-content/uploads/2025/02/Risk-Greenpeace.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "IAG Cargo Anticipates New Freight Opportunities from British Airways’ London–Melbourne Service",
       "description": "IAG Cargo is anticipating new air freight opportunities between the United Kingdom and Australia following British Airways’ return to Melbourne with a new daily service connecting London Heathrow to the […]",
@@ -533,15 +551,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Eight tankers hit as Iran escalates Hormuz campaign",
-      "description": "Merchant shipping is enduring its darkest period since the outbreak of the war with Iran in February, with maritime security sources reporting strikes on at least eight oil tankers across the Middle East in the space of 24 hours. Iran’s Islamic Revolutionary G",
-      "source": "Splash247",
-      "date": "18 Dec 2026",
-      "url": "https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign",
-      "image": "https://splash247.com/wp-content/uploads/2026/06/Hormuz-IMO.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "PACTL and PACTL WEST Secure IATA SeMS Certification, Strengthening Air Cargo Security in China",
       "description": "Shanghai Pudong International Airport Cargo Terminal Co Ltd (PACTL) and its subsidiary PACTLWEST have each obtained IATA’s Security Management System (SeMS) certification, becoming thefirst air cargo terminal operators on the […]",
@@ -549,15 +558,6 @@
       "date": "18 Dec 2026",
       "url": "https://cargonewswire.com/pactl-and-pactl-west-secure-iata-sems-certification-strengthening-air-cargo-security-in-china",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Wan Hai adds six feeders to swelling orderbook",
-      "description": "Taiwanese liner Wan Hai Lines has returned to China’s Huangpu Wenchong Shipbuilding for six feeder containerships in a deal worth up to $285m. The Taipei-headquartered carrier said in a stock exchange filing that its board had approved the purchase of six 2,50",
-      "source": "Splash247",
-      "date": "18 Dec 2026",
-      "url": "https://splash247.com/wan-hai-adds-six-feeders-to-swelling-orderbook",
-      "image": "https://splash247.com/wp-content/uploads/2021/07/Wan-Hai-Singapore-pollution.jpg"
     },
     {
       "category": "Aviation",
@@ -632,6 +632,24 @@
       "image": ""
     },
     {
+      "category": "Rail",
+      "title": "Freight-rail traffic continues upward climb in week 49",
+      "description": "Read the original report from the publisher.",
+      "source": "Progressive Railroading",
+      "date": "17 Dec 2026",
+      "url": "https://www.progressiverailroading.com/rail_industry_trends/news/Freightrail-traffic-continues-upward-climb-in-week-49--78275",
+      "image": ""
+    },
+    {
+      "category": "Rail",
+      "title": "Pennsylvania awards grants for 27 freight-rail projects",
+      "description": "Read the original report from the publisher.",
+      "source": "Progressive Railroading",
+      "date": "17 Dec 2026",
+      "url": "https://www.progressiverailroading.com/short_lines_regionals/news/Pennsylvania-awards-grants-for-27-freightrail-projects--78274",
+      "image": ""
+    },
+    {
       "category": "Aviation",
       "title": "IAG Cargo adds daily Melbourne service to Australian network",
       "description": "IAG Cargo will launch a new daily cargo service between London Heathrow and Melbourne via Kuala Lumpur from 10 January 2027, doubling its weekly services to Australia to 14. The new service will complement the company's existing daily service to Sydney via Sin",
@@ -702,24 +720,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091",
       "image": "https://imgproxy.divecdn.com/dOYO8ZgagKkgY7L6Y_EVtRH2TrzwuIRvUk6ng5q_VK4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BZGRsLUltYWdlX1RNTUtfSW52ZXN0bWVudC1SZWxlYXNlLTMuMjMuMjZfUkVTSVpFRC5qcGc=.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "Paradip Port declares India's highest major port draft at 18.2 metres",
-      "description": "Paradip Port Authority (PPA) has declared a maximum permissible draft of 18.2 metres at two of its berths, achieving the highest declared draft among India's major ports. The enhanced draft has been declared at Berth No. 19 (Western Dock-1) and Berth No. 23 (W",
-      "source": "Indian Transport & Logistics News",
-      "date": "17 Dec 2026",
-      "url": "https://www.itln.in/shipping/paradip-port-declares-indias-highest-major-port-draft-at-182-metres-12918965",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/paradip-port-2-2026-12-17-18-09-44.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Emirates SkyCargo expands freighter network to 68 destinations",
-      "description": "Emirates SkyCargo is expanding its global freighter network with new services across Africa, Europe and Asia in December, taking its network coverage to 68 destinations from just over 40 in March 2026. The expansion follows the induction of 10 freighters into ",
-      "source": "The STAT Trade Times",
-      "date": "17 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/emirates-skycargo-expands-freighter-network-to-68-destinations-12918861",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/pi7-image-cropper-5-2026-12-17-17-43-34.jpeg"
     }
   ]
 }
