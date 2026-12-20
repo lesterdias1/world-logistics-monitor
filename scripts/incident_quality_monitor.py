@@ -63,7 +63,7 @@ class RegisterParser(HTMLParser):
             self._in_h2 = False
         elif tag == "div" and self._in_meta:
             value = " ".join("".join(self._meta_parts).split())
-            match = re.search(r"Last checked:\\s*(\\d{1,2} [A-Za-z]+ \\d{4})", value)
+            match = re.search(r"Last checked:\s*(\d{1,2} [A-Za-z]+ \d{4})", value)
             if match and self._article["last_checked"] is None:
                 self._article["last_checked"] = match.group(1)
             self._in_meta = False
@@ -150,7 +150,7 @@ def main():
         print(f"ERROR: {PAGE} not found", file=sys.stderr)
         return 2
     report = run_checks(PAGE.read_text(encoding="utf-8"))
-    REPORT.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+    REPORT.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(report, indent=2, ensure_ascii=False))
     return 1 if report["errors"] else 0
 
