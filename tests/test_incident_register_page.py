@@ -15,6 +15,8 @@ class PublicIncidentRegisterPageTests(unittest.TestCase):
     def test_each_notice_has_sources_and_qualifications(self):
         page = (ROOT / "incident-register.html").read_text(encoding="utf-8")
         self.assertIn("GEODIS operational update", page)
+        self.assertIn("notam_id=13503389", page)
+        self.assertNotIn("notam_id=13495630", page)
         self.assertIn("Transnet Port Terminals media statement", page)
         self.assertIn("Changi Airport Group statement", page)
         self.assertIn("backlog", page.lower())
