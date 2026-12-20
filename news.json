@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-20T12:12:29.640756+00:00",
+  "updated_at": "2026-12-20T12:57:38.268582+00:00",
   "articles": [
+    {
+      "category": "Rail",
+      "title": "Madurai Junction railway station redevelopment to be completed by December 2027",
+      "description": "The redevelopment also includes three multi-level parking facilities, a subway connecting the railway premises with Periyar bus stand, a dedicated foot overbridge for parcel movement and two skywalks connecting the eastern-side parking facilities.",
+      "source": "ET Infra · Railways",
+      "date": "20 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/madurai-junction-railway-station-redevelopment-to-be-completed-by-december-2027/136895435",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-87152/136895435.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Central Railway cancels six trains on December 22 for Manmad-Hiswal signalling work",
+      "description": "The Bhusawal division will undertake non-interlocking work to introduce automatic block signalling on both lines and commission an electronic interlocking system at Panewadi.",
+      "source": "ET Infra · Railways",
+      "date": "20 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-cancels-six-trains-on-december-22-for-manmad-hiswal-signalling-work/136891840",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1979920/136891840.cms"
+    },
     {
       "category": "Rail",
       "title": "South Eastern Railway steps up water quality checks, cleans station and colony water tanks",
@@ -702,24 +720,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.itln.in/shipping/paradip-port-declares-indias-highest-major-port-draft-at-182-metres-12918965",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/paradip-port-2-2026-12-17-18-09-44.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Emirates SkyCargo expands freighter network to 68 destinations",
-      "description": "Emirates SkyCargo is expanding its global freighter network with new services across Africa, Europe and Asia in December, taking its network coverage to 68 destinations from just over 40 in March 2026. The expansion follows the induction of 10 freighters into ",
-      "source": "The STAT Trade Times",
-      "date": "17 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/emirates-skycargo-expands-freighter-network-to-68-destinations-12918861",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/pi7-image-cropper-5-2026-12-17-17-43-34.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Kerala High Court allows Vizhinjam port expansion work at Pulinkudy beach under approved clearances",
-      "description": "The High Court disposed of a petition questioning construction at Pulinkudy beach near Vizhinjam port. The petitioner argued that the work was outside the port master plan and lacked environmental clearance.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "17 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-high-court-allows-vizhinjam-port-expansion-work-at-pulinkudy-beach-under-approved-clearances/136818517",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136818517.cms"
     }
   ]
 }
