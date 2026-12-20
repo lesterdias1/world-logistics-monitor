@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-20T21:29:05.034618+00:00",
+  "updated_at": "2026-12-20T22:22:43.989413+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "COSCO moves to pool multipurpose fleets",
+      "description": "China’s COSCO Shipping Group is moving to consolidate the commercial operations of its multipurpose fleets through a new shipping pool that could eventually bring third-party owners into the fold. Shanghai-listed COSCO Shipping Specialized Carriers has secured",
+      "source": "Splash247",
+      "date": "20 Dec 2026",
+      "url": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets",
+      "image": "https://splash247.com/wp-content/uploads/2025/06/COSCO-Shipping-Specialized-Carriers.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Karpowership lands two-vessel deal in Venezuela",
+      "description": "Turkey’s Karpowership has secured a deal to deploy two of its floating power plants in Venezuela, expanding its presence in South America. The Istanbul-based outfit, part of Karadeniz Holding, has signed agreements with Venezuelan state-owned electricity utili",
+      "source": "Splash247",
+      "date": "20 Dec 2026",
+      "url": "https://splash247.com/karpowership-lands-two-vessel-deal-in-venezuela",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Karpowership-Venezuela.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Peter Döhle picks up modern handy bulker",
+      "description": "German shipowner Peter Döhle Schiffahrts has emerged as the buyer of a modern Japanese-built handymax previously operated by Greece’s DryDel Shipping, according to shipping market reports. The Hamburg-based outfit has taken over the 2026-built Super Dry, now t",
+      "source": "Splash247",
+      "date": "20 Dec 2026",
+      "url": "https://splash247.com/peter-dohle-picks-up-modern-handy-bulker",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Super-Dry-handy-bulker-David-Mathew-Marine-Traffic.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "COSCO lines up $1.2bn car carrier spree",
+      "description": "China’s COSCO Shipping Specialized Carriers has set aside up to RMB8.1bn ($1.21bn) for nine of the largest car carriers on the market. The Shanghai-listed arm of state-owned shipping giant COSCO has secured board approval for a series of LNG dual-fuel 11,000 c",
+      "source": "Splash247",
+      "date": "20 Dec 2026",
+      "url": "https://splash247.com/cosco-lines-up-1-2bn-car-carrier-spree",
+      "image": "https://splash247.com/wp-content/uploads/2017/01/COSCO-car-carrier-e1658904096186.jpg"
+    },
     {
       "category": "Shipping",
       "title": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
@@ -282,6 +318,24 @@
     },
     {
       "category": "Road",
+      "title": "Cross-border truck freight is booming. Where are the trucks?",
+      "description": "Cross-border truck freight jumped in value, yet fewer trucks crossed either border. What’s driving the disconnect, and who stands to benefit?",
+      "source": "Land Line",
+      "date": "18 Dec 2026",
+      "url": "https://landline.media/cross-border-truck-freight-is-booming-where-are-the-trucks",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Transition Trucking program selects 11th winner",
+      "description": "An award honoring military veterans in trucking was recently handed out and the winner received a new Kenworth truck.",
+      "source": "Land Line",
+      "date": "18 Dec 2026",
+      "url": "https://landline.media/transition-trucking-program-selects-11th-winner",
+      "image": ""
+    },
+    {
+      "category": "Road",
       "title": "Kuehne+Nagel to buy Nordic motor carrier Freja",
       "description": "Logistics giant Kuehne+Nagel is making a tuck-in acquisition for its trucking division. The post Kuehne+Nagel to buy Nordic motor carrier Freja appeared first on FreightWaves .",
       "source": "FreightWaves",
@@ -416,6 +470,15 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/kirsten-de-bruijn-headshot-1080x1062.jpg"
     },
     {
+      "category": "Shipping",
+      "title": "2026: The year shipping monetised mayhem",
+      "description": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China’s",
+      "source": "Splash247",
+      "date": "18 Dec 2026",
+      "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Picture-of-the-year-2026.jpg"
+    },
+    {
       "category": "Aviation",
       "title": "Cargo Shots by The STAT Trade Times presented by HACTL - 18 December 2026",
       "description": "Cargo Shots by The STAT Trade Times presented by HACTL - 18 December 2026",
@@ -461,6 +524,15 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-453298/136845672.cms"
     },
     {
+      "category": "Aviation",
+      "title": "New leadership at Avianca Cargo:",
+      "description": "Eduardo Arenas to lead the business effective December 1 Eduardo Arenas took over as head of Avianca Cargo on December 1, 2026, succeeding Diogo Elias, who moved to become chief […]",
+      "source": "Cargo Newswire",
+      "date": "18 Dec 2026",
+      "url": "https://cargonewswire.com/new-leadership-at-avianca-cargo",
+      "image": ""
+    },
+    {
       "category": "Shipping",
       "title": "APEDA facilitates first export of Bengal's GI-tagged rice to USA",
       "description": "The Agricultural and Processed Food Products Export Development Authority (APEDA) has facilitated the first-ever export of two traditional, GI-tagged rice varieties from West Bengal to the United States. The consignment comprises 5 metric tonnes (MT) of Tulaip",
@@ -468,6 +540,33 @@
       "date": "18 Dec 2026",
       "url": "https://www.itln.in/shipping/apeda-facilitates-first-export-of-bengals-gi-tagged-rice-to-usa-12921192",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/apeda-rice-variety-export-2026-12-18-13-45-06.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "IAG Cargo Anticipates New Freight Opportunities from British Airways’ London–Melbourne Service",
+      "description": "IAG Cargo is anticipating new air freight opportunities between the United Kingdom and Australia following British Airways’ return to Melbourne with a new daily service connecting London Heathrow to the […]",
+      "source": "Cargo Newswire",
+      "date": "18 Dec 2026",
+      "url": "https://cargonewswire.com/iag-cargo-anticipates-new-freight-opportunities-from-british-airways-london-melbourne-service",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "PACTL and PACTL WEST Secure IATA SeMS Certification, Strengthening Air Cargo Security in China",
+      "description": "Shanghai Pudong International Airport Cargo Terminal Co Ltd (PACTL) and its subsidiary PACTLWEST have each obtained IATA’s Security Management System (SeMS) certification, becoming thefirst air cargo terminal operators on the […]",
+      "source": "Cargo Newswire",
+      "date": "18 Dec 2026",
+      "url": "https://cargonewswire.com/pactl-and-pactl-west-secure-iata-sems-certification-strengthening-air-cargo-security-in-china",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Turkish Cargo Takes Penguin Transportation to New Heights with IATA CEIV-Certified Live-Animal Operations",
+      "description": "From species-specific journey planning to 24/7 veterinary supervision, Turkish Cargo highlights the specialist expertise and infrastructure required to transport penguins safely by air. Penguins may be natural swimmers, but transporting […]",
+      "source": "Cargo Newswire",
+      "date": "18 Dec 2026",
+      "url": "https://cargonewswire.com/turkish-cargo-takes-penguin-transportation-to-new-heights-with-iata-ceiv-certified-live-animal-operations",
+      "image": ""
     },
     {
       "category": "Supply Chain",
@@ -522,6 +621,15 @@
       "date": "17 Dec 2026",
       "url": "https://www.freightwaves.com/news/all-nippon-airways-bringing-freighter-operations-under-one-roof",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/17/Nippon-Cargo_2.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "A joint mistake: trucking company gets surprising delivery",
+      "description": "A Florida trucking company got more than they bargained for with a recent load. What they found prompted them to call the cops.",
+      "source": "Land Line",
+      "date": "17 Dec 2026",
+      "url": "https://landline.media/a-joint-mistake-trucking-company-gets-surprising-delivery",
+      "image": ""
     },
     {
       "category": "Rail",
@@ -612,114 +720,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091",
       "image": "https://imgproxy.divecdn.com/dOYO8ZgagKkgY7L6Y_EVtRH2TrzwuIRvUk6ng5q_VK4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BZGRsLUltYWdlX1RNTUtfSW52ZXN0bWVudC1SZWxlYXNlLTMuMjMuMjZfUkVTSVpFRC5qcGc=.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "Paradip Port declares India's highest major port draft at 18.2 metres",
-      "description": "Paradip Port Authority (PPA) has declared a maximum permissible draft of 18.2 metres at two of its berths, achieving the highest declared draft among India's major ports. The enhanced draft has been declared at Berth No. 19 (Western Dock-1) and Berth No. 23 (W",
-      "source": "Indian Transport & Logistics News",
-      "date": "17 Dec 2026",
-      "url": "https://www.itln.in/shipping/paradip-port-declares-indias-highest-major-port-draft-at-182-metres-12918965",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/paradip-port-2-2026-12-17-18-09-44.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Emirates SkyCargo expands freighter network to 68 destinations",
-      "description": "Emirates SkyCargo is expanding its global freighter network with new services across Africa, Europe and Asia in December, taking its network coverage to 68 destinations from just over 40 in March 2026. The expansion follows the induction of 10 freighters into ",
-      "source": "The STAT Trade Times",
-      "date": "17 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/emirates-skycargo-expands-freighter-network-to-68-destinations-12918861",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/pi7-image-cropper-5-2026-12-17-17-43-34.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Kerala High Court allows Vizhinjam port expansion work at Pulinkudy beach under approved clearances",
-      "description": "The High Court disposed of a petition questioning construction at Pulinkudy beach near Vizhinjam port. The petitioner argued that the work was outside the port master plan and lacked environmental clearance.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "17 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-high-court-allows-vizhinjam-port-expansion-work-at-pulinkudy-beach-under-approved-clearances/136818517",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136818517.cms"
-    },
-    {
-      "category": "Road",
-      "title": "From ISRO to cargo boxes: The case against steel in EVs and logistics",
-      "description": "If we can make a rocket light, why are cars, trucks, cargo boxes and containers still made of steel? At the Auto SCM Summit in Chennai, Reji John, Editor, STAT Publishing Group, speaks one-on-one with Gagan Agrawal, Co-Founder and CEO of Planet Material Labs. ",
-      "source": "The STAT Trade Times",
-      "date": "17 Dec 2026",
-      "url": "https://www.stattimes.com/videos/from-isro-to-cargo-boxes-the-case-against-steel-in-evs-and-logistics-12918423",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/4QJ6jpUVEgA/hqdefault-121752.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "DP World Mundra handles record 1.49 mn TEUs through November",
-      "description": "DP World's Mundra International Container Terminal (MICT) handled approximately 1.49 million TEUs between January and November 2026, recording its highest-ever year-to-date throughput. The terminal also achieved a monthly record of 161,509 TEUs in October, sur",
-      "source": "Indian Transport & Logistics News",
-      "date": "17 Dec 2026",
-      "url": "https://www.itln.in/shipping/dp-world-mundra-handles-record-149-mn-teus-through-november-12918126",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/mundra-terminal-2026-12-17-14-45-11.jpeg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Edgistify opens fourth Bengaluru warehouse in Nelamangala",
-      "description": "Edgistify has opened a 40,000 sq ft Grade A fulfilment centre in Nelamangala, Bengaluru, taking its total number of warehouses in the city to four. The facility became operational in November and is already handling shipments for customers. The company said th",
-      "source": "Indian Transport & Logistics News",
-      "date": "17 Dec 2026",
-      "url": "https://www.itln.in/warehousing/edgistify-opens-fourth-bengaluru-warehouse-in-nelamangala-12917863",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/bengaluru-warehouse-image-2026-12-17-13-24-57.png"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "India-EU FTA sets stage for wider trade and investment links",
-      "description": "India and the European Union have welcomed the signing of their Free Trade Agreement (FTA), alongside new initiatives to strengthen customs cooperation, maritime security, industrial investment and trade connectivity. Prime Minister Narendra Modi, European Cou",
-      "source": "Indian Transport & Logistics News",
-      "date": "17 Dec 2026",
-      "url": "https://www.itln.in/trade/india-eu-fta-sets-stage-for-wider-trade-and-investment-links-12917672",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/hzrsxxrb0aa_-c2-2026-12-17-12-50-55.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "DHL Supply Chain realigns Asia Pacific leadership structure",
-      "description": "DHL Supply Chain has announced six senior leadership appointments across Asia Pacific, effective 1 January 2027, as the company prepares for the retirement of two long-serving executives at the end of this year. Fanny Huang will become Senior Vice President of",
-      "source": "Indian Transport & Logistics News",
-      "date": "17 Dec 2026",
-      "url": "https://www.itln.in/supply-chain/dhl-supply-chain-realigns-asia-pacific-leadership-structure-12917367",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/sg-core-pr-12152026-2-2026-12-17-11-26-45.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Low revenue share for Ramayapatnam port privatisation deal baffles experts",
-      "description": "The value of each concession is best assessed in terms of its overall financial consideration rather than the headline revenue-sharing percentage alone, says Kona Sasidhar, Secretary, Infrastructure and Investment Department, Andhra Pradesh government.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "17 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/low-revenue-share-for-ramayapatnam-port-privatisation-deal-baffles-experts/136807134",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-90366/136807134.cms"
-    },
-    {
-      "category": "Road",
-      "title": "The Trends That Shaped Trucking in 2026",
-      "description": "Freight rates improved, diesel costs surged, and fleets faced changing rules and new technology. Explore the developments that defined trucking in 2026 — and the questions carrying into 2027.",
-      "source": "Heavy Duty Trucking",
-      "date": "17 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/the-trends-that-shaped-trucking-in-2026",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-12-15-Tracking-the-trends-cover_ceg19f.png"
-    },
-    {
-      "category": "Road",
-      "title": "Reefer Produce Report: California rates to the East Coast jump up to 27% as Chicago falls, and rates hold 5% to 48% above last year",
-      "description": "Destination decided who won the produce rate board this week. California lanes to the Northeast jumped as much as 27% The post Reefer Produce Report: California rates to the East Coast jump up to 27% as Chicago falls, and rates hold 5% to 48% above last year a",
-      "source": "DAT",
-      "date": "16 Dec 2026",
-      "url": "https://www.dat.com/blog/reefer-produce-report-california-rates-to-the-east-coast-jump-up-to-27-as-chicago-falls-and-rates-hold-5-to-48-above-last-year",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Air cargo spot rates spike 32% YoY in November",
-      "description": "Although Xeneta reported cooling volumes might signal a weakening market, shippers may be in a stronger negotiating position heading into 2027.",
-      "source": "Supply Chain Dive",
-      "date": "16 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939",
-      "image": "https://imgproxy.divecdn.com/UW46u7s3mptVMaONJNwhKvRbrLxwi1Fzzay4G3QmVh0/g:nowe:547:0/c:1297:733/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9RYXRhcl9BaXJ3YXlzX0NhcmdvLnBuZw==.webp"
     }
   ]
 }
