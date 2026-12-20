@@ -66,6 +66,7 @@ def main() -> int:
         return 1
     report = json.loads(report_path.read_text(encoding="utf-8"))
     dashboard = render_dashboard(report)
+    Path("incident-review-dashboard.md").write_text(dashboard, encoding="utf-8")
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary_path:
         with open(summary_path, "a", encoding="utf-8") as handle:
