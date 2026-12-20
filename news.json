@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-20T10:02:51.407119+00:00",
+  "updated_at": "2026-12-20T10:09:19.028332+00:00",
   "articles": [
+    {
+      "category": "Rail",
+      "title": "South Eastern Railway steps up water quality checks, cleans station and colony water tanks",
+      "description": "The measures are aimed at ensuring uninterrupted access to safe, hygienic, and potable water for passengers while improving water supply facilities in railway colonies.",
+      "source": "ET Infra · Railways",
+      "date": "20 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-eastern-railway-steps-up-water-quality-checks-cleans-station-and-colony-water-tanks/136892682",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-2615470/136892682.cms"
+    },
     {
       "category": "Shipping",
       "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
@@ -711,15 +720,6 @@
       "date": "17 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-high-court-allows-vizhinjam-port-expansion-work-at-pulinkudy-beach-under-approved-clearances/136818517",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136818517.cms"
-    },
-    {
-      "category": "Road",
-      "title": "From ISRO to cargo boxes: The case against steel in EVs and logistics",
-      "description": "If we can make a rocket light, why are cars, trucks, cargo boxes and containers still made of steel? At the Auto SCM Summit in Chennai, Reji John, Editor, STAT Publishing Group, speaks one-on-one with Gagan Agrawal, Co-Founder and CEO of Planet Material Labs. ",
-      "source": "The STAT Trade Times",
-      "date": "17 Dec 2026",
-      "url": "https://www.stattimes.com/videos/from-isro-to-cargo-boxes-the-case-against-steel-in-evs-and-logistics-12918423",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/4QJ6jpUVEgA/hqdefault-121752.jpg"
     }
   ]
 }
