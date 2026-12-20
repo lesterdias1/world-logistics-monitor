@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:25:51.337391+00:00",
+  "updated_at": "2026-12-20T19:25:15.848561+00:00",
   "articles": [
     {
       "category": "Shipping",
@@ -207,15 +207,6 @@
       "date": "18 Dec 2026",
       "url": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192",
       "image": "https://imgproxy.divecdn.com/5qqbHIrFzG_hW62NEjckgDdvFZlWZtjjBx-C6b-wIzQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Bc3NldC0xLUoyMDE1NDQ4LUdCLTA0OS1Hcm91cC5qcGc=.webp"
-    },
-    {
-      "category": "Rail",
-      "title": "Georgia Ports orders more cranes for Ocean Terminal",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "18 Dec 2026",
-      "url": "https://www.progressiverailroading.com/intermodal/news/Georgia-Ports-orders-more-cranes-for-Ocean-Terminal--78277",
-      "image": ""
     },
     {
       "category": "Shipping",
@@ -641,24 +632,6 @@
       "image": ""
     },
     {
-      "category": "Rail",
-      "title": "Freight-rail traffic continues upward climb in week 49",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "17 Dec 2026",
-      "url": "https://www.progressiverailroading.com/rail_industry_trends/news/Freightrail-traffic-continues-upward-climb-in-week-49--78275",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Pennsylvania awards grants for 27 freight-rail projects",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "17 Dec 2026",
-      "url": "https://www.progressiverailroading.com/short_lines_regionals/news/Pennsylvania-awards-grants-for-27-freightrail-projects--78274",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "IAG Cargo adds daily Melbourne service to Australian network",
       "description": "IAG Cargo will launch a new daily cargo service between London Heathrow and Melbourne via Kuala Lumpur from 10 January 2027, doubling its weekly services to Australia to 14. The new service will complement the company's existing daily service to Sydney via Sin",
@@ -720,6 +693,33 @@
       "date": "17 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/cochin-port-authority-puts-channel-deepening-plan-for-dp-world-run-ictt-on-hold/136822254",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-92360/136822254.cms"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "2026’s top supply chain executive hires",
+      "description": "Companies including Target, Nordstrom, Toyota and Hershey welcomed new logistics, procurement and operations leaders to manage their supply chain strategies.",
+      "source": "Supply Chain Dive",
+      "date": "17 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091",
+      "image": "https://imgproxy.divecdn.com/dOYO8ZgagKkgY7L6Y_EVtRH2TrzwuIRvUk6ng5q_VK4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BZGRsLUltYWdlX1RNTUtfSW52ZXN0bWVudC1SZWxlYXNlLTMuMjMuMjZfUkVTSVpFRC5qcGc=.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "Paradip Port declares India's highest major port draft at 18.2 metres",
+      "description": "Paradip Port Authority (PPA) has declared a maximum permissible draft of 18.2 metres at two of its berths, achieving the highest declared draft among India's major ports. The enhanced draft has been declared at Berth No. 19 (Western Dock-1) and Berth No. 23 (W",
+      "source": "Indian Transport & Logistics News",
+      "date": "17 Dec 2026",
+      "url": "https://www.itln.in/shipping/paradip-port-declares-indias-highest-major-port-draft-at-182-metres-12918965",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/paradip-port-2-2026-12-17-18-09-44.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Emirates SkyCargo expands freighter network to 68 destinations",
+      "description": "Emirates SkyCargo is expanding its global freighter network with new services across Africa, Europe and Asia in December, taking its network coverage to 68 destinations from just over 40 in March 2026. The expansion follows the induction of 10 freighters into ",
+      "source": "The STAT Trade Times",
+      "date": "17 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/emirates-skycargo-expands-freighter-network-to-68-destinations-12918861",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/pi7-image-cropper-5-2026-12-17-17-43-34.jpeg"
     }
   ]
 }
