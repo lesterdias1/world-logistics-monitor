@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-21T22:49:36.425915+00:00",
+  "updated_at": "2026-12-21T23:44:04.089394+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Reefer Report: California rates to the East Coast jump as much as 27% week over week while Chicago falls",
+      "description": "Reefer spot linehaul rates paid to carriers averaged $2.90 per mile last week, minus fuel, up 1.6%, or $0.04 per The post Reefer Report: California rates to the East Coast jump as much as 27% week over week while Chicago falls appeared first on DAT Freight & A",
+      "source": "DAT",
+      "date": "21 Dec 2026",
+      "url": "https://www.dat.com/blog/reefer-report-california-rates-to-the-east-coast-jump-as-much-as-27-week-over-week-while-chicago-falls",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Flatbed Report: Rates are outrunning freight volume, and capacity is the reason",
+      "description": "Flatbed spot linehaul rates paid to carriers averaged $2.79 per mile last week, minus fuel, up 3.1%, or $0.09 per The post Flatbed Report: Rates are outrunning freight volume, and capacity is the reason appeared first on DAT Freight & Analytics - Blog .",
+      "source": "DAT",
+      "date": "21 Dec 2026",
+      "url": "https://www.dat.com/blog/flatbed-report-rates-are-outrunning-freight-volume-and-capacity-is-the-reason",
+      "image": ""
+    },
     {
       "category": "Road",
       "title": "2026’s Top 10 Truck Maintenance Stories",
@@ -18,6 +36,24 @@
       "date": "21 Dec 2026",
       "url": "https://www.dat.com/blog/dry-van-report-the-tariff-pull-forward-is-over-and-the-west-coast-feels-it-first",
       "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Lawmakers Demand Saltchuk End Refusal to Bargain With U.S. Mariners",
+      "description": "Twenty-four members of Congress are pressing Seattle-based Saltchuk Resources and its tanker subsidiaries to end a nearly three-year labor dispute involving U.S. merchant mariners, raising concerns over the companies’ continued...",
+      "source": "gCaptain",
+      "date": "21 Dec 2026",
+      "url": "https://gcaptain.com/lawmakers-demand-saltchuk-end-refusal-to-bargain-with-u-s-mariners",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Tow crew spots package after Illinois truck crash, leading police to 110 pounds of suspected drugs",
+      "description": "A tractor-trailer hauling freight from California struck a railroad bridge in Illinois. Police recovered 50 packages totaling about 110 pounds of suspected cocaine and fentanyl. The post Tow crew spots package after Illinois truck crash, leading police to 110 ",
+      "source": "FreightWaves",
+      "date": "21 Dec 2026",
+      "url": "https://www.freightwaves.com/news/tow-crew-spots-package-after-illinois-truck-crash-leading-police-to-110-pounds-of-suspected-drugs",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/joliet-seizure-1200x628-1.webp?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -216,15 +252,6 @@
       "date": "21 Dec 2026",
       "url": "https://www.freightwaves.com/news/bank-seeks-to-foreclose-on-rr-trucking-ceos-8-5m-florida-estate",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/21RR_Francis_Huntington_DEC2026.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Amazon enlists Zipline for drone delivery amid slow Prime Air rollout",
-      "description": "Amazon has signed an agreement with Zipline to provide drone delivery service from small fulfillment centers as its own delivery operations face headwinds. The post Amazon enlists Zipline for drone delivery amid slow Prime Air rollout appeared first on Freight",
-      "source": "FreightWaves",
-      "date": "21 Dec 2026",
-      "url": "https://www.freightwaves.com/news/amazon-enlists-zipline-for-drone-delivery-amid-slow-prime-air-rollout",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/Zipline-and-Amazon_1.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -570,15 +597,6 @@
     },
     {
       "category": "Shipping",
-      "title": "Two Vessels Struck By Projectiles In Strait Of Hormuz",
-      "description": "Dec 21 (Reuters) – A bulk carrier and a tanker were struck by unknown projectiles in separate incidents in the Strait of Hormuz, causing fires on board both vessels, the United Kingdom...",
-      "source": "gCaptain",
-      "date": "21 Dec 2026",
-      "url": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
       "title": "COSCO moves to pool multipurpose fleets",
       "description": "China’s COSCO Shipping Group is moving to consolidate the commercial operations of its multipurpose fleets through a new shipping pool that could eventually bring third-party owners into the fold. Shanghai-listed COSCO Shipping Specialized Carriers has secured",
       "source": "Splash247",
@@ -701,24 +719,6 @@
       "source": "Transport Topics",
       "date": "18 Dec 2026",
       "url": "https://www.ttnews.com/articles/rheinmetall-shipyard-tampa",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Hormuz war insurance costs rise after latest wave of attacks",
-      "description": "Insuring a $100 million tanker now costs about $7 million, while Middle East oil shipments remain near prewar levels of 23 million barrels daily.",
-      "source": "Transport Topics",
-      "date": "18 Dec 2026",
-      "url": "https://www.ttnews.com/articles/hormuz-war-insurance-costs",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Cross-border truck freight is booming. Where are the trucks?",
-      "description": "Cross-border truck freight jumped in value, yet fewer trucks crossed either border. What’s driving the disconnect, and who stands to benefit?",
-      "source": "Land Line",
-      "date": "18 Dec 2026",
-      "url": "https://landline.media/cross-border-truck-freight-is-booming-where-are-the-trucks",
       "image": ""
     }
   ]
