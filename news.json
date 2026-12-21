@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:18:15.755538+00:00",
+  "updated_at": "2026-12-21T19:08:13.334893+00:00",
   "articles": [
     {
       "category": "Road",
@@ -18,6 +18,78 @@
       "date": "21 Dec 2026",
       "url": "https://theloadstar.com/union-pacifics-transcontinental-railroad-is-being-picked-apart-before-it-exists",
       "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "IMO Sets Course for Mandatory Autonomous Shipping Rules by 2032",
+      "description": "The International Maritime Organization (IMO) has taken another step toward establishing mandatory international safety regulations for autonomous and remotely operated commercial ships, with binding rules targeted to enter into force...",
+      "source": "gCaptain",
+      "date": "21 Dec 2026",
+      "url": "https://gcaptain.com/imo-sets-course-for-mandatory-autonomous-shipping-rules-by-2032",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Knutsen NYK sweetens bid to take KNOT Offshore Partners private",
+      "description": "Knutsen NYK Offshore Tankers has returned with a 25% higher offer to take its New York-listed shuttle tanker arm private, nine months after its previous takeover attempt fell through. The joint venture between Trygve Seglem’s TS Shipping Invest and Japan’s NYK",
+      "source": "Splash247",
+      "date": "21 Dec 2026",
+      "url": "https://splash247.com/knutsen-nyk-sweetens-bid-to-take-knot-offshore-partners-private",
+      "image": "https://splash247.com/wp-content/uploads/2022/07/Ingrid-Knutsen.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
+      "description": "International Maritime Organization (IMO) Secretary-General Arsenio Dominguez has issued a renewed call for governments to take concrete action to protect merchant shipping after 15 vessels were attacked worldwide last week,...",
+      "source": "gCaptain",
+      "date": "21 Dec 2026",
+      "url": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "EPA’s truck emission rule fix favors engine makers, OOIDA says",
+      "description": "Engine makers say EPA's final truck emission rule keeps costs down. OOIDA says small-business truckers are left holding the bag.",
+      "source": "Land Line",
+      "date": "21 Dec 2026",
+      "url": "https://landline.media/epas-truck-emission-rule-fix-favors-engine-makers-ooida-says",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Vasileiadis upsizes boxship ambitions with Hengli deal",
+      "description": "Greek shipowner Vyron Vasileiadis is stepping up his push into container shipping with a fresh batch of larger feeders at China’s Hengli Shipbuilding. Shipbuilding sources have linked his OceanV Maritime to an order for two 3,200 teu boxships at the Dalian-bas",
+      "source": "Splash247",
+      "date": "21 Dec 2026",
+      "url": "https://splash247.com/vasileiadis-upsizes-boxship-ambitions-with-hengli-deal",
+      "image": "https://splash247.com/wp-content/uploads/2026/01/Hengli-Shipbuilding.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Great Eastern back in the market for MR tonnage",
+      "description": "India’s Great Eastern Shipping has returned to the secondhand tanker market, striking a deal for a 2013-built MR as it continues to expand its diversified fleet. The Mumbai-listed shipowner revealed in a stock exchange announcement that it had contracted to bu",
+      "source": "Splash247",
+      "date": "21 Dec 2026",
+      "url": "https://splash247.com/great-eastern-back-in-the-market-for-mr-tonnage",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Chinese shipping newcomer books ultramax pair",
+      "description": "Emerging Chinese shipowner Hainan Zhonglin Shipping has emerged behind an order for two ultramax bulk carriers at Jiangsu-based Yizheng Yangzi Marine. No price or delivery dates 64,500 dwt vessels have been disclosed. The deal marks a further investment in new",
+      "source": "Splash247",
+      "date": "21 Dec 2026",
+      "url": "https://splash247.com/chinese-shipping-newcomer-books-ultramax-pair",
+      "image": "https://splash247.com/wp-content/uploads/2015/03/Bulker_at_sunset-e1620797827712.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Norway bankrolls hydrogen and ammonia-powered sextet",
+      "description": "Norway has committed a record NOK1.35bn ($135m) in funding to three shipowners pursuing the construction of six hydrogen- and ammonia-powered cargo vessels. State-backed funding agency Enova has awarded grants to Veer Norway, Romy Shipping and Færder Tankers N",
+      "source": "Splash247",
+      "date": "21 Dec 2026",
+      "url": "https://splash247.com/norway-bankrolls-hydrogen-and-ammonia-powered-sextet",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Veer-Zero_Emission_Bulk_Carriers.jpg"
     },
     {
       "category": "Shipping",
@@ -399,20 +471,29 @@
     },
     {
       "category": "Shipping",
+      "title": "COSCO moves to pool multipurpose fleets",
+      "description": "China’s COSCO Shipping Group is moving to consolidate the commercial operations of its multipurpose fleets through a new shipping pool that could eventually bring third-party owners into the fold. Shanghai-listed COSCO Shipping Specialized Carriers has secured",
+      "source": "Splash247",
+      "date": "20 Dec 2026",
+      "url": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets",
+      "image": "https://splash247.com/wp-content/uploads/2025/06/COSCO-Shipping-Specialized-Carriers.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Karpowership lands two-vessel deal in Venezuela",
+      "description": "Turkey’s Karpowership has secured a deal to deploy two of its floating power plants in Venezuela, expanding its presence in South America. The Istanbul-based outfit, part of Karadeniz Holding, has signed agreements with Venezuelan state-owned electricity utili",
+      "source": "Splash247",
+      "date": "20 Dec 2026",
+      "url": "https://splash247.com/karpowership-lands-two-vessel-deal-in-venezuela",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Karpowership-Venezuela.jpg"
+    },
+    {
+      "category": "Shipping",
       "title": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
       "description": "By Myles Miller Dec 16, 2026, (Bloomberg) –A shipbuilder that has received almost $1.5 billion from taxpayers to build US Coast Guard cutters hasn’t delivered a single vessel. Now a House...",
       "source": "gCaptain",
       "date": "20 Dec 2026",
       "url": "https://gcaptain.com/house-panel-urges-criminal-probe-of-coast-guard-shipbuilder",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
-      "description": "Dec 20 (Reuters) – Two oil tankers were struck by a drone in the ship-to-ship loading area at Iraq’s Basra ports, security and port sources said on Sunday. An unidentified drone hit the SHT2, a Marshall Islands-flagged...",
-      "source": "gCaptain",
-      "date": "20 Dec 2026",
-      "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports",
       "image": ""
     },
     {
@@ -450,6 +531,24 @@
       "date": "20 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/south-eastern-railway-steps-up-water-quality-checks-cleans-station-and-colony-water-tanks/136892682",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-2615470/136892682.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "Airfreight technology emerges as a strategic driver of growth",
+      "description": "Digital platforms, e-commerce and artificial intelligence are reshaping air cargo economics, helping carriers unlock capacity, develop new revenue streams and compete in fast-growing markets. Airfreight technology is increasingly moving beyond […]",
+      "source": "Cargo Newswire",
+      "date": "20 Dec 2026",
+      "url": "https://cargonewswire.com/airfreight-technology-emerges-as-a-strategic-driver-of-growth",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Logistics UK Urges Government to Put Supply Chains at the Heart of Its 10-Year Growth Plan",
+      "description": "Logistics UK has called on the British Government to place efficient and resilient supply chains at the centre of its economic growth strategy, following the publication of Prime Minister Andy […]",
+      "source": "Cargo Newswire",
+      "date": "20 Dec 2026",
+      "url": "https://cargonewswire.com/logistics-uk-urges-government-to-put-supply-chains-at-the-heart-of-its-10-year-growth-plan",
+      "image": ""
     },
     {
       "category": "Road",
@@ -588,6 +687,24 @@
     },
     {
       "category": "Road",
+      "title": "Cross-border truck freight is booming. Where are the trucks?",
+      "description": "Cross-border truck freight jumped in value, yet fewer trucks crossed either border. What’s driving the disconnect, and who stands to benefit?",
+      "source": "Land Line",
+      "date": "18 Dec 2026",
+      "url": "https://landline.media/cross-border-truck-freight-is-booming-where-are-the-trucks",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Transition Trucking program selects 11th winner",
+      "description": "An award honoring military veterans in trucking was recently handed out and the winner received a new Kenworth truck.",
+      "source": "Land Line",
+      "date": "18 Dec 2026",
+      "url": "https://landline.media/transition-trucking-program-selects-11th-winner",
+      "image": ""
+    },
+    {
+      "category": "Road",
       "title": "Kuehne+Nagel to buy Nordic motor carrier Freja",
       "description": "Logistics giant Kuehne+Nagel is making a tuck-in acquisition for its trucking division. The post Kuehne+Nagel to buy Nordic motor carrier Freja appeared first on FreightWaves .",
       "source": "FreightWaves",
@@ -603,123 +720,6 @@
       "date": "18 Dec 2026",
       "url": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112",
       "image": "https://imgproxy.divecdn.com/wQanLxJf45rwePLDQm_K6me04LViH39jg7NzYAbaknQ/g:nowe:0:251/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4MzA5NTIzX1VDRVJmZjMuanBn.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "CONCOR starts domestic container movement from Nhava Sheva to Dadri",
-      "description": "Container Corporation of India (CONCOR), with support from Jawaharlal Nehru Port Authority (JNPA) and Customs, has commenced the transportation of domestic containers from Nhava Sheva to Dadri, marking an expansion of rail-based domestic cargo movement from th",
-      "source": "Indian Transport & Logistics News",
-      "date": "18 Dec 2026",
-      "url": "https://www.itln.in/railway/concor-starts-domestic-container-movement-from-nhava-sheva-to-dadri-12921552",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/jnpa-concor-2026-12-18-15-16-56.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "Bihar plans to shift Sone sand transport to Ganga waterway to ease highway congestion",
-      "description": "Bihar is considering transporting Sone sand by cargo vessels from Patna to Katihar to ease congestion. The proposed route would use the Ganga waterway between Gaighat and Manihari.",
-      "source": "ET Infra · Roads & Highways",
-      "date": "18 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/bihar-plans-to-shift-sone-sand-transport-to-ganga-waterway-to-ease-highway-congestion/136845672",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-453298/136845672.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "APEDA facilitates first export of Bengal's GI-tagged rice to USA",
-      "description": "The Agricultural and Processed Food Products Export Development Authority (APEDA) has facilitated the first-ever export of two traditional, GI-tagged rice varieties from West Bengal to the United States. The consignment comprises 5 metric tonnes (MT) of Tulaip",
-      "source": "Indian Transport & Logistics News",
-      "date": "18 Dec 2026",
-      "url": "https://www.itln.in/shipping/apeda-facilitates-first-export-of-bengals-gi-tagged-rice-to-usa-12921192",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/apeda-rice-variety-export-2026-12-18-13-45-06.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "TVS ILP acquires 24 acres in Haridwar for logistics park",
-      "description": "TVS Industrial & Logistics Parks (TVS ILP) has acquired 24 acres of land in Dhanpura, Haridwar, to develop a 600,000 sq. ft. industrial and logistics park, marking its entry into North India. The proposed development is expected to be Uttarakhand's first Grade",
-      "source": "Indian Transport & Logistics News",
-      "date": "18 Dec 2026",
-      "url": "https://www.itln.in/logistics/tvs-ilp-acquires-24-acres-in-haridwar-for-logistics-park-12920444",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/tvs-ilp-haridwar-2026-12-18-10-41-21.png"
-    },
-    {
-      "category": "Rail",
-      "title": "Freight-rail traffic continues upward climb in week 49",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "17 Dec 2026",
-      "url": "https://www.progressiverailroading.com/rail_industry_trends/news/Freightrail-traffic-continues-upward-climb-in-week-49--78275",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Pennsylvania awards grants for 27 freight-rail projects",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "17 Dec 2026",
-      "url": "https://www.progressiverailroading.com/short_lines_regionals/news/Pennsylvania-awards-grants-for-27-freightrail-projects--78274",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "3 trucking businesses file year-end bankruptcies in California, Illinois and Pennsylvania",
-      "description": "Empire Freight Systems, J & L Trucking Service and Tafoya & Sons Transport filed voluntary petitions in court.",
-      "source": "Trucking Dive",
-      "date": "17 Dec 2026",
-      "url": "https://www.truckingdive.com/news/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-and/877370",
-      "image": "https://imgproxy.divecdn.com/X9LbSpGiYEBY1pvancafeyOCremzqCNPHUb3iHF43HU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc2MjI4MDk0LmpwZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Waabi autonomous trucks delivering cement for Crusoe data center project",
-      "description": "The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.",
-      "source": "Trucking Dive",
-      "date": "17 Dec 2026",
-      "url": "https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Pennsylvania Awards $44MM for 27 Rail Infrastructure Projects",
-      "description": "The Pennsylvania Department of Transportation (PennDOT) is investing $44 million in 27 rail freight improvement projects statewide, supporting an estimated 220 jobs and upgrading freight infrastructure. Announced Dec. 16, the funding is The post Pennsylvania A",
-      "source": "Railway Track & Structures",
-      "date": "17 Dec 2026",
-      "url": "https://www.rtands.com/freight/shortline-regional/pennsylvania-awards-44mm-for-27-rail-infrastructure-projects",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Cochin Port Authority puts channel deepening plan for DP World-run ICTT on hold",
-      "description": "The channel deepening plan is tied to the second-phase expansion of ICTT, for which DP World is said to be reluctant to give a commitment.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "17 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/cochin-port-authority-puts-channel-deepening-plan-for-dp-world-run-ictt-on-hold/136822254",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-92360/136822254.cms"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "2026’s top supply chain executive hires",
-      "description": "Companies including Target, Nordstrom, Toyota and Hershey welcomed new logistics, procurement and operations leaders to manage their supply chain strategies.",
-      "source": "Supply Chain Dive",
-      "date": "17 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091",
-      "image": "https://imgproxy.divecdn.com/dOYO8ZgagKkgY7L6Y_EVtRH2TrzwuIRvUk6ng5q_VK4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BZGRsLUltYWdlX1RNTUtfSW52ZXN0bWVudC1SZWxlYXNlLTMuMjMuMjZfUkVTSVpFRC5qcGc=.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "Paradip Port declares India's highest major port draft at 18.2 metres",
-      "description": "Paradip Port Authority (PPA) has declared a maximum permissible draft of 18.2 metres at two of its berths, achieving the highest declared draft among India's major ports. The enhanced draft has been declared at Berth No. 19 (Western Dock-1) and Berth No. 23 (W",
-      "source": "Indian Transport & Logistics News",
-      "date": "17 Dec 2026",
-      "url": "https://www.itln.in/shipping/paradip-port-declares-indias-highest-major-port-draft-at-182-metres-12918965",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/paradip-port-2-2026-12-17-18-09-44.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Kerala High Court allows Vizhinjam port expansion work at Pulinkudy beach under approved clearances",
-      "description": "The High Court disposed of a petition questioning construction at Pulinkudy beach near Vizhinjam port. The petitioner argued that the work was outside the port master plan and lacked environmental clearance.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "17 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-high-court-allows-vizhinjam-port-expansion-work-at-pulinkudy-beach-under-approved-clearances/136818517",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136818517.cms"
     }
   ]
 }
