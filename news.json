@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-21T21:49:55.379776+00:00",
+  "updated_at": "2026-12-21T22:49:36.425915+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "2026’s Top 10 Truck Maintenance Stories",
+      "description": "Longer oil drains, new oil specifications, DEF problems and brake wear were among the maintenance topics that drew HDT readers this year.",
+      "source": "Heavy Duty Trucking",
+      "date": "21 Dec 2026",
+      "url": "https://www.truckinginfo.com/articles/2026s-top-10-truck-maintenance-stories",
+      "image": "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-1221-top-stories-maintenance_mxtid5.png"
+    },
+    {
+      "category": "Road",
+      "title": "Dry Van Report: The tariff pull-forward is over, and the West Coast feels it first",
+      "description": "Dry van spot linehaul rates paid to carriers averaged $2.55 per mile last week, minus fuel, up 2.5%, or $0.06 The post Dry Van Report: The tariff pull-forward is over, and the West Coast feels it first appeared first on DAT Freight & Analytics - Blog .",
+      "source": "DAT",
+      "date": "21 Dec 2026",
+      "url": "https://www.dat.com/blog/dry-van-report-the-tariff-pull-forward-is-over-and-the-west-coast-feels-it-first",
+      "image": ""
+    },
     {
       "category": "Shipping",
       "title": "Bahrain’s ASRY expands into Oman with shipyard deal",
@@ -702,24 +720,6 @@
       "date": "18 Dec 2026",
       "url": "https://landline.media/cross-border-truck-freight-is-booming-where-are-the-trucks",
       "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Transition Trucking program selects 11th winner",
-      "description": "An award honoring military veterans in trucking was recently handed out and the winner received a new Kenworth truck.",
-      "source": "Land Line",
-      "date": "18 Dec 2026",
-      "url": "https://landline.media/transition-trucking-program-selects-11th-winner",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Campbell’s freight costs pushed higher by truck driver shortage",
-      "description": "The food maker’s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.",
-      "source": "Supply Chain Dive",
-      "date": "18 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112",
-      "image": "https://imgproxy.divecdn.com/wQanLxJf45rwePLDQm_K6me04LViH39jg7NzYAbaknQ/g:nowe:0:251/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4MzA5NTIzX1VDRVJmZjMuanBn.webp"
     }
   ]
 }
