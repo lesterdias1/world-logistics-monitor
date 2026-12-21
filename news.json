@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:51:36.599866+00:00",
+  "updated_at": "2026-12-21T21:49:55.379776+00:00",
   "articles": [
     {
       "category": "Shipping",
@@ -11,6 +11,24 @@
       "image": "https://splash247.com/wp-content/uploads/2026/05/ASRY.jpg"
     },
     {
+      "category": "Aviation",
+      "title": "Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady",
+      "description": "Freightos expects ocean rates to trend lower in 2027 as new capacity arrives, while air cargo prices should stay near 2026 levels The post Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady appeared first on Freig",
+      "source": "FreightWaves",
+      "date": "21 Dec 2026",
+      "url": "https://www.freightwaves.com/news/freightos-2027-forecast-ocean-rates-likely-to-ease-as-overcapacity-looms-air-cargo-holds-steady",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/suezCanal.jpeg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Court Upholds FMC Enforcement Powers in $18 Million Shipping Retaliation Case",
+      "description": "A U.S. federal appeals court has upheld a $17.6 million award against Maersk’s Hamburg Süd, rejecting a constitutional challenge to the Federal Maritime Commission’s authority to adjudicate complaints against ocean...",
+      "source": "gCaptain",
+      "date": "21 Dec 2026",
+      "url": "https://gcaptain.com/court-upholds-fmc-enforcement-powers-in-18-million-shipping-retaliation-case",
+      "image": ""
+    },
+    {
       "category": "Shipping",
       "title": "Port truckers face rail backlogs despite import decline",
       "description": "Descartes Systems Group reported in its monthly global shipping report that U.S. container import volume fell 10% from October’s all-time high.",
@@ -18,6 +36,33 @@
       "date": "21 Dec 2026",
       "url": "https://www.ttnews.com/articles/port-truckers-rail-backlogs",
       "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Why UniUni Shuts Down: The $15M Recovery Lesson",
+      "description": "UniUni’s near-shutdown left over one million parcel deliveries stranded right before Christmas, exposing major vulnerabilities in retail logistics. Anthony Robinson, CEO of ShipScience, joins FreightWaves Today to break down why alternative carrier risk is sur",
+      "source": "FreightWaves",
+      "date": "21 Dec 2026",
+      "url": "https://www.freightwaves.com/news/why-uniuni-shuts-down-the-15m-recovery-lesson",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-NCsJYt8GNJ4.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Automating 10,000 Unanswered Emails in Freight",
+      "description": "Debales AI co-founders Arnav and Sanjay Parihar break down how AI employees are transforming quote-to-cash operations for brokers and 3PLs. Discover why traditional cloud software falls short on adoption and how autonomous agents handle sales quoting, customer",
+      "source": "FreightWaves",
+      "date": "21 Dec 2026",
+      "url": "https://www.freightwaves.com/news/automating-10000-unanswered-emails-in-freight",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-TLGPALLNVeI.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Shippers Panic as Tender Rejections Jump Before Christmas",
+      "description": "Tender rejections are surging right as the industry hits Christmas week. FreightWaves expert breaks down the latest Tri numbers, national truckload indexes, and what holiday shipping trends mean for carriers and shippers heading into the new year. Freight mark",
+      "source": "FreightWaves",
+      "date": "21 Dec 2026",
+      "url": "https://www.freightwaves.com/news/shippers-panic-as-tender-rejections-jump-before-christmas",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-275_2vCONsI.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Supply Chain",
@@ -200,15 +245,6 @@
       "image": ""
     },
     {
-      "category": "Supply Chain",
-      "title": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion",
-      "description": "A federal trade judge has ordered Customs to refund as much as $30 billion in illegally collected IEEPA tariffs to importers that never filed their own lawsuits. The post Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30",
-      "source": "FreightWaves",
-      "date": "21 Dec 2026",
-      "url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/Borderlands_Flezport_Tariffs-2048x1152-1.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Shipping",
       "title": "New Zealand Barge Grounding Exposes Gap in Oversight of Foreign-Flagged Ships",
       "description": "New Zealand accident investigators are calling for stronger regulatory oversight of foreign-flagged vessels engaged in domestic coastal shipping after a self-propelled barge designed for sheltered Indonesian waterways ran aground on...",
@@ -228,15 +264,6 @@
     },
     {
       "category": "Supply Chain",
-      "title": "$110.6 million in cargo thefts and what two cases reveal about carrier vetting",
-      "description": "Some cargo theft victims know their freight disappeared and still can’t explain how. Scott Cornell describes how trained warehouse crews have spotted fake IDs at pickup. The post $110.6 million in cargo thefts and what two cases reveal about carrier vetting ap",
-      "source": "FreightWaves",
-      "date": "21 Dec 2026",
-      "url": "https://www.freightwaves.com/news/110-6-million-in-cargo-thefts-and-what-two-cases-reveal-about-carrier-vetting",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/pickup-handoff-1200x628-1.webp?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
       "title": "UNFI brings full-case automation online at Illinois site",
       "description": "The grocery distributor has also finished implementing a warehouse management system at 11 facilities, President and COO Giorgio “Matteo” Tarditi said.",
       "source": "Supply Chain Dive",
@@ -252,15 +279,6 @@
       "date": "21 Dec 2026",
       "url": "https://aircargoweek.com/new-eu-deforestation-regulations-on-goods-less-than-10-days-away",
       "image": "https://aircargoweek.com/wp-content/uploads/2024/02/LATAM-Cargo-Avion-1-1.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Bulk Logistics Is Ripe for AI, but Execution Still Wins",
-      "description": "Quantix CEO Nate Gesse explains how the chemical and bulk logistics provider is integrating years of acquisitions into “one Quantix.” He also details how an AI-enabled TMS and a focus on core business lines will shape the company’s growth into 2027. The post B",
-      "source": "FreightWaves",
-      "date": "21 Dec 2026",
-      "url": "https://www.freightwaves.com/news/bulk-logistics-is-ripe-for-ai-but-execution-still-wins",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/Quantix_Nate_Gesse_Thumbnail_White_Title.png?w=300&h=300&crop=1"
     },
     {
       "category": "Aviation",
@@ -551,15 +569,6 @@
       "image": "https://splash247.com/wp-content/uploads/2025/06/COSCO-Shipping-Specialized-Carriers.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
-      "description": "By Myles Miller Dec 16, 2026, (Bloomberg) –A shipbuilder that has received almost $1.5 billion from taxpayers to build US Coast Guard cutters hasn’t delivered a single vessel. Now a House...",
-      "source": "gCaptain",
-      "date": "20 Dec 2026",
-      "url": "https://gcaptain.com/house-panel-urges-criminal-probe-of-coast-guard-shipbuilder",
-      "image": ""
-    },
-    {
       "category": "Rail",
       "title": "Madurai Junction railway station redevelopment to be completed by December 2027",
       "description": "The redevelopment also includes three multi-level parking facilities, a subway connecting the railway premises with Periyar bus stand, a dedicated foot overbridge for parcel movement and two skywalks connecting the eastern-side parking facilities.",
@@ -567,15 +576,6 @@
       "date": "20 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/madurai-junction-railway-station-redevelopment-to-be-completed-by-december-2027/136895435",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-87152/136895435.cms"
-    },
-    {
-      "category": "Road",
-      "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
-      "description": "Mexico is reporting significant declines in cargo truck theft, but trucking industry officials warn that increasingly violent attacks continue. The post Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "20 Dec 2026",
-      "url": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/18/8Borderlands_cargo_attacks2026.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Rail",
@@ -695,15 +695,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Ocean freight rates ex-India set to rise as export volumes grow",
-      "description": "Container freight rates on major Indian trades to the Persian Gulf and western markets appear to be heading into further upward swings. Indian exporters are beginning to see a renewed bout of freight rate activity by container lines after a brief respite from ",
-      "source": "The Loadstar",
-      "date": "18 Dec 2026",
-      "url": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow",
-      "image": ""
-    },
-    {
       "category": "Road",
       "title": "Cross-border truck freight is booming. Where are the trucks?",
       "description": "Cross-border truck freight jumped in value, yet fewer trucks crossed either border. What’s driving the disconnect, and who stands to benefit?",
@@ -720,6 +711,15 @@
       "date": "18 Dec 2026",
       "url": "https://landline.media/transition-trucking-program-selects-11th-winner",
       "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Campbell’s freight costs pushed higher by truck driver shortage",
+      "description": "The food maker’s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.",
+      "source": "Supply Chain Dive",
+      "date": "18 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112",
+      "image": "https://imgproxy.divecdn.com/wQanLxJf45rwePLDQm_K6me04LViH39jg7NzYAbaknQ/g:nowe:0:251/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4MzA5NTIzX1VDRVJmZjMuanBn.webp"
     }
   ]
 }
