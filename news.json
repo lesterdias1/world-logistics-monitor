@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-21T08:43:03.159242+00:00",
+  "updated_at": "2026-12-21T09:38:31.612332+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Royal Jordanian Cargo, ECS Group expand US cargo business",
+      "description": "Royal Jordanian Cargo and global general sales and service agent (GSSA) ECS Group have reported commercial growth in the United States in 2026, supported by new customer acquisitions, stronger station performance and expanded road-feeder connections. The renew",
+      "source": "The STAT Trade Times",
+      "date": "21 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/royal-jordanian-cargo-ecs-group-expand-us-cargo-business-12932749",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/21/royal-jordanian-cargo-and-ecs-goup-partnership-delivers-rapid-results-2026-12-21-14-32-51.png"
+    },
     {
       "category": "Aviation",
       "title": "Etihad Cargo expands freighter fleet with A330-200P2F",
@@ -8,7 +17,7 @@
       "source": "Indian Transport & Logistics News",
       "date": "21 Dec 2026",
       "url": "https://www.itln.in/aviation/etihad-cargo-expands-freighter-fleet-with-a330-200p2f-12932664",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/21/pi7-image-cropper-7-2026-12-21-14-08-01.jpeg"
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/21/etihad-cargo-a330f-edited-2026-12-21-14-28-26.jpg"
     },
     {
       "category": "Aviation",
@@ -17,7 +26,7 @@
       "source": "The STAT Trade Times",
       "date": "21 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/etihad-cargo-adds-a330-200p2f-for-regional-freighter-operations-12932545",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/21/pi7-image-cropper-7-2026-12-21-13-48-17.jpeg"
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/21/etihad-cargo-a330f-edited-2026-12-21-14-27-33.jpg"
     },
     {
       "category": "Shipping",
@@ -684,15 +693,6 @@
       "date": "18 Dec 2026",
       "url": "https://cargonewswire.com/eu-india-trade-agreement-could-create-new-opportunities-for-air-cargo",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Airforwarders Association elects two executives to board",
-      "description": "The Airforwarders Association (AfA) has elected Lisley Davenport of Aeronet Worldwide and Tom Paciello of Kuehne+Nagel to its Board of Directors following a vote by its membership. The appointments are expected to strengthen the board's expertise in areas cent",
-      "source": "The STAT Trade Times",
-      "date": "18 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/airforwarders-association-elects-two-executives-to-board-12920582",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/18/cms001-2026-12-18-12-04-18.jpg"
     },
     {
       "category": "Supply Chain",
