@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-21T06:06:47.155540+00:00",
+  "updated_at": "2026-12-21T07:33:27.378559+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "ONGC to order 25 offshore vessels worth ₹7,000 crore from Indian shipyards",
+      "description": "With eight vessels at the tendering stage, ONGC is setting up an in-house shipbuilding team to reduce exposure to volatile charter rates and vessel shortages.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "21 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/ongc-to-order-25-offshore-vessels-worth-7000-crore-from-indian-shipyards/136913175",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-660294/136913175.cms"
+    },
     {
       "category": "Supply Chain",
       "title": "How Allcargo Logistics is Transforming Automotive Supply Chains",
@@ -144,6 +153,24 @@
       "date": "20 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/south-eastern-railway-steps-up-water-quality-checks-cleans-station-and-colony-water-tanks/136892682",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-2615470/136892682.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "Airfreight technology emerges as a strategic driver of growth",
+      "description": "Digital platforms, e-commerce and artificial intelligence are reshaping air cargo economics, helping carriers unlock capacity, develop new revenue streams and compete in fast-growing markets. Airfreight technology is increasingly moving beyond […]",
+      "source": "Cargo Newswire",
+      "date": "20 Dec 2026",
+      "url": "https://cargonewswire.com/airfreight-technology-emerges-as-a-strategic-driver-of-growth",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Logistics UK Urges Government to Put Supply Chains at the Heart of Its 10-Year Growth Plan",
+      "description": "Logistics UK has called on the British Government to place efficient and resilient supply chains at the centre of its economic growth strategy, following the publication of Prime Minister Andy […]",
+      "source": "Cargo Newswire",
+      "date": "20 Dec 2026",
+      "url": "https://cargonewswire.com/logistics-uk-urges-government-to-put-supply-chains-at-the-heart-of-its-10-year-growth-plan",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -606,6 +633,15 @@
     },
     {
       "category": "Aviation",
+      "title": "Global Airports Africa 2027 to make its debut in Casablanca, Morocco",
+      "description": "The inaugural three-day aviation exhibition will bring together airport authorities, airlines, investors, technology providers and logistics specialists to explore infrastructure development, air cargo opportunities and investment across Africa. Morocco is […]",
+      "source": "Cargo Newswire",
+      "date": "18 Dec 2026",
+      "url": "https://cargonewswire.com/global-airports-africa-2027-to-make-its-debut-in-casablanca-morocco",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
       "title": "Turkish Cargo Takes Penguin Transportation to New Heights with IATA CEIV-Certified Live-Animal Operations",
       "description": "From species-specific journey planning to 24/7 veterinary supervision, Turkish Cargo highlights the specialist expertise and infrastructure required to transport penguins safely by air. Penguins may be natural swimmers, but transporting […]",
       "source": "Cargo Newswire",
@@ -620,6 +656,15 @@
       "source": "The Loadstar",
       "date": "18 Dec 2026",
       "url": "https://theloadstar.com/new-york-wants-amazon-to-control-the-parcel-not-the-driver",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "EU–India Trade Agreement Could Create New Opportunities for Air Cargo",
+      "description": "The proposed free trade agreement between the European Union and India could create significant opportunities for the air cargo industry, with closer trade relations expected to support cross-border shipments and […]",
+      "source": "Cargo Newswire",
+      "date": "18 Dec 2026",
+      "url": "https://cargonewswire.com/eu-india-trade-agreement-could-create-new-opportunities-for-air-cargo",
       "image": ""
     },
     {
@@ -674,51 +719,6 @@
       "source": "Land Line",
       "date": "17 Dec 2026",
       "url": "https://landline.media/a-joint-mistake-trucking-company-gets-surprising-delivery",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Freight-rail traffic continues upward climb in week 49",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "17 Dec 2026",
-      "url": "https://www.progressiverailroading.com/rail_industry_trends/news/Freightrail-traffic-continues-upward-climb-in-week-49--78275",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Pennsylvania awards grants for 27 freight-rail projects",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "17 Dec 2026",
-      "url": "https://www.progressiverailroading.com/short_lines_regionals/news/Pennsylvania-awards-grants-for-27-freightrail-projects--78274",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "IAG Cargo adds daily Melbourne service to Australian network",
-      "description": "IAG Cargo will launch a new daily cargo service between London Heathrow and Melbourne via Kuala Lumpur from 10 January 2027, doubling its weekly services to Australia to 14. The new service will complement the company's existing daily service to Sydney via Sin",
-      "source": "The STAT Trade Times",
-      "date": "17 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/iag-cargo-adds-daily-melbourne-service-to-australian-network-12919416",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/iag-cargo-livery-plane-14-900kb-2026-12-17-20-58-10.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "3 trucking businesses file year-end bankruptcies in California, Illinois and Pennsylvania",
-      "description": "Empire Freight Systems, J & L Trucking Service and Tafoya & Sons Transport filed voluntary petitions in court.",
-      "source": "Trucking Dive",
-      "date": "17 Dec 2026",
-      "url": "https://www.truckingdive.com/news/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-and/877370",
-      "image": "https://imgproxy.divecdn.com/X9LbSpGiYEBY1pvancafeyOCremzqCNPHUb3iHF43HU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc2MjI4MDk0LmpwZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Waabi autonomous trucks delivering cement for Crusoe data center project",
-      "description": "The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.",
-      "source": "Trucking Dive",
-      "date": "17 Dec 2026",
-      "url": "https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168",
       "image": ""
     }
   ]
