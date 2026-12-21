@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-21T05:06:49.872151+00:00",
+  "updated_at": "2026-12-21T06:06:47.155540+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "How Allcargo Logistics is Transforming Automotive Supply Chains",
+      "description": "At the AUTO SCM Summit 2026, Karan Vir Puri, Vice President, Sales & Marketing, Allcargo Logistics presents the company's capabilities in automotive supply chain management, warehousing, transportation and technology-led logistics solutions. In this presentati",
+      "source": "The STAT Trade Times",
+      "date": "21 Dec 2026",
+      "url": "https://www.stattimes.com/videos/how-allcargo-logistics-is-transforming-automotive-supply-chains-12932050",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/UAIxob3uoFw/maxresdefault-467454.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Driving the Home Market: What India's Automotive Supply Chain Needs",
+      "description": "At Auto SCM Summit 2026, the panel discussion “DRIVING THE HOME MARKET: Accelerating India’s Domestic Automotive Market” brought together industry leaders to discuss supply chain collaboration, logistics efficiency, fleet productivity and disruption management",
+      "source": "The STAT Trade Times",
+      "date": "21 Dec 2026",
+      "url": "https://www.stattimes.com/videos/driving-the-home-market-what-indias-automotive-supply-chain-needs-12932006",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/kYZsEXqX5PE/maxresdefault-505342.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Building India's electric vehicle supply chain: The Switch Mobility story",
+      "description": "How is the transition to electric vehicles changing India's automotive supply chain? At the Auto SCM Summit, Libin Chacko Kurian speaks with the Chief Operating Officer of Switch Mobility, Shunmugavel H, about the evolution of India's electric commercial vehic",
+      "source": "The STAT Trade Times",
+      "date": "21 Dec 2026",
+      "url": "https://www.stattimes.com/videos/building-indias-electric-vehicle-supply-chain-the-switch-mobility-story-12931944",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/BWMr_Cg7eAk/maxresdefault-281071.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Strengthening automotive supply chains for global growth",
+      "description": "At the 10th Auto SCM Summit, industry experts highlighted the importance of strengthening Tamil Nadu's automotive manufacturing ecosystem through supplier development, technology localisation and supply chain resilience. Prof. Arshinder Kaur, associated with I",
+      "source": "The STAT Trade Times",
+      "date": "21 Dec 2026",
+      "url": "https://www.stattimes.com/videos/strengthening-automotive-supply-chains-for-global-growth-12931886",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/GmcOGvigZ84/maxresdefault-734023.jpg"
+    },
     {
       "category": "Aviation",
       "title": "APSEZ adds over 60 MMT capacity, expands global port network",
@@ -668,15 +704,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/iag-cargo-livery-plane-14-900kb-2026-12-17-20-58-10.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "UPS orders 20 Boeing freighters to expand global air fleet",
-      "description": "UPS has ordered 20 Boeing freighters, comprising eight 777 Freighters and 12 next-generation 777-8 Freighters, to expand its long-range cargo capacity and strengthen its global air network. The agreement also includes options for eight additional 777-8F aircra",
-      "source": "The STAT Trade Times",
-      "date": "17 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/ups-orders-20-boeing-freighters-to-expand-global-air-fleet-12919389",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/aboutdesktop-1440x752-offset-ups777-2026-12-17-20-48-27.jpg"
-    },
-    {
       "category": "Road",
       "title": "3 trucking businesses file year-end bankruptcies in California, Illinois and Pennsylvania",
       "description": "Empire Freight Systems, J & L Trucking Service and Tafoya & Sons Transport filed voluntary petitions in court.",
@@ -686,15 +713,6 @@
       "image": "https://imgproxy.divecdn.com/X9LbSpGiYEBY1pvancafeyOCremzqCNPHUb3iHF43HU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc2MjI4MDk0LmpwZw==.webp"
     },
     {
-      "category": "Aviation",
-      "title": "Atlas Air to operate two more 747-400 freighters for Nippon Cargo",
-      "description": "Atlas Air Worldwide and Nippon Cargo Airlines (NCA) have extended their crew, maintenance and insurance (CMI) services agreement with the addition of two Boeing 747-400 freighters. The agreement will increase the number of aircraft Atlas operates for NCA to se",
-      "source": "The STAT Trade Times",
-      "date": "17 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/atlas-air-to-operate-two-more-747-400-freighters-for-nippon-cargo-12919273",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/17/nca-747-400f-taking-off-from-everett-2026-12-17-20-00-50.jpg"
-    },
-    {
       "category": "Road",
       "title": "Waabi autonomous trucks delivering cement for Crusoe data center project",
       "description": "The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.",
@@ -702,24 +720,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168",
       "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Pennsylvania Awards $44MM for 27 Rail Infrastructure Projects",
-      "description": "The Pennsylvania Department of Transportation (PennDOT) is investing $44 million in 27 rail freight improvement projects statewide, supporting an estimated 220 jobs and upgrading freight infrastructure. Announced Dec. 16, the funding is The post Pennsylvania A",
-      "source": "Railway Track & Structures",
-      "date": "17 Dec 2026",
-      "url": "https://www.rtands.com/freight/shortline-regional/pennsylvania-awards-44mm-for-27-rail-infrastructure-projects",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Cochin Port Authority puts channel deepening plan for DP World-run ICTT on hold",
-      "description": "The channel deepening plan is tied to the second-phase expansion of ICTT, for which DP World is said to be reluctant to give a commitment.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "17 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/cochin-port-authority-puts-channel-deepening-plan-for-dp-world-run-ictt-on-hold/136822254",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-92360/136822254.cms"
     }
   ]
 }
