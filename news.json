@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-21T19:08:13.334893+00:00",
+  "updated_at": "2026-12-21T19:51:56.164806+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Port truckers face rail backlogs despite import decline",
+      "description": "Descartes Systems Group reported in its monthly global shipping report that U.S. container import volume fell 10% from October’s all-time high.",
+      "source": "Transport Topics",
+      "date": "21 Dec 2026",
+      "url": "https://www.ttnews.com/articles/port-truckers-rail-backlogs",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Why TQL’s $396M Verdict Changes Freight Liability Forever",
+      "description": "TQL faces a massive $396 million nuclear verdict over a double-brokered load, exposing major legal risks for freight brokers and shippers alike. Transportation attorney Rob Moseley breaks down what this landmark ruling means for industry liability, chain of cu",
+      "source": "FreightWaves",
+      "date": "21 Dec 2026",
+      "url": "https://www.freightwaves.com/news/why-tqls-396m-verdict-changes-freight-liability-forever",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-xLHUoqqeuQM.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Tender Rejections Hit 15.87%: 1 in 6 Loads Rejected",
+      "description": "Tender rejections just hit 15.87% — roughly 1 in 6 contracted loads are getting turned down as trucking heads into year-end. In this market update, we break down what’s moving in truckload: van, reefer and flatbed tender rejections, falling holiday volumes, an",
+      "source": "FreightWaves",
+      "date": "21 Dec 2026",
+      "url": "https://www.freightwaves.com/news/tender-rejections-hit-15-87-1-in-6-loads-rejected",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-Ol3655hEwgc.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Freight Market Alert: Rejection Rates Surge",
+      "description": "Tender rejection rates are climbing toward an 18-19% holiday peak, signaling a major shift in carrier capacity and spot market pricing. Watch the full FreightWaves Today breakdown to see what SONAR data reveals about shipper urgency, volume trends, and what to",
+      "source": "FreightWaves",
+      "date": "21 Dec 2026",
+      "url": "https://www.freightwaves.com/news/freight-market-alert-rejection-rates-surge",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-USfl4auAFKc.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Logistics AI Jobs: What Actually Changes First?",
+      "description": "Logistics AI is already changing freight audit, bill pay and empty-mile planning—and one team found 600 use cases from 200 employees. Odyssey Logistics CIO & Chief Digital Officer Maneet Singh breaks down where AI can actually remove routine work, why he says ",
+      "source": "FreightWaves",
+      "date": "21 Dec 2026",
+      "url": "https://www.freightwaves.com/news/logistics-ai-jobs-what-actually-changes-first",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-TNG7azZI9nA.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Road",
       "title": "Refrigerated truckload spot rates hit November record",
@@ -90,6 +135,24 @@
       "date": "21 Dec 2026",
       "url": "https://splash247.com/norway-bankrolls-hydrogen-and-ammonia-powered-sextet",
       "image": "https://splash247.com/wp-content/uploads/2026/12/Veer-Zero_Emission_Bulk_Carriers.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Bank seeks to foreclose on R&R trucking CEO’s $8.5M Florida estate",
+      "description": "R&R Family of Companies’ Richard “Rich” Francis is asking court officials for additional time as a bank pursues foreclosure of his Florida mansion. The post Bank seeks to foreclose on R&R trucking CEO’s $8.5M Florida estate appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "21 Dec 2026",
+      "url": "https://www.freightwaves.com/news/bank-seeks-to-foreclose-on-rr-trucking-ceos-8-5m-florida-estate",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/21RR_Francis_Huntington_DEC2026.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Amazon enlists Zipline for drone delivery amid slow Prime Air rollout",
+      "description": "Amazon has signed an agreement with Zipline to provide drone delivery service from small fulfillment centers as its own delivery operations face headwinds. The post Amazon enlists Zipline for drone delivery amid slow Prime Air rollout appeared first on Freight",
+      "source": "FreightWaves",
+      "date": "21 Dec 2026",
+      "url": "https://www.freightwaves.com/news/amazon-enlists-zipline-for-drone-delivery-amid-slow-prime-air-rollout",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/Zipline-and-Amazon_1.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -552,15 +615,6 @@
     },
     {
       "category": "Road",
-      "title": "Why truckload capacity didn’t recover in 2026",
-      "description": "Carrier capacity does not appear to have recovered this past year despite increasing rates. The post Why truckload capacity didn’t recover in 2026 appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "20 Dec 2026",
-      "url": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/18/FW_T13-820.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
       "title": "Trucking turns the corner in 2026",
       "description": "As the year progressed, early signs of a market rebound grew into clear evidence that a long-awaited freight recovery was underway.",
       "source": "Transport Topics",
@@ -603,33 +657,6 @@
       "date": "18 Dec 2026",
       "url": "https://www.ttnews.com/articles/epa-final-nox-rule-2027",
       "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Moody’s lifts PS Logistics outlook to positive on flatbed rate strength",
-      "description": "Moody’s has upgraded its outlook for flatbed carrier PS Logistics to positive, supported by favorable pricing dynamics and a modest pickup in demand. The post Moody’s lifts PS Logistics outlook to positive on flatbed rate strength appeared first on FreightWave",
-      "source": "FreightWaves",
-      "date": "18 Dec 2026",
-      "url": "https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/18/flatbed-trailer-with-lumber-on-a-highway.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "CMA CGM in $1 billion Pier 300 Expansion at Port of Los Angeles",
-      "description": "CMA CGM and Fenix Marine Services unveiled a $1 billion plan for fully electric terminal expansion at the Port of Los Angeles. The post CMA CGM in $1 billion Pier 300 Expansion at Port of Los Angeles appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "18 Dec 2026",
-      "url": "https://www.freightwaves.com/news/cma-cgm-in-1-billion-pier-300-expansion-at-port-of-los-angeles",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/18/CMA-CGM-Image.jpeg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "Why trucking fleets keep a TMS their dispatchers bypass",
-      "description": "Fleets rarely leave a TMS without a disruptive event, Hans Galland says, because buyers rate the software they know over the work it should do, even as AI pitches multiply The post Why trucking fleets keep a TMS their dispatchers bypass appeared first on Freig",
-      "source": "FreightWaves",
-      "date": "18 Dec 2026",
-      "url": "https://www.freightwaves.com/news/beyondtrucks-galland-fleets-tms-dispatch",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/18/TCA_2019-209.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Supply Chain",
@@ -677,15 +704,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Port of Los Angeles passes 10 million TEUs in 11 months for the first time",
-      "description": "The Port of Los Angeles moved 974,089 TEUs in November, up 25% from a year ago. It also passed 10 million TEUs in 11 months for the first time. The post Port of Los Angeles passes 10 million TEUs in 11 months for the first time appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "18 Dec 2026",
-      "url": "https://www.freightwaves.com/news/port-of-los-angeles-passes-10-million-teus-in-11-months-for-the-first-time",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/18/PortofLAdec2026.jpeg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Road",
       "title": "Cross-border truck freight is booming. Where are the trucks?",
       "description": "Cross-border truck freight jumped in value, yet fewer trucks crossed either border. What’s driving the disconnect, and who stands to benefit?",
@@ -702,24 +720,6 @@
       "date": "18 Dec 2026",
       "url": "https://landline.media/transition-trucking-program-selects-11th-winner",
       "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Kuehne+Nagel to buy Nordic motor carrier Freja",
-      "description": "Logistics giant Kuehne+Nagel is making a tuck-in acquisition for its trucking division. The post Kuehne+Nagel to buy Nordic motor carrier Freja appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "18 Dec 2026",
-      "url": "https://www.freightwaves.com/news/kuehnenagel-to-buy-nordic-motor-carrier-freja",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/18/KN-Truck-MA_2.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "Campbell’s freight costs pushed higher by truck driver shortage",
-      "description": "The food maker’s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.",
-      "source": "Supply Chain Dive",
-      "date": "18 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112",
-      "image": "https://imgproxy.divecdn.com/wQanLxJf45rwePLDQm_K6me04LViH39jg7NzYAbaknQ/g:nowe:0:251/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4MzA5NTIzX1VDRVJmZjMuanBn.webp"
     }
   ]
 }
