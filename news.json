@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-21T10:32:41.056726+00:00",
+  "updated_at": "2026-12-21T11:28:42.969757+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Etihad Cargo adds Airbus A330-200P2F to fleet",
+      "description": "Etihad Cargo has welcomed an Airbus A330-200P2F to its dedicated freighter fleet. The new addition is stated to strengthen the carrier’s regional and medium-haul capabilities and provides greater flexibility to serve customer demand across key markets. The car",
+      "source": "Air Cargo Week",
+      "date": "21 Dec 2026",
+      "url": "https://aircargoweek.com/etihad-cargo-adds-airbus-a330-200p2f-to-fleet",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Etihad-Cargo-A330F-1080x720.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Mumbai’s Bhayandar railway station gets 2,500 sqm elevated deck",
+      "description": "The newly constructed deck, located above Platform No. 6, connects the second North FOB with the third FOB, providing commuters with an additional passage to move between different sections of the station.",
+      "source": "ET Infra · Railways",
+      "date": "21 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/mumbais-bhayandar-railway-station-gets-2500-sqm-elevated-deck/136917937",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-135418/136917937.cms"
+    },
     {
       "category": "Aviation",
       "title": "Royal Jordanian Cargo increases US market presence in 2026",
@@ -17,7 +35,7 @@
       "source": "The STAT Trade Times",
       "date": "21 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/royal-jordanian-cargo-ecs-group-expand-us-cargo-business-12932749",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/21/royal-jordanian-cargo-and-ecs-goup-partnership-delivers-rapid-results-2026-12-21-14-32-51.png"
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/21/royal-jordanian-2026-12-21-16-28-19.jpeg"
     },
     {
       "category": "Aviation",
@@ -569,15 +587,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/18/cms001-2026-12-18-15-48-38.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "Kirsten de Bruijn’s next adventure: in conversation with ATSG’s incoming Chief Commercial Strategy Officer",
-      "description": "Air Cargo Week spoke to Kirsten de Bruijn, Air Transport Services Group, Inc.’s (ATSG’s) incoming Chief Commercial Strategy Officer to find out what drew her to he group that describes itself as a leading provider of aircraft leasing, air transportation and av",
-      "source": "Air Cargo Week",
-      "date": "18 Dec 2026",
-      "url": "https://aircargoweek.com/kirsten-de-bruijns-next-adventure-in-conversation-with-atsgs-incoming-chief-commercial-strategy-officer",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/kirsten-de-bruijn-headshot-1080x1062.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "2026: The year shipping monetised mayhem",
       "description": "Editor Sam Chambers reflects on a remarkable year of record earnings, maritime warfare, industrial expansion and deadly conditions at sea. When maritime historians eventually look back at the first quarter of this century, certain dates will stand out. China’s",
@@ -674,15 +683,6 @@
       "source": "Cargo Newswire",
       "date": "18 Dec 2026",
       "url": "https://cargonewswire.com/turkish-cargo-takes-penguin-transportation-to-new-heights-with-iata-ceiv-certified-live-animal-operations",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "New York wants Amazon to control the parcel, not the driver",
-      "description": "The Delivery Protection Act would preserve independent delivery businesses, but strip facility operators of the power to manage their subcontracted drivers. For 3PLs, the regulatory question may begin well before the parcel leaves the warehouse. The New York C",
-      "source": "The Loadstar",
-      "date": "18 Dec 2026",
-      "url": "https://theloadstar.com/new-york-wants-amazon-to-control-the-parcel-not-the-driver",
       "image": ""
     },
     {
