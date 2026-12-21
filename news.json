@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-21T15:28:18.202012+00:00",
+  "updated_at": "2026-12-21T16:27:51.494993+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Trucking groups voice support, caveats on EPA emissions final rule",
+      "description": "The Owner-Operator Independent Drivers Association said the agency's action helps large fleets and OEMs but misses the mark for small business truckers.",
+      "source": "Trucking Dive",
+      "date": "21 Dec 2026",
+      "url": "https://www.truckingdive.com/news/trucking-groups-voice-support-caveats-on-epa-emissions-final-rule/886405",
+      "image": "https://imgproxy.divecdn.com/dhc06HKG_mjgOTrVxdKKGJb3g1_rgv4IOY2Jzz34Tp8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzQ2NjAyOTkxXzEuanBn.webp"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion",
+      "description": "A federal trade judge has ordered Customs to refund as much as $30 billion in illegally collected IEEPA tariffs to importers that never filed their own lawsuits. The post Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30",
+      "source": "FreightWaves",
+      "date": "21 Dec 2026",
+      "url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/Borderlands_Flezport_Tariffs-2048x1152-1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "$110.6 million in cargo thefts and what two cases reveal about carrier vetting",
+      "description": "Some cargo theft victims know their freight disappeared and still can’t explain how. Scott Cornell describes how trained warehouse crews have spotted fake IDs at pickup. The post $110.6 million in cargo thefts and what two cases reveal about carrier vetting ap",
+      "source": "FreightWaves",
+      "date": "21 Dec 2026",
+      "url": "https://www.freightwaves.com/news/110-6-million-in-cargo-thefts-and-what-two-cases-reveal-about-carrier-vetting",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/pickup-handoff-1200x628-1.webp?w=300&h=300&crop=1"
+    },
     {
       "category": "Supply Chain",
       "title": "UNFI brings full-case automation online at Illinois site",
@@ -81,6 +108,15 @@
       "date": "21 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/air-atlanta-signs-long-term-boeing-747-400f-charter-deal-with-dsv-12933742",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/21/air-atlanta-new-2026-12-21-18-28-35.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "UPS targets healthcare, tech air freight volumes with 20 new freighters",
+      "description": "The company will acquire eight Boeing B777Fs and 12 B777-8Fs as it moves away from shorter-distance e-commerce shipments to higher value verticals.",
+      "source": "Supply Chain Dive",
+      "date": "21 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/ups-targets-healthcare-tech-air-freight-volumes-with-20-new-freighters/886332",
+      "image": "https://imgproxy.divecdn.com/Qg2CAl8RDKvCt4K5vLxRNmQRcv7LeNaMaRsgGRFEank/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BYm91dERlc2t0b3AtMTQ0MFg3NTItT2Zmc2V0LVVQUzc3Ny5qcGc=.webp"
     },
     {
       "category": "Aviation",
@@ -683,42 +719,6 @@
       "source": "Cargo Newswire",
       "date": "18 Dec 2026",
       "url": "https://cargonewswire.com/iag-cargo-anticipates-new-freight-opportunities-from-british-airways-london-melbourne-service",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "PACTL and PACTL WEST Secure IATA SeMS Certification, Strengthening Air Cargo Security in China",
-      "description": "Shanghai Pudong International Airport Cargo Terminal Co Ltd (PACTL) and its subsidiary PACTLWEST have each obtained IATA’s Security Management System (SeMS) certification, becoming thefirst air cargo terminal operators on the […]",
-      "source": "Cargo Newswire",
-      "date": "18 Dec 2026",
-      "url": "https://cargonewswire.com/pactl-and-pactl-west-secure-iata-sems-certification-strengthening-air-cargo-security-in-china",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Global Airports Africa 2027 to make its debut in Casablanca, Morocco",
-      "description": "The inaugural three-day aviation exhibition will bring together airport authorities, airlines, investors, technology providers and logistics specialists to explore infrastructure development, air cargo opportunities and investment across Africa. Morocco is […]",
-      "source": "Cargo Newswire",
-      "date": "18 Dec 2026",
-      "url": "https://cargonewswire.com/global-airports-africa-2027-to-make-its-debut-in-casablanca-morocco",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Turkish Cargo Takes Penguin Transportation to New Heights with IATA CEIV-Certified Live-Animal Operations",
-      "description": "From species-specific journey planning to 24/7 veterinary supervision, Turkish Cargo highlights the specialist expertise and infrastructure required to transport penguins safely by air. Penguins may be natural swimmers, but transporting […]",
-      "source": "Cargo Newswire",
-      "date": "18 Dec 2026",
-      "url": "https://cargonewswire.com/turkish-cargo-takes-penguin-transportation-to-new-heights-with-iata-ceiv-certified-live-animal-operations",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "EU–India Trade Agreement Could Create New Opportunities for Air Cargo",
-      "description": "The proposed free trade agreement between the European Union and India could create significant opportunities for the air cargo industry, with closer trade relations expected to support cross-border shipments and […]",
-      "source": "Cargo Newswire",
-      "date": "18 Dec 2026",
-      "url": "https://cargonewswire.com/eu-india-trade-agreement-could-create-new-opportunities-for-air-cargo",
       "image": ""
     }
   ]
