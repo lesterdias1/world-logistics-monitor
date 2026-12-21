@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-21T11:28:42.969757+00:00",
+  "updated_at": "2026-12-21T12:26:50.224407+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Green lights for Frankfurt Airport’s truck handling guidelines to boost efficiency",
+      "description": "The Air Cargo Community Frankfurt e.V. and its participating member companies have established a common framework to support predictable processes and closer cooperation across the air cargo community. With the aim of making cargo handling operations in CargoC",
+      "source": "Air Cargo Week",
+      "date": "21 Dec 2026",
+      "url": "https://aircargoweek.com/green-lights-for-frankfurt-airports-truck-handling-guidelines-to-boost-efficiency",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Page-1-shutterstock_4227387921-1080x720.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "After Forto: did venture capital get freight forwarding wrong?",
+      "description": "Part two of a Loadstar investigation into the economics of digital freight forwarding. Would Forto have survived had it been an American company? The Berlin-based digital forwarder’s insolvency raises uncomfortable questions, not only about the suitability of ",
+      "source": "The Loadstar",
+      "date": "21 Dec 2026",
+      "url": "https://theloadstar.com/after-forto-did-venture-capital-get-freight-forwarding-wrong",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Cosco to boost its car-carrier fleet to meet China car export boom",
+      "description": "Cosco Shipping Specialised Carriers has ordered nine 11,000 ceu car-carriers, part of a planned 20-vessel order involving BYD and SAIC Anji Logistics. The Cosco group’s shipping arm said Guangzhou Shipyard International (GSI) would build six of the ships, the ",
+      "source": "The Loadstar",
+      "date": "21 Dec 2026",
+      "url": "https://theloadstar.com/cosco-to-boost-its-car-carrier-fleet-to-meet-china-car-export-boom",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "New FedEx facility to capitalise on Polish market tailwinds",
+      "description": "Federal Express Corporation (FedEx) has launched a newly constructed, modern logistics facility in Szczawno-Zdrój, near Wałbrzych, Poland. According to a FedEx survey conducted by the Minds & Roses research institute across six key Central and Eastern European",
+      "source": "Air Cargo Week",
+      "date": "21 Dec 2026",
+      "url": "https://aircargoweek.com/new-fedex-facility-to-capitalise-on-polish-market-tailwinds",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/PL_FedEx_Szczawno_01-1080x552.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Cargo theft alert to shippers over double-whammy holiday weekends",
+      "description": "US shippers are being warned of a heightened risk of cargo theft over the festive period, with two consecutive long holiday weekends giving criminals an extended window of opportunity. Supply chain security specialist Overhaul has urged shippers to check recei",
+      "source": "The Loadstar",
+      "date": "21 Dec 2026",
+      "url": "https://theloadstar.com/cargo-theft-alert-to-shippers-over-double-whammy-holiday-weekends",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Emirates SkyCargo and Dubai Humanitarian renew partnership",
+      "description": "Emirates SkyCargo and Dubai Humanitarian have renewed their strategic partnership to strengthen humanitarian logistics, crisis response and the transportation of relief supplies during global emergencies. The two organisations have renewed their Memorandum of ",
+      "source": "The STAT Trade Times",
+      "date": "21 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/emirates-skycargo-and-dubai-humanitarian-renew-partnership-12933399",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/21/1920_emiratesskycargodubaihumanitarianmoudec2026-2026-12-21-17-10-09.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Medical samples delivered by drone arrive in Abu Dhabi",
+      "description": "PureLab, a subsidiary of PureHealth, alongside LODD Autonomous, a developer of advanced air mobility and autonomous aerial logistics solutions, have partnered to advance the development of commercial drone delivery services transporting clinical samples betwee",
+      "source": "Air Cargo Week",
+      "date": "21 Dec 2026",
+      "url": "https://aircargoweek.com/medical-samples-delivered-by-drone-arrive-in-abu-dhabi",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/LODD-Autonomous-Delivery-Drone-1080x725.webp"
+    },
+    {
+      "category": "Rail",
+      "title": "Central railway tops zonal railways in scrap sales, surpasses annual target",
+      "description": "Central Railway topped all railway zones in scrap sales, earning ₹456.23 crore by December 15. It had already exceeded its ₹445 crore annual target with more than three months left in the year.",
+      "source": "ET Infra · Railways",
+      "date": "21 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-tops-zonal-railways-in-scrap-sales-surpasses-annual-target/136919408",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-208512/136919408.cms"
+    },
     {
       "category": "Aviation",
       "title": "Etihad Cargo adds Airbus A330-200P2F to fleet",
@@ -524,60 +596,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/02/Road-Feeder-Truck-1080x809.jpg"
     },
     {
-      "category": "Supply Chain",
-      "title": "DSV: road network fixes, leaks, earlier tech shift and value",
-      "description": "DSV is finishing the air and sea side of its DB Schenker integration this quarter, with its European road service back to normal, according to management. The year ahead tests two things that both run through its customers: winning back shippers lost during th",
-      "source": "The Loadstar",
-      "date": "18 Dec 2026",
-      "url": "https://theloadstar.com/dsv-road-network-fixes-leaks-earlier-tech-shift-and-value",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Carriers launch more intra-Asia services as rates hold pre-CNY",
-      "description": "Shipping lines continue to add intra-Asia services as rates hold firm in the pre-Chinese New Year peak season. Yesterday, Drewry’s Intra-Asia Container Index (IACI), a benchmark widely used by procurement teams, edged up 1% from last week, to $1,542 per 40ft. ",
-      "source": "The Loadstar",
-      "date": "18 Dec 2026",
-      "url": "https://theloadstar.com/carriers-launch-more-intra-asia-services-as-rates-hold-pre-cny",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Schmidt bags Freja’s better-margin network to make K+N Road matter",
-      "description": "Kuehne + Nagel’s purchase of Freja, a Danish road freight group with Sfr715m of revenue, adds a business with clearly better margins than its own road unit, and arrives while its largest rival’s European road business is still recovering from integration probl",
-      "source": "The Loadstar",
-      "date": "18 Dec 2026",
-      "url": "https://theloadstar.com/schmidt-bags-frejas-better-margin-network-to-make-kn-road-matter",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Avilease doubles revolving credit to US $3 billion",
-      "description": "AviLease, the global aircraft lessor headquartered in Saudi Arabia, today announced that it has doubled its unsecured revolving credit facility (RCF) from US$ 1.5 billion to US $3 billion. The conventional, four‑year facility attracted commitments from 26 lead",
-      "source": "Air Cargo Week",
-      "date": "18 Dec 2026",
-      "url": "https://aircargoweek.com/avilease-doubles-revolving-credit-to-us-3-billion",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/06/Page-2-shutterstock_2199157107.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "CBP delays ACAS enforcement to May 2027",
-      "description": "US Customs and Border Protection has extended the enforcement discretion period for its Enhanced Air Cargo Advance Screening (ACAS) rule from 21 November 2026 to 1 May 2027, giving air carriers, freight forwarders and other filers more time to integrate system",
-      "source": "Air Cargo Week",
-      "date": "18 Dec 2026",
-      "url": "https://aircargoweek.com/cbp-delays-acas-enforcement-to-may-2027",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbridgecargos-former-freighters-spare-parts-donors-or-potential.png"
-    },
-    {
-      "category": "Aviation",
-      "title": "Inaugural edition of Global Aviation Africa (GAA 2027) Morocco bound",
-      "description": "Morocco is preparing to host the inaugural edition of Global Aviation Africa (GAA 2027), an international event dedicated to the development of air transport, airport infrastructure, aviation technologies and investment opportunities across the African contine",
-      "source": "Air Cargo Week",
-      "date": "18 Dec 2026",
-      "url": "https://aircargoweek.com/inaugural-edition-of-global-aviation-africa-gaa-2027-morocco-bound",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Daily-3-Page-1213-Option-2-1080x508.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "Chapman Freeborn promotes Renee Graves to SVP Cargo – Americas",
       "description": "Global air charter specialist Chapman Freeborn has promoted Renee Graves to Senior Vice President Cargo – Americas. She will lead the company's cargo charter business across the Americas. In her new role, Graves will oversee commercial development, strengthen ",
@@ -612,15 +630,6 @@
       "date": "18 Dec 2026",
       "url": "https://www.itln.in/railway/concor-starts-domestic-container-movement-from-nhava-sheva-to-dadri-12921552",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/jnpa-concor-2026-12-18-15-16-56.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "India’s roadmap to global automotive leadership",
-      "description": "At the 10th Auto SCM Summit, Vineet Mishra, Executive Officer at Suzuki Motorcycle, India, highlighted India’s potential to emerge as a global automotive manufacturing hub, emphasising the need to strengthen domestic capabilities while preparing for the transi",
-      "source": "The STAT Trade Times",
-      "date": "18 Dec 2026",
-      "url": "https://www.stattimes.com/videos/indias-roadmap-to-global-automotive-leadership-12921362",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/DUio52Dbx6I/hqdefault-329520.jpg"
     },
     {
       "category": "Road",
@@ -711,15 +720,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.freightwaves.com/news/no-deal-at-g20-us-mexico-freight-braces-for-more-trade-uncertainty",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/17/G20_Mexico_US2026.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "US container imports reached 2.41 million TEUs in November, up 10.3% year over year",
-      "description": "U.S. container imports reached 2.41 million TEUs in November, up 10.3% year over year: Descartes. The post US container imports reached 2.41 million TEUs in November, up 10.3% year over year appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "17 Dec 2026",
-      "url": "https://www.freightwaves.com/news/us-container-imports-reached-2-41-million-teus-in-november-up-10-3-year-over-year",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/FW_GAL_T7-144.jpg?w=300&h=300&crop=1"
     }
   ]
 }
