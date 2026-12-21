@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-21T07:33:27.378559+00:00",
+  "updated_at": "2026-12-21T08:43:03.159242+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Etihad Cargo expands freighter fleet with A330-200P2F",
+      "description": "Etihad Cargo has expanded its dedicated freighter fleet with the addition of an Airbus A330-200P2F, bringing more capacity to regional and medium-haul markets within a six-to-seven-hour flying distance of Abu Dhabi. The aircraft operated its first Etihad Cargo",
+      "source": "Indian Transport & Logistics News",
+      "date": "21 Dec 2026",
+      "url": "https://www.itln.in/aviation/etihad-cargo-expands-freighter-fleet-with-a330-200p2f-12932664",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/21/pi7-image-cropper-7-2026-12-21-14-08-01.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Etihad Cargo adds A330-200P2F for regional freighter operations",
+      "description": "Etihad Cargo has added an Airbus A330-200P2F to its dedicated freighter fleet, introducing additional capacity for regional and medium-haul markets within six to seven hours of Abu Dhabi. The aircraft completed its inaugural Etihad Cargo service to Jinnah Inte",
+      "source": "The STAT Trade Times",
+      "date": "21 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/etihad-cargo-adds-a330-200p2f-for-regional-freighter-operations-12932545",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/21/pi7-image-cropper-7-2026-12-21-13-48-17.jpeg"
+    },
     {
       "category": "Shipping",
       "title": "ONGC to order 25 offshore vessels worth ₹7,000 crore from Indian shipyards",
@@ -702,24 +720,6 @@
       "date": "17 Dec 2026",
       "url": "https://www.freightwaves.com/news/us-container-imports-reached-2-41-million-teus-in-november-up-10-3-year-over-year",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/14/FW_GAL_T7-144.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Aviation",
-      "title": "All Nippon Airways bringing freighter operations under one roof",
-      "description": "Nippon Cargo Airlines is shifting two of its Boeing 747 freighters from an operating contractor in Europe to Atlas Air as it takes more responsibility running freighter operations for parent company All Nippon Airways. The post All Nippon Airways bringing frei",
-      "source": "FreightWaves",
-      "date": "17 Dec 2026",
-      "url": "https://www.freightwaves.com/news/all-nippon-airways-bringing-freighter-operations-under-one-roof",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/17/Nippon-Cargo_2.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "A joint mistake: trucking company gets surprising delivery",
-      "description": "A Florida trucking company got more than they bargained for with a recent load. What they found prompted them to call the cops.",
-      "source": "Land Line",
-      "date": "17 Dec 2026",
-      "url": "https://landline.media/a-joint-mistake-trucking-company-gets-surprising-delivery",
-      "image": ""
     }
   ]
 }
