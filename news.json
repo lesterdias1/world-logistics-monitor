@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-21T04:00:42.928718+00:00",
+  "updated_at": "2026-12-21T05:06:49.872151+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "APSEZ adds over 60 MMT capacity, expands global port network",
+      "description": "Adani Ports and Special Economic Zone (APSEZ) expanded its domestic and international operations during 2026, adding more than 60 million metric tonnes (MMT) of capacity, pursuing strategic acquisitions and strengthening its integrated logistics network. The c",
+      "source": "Indian Transport & Logistics News",
+      "date": "21 Dec 2026",
+      "url": "https://www.itln.in/shipping/apsez-adds-over-60-mmt-capacity-expands-global-port-network-12931835",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/21/1797674297092_picture-02-2026-12-21-10-24-12.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Two Vessels Struck By Projectiles In Strait Of Hormuz",
+      "description": "Dec 21 (Reuters) – A bulk carrier and a tanker were struck by unknown projectiles in separate incidents in the Strait of Hormuz, causing fires on board both vessels, the United Kingdom...",
+      "source": "gCaptain",
+      "date": "21 Dec 2026",
+      "url": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz",
+      "image": ""
+    },
     {
       "category": "Shipping",
       "title": "COSCO moves to pool multipurpose fleets",
@@ -224,15 +242,6 @@
       "source": "gCaptain",
       "date": "18 Dec 2026",
       "url": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Gulf Shipping Attacks Reach Wartime High",
-      "description": "Iranian attacks on merchant shipping in the Gulf have reached their highest intensity since the war began, according to Orbital Risk Intelligence, with 14 ships struck over four days and...",
-      "source": "gCaptain",
-      "date": "18 Dec 2026",
-      "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high",
       "image": ""
     },
     {
@@ -711,15 +720,6 @@
       "date": "17 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/cochin-port-authority-puts-channel-deepening-plan-for-dp-world-run-ictt-on-hold/136822254",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-92360/136822254.cms"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "2026’s top supply chain executive hires",
-      "description": "Companies including Target, Nordstrom, Toyota and Hershey welcomed new logistics, procurement and operations leaders to manage their supply chain strategies.",
-      "source": "Supply Chain Dive",
-      "date": "17 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091",
-      "image": "https://imgproxy.divecdn.com/dOYO8ZgagKkgY7L6Y_EVtRH2TrzwuIRvUk6ng5q_VK4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BZGRsLUltYWdlX1RNTUtfSW52ZXN0bWVudC1SZWxlYXNlLTMuMjMuMjZfUkVTSVpFRC5qcGc=.webp"
     }
   ]
 }
