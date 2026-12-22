@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-22T20:53:18.675158+00:00",
+  "updated_at": "2026-12-22T21:46:57.070492+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Tighter Trucking Capacity Supports Rates",
+      "description": "November freight reports show modest demand gains, but shrinking capacity is strengthening carriers' pricing position as they head into 2027.",
+      "source": "Heavy Duty Trucking",
+      "date": "22 Dec 2026",
+      "url": "https://www.truckinginfo.com/news/tighter-trucking-capacity-supports-rates",
+      "image": "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/tonnage_dispatch_november26_d8qe7s.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
+      "description": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&I) insurance off from European ports and maritime services, significantly expanding its sanctions regime...",
+      "source": "gCaptain",
+      "date": "22 Dec 2026",
+      "url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
+      "description": "The cost of shipping oil on the largest tankers has stabilized at historically high levels after October's record peaks and will likely remain above pre-war levels in 2027 as attacks on ships continue around the Strait of Hormuz.",
+      "source": "gCaptain",
+      "date": "22 Dec 2026",
+      "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026",
+      "image": ""
+    },
     {
       "category": "Shipping",
       "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
@@ -605,30 +632,12 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
-      "description": "International Maritime Organization (IMO) Secretary-General Arsenio Dominguez has issued a renewed call for governments to take concrete action to protect merchant shipping after 15 vessels were attacked worldwide last week,...",
-      "source": "gCaptain",
-      "date": "21 Dec 2026",
-      "url": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week",
-      "image": ""
-    },
-    {
       "category": "Road",
       "title": "EPA’s truck emission rule fix favors engine makers, OOIDA says",
       "description": "Engine makers say EPA's final truck emission rule keeps costs down. OOIDA says small-business truckers are left holding the bag.",
       "source": "Land Line",
       "date": "21 Dec 2026",
       "url": "https://landline.media/epas-truck-emission-rule-fix-favors-engine-makers-ooida-says",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
-      "description": "A Lebanese judge on Monday issued the long-awaited indictment over the devastating 2020 Beirut port blast, Lebanese media reported, in a major step towards accountability over the explosion that killed more than 220 people, wounded thousands and left swathes o",
-      "source": "gCaptain",
-      "date": "21 Dec 2026",
-      "url": "https://gcaptain.com/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast",
       "image": ""
     },
     {
@@ -711,15 +720,6 @@
       "date": "21 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-tops-zonal-railways-in-scrap-sales-surpasses-annual-target/136919408",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-208512/136919408.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Mumbai’s Bhayandar railway station gets 2,500 sqm elevated deck",
-      "description": "The newly constructed deck, located above Platform No. 6, connects the second North FOB with the third FOB, providing commuters with an additional passage to move between different sections of the station.",
-      "source": "ET Infra · Railways",
-      "date": "21 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/mumbais-bhayandar-railway-station-gets-2500-sqm-elevated-deck/136917937",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-135418/136917937.cms"
     }
   ]
 }
