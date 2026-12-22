@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-22T22:24:21.594781+00:00",
+  "updated_at": "2026-12-22T23:16:20.247160+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+      "description": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
+      "source": "gCaptain",
+      "date": "22 Dec 2026",
+      "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july",
+      "image": ""
+    },
     {
       "category": "Road",
       "title": "Tighter Trucking Capacity Supports Rates",
@@ -8,7 +17,7 @@
       "source": "Heavy Duty Trucking",
       "date": "22 Dec 2026",
       "url": "https://www.truckinginfo.com/news/tighter-trucking-capacity-supports-rates",
-      "image": "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/tonnage_dispatch_november26_d8qe7s.jpg"
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/tonnage_dispatch_november26_d8qe7s.jpg"
     },
     {
       "category": "Shipping",
@@ -30,30 +39,12 @@
     },
     {
       "category": "Shipping",
-      "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
-      "description": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the ",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market",
-      "image": "https://splash247.com/wp-content/uploads/2023/11/City-Island-Stainless-Tankers.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel",
       "description": "Ocean Network Express named One Green in Shanghai, the first methanol dual-fuel ship in its owned fleet. The post ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel appeared first on FreightWaves .",
       "source": "FreightWaves",
       "date": "22 Dec 2026",
       "url": "https://www.freightwaves.com/news/one-eyes-net-zero-co2-with-first-13000-teu-methanol-ready-container-vessel",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/ONEGreenLaunch-copy.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Yang Ming’s dry bulk arm seals $32m coal shipping deal",
-      "description": "Taiwanese liner giant Yang Ming’s dry bulk subsidiary Kuang Ming Shipping has secured a NT$1.05bn ($31.9m) contract to transport coal from Colombia for state-owned utility Taiwan Power Company. The award, disclosed through Taiwan’s government procurement syste",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/yang-mings-dry-bulk-arm-seals-32m-coal-shipping-deal",
-      "image": "https://splash247.com/wp-content/uploads/2025/10/Kuang-Ming-Shipping.jpg"
     },
     {
       "category": "Shipping",
@@ -74,15 +65,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/fwtv-GBeJ9Os3ZU.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Allseas lands $260m pipelayer in Saipem merger fallout",
-      "description": "Swiss offshore contractor Allseas has emerged as the buyer of Subsea7’s Seven Borealis, striking a $260m deal for the heavy-lift and pipelay vessel earmarked for disposal under the Norwegian contractor’s merger with Italy’s Saipem. The transaction comes with a",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/allseas-lands-260m-pipelayer-in-saipem-merger-fallout",
-      "image": "https://splash247.com/wp-content/uploads/2021/07/Seven-Borealis-Subsea-7.jpg"
-    },
-    {
       "category": "Road",
       "title": "Truck tonnage rebounds 1.1% in November from October",
       "description": "U.S. for-hire truck tonnage rose 1.1% in November, recovering some of October’s decline. ATA said tonnage remains on pace for its strongest annual gain since 2022.",
@@ -101,15 +83,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/Screenshot-2026-12-22-at-1.27.36-PM.png?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Solstad wraps up $250m financing deal covering flagship CSV",
-      "description": "Norwegian offshore vessel owner Solstad Offshore has secured a $250m financing package covering the refinancing of existing debt and the acquisition of the large construction support vessel Normand Maximus. The Oslo-listed outfit has signed up for $230m in sen",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/solstad-wraps-up-250m-financing-deal-covering-flagship-csv",
-      "image": "https://splash247.com/wp-content/uploads/2022/09/Normand-Maximus.jpg"
-    },
-    {
       "category": "Road",
       "title": "Trucking bills see wins, setbacks as Congress adjourns",
       "description": "Many bills will have to be reintroduced next year in a very different political environment, with Democratic majorities in the House and Senate.",
@@ -117,42 +90,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.ttnews.com/articles/trucking-bills-119-congress",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Havila Shipping sells subsea vessel to tackle debt",
-      "description": "Norwegian offshore vessel owner Havila Shipping has sold one of its subsea vessels to a company controlled by its parent, Havila Holding, ahead of a bond repayment deadline later this month. The Oslo-listed company has offloaded the 2011-built Havila Subsea in",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/havila-shipping-sells-subsea-vessel-to-tackle-debt",
-      "image": "https://splash247.com/wp-content/uploads/2020/08/Reach-Havila-Subsea.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "Industry insiders warn this one factor could create ideal conditions for cargo thieves",
-      "description": "Cargo theft typically spikes around holidays, but this year could be particularly bad. This one factor could create a perfect storm for thieves.",
-      "source": "Land Line",
-      "date": "22 Dec 2026",
-      "url": "https://landline.media/industry-insiders-warn-this-one-factor-could-create-ideal-conditions-for-cargo-thieves",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Nam Cheong locks in up to 20 years of work for AHTS newbuild",
-      "description": "Malaysian offshore vessel owner and shipbuilder Nam Cheong has secured a build-and-charter deal worth up to $190m, marking its entry into the Papua New Guinea offshore market. The Singapore-listed company will build a 100-tonne bollard pull anchor handling tug",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/nam-cheong-locks-in-up-to-20-years-of-work-for-ahts-newbuild",
-      "image": "https://splash247.com/wp-content/uploads/2025/04/Nam-Cheong-AHTS.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "BW Offshore buys out Macquarie in Barossa FPSO deal",
-      "description": "Oslo-listed FPSO specialist BW Offshore has struck an $86.75m deal to buy out Macquarie’s interest in the floating production unit serving Santos’ Barossa gas development off northern Australia. The acquisition will lift BW Offshore’s stake in the company owni",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/bw-offshore-buys-out-macquarie-in-barossa-fpso-deal",
-      "image": "https://splash247.com/wp-content/uploads/2026/09/FPSO-BW-Offshore-BW-Opal.jpg"
     },
     {
       "category": "Shipping",
@@ -452,24 +389,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136944816.cms"
     },
     {
-      "category": "Shipping",
-      "title": "Pistiolis hands Chinese shipyard venture its first tanker order",
-      "description": "Greek shipowner Evangelos Pistiolis has returned to Guangzhou Shipyard International (GSI) for four MR product tankers, providing a newly established Chinese shipbuilding venture with its first tanker contract. Pistiolis’ privately held Central Group signed up",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/pistiolis-hands-chinese-shipyard-venture-its-first-tanker-order",
-      "image": "https://splash247.com/wp-content/uploads/2021/05/Guangzhou-Shipyard-International-GSI.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Great Eastern offloads ageing MR in tanker fleet reshuffle",
-      "description": "India’s Great Eastern Shipping has moved to offload one of its oldest product tankers, days after striking a deal to acquire a younger MR. The Mumbai-listed shipowner said in a filing it has struck a deal to sell the 2007-built Jag Pushpa to an unrelated third",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/great-eastern-offloads-ageing-mr-in-tanker-fleet-reshuffle",
-      "image": "https://splash247.com/wp-content/uploads/2024/02/Great-Eastern-Shipping-e1708333002877.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "EgyptAir Cargo connects Urumqi and Cairo with new cargo service",
       "description": "EgyptAir Cargo has launched a regular air cargo route connecting Urumqi in China with Cairo, marking its first scheduled service dedicated exclusively to cargo transportation between China and Egypt from the Chinese market. The service operates via Urumqi Tian",
@@ -588,15 +507,6 @@
     },
     {
       "category": "Shipping",
-      "title": "Court Upholds FMC Enforcement Powers in $18 Million Shipping Retaliation Case",
-      "description": "A U.S. federal appeals court has upheld a $17.6 million award against Maersk’s Hamburg Süd, rejecting a constitutional challenge to the Federal Maritime Commission’s authority to adjudicate complaints against ocean...",
-      "source": "gCaptain",
-      "date": "21 Dec 2026",
-      "url": "https://gcaptain.com/court-upholds-fmc-enforcement-powers-in-18-million-shipping-retaliation-case",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
       "title": "Port truckers face rail backlogs despite import decline",
       "description": "Descartes Systems Group reported in its monthly global shipping report that U.S. container import volume fell 10% from October’s all-time high.",
       "source": "Transport Topics",
@@ -620,24 +530,6 @@
       "source": "The Loadstar",
       "date": "21 Dec 2026",
       "url": "https://theloadstar.com/union-pacifics-transcontinental-railroad-is-being-picked-apart-before-it-exists",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "IMO Sets Course for Mandatory Autonomous Shipping Rules by 2032",
-      "description": "The International Maritime Organization (IMO) has taken another step toward establishing mandatory international safety regulations for autonomous and remotely operated commercial ships, with binding rules targeted to enter into force...",
-      "source": "gCaptain",
-      "date": "21 Dec 2026",
-      "url": "https://gcaptain.com/imo-sets-course-for-mandatory-autonomous-shipping-rules-by-2032",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "EPA’s truck emission rule fix favors engine makers, OOIDA says",
-      "description": "Engine makers say EPA's final truck emission rule keeps costs down. OOIDA says small-business truckers are left holding the bag.",
-      "source": "Land Line",
-      "date": "21 Dec 2026",
-      "url": "https://landline.media/epas-truck-emission-rule-fix-favors-engine-makers-ooida-says",
       "image": ""
     },
     {
@@ -720,6 +612,114 @@
       "date": "21 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-tops-zonal-railways-in-scrap-sales-surpasses-annual-target/136919408",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-208512/136919408.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Mumbai’s Bhayandar railway station gets 2,500 sqm elevated deck",
+      "description": "The newly constructed deck, located above Platform No. 6, connects the second North FOB with the third FOB, providing commuters with an additional passage to move between different sections of the station.",
+      "source": "ET Infra · Railways",
+      "date": "21 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/mumbais-bhayandar-railway-station-gets-2500-sqm-elevated-deck/136917937",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-135418/136917937.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "Etihad Cargo expands freighter fleet with A330-200P2F",
+      "description": "Etihad Cargo has expanded its dedicated freighter fleet with the addition of an Airbus A330-200P2F, bringing more capacity to regional and medium-haul markets within a six-to-seven-hour flying distance of Abu Dhabi. The aircraft operated its first Etihad Cargo",
+      "source": "Indian Transport & Logistics News",
+      "date": "21 Dec 2026",
+      "url": "https://www.itln.in/aviation/etihad-cargo-expands-freighter-fleet-with-a330-200p2f-12932664",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/21/etihad-cargo-a330f-edited-2026-12-21-14-28-26.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "ONGC to order 25 offshore vessels worth ₹7,000 crore from Indian shipyards",
+      "description": "With eight vessels at the tendering stage, ONGC is setting up an in-house shipbuilding team to reduce exposure to volatile charter rates and vessel shortages.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "21 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/ongc-to-order-25-offshore-vessels-worth-7000-crore-from-indian-shipyards/136913175",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-660294/136913175.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "APSEZ adds over 60 MMT capacity, expands global port network",
+      "description": "Adani Ports and Special Economic Zone (APSEZ) expanded its domestic and international operations during 2026, adding more than 60 million metric tonnes (MMT) of capacity, pursuing strategic acquisitions and strengthening its integrated logistics network. The c",
+      "source": "Indian Transport & Logistics News",
+      "date": "21 Dec 2026",
+      "url": "https://www.itln.in/shipping/apsez-adds-over-60-mmt-capacity-expands-global-port-network-12931835",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/21/1797674297092_picture-02-2026-12-21-10-24-12.jpeg"
+    },
+    {
+      "category": "Rail",
+      "title": "Madurai Junction railway station redevelopment to be completed by December 2027",
+      "description": "The redevelopment also includes three multi-level parking facilities, a subway connecting the railway premises with Periyar bus stand, a dedicated foot overbridge for parcel movement and two skywalks connecting the eastern-side parking facilities.",
+      "source": "ET Infra · Railways",
+      "date": "20 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/madurai-junction-railway-station-redevelopment-to-be-completed-by-december-2027/136895435",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-87152/136895435.cms"
+    },
+    {
+      "category": "Rail",
+      "title": "Central Railway cancels six trains on December 22 for Manmad-Hiswal signalling work",
+      "description": "The Bhusawal division will undertake non-interlocking work to introduce automatic block signalling on both lines and commission an electronic interlocking system at Panewadi.",
+      "source": "ET Infra · Railways",
+      "date": "20 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-cancels-six-trains-on-december-22-for-manmad-hiswal-signalling-work/136891840",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1979920/136891840.cms"
+    },
+    {
+      "category": "Road",
+      "title": "Trucking turns the corner in 2026",
+      "description": "As the year progressed, early signs of a market rebound grew into clear evidence that a long-awaited freight recovery was underway.",
+      "source": "Transport Topics",
+      "date": "19 Dec 2026",
+      "url": "https://www.ttnews.com/articles/trucking-year-review-2026",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Trucking fleets use AI to sharpen driver coaching",
+      "description": "Trucking fleets are using AI to expand driver coaching, identify unsafe behaviors and help safety managers focus on higher-risk drivers and events.",
+      "source": "Transport Topics",
+      "date": "19 Dec 2026",
+      "url": "https://www.ttnews.com/articles/fleet-ai-coaching-tools-2027",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "EPA finalizes emissions requirements for heavy-duty truck engines",
+      "description": "The long-awaited action provides carriers, OEMs with clarity that could generate an estimated $18 billion in savings for the trucking industry.",
+      "source": "Trucking Dive",
+      "date": "18 Dec 2026",
+      "url": "https://www.truckingdive.com/news/epa-finalizes-emissions-requirements-for-heavy-duty-truck-engines/886318",
+      "image": "https://imgproxy.divecdn.com/vsNuoJchDOxTKRdPdL1sWi8RkxzP7nmalWZDBh9e-a4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg1NzQxMzIyXzEuanBn.webp"
+    },
+    {
+      "category": "Rail",
+      "title": "Georgia Ports orders more cranes for Ocean Terminal",
+      "description": "Read the original report from the publisher.",
+      "source": "Progressive Railroading",
+      "date": "18 Dec 2026",
+      "url": "https://www.progressiverailroading.com/intermodal/news/Georgia-Ports-orders-more-cranes-for-Ocean-Terminal--78277",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "CONCOR starts domestic container movement from Nhava Sheva to Dadri",
+      "description": "Container Corporation of India (CONCOR), with support from Jawaharlal Nehru Port Authority (JNPA) and Customs, has commenced the transportation of domestic containers from Nhava Sheva to Dadri, marking an expansion of rail-based domestic cargo movement from th",
+      "source": "Indian Transport & Logistics News",
+      "date": "18 Dec 2026",
+      "url": "https://www.itln.in/railway/concor-starts-domestic-container-movement-from-nhava-sheva-to-dadri-12921552",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/jnpa-concor-2026-12-18-15-16-56.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "APEDA facilitates first export of Bengal's GI-tagged rice to USA",
+      "description": "The Agricultural and Processed Food Products Export Development Authority (APEDA) has facilitated the first-ever export of two traditional, GI-tagged rice varieties from West Bengal to the United States. The consignment comprises 5 metric tonnes (MT) of Tulaip",
+      "source": "Indian Transport & Logistics News",
+      "date": "18 Dec 2026",
+      "url": "https://www.itln.in/shipping/apeda-facilitates-first-export-of-bengals-gi-tagged-rice-to-usa-12921192",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/apeda-rice-variety-export-2026-12-18-13-45-06.jpg"
     }
   ]
 }
