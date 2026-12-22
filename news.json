@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-22T15:56:04.457849+00:00",
+  "updated_at": "2026-12-22T16:58:19.044576+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping",
+      "description": "A fresh wave of attacks on commercial shipping across the Middle East has seen seven vessels reported struck since Sunday, including an LNG tanker off the United Arab Emirates and...",
+      "source": "gCaptain",
+      "date": "22 Dec 2026",
+      "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Norway Boosts Shipbuilding Subsidies as Hydrogen and Ammonia Projects Face Rising Costs",
+      "description": "Norway is increasing financial support for hydrogen- and ammonia-powered ships as higher-than-anticipated costs threaten to slow the commercial adoption of zero-emission maritime technologies. Norwegian government funding agency Enova announced a...",
+      "source": "gCaptain",
+      "date": "22 Dec 2026",
+      "url": "https://gcaptain.com/norway-boosts-shipbuilding-subsidies-as-hydrogen-and-ammonia-projects-face-rising-costs",
+      "image": ""
+    },
     {
       "category": "Shipping",
       "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
@@ -9,6 +27,15 @@
       "date": "22 Dec 2026",
       "url": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445",
       "image": "https://imgproxy.divecdn.com/flrWD-JJ0CIjDIj1OaGPyO_xWW4faL_NlOFUPfKUL1Q/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYzODg5OTE0LmpwZw==.webp"
+    },
+    {
+      "category": "Road",
+      "title": "Truckload Spot Rates Hit Record $3.81 as Rejections Surge",
+      "description": "Spot rates rose to $3.81 a mile, their highest reading in the five-year PPI data series, while the rejection rate climbed to 16.47%—its highest since July—and accepted truckload volume dropped to the 7th percentile as the Christmas holiday shutdown begins. Thi",
+      "source": "FreightWaves",
+      "date": "22 Dec 2026",
+      "url": "https://www.freightwaves.com/news/truckload-spot-rates-hit-record-3-81-as-rejections-surge",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/10/13/SONAR-PPI-Header-1200x628-1.png?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -480,15 +507,6 @@
     },
     {
       "category": "Road",
-      "title": "Tender Rejections Hit 15.87%: 1 in 6 Loads Rejected",
-      "description": "Tender rejections just hit 15.87% — roughly 1 in 6 contracted loads are getting turned down as trucking heads into year-end. In this market update, we break down what’s moving in truckload: van, reefer and flatbed tender rejections, falling holiday volumes, an",
-      "source": "FreightWaves",
-      "date": "21 Dec 2026",
-      "url": "https://www.freightwaves.com/news/tender-rejections-hit-15-87-1-in-6-loads-rejected",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-Ol3655hEwgc.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
       "title": "Refrigerated truckload spot rates hit November record",
       "description": "DAT Freight &amp; Analytics reported that the average spot rate for refrigerated truckload freight rose to a record $3.64 per mile in November.",
       "source": "Transport Topics",
@@ -576,24 +594,6 @@
       "date": "21 Dec 2026",
       "url": "https://www.truckingdive.com/news/trucking-groups-voice-support-caveats-on-epa-emissions-final-rule/886405",
       "image": "https://imgproxy.divecdn.com/dhc06HKG_mjgOTrVxdKKGJb3g1_rgv4IOY2Jzz34Tp8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzQ2NjAyOTkxXzEuanBn.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "Three More Ships Attacked as Gulf Shipping Security Crisis Deepens",
-      "description": "Two tankers and a bulk carrier have been struck by unidentified projectiles in the Strait of Hormuz and Gulf of Oman since Sunday, according to a series of warnings issued...",
-      "source": "gCaptain",
-      "date": "21 Dec 2026",
-      "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "New Zealand Barge Grounding Exposes Gap in Oversight of Foreign-Flagged Ships",
-      "description": "New Zealand accident investigators are calling for stronger regulatory oversight of foreign-flagged vessels engaged in domestic coastal shipping after a self-propelled barge designed for sheltered Indonesian waterways ran aground on...",
-      "source": "gCaptain",
-      "date": "21 Dec 2026",
-      "url": "https://gcaptain.com/new-zealand-barge-grounding-exposes-gap-in-oversight-of-foreign-flagged-ships",
-      "image": ""
     },
     {
       "category": "Supply Chain",
