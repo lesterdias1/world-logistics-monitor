@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-22T08:58:01.231477+00:00",
+  "updated_at": "2026-12-22T09:56:41.827069+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Syria rebuilds aviation sector with investment and expansion",
+      "description": "Syria plans to add more than 20 international destinations in 2027 as it seeks to rebuild its aviation sector, supported by a proposed US$4bn redevelopment of Damascus International Airport and investment in Syrian Airlines’ fleet. The five-phase airport proje",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/syria-rebuilds-aviation-investment-expansion",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/syria-rebuilds-aviation-sector-with-investment-and-expansion.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Is the Middle Corridor Becoming a More Important Logistics Gateway?",
+      "description": "Container traffic on the Trans-Caspian International Transport Route reached 76,900 TEU in 2026, up 36 percent, as shippers increasingly consider alternatives to routes through Russia and Iran, while Kazakhstan’s Caspian ports recorded a 29 percent increase in",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/middle-corridor-important-logistics-gateway",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Route_website_2026-2-2b9f8176-1080x434.jpeg"
+    },
     {
       "category": "Aviation",
       "title": "Air India investigates alleged theft of aircraft components",
@@ -9,6 +27,15 @@
       "date": "22 Dec 2026",
       "url": "https://aircargoweek.com/air-india-alleged-theft-aircraft-components",
       "image": "https://aircargoweek.com/wp-content/uploads/2024/07/shutterstock_352369592-1080x720.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "BPCL to begin work in January on India's first LNG bunkering facility at Vizhinjam port",
+      "description": "The development follows an agreement between BPCL and Adani Vizhinjam Port Pvt Ltd to establish India’s first ship-to-ship (STS) liquefied natural gas (LNG) bunkering facility at the port.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "22 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/bpcl-to-begin-work-in-january-on-indias-first-lng-bunkering-facility-at-vizhinjam-port/136944816",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136944816.cms"
     },
     {
       "category": "Shipping",
@@ -542,15 +569,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/LODD-Autonomous-Delivery-Drone-1080x725.webp"
     },
     {
-      "category": "Aviation",
-      "title": "India International Cargo Show 2026 brings cargo and logistics industry to Mumbai",
-      "description": "Three days of business engagement, industry dialogue and cross-sector representation marked the conclusion of the sixth edition of the India International Cargo Show: IICS 2026, held from 2nd to 4th December at the Jio World Convention Centre, Mumbai. So what ",
-      "source": "Air Cargo Week",
-      "date": "21 Dec 2026",
-      "url": "https://aircargoweek.com/india-international-cargo-show-2026-brings-cargo-and-logistics-industry-to-mumbai",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/india-international-cargo-show-2026-brings-cargo-and-1080x720.jpg"
-    },
-    {
       "category": "Rail",
       "title": "Central railway tops zonal railways in scrap sales, surpasses annual target",
       "description": "Central Railway topped all railway zones in scrap sales, earning ₹456.23 crore by December 15. It had already exceeded its ₹445 crore annual target with more than three months left in the year.",
@@ -558,15 +576,6 @@
       "date": "21 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-tops-zonal-railways-in-scrap-sales-surpasses-annual-target/136919408",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-208512/136919408.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "Etihad Cargo adds Airbus A330-200P2F to fleet",
-      "description": "Etihad Cargo has welcomed an Airbus A330-200P2F to its dedicated freighter fleet. The new addition is stated to strengthen the carrier’s regional and medium-haul capabilities and provides greater flexibility to serve customer demand across key markets. The car",
-      "source": "Air Cargo Week",
-      "date": "21 Dec 2026",
-      "url": "https://aircargoweek.com/etihad-cargo-adds-airbus-a330-200p2f-to-fleet",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Etihad-Cargo-A330F-1080x720.jpg"
     },
     {
       "category": "Rail",
@@ -711,15 +720,6 @@
       "date": "18 Dec 2026",
       "url": "https://www.ttnews.com/articles/epa-final-nox-rule-2027",
       "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
-      "description": "Deanna Fell will now lead manufacturing, procurement, engineering, planning, transportation, distribution and logistics for the beauty company.",
-      "source": "Supply Chain Dive",
-      "date": "18 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192",
-      "image": "https://imgproxy.divecdn.com/5qqbHIrFzG_hW62NEjckgDdvFZlWZtjjBx-C6b-wIzQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Bc3NldC0xLUoyMDE1NDQ4LUdCLTA0OS1Hcm91cC5qcGc=.webp"
     }
   ]
 }
