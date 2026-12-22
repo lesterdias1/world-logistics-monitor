@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-22T06:28:58.880511+00:00",
+  "updated_at": "2026-12-22T07:49:58.260336+00:00",
   "articles": [
+    {
+      "category": "Rail",
+      "title": "Northern Railway seeks ATVM facilitators at 20 stations, including Ludhiana, to ease ticket queues",
+      "description": "The Ferozepur division of Northern Railway is inviting applications for ATVM facilitator contracts at 20 stations, including Ludhiana. Applications open December 21 and close January 19, 2027.",
+      "source": "ET Infra · Railways",
+      "date": "22 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-seeks-atvm-facilitators-at-20-stations-including-ludhiana-to-ease-ticket-queues/136942106",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-135532/136942106.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "My Freighter appoints Pacific Air International as South Korea GSA",
+      "description": "Uzbekistan-based cargo carrier My Freighter has appointed Pacific Air International as its General Sales Agent (GSA) in South Korea, as it seeks to develop cargo business in the market and strengthen connectivity with Central Asia and other destinations across",
+      "source": "The STAT Trade Times",
+      "date": "22 Dec 2026",
+      "url": "https://www.stattimes.com/latest-news/my-freighter-appoints-pacific-air-international-as-south-korea-gsa-12935818",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/h-upload/2026/10/16/102308-myfreighter04-1.webp"
+    },
     {
       "category": "Supply Chain",
       "title": "Powertrain 2035: What Will Drive the Future of Mobility?",
@@ -588,15 +606,6 @@
     },
     {
       "category": "Aviation",
-      "title": "Driving the Home Market: What India's Automotive Supply Chain Needs",
-      "description": "At Auto SCM Summit 2026, the panel discussion “DRIVING THE HOME MARKET: Accelerating India’s Domestic Automotive Market” brought together industry leaders to discuss supply chain collaboration, logistics efficiency, fleet productivity and disruption management",
-      "source": "The STAT Trade Times",
-      "date": "21 Dec 2026",
-      "url": "https://www.stattimes.com/videos/driving-the-home-market-what-indias-automotive-supply-chain-needs-12932006",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/kYZsEXqX5PE/maxresdefault-505342.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "APSEZ adds over 60 MMT capacity, expands global port network",
       "description": "Adani Ports and Special Economic Zone (APSEZ) expanded its domestic and international operations during 2026, adding more than 60 million metric tonnes (MMT) of capacity, pursuing strategic acquisitions and strengthening its integrated logistics network. The c",
       "source": "Indian Transport & Logistics News",
@@ -711,15 +720,6 @@
       "date": "18 Dec 2026",
       "url": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192",
       "image": "https://imgproxy.divecdn.com/5qqbHIrFzG_hW62NEjckgDdvFZlWZtjjBx-C6b-wIzQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Bc3NldC0xLUoyMDE1NDQ4LUdCLTA0OS1Hcm91cC5qcGc=.webp"
-    },
-    {
-      "category": "Rail",
-      "title": "Georgia Ports orders more cranes for Ocean Terminal",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "18 Dec 2026",
-      "url": "https://www.progressiverailroading.com/intermodal/news/Georgia-Ports-orders-more-cranes-for-Ocean-Terminal--78277",
-      "image": ""
     }
   ]
 }
