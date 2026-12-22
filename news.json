@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-22T16:58:19.044576+00:00",
+  "updated_at": "2026-12-22T17:51:47.622113+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Industry insiders warn this one factor could create ideal conditions for cargo thieves",
+      "description": "Cargo theft typically spikes around holidays, but this year could be particularly bad. This one factor could create a perfect storm for thieves.",
+      "source": "Land Line",
+      "date": "22 Dec 2026",
+      "url": "https://landline.media/industry-insiders-warn-this-one-factor-could-create-ideal-conditions-for-cargo-thieves",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Nam Cheong locks in up to 20 years of work for AHTS newbuild",
+      "description": "Malaysian offshore vessel owner and shipbuilder Nam Cheong has secured a build-and-charter deal worth up to $190m, marking its entry into the Papua New Guinea offshore market. The Singapore-listed company will build a 100-tonne bollard pull anchor handling tug",
+      "source": "Splash247",
+      "date": "22 Dec 2026",
+      "url": "https://splash247.com/nam-cheong-locks-in-up-to-20-years-of-work-for-ahts-newbuild",
+      "image": "https://splash247.com/wp-content/uploads/2025/04/Nam-Cheong-AHTS.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "BW Offshore buys out Macquarie in Barossa FPSO deal",
+      "description": "Oslo-listed FPSO specialist BW Offshore has struck an $86.75m deal to buy out Macquarie’s interest in the floating production unit serving Santos’ Barossa gas development off northern Australia. The acquisition will lift BW Offshore’s stake in the company owni",
+      "source": "Splash247",
+      "date": "22 Dec 2026",
+      "url": "https://splash247.com/bw-offshore-buys-out-macquarie-in-barossa-fpso-deal",
+      "image": "https://splash247.com/wp-content/uploads/2026/09/FPSO-BW-Offshore-BW-Opal.jpg"
+    },
     {
       "category": "Shipping",
       "title": "LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping",
@@ -561,24 +588,6 @@
     },
     {
       "category": "Shipping",
-      "title": "Vasileiadis upsizes boxship ambitions with Hengli deal",
-      "description": "Greek shipowner Vyron Vasileiadis is stepping up his push into container shipping with a fresh batch of larger feeders at China’s Hengli Shipbuilding. Shipbuilding sources have linked his OceanV Maritime to an order for two 3,200 teu boxships at the Dalian-bas",
-      "source": "Splash247",
-      "date": "21 Dec 2026",
-      "url": "https://splash247.com/vasileiadis-upsizes-boxship-ambitions-with-hengli-deal",
-      "image": "https://splash247.com/wp-content/uploads/2026/01/Hengli-Shipbuilding.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Great Eastern back in the market for MR tonnage",
-      "description": "India’s Great Eastern Shipping has returned to the secondhand tanker market, striking a deal for a 2013-built MR as it continues to expand its diversified fleet. The Mumbai-listed shipowner revealed in a stock exchange announcement that it had contracted to bu",
-      "source": "Splash247",
-      "date": "21 Dec 2026",
-      "url": "https://splash247.com/great-eastern-back-in-the-market-for-mr-tonnage",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
       "description": "A Lebanese judge on Monday issued the long-awaited indictment over the devastating 2020 Beirut port blast, Lebanese media reported, in a major step towards accountability over the explosion that killed more than 220 people, wounded thousands and left swathes o",
       "source": "gCaptain",
@@ -711,15 +720,6 @@
       "date": "20 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/madurai-junction-railway-station-redevelopment-to-be-completed-by-december-2027/136895435",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-87152/136895435.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Central Railway cancels six trains on December 22 for Manmad-Hiswal signalling work",
-      "description": "The Bhusawal division will undertake non-interlocking work to introduce automatic block signalling on both lines and commission an electronic interlocking system at Panewadi.",
-      "source": "ET Infra · Railways",
-      "date": "20 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-cancels-six-trains-on-december-22-for-manmad-hiswal-signalling-work/136891840",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-1979920/136891840.cms"
     }
   ]
 }
