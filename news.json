@@ -1,6 +1,105 @@
 {
-  "updated_at": "2026-12-22T11:52:33.813298+00:00",
+  "updated_at": "2026-12-22T13:06:46.629084+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "Concern grows that low water on the Rhine is making barges unviable",
+      "description": "Maersk has introduced a steep surcharge ladder that could see charges hit €1,400 for 40ft boxes travelling along the Rhine, warning that low water levels are rendering the river an increasingly unviable cargo route. In a tariff update issued yesterday, the Dan",
+      "source": "The Loadstar",
+      "date": "22 Dec 2026",
+      "url": "https://theloadstar.com/concern-grows-that-low-water-on-the-rhine-is-making-barges-unviable",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "IAG Cargo expands Australian network with daily Melbourne service",
+      "description": "IAG Cargo, the cargo division of International Airlines Group (IAG), has announced a new daily service between London Heathrow and Melbourne via Kuala Lumpur, launching on 10 January 2027. Complementing its existing daily service to Sydney via Singapore, the a",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/iag-cargo-expands-australian-network-with-daily-melbourne-service",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/IAG-Cargo-Livery-Plane-14-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Steven Polmans to exit Swissport as Global SVP Cargo at year-end",
+      "description": "Steven Polmans will leave Swissport on 31 December 2026, concluding his tenure as Global Senior Vice President Cargo at the aviation services company. Polmans confirmed the exit but did not comment further on his future career plans at this stage. Polmans join",
+      "source": "The STAT Trade Times",
+      "date": "22 Dec 2026",
+      "url": "https://www.stattimes.com/latest-news/steven-polmans-to-exit-swissport-as-global-svp-cargo-at-year-end-12937086",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/steven-polmans-2026-12-22-17-25-58.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "IndiGo Ventures invests in NuPlay AI",
+      "description": "IndiGo Ventures, the corporate venture capital arm of IndiGo has announced its investment in the enterprise agentic AI company NuPlay AI. IndiGo Ventures, the corporate venture capital arm of IndiGo has announced its investment in the enterprise agentic AI com",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/indigo-ventures-invests-in-nuplay-ai",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/02/Bengaluru-Airport-1080x608.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Air cargo’s AI gap",
+      "description": "AI-related goods accounted for 82.6 percent of cross-border trade by airfreight value in the first nine months of 2026, driving demand for freighters, airport automation and cargo capacity. AI adoption across airfreight remains uneven, with applications rangin",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/air-cargos-ai-gap-analysis",
+      "image": "https://aircargoweek.com/wp-content/uploads/2024/12/Page-10-shutterstock_2447483171-1080x540.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Peak season end sees volume retreat while rates inch higher",
+      "description": "Decline in chargeable weight from the previous week’s volume confirmed that the 2026 peak season had reached its high the week before. The latest figures from WorldACD Market Data show that overall chargeable weight dropped -2 percent, driven by declining volu",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/peak-season-end-sees-volume-retreat-while-rates-inch-higher",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Page-6-shutterstock_2187457231.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Freighter spending spree could squeeze out smaller forwarders",
+      "description": "Smaller freight forwarders could find themselves increasingly squeezed out of the main-deck market as the integrators and major forwarders race to secure dedicated freighter capacity, despite forecasts of a softer air cargo market next year. UPS, FedEx, and Uz",
+      "source": "The Loadstar",
+      "date": "22 Dec 2026",
+      "url": "https://theloadstar.com/freighter-spending-spree-could-squeeze-out-smaller-forwarders",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Central Asia’s air cargo expansion faces a test of commercial demand",
+      "description": "Air cargo volumes in Kazakhstan and Uzbekistan increased by 149 percent and 182 percent respectively between 2019 and 2024, according to IATA, while direct transit cargo grew to around 65 percent of the regional total, highlighting the need to develop stronger",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/central-asias-air-cargo-expansion-a-test-demand",
+      "image": "https://aircargoweek.com/wp-content/uploads/2025/10/shutterstock_1707075406-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "DHL Global Forwarding reports five key features of 2026’s commercial activities",
+      "description": "DHL Global Forwarding (DHLGF) have highlighted five key areas where it has homed in on to provide value for its customers over the rollercoaster year that has been 2026. For the first nine months of 2026 , DHL Global Forwarding generated €15,618 million in rev",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/dhl-global-forwarding-reports-five-key-features-of-2026s-commercial-activities",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/DHL-Global-Forwarding.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "China exporting cheaper goods to the US as more tariffs loom",
+      "description": "Washington’s introduction of new trade measures against Beijing has resulted in a substantive downward shift in the value of goods from China since April 2025, according to economist and logistics consultant Walter Kemmsies. Mr Kemmsies told The Loadstar the v",
+      "source": "The Loadstar",
+      "date": "22 Dec 2026",
+      "url": "https://theloadstar.com/china-exporting-cheaper-goods-to-the-us-as-more-tariffs-loom",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Human or AI agent? When to decide what the best fit approach is",
+      "description": "‘Cargo is a people business’ is a much-stated phrase in the air cargo industry. Yet this is an industry that struggles with a lack of personnel and at the same time one that is on the cusp of true digital transformation. As AI Agents become more developed and ",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/human-or-ai-agent-when-to-decide-what-the-best-fit-approach-is",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-09.38.31-1080x719.png"
+    },
     {
       "category": "Aviation",
       "title": "Freighting, painting and cargo connectivity – Teesside’s diverse 2026",
@@ -39,24 +138,6 @@
     },
     {
       "category": "Aviation",
-      "title": "Skyways secures four-year FAA authorisation for offshore autonomous flights",
-      "description": "US uncrewed aircraft manufacturer Skyways has secured a four-year FAA authorisation to operate beyond 12 nautical miles, opening the way to offshore logistics and infrastructure inspection trials with Shell, including simulated cargo deliveries. The partnershi",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/skyways-authorisation-offshore-autonomous-flights",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/870317fa324a89f7b2e906091051dff5f6aa5f10-2000x1000-1-1080x540.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Retaining experience and attracting talent",
-      "description": "More than 120 Air Charter Service employees have worked for the company for over a decade, including more than 20 with over 20 years’ service, reflecting its focus on staff retention, training and career development. Founder and Chairman Chris Leach attributes",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/retaining-experience-and-attracting-talent",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/retaining-experience-and-attracting-talent-1-1080x720.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "ATSG delivers second A321 freighter to Warsaw Cargo",
       "description": "Air Transport Services Group has delivered the second A321 converted freighter to Poland’s Warsaw Cargo, expanding its presence in the European air cargo market. Under a long-term lease, the aircraft joins the delivery of the operator’s first A321 freighter in",
       "source": "The STAT Trade Times",
@@ -72,33 +153,6 @@
       "date": "22 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/east-coast-railway-completes-fencing-along-746-km-of-tracks/136946902",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-119794/136946902.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "Syria rebuilds aviation sector with investment and expansion",
-      "description": "Syria plans to add more than 20 international destinations in 2027 as it seeks to rebuild its aviation sector, supported by a proposed US$4bn redevelopment of Damascus International Airport and investment in Syrian Airlines’ fleet. The five-phase airport proje",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/syria-rebuilds-aviation-investment-expansion",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/syria-rebuilds-aviation-sector-with-investment-and-expansion.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Is the Middle Corridor Becoming a More Important Logistics Gateway?",
-      "description": "Container traffic on the Trans-Caspian International Transport Route reached 76,900 TEU in 2026, up 36 percent, as shippers increasingly consider alternatives to routes through Russia and Iran, while Kazakhstan’s Caspian ports recorded a 29 percent increase in",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/middle-corridor-important-logistics-gateway",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Route_website_2026-2-2b9f8176-1080x434.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Air India investigates alleged theft of aircraft components",
-      "description": "Air India has filed a police complaint alleging that employees, contractors and external dealers stole aircraft components worth approximately Rs 2.5 crore (US$270,000) from its Delhi airport engineering stores, with parts reportedly offered to buyers in the M",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/air-india-alleged-theft-aircraft-components",
-      "image": "https://aircargoweek.com/wp-content/uploads/2024/07/shutterstock_352369592-1080x720.jpg"
     },
     {
       "category": "Shipping",
@@ -434,15 +488,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "Evri fraud investigation public first for Economic Crime and Corporate Transparency Act 2023",
-      "description": "The Serious Fraud Office (SFO) based in the United Kingdom (UK) has launched an investigation into individuals at courier company Evri over an alleged case of significant fraud. Announced last week, the case boils down to claims that individuals defrauded cour",
-      "source": "Air Cargo Week",
-      "date": "21 Dec 2026",
-      "url": "https://aircargoweek.com/evri-fraud-investigation-public-first-for-economic-crime-and-corporate-transparency-act-2023",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Parcels-Pexels-RF-1080x720.jpg"
-    },
-    {
       "category": "Road",
       "title": "Trucking groups voice support, caveats on EPA emissions final rule",
       "description": "The Owner-Operator Independent Drivers Association said the agency's action helps large fleets and OEMs but misses the mark for small business truckers.",
@@ -470,15 +515,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
-      "description": "All 23 crew members of a South Korean-flagged oil and chemical tanker were rescued by a passing merchant ship after an engine room fire forced them to abandon their vessel...",
-      "source": "gCaptain",
-      "date": "21 Dec 2026",
-      "url": "https://gcaptain.com/all-23-crew-rescued-from-burning-tanker-in-indian-ocean",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "UNFI brings full-case automation online at Illinois site",
       "description": "The grocery distributor has also finished implementing a warehouse management system at 11 facilities, President and COO Giorgio “Matteo” Tarditi said.",
@@ -486,15 +522,6 @@
       "date": "21 Dec 2026",
       "url": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361",
       "image": "https://imgproxy.divecdn.com/t40JXdLhJ_7gJOe3w8Cy7CZ31kNfN6G1TdxBadE_m-o/g:nowe:170:131/c:2953:1668/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9VTkZJX3RyYWN0b3ItdHJhaWxlci5qcGc=.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "New EU Deforestation Regulations on goods less than 10 days away",
-      "description": "The new EU Deforestation requirements, which become applicable from 30 December 2026, affect large and medium-sized businesses placing certain products on the EU market or exporting them from the EU. This is less than 10 days away, and the Rhenus Group are amo",
-      "source": "Air Cargo Week",
-      "date": "21 Dec 2026",
-      "url": "https://aircargoweek.com/new-eu-deforestation-regulations-on-goods-less-than-10-days-away",
-      "image": "https://aircargoweek.com/wp-content/uploads/2024/02/LATAM-Cargo-Avion-1-1.jpg"
     },
     {
       "category": "Supply Chain",
@@ -512,15 +539,6 @@
       "source": "Railway Track & Structures",
       "date": "21 Dec 2026",
       "url": "https://www.rtands.com/track-construction/government-of-canada-invests-c74-5mm-for-corridorlink-project",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "China’s ‘Liaoning’ Carrier Returns After Record Two-month Combat Training Mission",
-      "description": "China's Liaoning aircraft carrier completed a record stretch of more than two months of far-sea combat training and returned to its home port in ?Qingdao, in eastern China, on Monday, the Chinese Navy said.",
-      "source": "gCaptain",
-      "date": "21 Dec 2026",
-      "url": "https://gcaptain.com/chinas-liaoning-carrier-returns-after-record-two-month-combat-training-mission",
       "image": ""
     },
     {
@@ -569,24 +587,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Cosco to boost its car-carrier fleet to meet China car export boom",
-      "description": "Cosco Shipping Specialised Carriers has ordered nine 11,000 ceu car-carriers, part of a planned 20-vessel order involving BYD and SAIC Anji Logistics. The Cosco group’s shipping arm said Guangzhou Shipyard International (GSI) would build six of the ships, the ",
-      "source": "The Loadstar",
-      "date": "21 Dec 2026",
-      "url": "https://theloadstar.com/cosco-to-boost-its-car-carrier-fleet-to-meet-china-car-export-boom",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Cargo theft alert to shippers over double-whammy holiday weekends",
-      "description": "US shippers are being warned of a heightened risk of cargo theft over the festive period, with two consecutive long holiday weekends giving criminals an extended window of opportunity. Supply chain security specialist Overhaul has urged shippers to check recei",
-      "source": "The Loadstar",
-      "date": "21 Dec 2026",
-      "url": "https://theloadstar.com/cargo-theft-alert-to-shippers-over-double-whammy-holiday-weekends",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "Emirates SkyCargo and Dubai Humanitarian renew partnership",
       "description": "Emirates SkyCargo and Dubai Humanitarian have renewed their strategic partnership to strengthen humanitarian logistics, crisis response and the transportation of relief supplies during global emergencies. The two organisations have renewed their Memorandum of ",
@@ -612,15 +612,6 @@
       "date": "21 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/mumbais-bhayandar-railway-station-gets-2500-sqm-elevated-deck/136917937",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-135418/136917937.cms"
-    },
-    {
-      "category": "Road",
-      "title": "Royal Jordanian Cargo, ECS Group expand US cargo business",
-      "description": "Royal Jordanian Cargo and global general sales and service agent (GSSA) ECS Group have reported commercial growth in the United States in 2026, supported by new customer acquisitions, stronger station performance and expanded road-feeder connections. The renew",
-      "source": "The STAT Trade Times",
-      "date": "21 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/royal-jordanian-cargo-ecs-group-expand-us-cargo-business-12932749",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/21/royal-jordanian-2026-12-21-16-28-19.jpeg"
     },
     {
       "category": "Aviation",
@@ -720,6 +711,15 @@
       "date": "18 Dec 2026",
       "url": "https://www.truckingdive.com/news/epa-finalizes-emissions-requirements-for-heavy-duty-truck-engines/886318",
       "image": "https://imgproxy.divecdn.com/vsNuoJchDOxTKRdPdL1sWi8RkxzP7nmalWZDBh9e-a4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg1NzQxMzIyXzEuanBn.webp"
+    },
+    {
+      "category": "Road",
+      "title": "EPA finalizes heavy-duty truck NOx emissions rule",
+      "description": "The final rule spells out the nonconformance penalties manufacturers must pay for selling engines that exceed the tighter NOx standard.",
+      "source": "Transport Topics",
+      "date": "18 Dec 2026",
+      "url": "https://www.ttnews.com/articles/epa-final-nox-rule-2027",
+      "image": ""
     }
   ]
 }
