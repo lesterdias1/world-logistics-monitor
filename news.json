@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-22T14:58:53.904808+00:00",
+  "updated_at": "2026-12-22T15:56:04.457849+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
+      "description": "The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved.",
+      "source": "Supply Chain Dive",
+      "date": "22 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445",
+      "image": "https://imgproxy.divecdn.com/flrWD-JJ0CIjDIj1OaGPyO_xWW4faL_NlOFUPfKUL1Q/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYzODg5OTE0LmpwZw==.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "Port of Los Angeles: Cargo momentum expected through February",
+      "description": "Importers have already locked in factory time and vessel capacity ahead of Lunar New Year closures, Executive Director Gene Seroka said.",
+      "source": "Supply Chain Dive",
+      "date": "22 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/port-of-los-angeles-cargo-momentum-expected-through-february/886475",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "The Year In Freight, Told Through The Stories You Couldn’t Stop Reading",
+      "description": "If you want to understand what actually happened in freight in 2026, the rate charts will not tell you, because the numbers that moved markets were not the ones that moved readers, and across twelve months the stories our audience spent the most time with were",
+      "source": "FreightWaves",
+      "date": "22 Dec 2026",
+      "url": "https://www.freightwaves.com/news/the-year-in-freight-told-through-the-stories-you-couldnt-stop-reading",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/04/29/Wasson-Bot-Auto-Houston-Truck-scaled.jpeg?w=300&h=300&crop=1"
+    },
     {
       "category": "Shipping",
       "title": "Allcargo Logistics starts Kalamboli mini hub, explores new facility in Vasai",
@@ -9,6 +36,24 @@
       "date": "22 Dec 2026",
       "url": "https://www.itln.in/logistics/allcargo-logistics-starts-kalamboli-mini-hub-explores-new-facility-in-vasai-12937566",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/22/cms005-2026-12-22-20-03-16.jpeg"
+    },
+    {
+      "category": "Road",
+      "title": "Highway Hustlin’ Christmas Party Brings More Than 250 Trucking Professionals Together in Villa Rica",
+      "description": "More than 250 truck drivers, dispatchers, owner-operators, fleet owners and transportation entrepreneurs gathered at Peach State Truck Centers in Villa Rica, Georgia, on Saturday, December 12, for the 2026 Highway Hustlin’ Christmas Party, an evening built by ",
+      "source": "FreightWaves",
+      "date": "22 Dec 2026",
+      "url": "https://www.freightwaves.com/news/highway-hustlin-christmas-party-brings-more-than-250-trucking-professionals-together-in-villa-rica",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/WBS_1147.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "FRA finalizes crew rule targeting Mexico border rail delays, cargo theft",
+      "description": "A new U.S. crew rule aims to ease rail congestion and cargo thefts at the border with Mexico. The post FRA finalizes crew rule targeting Mexico border rail delays, cargo theft appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "22 Dec 2026",
+      "url": "https://www.freightwaves.com/news/fra-finalizes-crew-rule-targeting-mexico-border-rail-delays-cargo-theft",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/01/29/TRN_Ottensmeyer_bridge_cropped_processed_by_imagy.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Road",
@@ -27,6 +72,15 @@
       "date": "22 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/national-air-cargo-opens-second-office-in-malaysia-12937531",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/assets_ms2057197_000001_26-146-senior-office-staff-2026-12-22-19-41-17.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "DHL Supply Chain ramps up robot use during peak season",
+      "description": "The contract logistics provider has kept holiday hiring consistent the past few years by having robots shoulder more of the workload.",
+      "source": "Supply Chain Dive",
+      "date": "22 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470",
+      "image": ""
     },
     {
       "category": "Aviation",
@@ -434,24 +488,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-Ol3655hEwgc.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Supply Chain",
-      "title": "Freight Market Alert: Rejection Rates Surge",
-      "description": "Tender rejection rates are climbing toward an 18-19% holiday peak, signaling a major shift in carrier capacity and spot market pricing. Watch the full FreightWaves Today breakdown to see what SONAR data reveals about shipper urgency, volume trends, and what to",
-      "source": "FreightWaves",
-      "date": "21 Dec 2026",
-      "url": "https://www.freightwaves.com/news/freight-market-alert-rejection-rates-surge",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-USfl4auAFKc.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Logistics AI Jobs: What Actually Changes First?",
-      "description": "Logistics AI is already changing freight audit, bill pay and empty-mile planning—and one team found 600 use cases from 200 employees. Odyssey Logistics CIO & Chief Digital Officer Maneet Singh breaks down where AI can actually remove routine work, why he says ",
-      "source": "FreightWaves",
-      "date": "21 Dec 2026",
-      "url": "https://www.freightwaves.com/news/logistics-ai-jobs-what-actually-changes-first",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-TNG7azZI9nA.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Road",
       "title": "Refrigerated truckload spot rates hit November record",
       "description": "DAT Freight &amp; Analytics reported that the average spot rate for refrigerated truckload freight rose to a record $3.64 per mile in November.",
@@ -524,15 +560,6 @@
       "image": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping.jpg"
     },
     {
-      "category": "Road",
-      "title": "Bank seeks to foreclose on R&R trucking CEO’s $8.5M Florida estate",
-      "description": "R&R Family of Companies’ Richard “Rich” Francis is asking court officials for additional time as a bank pursues foreclosure of his Florida mansion. The post Bank seeks to foreclose on R&R trucking CEO’s $8.5M Florida estate appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "21 Dec 2026",
-      "url": "https://www.freightwaves.com/news/bank-seeks-to-foreclose-on-rr-trucking-ceos-8-5m-florida-estate",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/21RR_Francis_Huntington_DEC2026.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Shipping",
       "title": "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
       "description": "A Lebanese judge on Monday issued the long-awaited indictment over the devastating 2020 Beirut port blast, Lebanese media reported, in a major step towards accountability over the explosion that killed more than 220 people, wounded thousands and left swathes o",
@@ -576,6 +603,15 @@
       "date": "21 Dec 2026",
       "url": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361",
       "image": "https://imgproxy.divecdn.com/t40JXdLhJ_7gJOe3w8Cy7CZ31kNfN6G1TdxBadE_m-o/g:nowe:170:131/c:2953:1668/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9VTkZJX3RyYWN0b3ItdHJhaWxlci5qcGc=.webp"
+    },
+    {
+      "category": "Road",
+      "title": "Campbell’s freight costs pushed higher by truck driver shortage",
+      "description": "The food maker’s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.",
+      "source": "Trucking Dive",
+      "date": "21 Dec 2026",
+      "url": "https://www.truckingdive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886346",
+      "image": "https://imgproxy.divecdn.com/wQanLxJf45rwePLDQm_K6me04LViH39jg7NzYAbaknQ/g:nowe:0:251/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4MzA5NTIzX1VDRVJmZjMuanBn.webp"
     },
     {
       "category": "Supply Chain",
@@ -684,42 +720,6 @@
       "date": "20 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-cancels-six-trains-on-december-22-for-manmad-hiswal-signalling-work/136891840",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-1979920/136891840.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "Airfreight technology emerges as a strategic driver of growth",
-      "description": "Digital platforms, e-commerce and artificial intelligence are reshaping air cargo economics, helping carriers unlock capacity, develop new revenue streams and compete in fast-growing markets. Airfreight technology is increasingly moving beyond […]",
-      "source": "Cargo Newswire",
-      "date": "20 Dec 2026",
-      "url": "https://cargonewswire.com/airfreight-technology-emerges-as-a-strategic-driver-of-growth",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Logistics UK Urges Government to Put Supply Chains at the Heart of Its 10-Year Growth Plan",
-      "description": "Logistics UK has called on the British Government to place efficient and resilient supply chains at the centre of its economic growth strategy, following the publication of Prime Minister Andy […]",
-      "source": "Cargo Newswire",
-      "date": "20 Dec 2026",
-      "url": "https://cargonewswire.com/logistics-uk-urges-government-to-put-supply-chains-at-the-heart-of-its-10-year-growth-plan",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Trucking turns the corner in 2026",
-      "description": "As the year progressed, early signs of a market rebound grew into clear evidence that a long-awaited freight recovery was underway.",
-      "source": "Transport Topics",
-      "date": "19 Dec 2026",
-      "url": "https://www.ttnews.com/articles/trucking-year-review-2026",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Trucking fleets use AI to sharpen driver coaching",
-      "description": "Trucking fleets are using AI to expand driver coaching, identify unsafe behaviors and help safety managers focus on higher-risk drivers and events.",
-      "source": "Transport Topics",
-      "date": "19 Dec 2026",
-      "url": "https://www.ttnews.com/articles/fleet-ai-coaching-tools-2027",
-      "image": ""
     }
   ]
 }
