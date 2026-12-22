@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-22T07:49:58.260336+00:00",
+  "updated_at": "2026-12-22T08:58:01.231477+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Air India investigates alleged theft of aircraft components",
+      "description": "Air India has filed a police complaint alleging that employees, contractors and external dealers stole aircraft components worth approximately Rs 2.5 crore (US$270,000) from its Delhi airport engineering stores, with parts reportedly offered to buyers in the M",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/air-india-alleged-theft-aircraft-components",
+      "image": "https://aircargoweek.com/wp-content/uploads/2024/07/shutterstock_352369592-1080x720.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Pistiolis hands Chinese shipyard venture its first tanker order",
+      "description": "Greek shipowner Evangelos Pistiolis has returned to Guangzhou Shipyard International (GSI) for four MR product tankers, providing a newly established Chinese shipbuilding venture with its first tanker contract. Pistiolis’ privately held Central Group signed up",
+      "source": "Splash247",
+      "date": "22 Dec 2026",
+      "url": "https://splash247.com/pistiolis-hands-chinese-shipyard-venture-its-first-tanker-order",
+      "image": "https://splash247.com/wp-content/uploads/2021/05/Guangzhou-Shipyard-International-GSI.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Great Eastern offloads ageing MR in tanker fleet reshuffle",
+      "description": "India’s Great Eastern Shipping has moved to offload one of its oldest product tankers, days after striking a deal to acquire a younger MR. The Mumbai-listed shipowner said in a filing it has struck a deal to sell the 2007-built Jag Pushpa to an unrelated third",
+      "source": "Splash247",
+      "date": "22 Dec 2026",
+      "url": "https://splash247.com/great-eastern-offloads-ageing-mr-in-tanker-fleet-reshuffle",
+      "image": "https://splash247.com/wp-content/uploads/2024/02/Great-Eastern-Shipping-e1708333002877.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "DOF lands major North Sea decommissioning deal with TAQA",
+      "description": "Norwegian offshore vessel owner and subsea contractor DOF has landed one of the largest decommissioning contracts in its history, securing work across several UK North Sea fields through 2033. The Oslo-listed company’s UK subsea arm has been tapped by Abu Dhab",
+      "source": "Splash247",
+      "date": "22 Dec 2026",
+      "url": "https://splash247.com/dof-lands-major-north-sea-decommissioning-deal-with-taqa",
+      "image": "https://splash247.com/wp-content/uploads/2023/07/Cormorant-Alpha-TAQA.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "EgyptAir Cargo connects Urumqi and Cairo with new cargo service",
+      "description": "EgyptAir Cargo has launched a regular air cargo route connecting Urumqi in China with Cairo, marking its first scheduled service dedicated exclusively to cargo transportation between China and Egypt from the Chinese market. The service operates via Urumqi Tian",
+      "source": "The STAT Trade Times",
+      "date": "22 Dec 2026",
+      "url": "https://www.stattimes.com/latest-news/egyptair-cargo-connects-urumqi-and-cairo-with-new-cargo-service-12936216",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/egyptair-cargo-china-2026-12-22-13-26-09.jpeg"
+    },
     {
       "category": "Rail",
       "title": "Northern Railway seeks ATVM facilitators at 20 stations, including Ludhiana, to ease ticket queues",
@@ -272,24 +317,6 @@
       "image": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "Chinese shipping newcomer books ultramax pair",
-      "description": "Emerging Chinese shipowner Hainan Zhonglin Shipping has emerged behind an order for two ultramax bulk carriers at Jiangsu-based Yizheng Yangzi Marine. No price or delivery dates 64,500 dwt vessels have been disclosed. The deal marks a further investment in new",
-      "source": "Splash247",
-      "date": "21 Dec 2026",
-      "url": "https://splash247.com/chinese-shipping-newcomer-books-ultramax-pair",
-      "image": "https://splash247.com/wp-content/uploads/2015/03/Bulker_at_sunset-e1620797827712.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Norway bankrolls hydrogen and ammonia-powered sextet",
-      "description": "Norway has committed a record NOK1.35bn ($135m) in funding to three shipowners pursuing the construction of six hydrogen- and ammonia-powered cargo vessels. State-backed funding agency Enova has awarded grants to Veer Norway, Romy Shipping and Færder Tankers N",
-      "source": "Splash247",
-      "date": "21 Dec 2026",
-      "url": "https://splash247.com/norway-bankrolls-hydrogen-and-ammonia-powered-sextet",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Veer-Zero_Emission_Bulk_Carriers.jpg"
-    },
-    {
       "category": "Road",
       "title": "Bank seeks to foreclose on R&R trucking CEO’s $8.5M Florida estate",
       "description": "R&R Family of Companies’ Richard “Rich” Francis is asking court officials for additional time as a bank pursues foreclosure of his Florida mansion. The post Bank seeks to foreclose on R&R trucking CEO’s $8.5M Florida estate appeared first on FreightWaves .",
@@ -551,15 +578,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-135418/136917937.cms"
     },
     {
-      "category": "Aviation",
-      "title": "Royal Jordanian Cargo increases US market presence in 2026",
-      "description": "Royal Jordanian Cargo has stated that it has achieved an increased market presence in the United States (US) market working alongside GSSA ECS Group. The renewed partnership between Royal Jordanian Cargo and GSSA ECS Group is delivering measurable commercial r",
-      "source": "Air Cargo Week",
-      "date": "21 Dec 2026",
-      "url": "https://aircargoweek.com/royal-jordanian-cargo-increases-us-market-presence-in-2026",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Royal-Jordanian-Cargo-and-ECS-Goup-partnership-delivers-rapid-results-1080x417.webp"
-    },
-    {
       "category": "Road",
       "title": "Royal Jordanian Cargo, ECS Group expand US cargo business",
       "description": "Royal Jordanian Cargo and global general sales and service agent (GSSA) ECS Group have reported commercial growth in the United States in 2026, supported by new customer acquisitions, stronger station performance and expanded road-feeder connections. The renew",
@@ -596,15 +614,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-660294/136913175.cms"
     },
     {
-      "category": "Supply Chain",
-      "title": "How Allcargo Logistics is Transforming Automotive Supply Chains",
-      "description": "At the AUTO SCM Summit 2026, Karan Vir Puri, Vice President, Sales & Marketing, Allcargo Logistics presents the company's capabilities in automotive supply chain management, warehousing, transportation and technology-led logistics solutions. In this presentati",
-      "source": "The STAT Trade Times",
-      "date": "21 Dec 2026",
-      "url": "https://www.stattimes.com/videos/how-allcargo-logistics-is-transforming-automotive-supply-chains-12932050",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/UAIxob3uoFw/maxresdefault-467454.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "APSEZ adds over 60 MMT capacity, expands global port network",
       "description": "Adani Ports and Special Economic Zone (APSEZ) expanded its domestic and international operations during 2026, adding more than 60 million metric tonnes (MMT) of capacity, pursuing strategic acquisitions and strengthening its integrated logistics network. The c",
@@ -612,15 +621,6 @@
       "date": "21 Dec 2026",
       "url": "https://www.itln.in/shipping/apsez-adds-over-60-mmt-capacity-expands-global-port-network-12931835",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/21/1797674297092_picture-02-2026-12-21-10-24-12.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "COSCO moves to pool multipurpose fleets",
-      "description": "China’s COSCO Shipping Group is moving to consolidate the commercial operations of its multipurpose fleets through a new shipping pool that could eventually bring third-party owners into the fold. Shanghai-listed COSCO Shipping Specialized Carriers has secured",
-      "source": "Splash247",
-      "date": "20 Dec 2026",
-      "url": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets",
-      "image": "https://splash247.com/wp-content/uploads/2025/06/COSCO-Shipping-Specialized-Carriers.jpg"
     },
     {
       "category": "Rail",
