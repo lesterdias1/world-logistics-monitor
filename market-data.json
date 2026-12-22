@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:30:15.548963+00:00",
+  "updated_at": "2026-12-22T06:29:04.521668+00:00",
   "provider": "LinerIndex",
   "disclaimer": "Derived third-party indicators, not live freight quotes. Missing or unavailable data is not estimated.",
   "datasets": [
@@ -11,7 +11,7 @@
       "source": "LinerIndex",
       "status": "available",
       "http_status": 200,
-      "checked_at": "2026-12-22T05:30:11.884361+00:00",
+      "checked_at": "2026-12-22T06:29:00.210412+00:00",
       "data": {
         "geo": "USA",
         "base_year": 2019,
@@ -17879,7 +17879,7 @@
       "source": "Freightos Baltic Index via LinerIndex",
       "status": "available",
       "http_status": 200,
-      "checked_at": "2026-12-22T05:30:12.276319+00:00",
+      "checked_at": "2026-12-22T06:29:00.838059+00:00",
       "data": {
         "count": 13,
         "threshold_pct": 10.0,
@@ -17888,117 +17888,117 @@
           {
             "lane": "FBX21",
             "name": "North Europe -> North America East Coast",
-            "latest_date": "2026-12-21",
+            "latest_date": "2026-12-22",
             "latest_usd": 910.0,
-            "base_date": "2026-12-15",
+            "base_date": "2026-12-16",
             "base_usd": 998.0,
             "pct_change": -8.8
           },
           {
             "lane": "FBX02",
             "name": "North America West Coast -> China/East Asia",
-            "latest_date": "2026-12-21",
+            "latest_date": "2026-12-22",
             "latest_usd": 341.0,
-            "base_date": "2026-12-15",
+            "base_date": "2026-12-16",
             "base_usd": 315.0,
             "pct_change": 8.3
           },
           {
             "lane": "FBX22",
             "name": "North America East Coast -> North Europe",
-            "latest_date": "2026-12-21",
+            "latest_date": "2026-12-22",
             "latest_usd": 2707.0,
-            "base_date": "2026-12-15",
+            "base_date": "2026-12-16",
             "base_usd": 2549.0,
             "pct_change": 6.2
           },
           {
             "lane": "FBX04",
             "name": "North America East Coast -> China/East Asia",
-            "latest_date": "2026-12-21",
+            "latest_date": "2026-12-22",
             "latest_usd": 495.0,
-            "base_date": "2026-12-15",
+            "base_date": "2026-12-16",
             "base_usd": 516.0,
             "pct_change": -4.1
           },
           {
             "lane": "FBX13",
             "name": "China/East Asia -> Mediterranean",
-            "latest_date": "2026-12-21",
+            "latest_date": "2026-12-22",
             "latest_usd": 7311.0,
-            "base_date": "2026-12-15",
+            "base_date": "2026-12-16",
             "base_usd": 7030.0,
             "pct_change": 4.0
           },
           {
             "lane": "FBX14",
             "name": "Mediterranean -> China/East Asia",
-            "latest_date": "2026-12-21",
+            "latest_date": "2026-12-22",
             "latest_usd": 433.0,
-            "base_date": "2026-12-15",
+            "base_date": "2026-12-16",
             "base_usd": 417.0,
             "pct_change": 3.8
           },
           {
             "lane": "FBX26",
             "name": "Europe -> South America West Coast",
-            "latest_date": "2026-12-21",
+            "latest_date": "2026-12-22",
             "latest_usd": 2215.0,
-            "base_date": "2026-12-15",
+            "base_date": "2026-12-16",
             "base_usd": 2298.0,
             "pct_change": -3.6
           },
           {
             "lane": "FBX03",
             "name": "China/East Asia -> North America East Coast",
-            "latest_date": "2026-12-21",
+            "latest_date": "2026-12-22",
             "latest_usd": 8616.0,
-            "base_date": "2026-12-15",
+            "base_date": "2026-12-16",
             "base_usd": 8341.0,
             "pct_change": 3.3
           },
           {
             "lane": "FBX01",
             "name": "China/East Asia -> North America West Coast",
-            "latest_date": "2026-12-21",
+            "latest_date": "2026-12-22",
             "latest_usd": 6811.0,
-            "base_date": "2026-12-15",
+            "base_date": "2026-12-16",
             "base_usd": 6624.0,
             "pct_change": 2.8
           },
           {
             "lane": "FBX",
             "name": "FBX",
-            "latest_date": "2026-12-21",
+            "latest_date": "2026-12-22",
             "latest_usd": 3584.0,
-            "base_date": "2026-12-15",
+            "base_date": "2026-12-16",
             "base_usd": 3491.0,
             "pct_change": 2.7
           },
           {
             "lane": "FBX12",
             "name": "North Europe -> China/East Asia",
-            "latest_date": "2026-12-21",
+            "latest_date": "2026-12-22",
             "latest_usd": 469.0,
-            "base_date": "2026-12-15",
+            "base_date": "2026-12-16",
             "base_usd": 462.0,
             "pct_change": 1.5
           },
           {
             "lane": "FBX11",
             "name": "China/East Asia -> North Europe",
-            "latest_date": "2026-12-21",
+            "latest_date": "2026-12-22",
             "latest_usd": 4497.0,
-            "base_date": "2026-12-15",
+            "base_date": "2026-12-16",
             "base_usd": 4450.0,
             "pct_change": 1.1
           },
           {
             "lane": "FBX24",
             "name": "Europe -> South America East Coast",
-            "latest_date": "2026-12-21",
+            "latest_date": "2026-12-22",
             "latest_usd": 1178.0,
-            "base_date": "2026-12-15",
+            "base_date": "2026-12-16",
             "base_usd": 1179.0,
             "pct_change": -0.1
           }
@@ -18020,7 +18020,7 @@
       "source": "LinerIndex / Freightos",
       "status": "available",
       "http_status": 200,
-      "checked_at": "2026-12-22T05:30:12.636277+00:00",
+      "checked_at": "2026-12-22T06:29:01.405621+00:00",
       "data": {
         "count": 12,
         "data": [
@@ -18029,9 +18029,9 @@
             "fbx_name": "China/East Asia -> North America East Coast",
             "rate_usd": 8616.0,
             "rate_change": "+3.3%",
-            "rate_date": "2026-12-21",
-            "n_transits_ais": 27,
-            "avg_transit_time_h": 1287.54,
+            "rate_date": "2026-12-22",
+            "n_transits_ais": 28,
+            "avg_transit_time_h": 1282.73,
             "on_time_pct": null,
             "reliability_status": "under_review"
           },
@@ -18040,9 +18040,9 @@
             "fbx_name": "China/East Asia -> Mediterranean",
             "rate_usd": 7311.0,
             "rate_change": "+4%",
-            "rate_date": "2026-12-21",
-            "n_transits_ais": 148,
-            "avg_transit_time_h": 817.65,
+            "rate_date": "2026-12-22",
+            "n_transits_ais": 150,
+            "avg_transit_time_h": 821.09,
             "on_time_pct": null,
             "reliability_status": "under_review"
           },
@@ -18051,9 +18051,9 @@
             "fbx_name": "China/East Asia -> North America West Coast",
             "rate_usd": 6811.0,
             "rate_change": "+2.82%",
-            "rate_date": "2026-12-21",
-            "n_transits_ais": 109,
-            "avg_transit_time_h": 858.89,
+            "rate_date": "2026-12-22",
+            "n_transits_ais": 110,
+            "avg_transit_time_h": 858.73,
             "on_time_pct": null,
             "reliability_status": "under_review"
           },
@@ -18062,9 +18062,9 @@
             "fbx_name": "China/East Asia -> North Europe",
             "rate_usd": 4497.0,
             "rate_change": "+1.05%",
-            "rate_date": "2026-12-21",
-            "n_transits_ais": 81,
-            "avg_transit_time_h": 921.99,
+            "rate_date": "2026-12-22",
+            "n_transits_ais": 83,
+            "avg_transit_time_h": 923.89,
             "on_time_pct": null,
             "reliability_status": "under_review"
           },
@@ -18073,7 +18073,7 @@
             "fbx_name": "North America East Coast -> North Europe",
             "rate_usd": 2707.0,
             "rate_change": "+6.18%",
-            "rate_date": "2026-12-21",
+            "rate_date": "2026-12-22",
             "n_transits_ais": 72,
             "avg_transit_time_h": 488.95,
             "on_time_pct": null,
@@ -18084,7 +18084,7 @@
             "fbx_name": "Europe -> South America West Coast",
             "rate_usd": 2215.0,
             "rate_change": "-3.58%",
-            "rate_date": "2026-12-21",
+            "rate_date": "2026-12-22",
             "n_transits_ais": 2,
             "avg_transit_time_h": 3939.63,
             "on_time_pct": null,
@@ -18095,9 +18095,9 @@
             "fbx_name": "Europe -> South America East Coast",
             "rate_usd": 1178.0,
             "rate_change": "-0.14%",
-            "rate_date": "2026-12-21",
-            "n_transits_ais": 110,
-            "avg_transit_time_h": 1255.04,
+            "rate_date": "2026-12-22",
+            "n_transits_ais": 113,
+            "avg_transit_time_h": 1237.53,
             "on_time_pct": null,
             "reliability_status": "under_review"
           },
@@ -18106,7 +18106,7 @@
             "fbx_name": "North Europe -> North America East Coast",
             "rate_usd": 910.0,
             "rate_change": "-8.82%",
-            "rate_date": "2026-12-21",
+            "rate_date": "2026-12-22",
             "n_transits_ais": 68,
             "avg_transit_time_h": 797.82,
             "on_time_pct": null,
@@ -18117,9 +18117,9 @@
             "fbx_name": "North America East Coast -> China/East Asia",
             "rate_usd": 495.0,
             "rate_change": "-4.11%",
-            "rate_date": "2026-12-21",
-            "n_transits_ais": 17,
-            "avg_transit_time_h": 1045.69,
+            "rate_date": "2026-12-22",
+            "n_transits_ais": 18,
+            "avg_transit_time_h": 1043.68,
             "on_time_pct": null,
             "reliability_status": "under_review"
           },
@@ -18128,7 +18128,7 @@
             "fbx_name": "North Europe -> China/East Asia",
             "rate_usd": 469.0,
             "rate_change": "+1.47%",
-            "rate_date": "2026-12-21",
+            "rate_date": "2026-12-22",
             "n_transits_ais": 94,
             "avg_transit_time_h": 1198.28,
             "on_time_pct": null,
@@ -18139,9 +18139,9 @@
             "fbx_name": "Mediterranean -> China/East Asia",
             "rate_usd": 433.0,
             "rate_change": "+3.93%",
-            "rate_date": "2026-12-21",
-            "n_transits_ais": 163,
-            "avg_transit_time_h": 1394.66,
+            "rate_date": "2026-12-22",
+            "n_transits_ais": 166,
+            "avg_transit_time_h": 1398.39,
             "on_time_pct": null,
             "reliability_status": "under_review"
           },
@@ -18150,7 +18150,7 @@
             "fbx_name": "North America West Coast -> China/East Asia",
             "rate_usd": 341.0,
             "rate_change": "+8.52%",
-            "rate_date": "2026-12-21",
+            "rate_date": "2026-12-22",
             "n_transits_ais": 162,
             "avg_transit_time_h": 772.77,
             "on_time_pct": null,
@@ -18176,9 +18176,9 @@
       "source": "IMF PortWatch via LinerIndex",
       "status": "available",
       "http_status": 200,
-      "checked_at": "2026-12-22T05:30:14.325958+00:00",
+      "checked_at": "2026-12-22T06:29:03.146928+00:00",
       "data": {
-        "generated_at": "2026-12-22T05:30:13.390771+00:00",
+        "generated_at": "2026-12-22T06:29:02.212365+00:00",
         "window": {
           "from": "2025-09",
           "to": "2026-08"
@@ -18523,23 +18523,23 @@
             "n_ports": 2065
           },
           "own_port_calls": {
-            "last_arrival": "2026-12-20T16:10:09+01:00",
-            "last_departure": "2026-12-20T22:27:24+01:00",
-            "n_calls": 78633
+            "last_arrival": "2026-12-21T16:19:13+01:00",
+            "last_departure": "2026-12-21T22:10:55+01:00",
+            "n_calls": 79083
           },
           "schedules": {
-            "last_fetched_at": "2026-12-21T05:45:37+01:00",
-            "n_rows": 17059
+            "last_fetched_at": "2026-12-22T05:46:49+01:00",
+            "n_rows": 17042
           },
           "schedule_snapshots": {
-            "last_snapshot": "2026-12-21T05:45:37+01:00",
-            "n_days": 137
+            "last_snapshot": "2026-12-22T05:46:49+01:00",
+            "n_days": 138
           },
           "fbx": {
-            "last_rate_date": "2026-12-21"
+            "last_rate_date": "2026-12-22"
           },
           "lmi": {
-            "EUR": "2026-12-20",
+            "EUR": "2026-12-21",
             "USA": "2024-12-31"
           },
           "teu": {
@@ -18557,9 +18557,9 @@
       "source": "LinerIndex",
       "status": "available",
       "http_status": 200,
-      "checked_at": "2026-12-22T05:30:15.548935+00:00",
+      "checked_at": "2026-12-22T06:29:04.521637+00:00",
       "data": {
-        "generated_at": "2026-12-22T05:30:15.495742+00:00",
+        "generated_at": "2026-12-22T06:29:04.440372+00:00",
         "note": "Effective data dates per source. AIS-derived figures are last observed calls, not a live position feed.",
         "sources": {
           "portwatch": {
@@ -18568,23 +18568,23 @@
             "n_ports": 2065
           },
           "own_port_calls": {
-            "last_arrival": "2026-12-20T16:10:09+01:00",
-            "last_departure": "2026-12-20T22:27:24+01:00",
-            "n_calls": 78633
+            "last_arrival": "2026-12-21T16:19:13+01:00",
+            "last_departure": "2026-12-21T22:10:55+01:00",
+            "n_calls": 79083
           },
           "schedules": {
-            "last_fetched_at": "2026-12-21T05:45:37+01:00",
-            "n_rows": 17059
+            "last_fetched_at": "2026-12-22T05:46:49+01:00",
+            "n_rows": 17042
           },
           "schedule_snapshots": {
-            "last_snapshot": "2026-12-21T05:45:37+01:00",
-            "n_days": 137
+            "last_snapshot": "2026-12-22T05:46:49+01:00",
+            "n_days": 138
           },
           "fbx": {
-            "last_rate_date": "2026-12-21"
+            "last_rate_date": "2026-12-22"
           },
           "lmi": {
-            "EUR": "2026-12-20",
+            "EUR": "2026-12-21",
             "USA": "2024-12-31"
           },
           "teu": {
