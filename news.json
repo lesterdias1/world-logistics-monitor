@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-22T03:29:20.342879+00:00",
+  "updated_at": "2026-12-22T04:30:46.020281+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Adani Ports weighs development of Panama's Samba Bonita Port",
+      "description": "Adani Ports is considering developing and operating Panama’s Samba Bonita Port near the Panama Canal, advancing its ambition to become a global transport utility by 2031, people familiar with discussions said.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "22 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/adani-ports-weighs-development-of-panamas-samba-bonita-port/136937290",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-801000/136937290.cms"
+    },
     {
       "category": "Road",
       "title": "Reefer Report: California rates to the East Coast jump as much as 27% week over week while Chicago falls",
@@ -710,15 +719,6 @@
       "source": "Progressive Railroading",
       "date": "18 Dec 2026",
       "url": "https://www.progressiverailroading.com/intermodal/news/Georgia-Ports-orders-more-cranes-for-Ocean-Terminal--78277",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Rheinmetall to build shipyard at Port Tampa Bay",
-      "description": "The shipyard, which is contingent on the Pentagon buying the firm’s GMF140 warships, would mark Rheinmetall’s entrance into the maritime segment in the U.S.&nbsp;",
-      "source": "Transport Topics",
-      "date": "18 Dec 2026",
-      "url": "https://www.ttnews.com/articles/rheinmetall-shipyard-tampa",
       "image": ""
     }
   ]
