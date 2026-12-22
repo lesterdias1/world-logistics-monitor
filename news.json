@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-22T10:56:01.715128+00:00",
+  "updated_at": "2026-12-22T11:52:33.813298+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Freighting, painting and cargo connectivity – Teesside’s diverse 2026",
+      "description": "Teesside International Airport (MME) has reported a diverse year of achievements, from preparing for freighter conversions, to painting aircraft and growing its cargo capabilities. One agreement this year saw MME secure a £50million deal with global aerospace ",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/freighting-painting-and-cargo-connectivity-teessides-diverse-2026",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Airbourne-Coca-Cola-Plane-1080x608.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Chinese EVs and car part exports will buck off-peak Asia-Europe trend",
+      "description": "Cosco expects electric vehicles and car components to buck the usual off-season trend in Asia-Europe shipping, as the shortage of car-carriers and demand for Chinese EVs fills ships. Without disclosing figures, Cosco Shipping Holdings said: “In the first three",
+      "source": "The Loadstar",
+      "date": "22 Dec 2026",
+      "url": "https://theloadstar.com/chinese-evs-and-car-part-exports-will-buck-off-season-asia-europe-trend",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "TAC Index shows rate decline as peak season draws to a close",
+      "description": "After a rollercoaster year, global air freight rates appear to have peaked as the traditional peak season period draws to a close in the runup to Christmas according to the latest data from TAC Index. The global Baltic Air Freight Index (BAI00) calculated by T",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/tac-index-shows-rate-decline-as-peak-season-draws-to-a-close",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Page-8-shutterstock_4221970829.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "US court orders wider access to IEEPA tariff refunds",
+      "description": "The US Court of International Trade has ordered CBP to extend its IEEPA tariff refund process to eligible importers that did not file individual lawsuits, potentially unlocking more than US$30bn in recoveries. CBP has 60 days to programme and test the expanded",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/us-court-orders-wider-access-ieepa-tariff-refunds",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/05/Page-1-shutterstock_2209830241.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Skyways secures four-year FAA authorisation for offshore autonomous flights",
+      "description": "US uncrewed aircraft manufacturer Skyways has secured a four-year FAA authorisation to operate beyond 12 nautical miles, opening the way to offshore logistics and infrastructure inspection trials with Shell, including simulated cargo deliveries. The partnershi",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/skyways-authorisation-offshore-autonomous-flights",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/870317fa324a89f7b2e906091051dff5f6aa5f10-2000x1000-1-1080x540.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Retaining experience and attracting talent",
+      "description": "More than 120 Air Charter Service employees have worked for the company for over a decade, including more than 20 with over 20 years’ service, reflecting its focus on staff retention, training and career development. Founder and Chairman Chris Leach attributes",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/retaining-experience-and-attracting-talent",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/retaining-experience-and-attracting-talent-1-1080x720.jpg"
+    },
     {
       "category": "Aviation",
       "title": "ATSG delivers second A321 freighter to Warsaw Cargo",
@@ -20,6 +74,33 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-119794/136946902.cms"
     },
     {
+      "category": "Aviation",
+      "title": "Syria rebuilds aviation sector with investment and expansion",
+      "description": "Syria plans to add more than 20 international destinations in 2027 as it seeks to rebuild its aviation sector, supported by a proposed US$4bn redevelopment of Damascus International Airport and investment in Syrian Airlines’ fleet. The five-phase airport proje",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/syria-rebuilds-aviation-investment-expansion",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/syria-rebuilds-aviation-sector-with-investment-and-expansion.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Is the Middle Corridor Becoming a More Important Logistics Gateway?",
+      "description": "Container traffic on the Trans-Caspian International Transport Route reached 76,900 TEU in 2026, up 36 percent, as shippers increasingly consider alternatives to routes through Russia and Iran, while Kazakhstan’s Caspian ports recorded a 29 percent increase in",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/middle-corridor-important-logistics-gateway",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Route_website_2026-2-2b9f8176-1080x434.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Air India investigates alleged theft of aircraft components",
+      "description": "Air India has filed a police complaint alleging that employees, contractors and external dealers stole aircraft components worth approximately Rs 2.5 crore (US$270,000) from its Delhi airport engineering stores, with parts reportedly offered to buyers in the M",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/air-india-alleged-theft-aircraft-components",
+      "image": "https://aircargoweek.com/wp-content/uploads/2024/07/shutterstock_352369592-1080x720.jpg"
+    },
+    {
       "category": "Shipping",
       "title": "BPCL to begin work in January on India's first LNG bunkering facility at Vizhinjam port",
       "description": "The development follows an agreement between BPCL and Adani Vizhinjam Port Pvt Ltd to establish India’s first ship-to-ship (STS) liquefied natural gas (LNG) bunkering facility at the port.",
@@ -27,6 +108,33 @@
       "date": "22 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/bpcl-to-begin-work-in-january-on-indias-first-lng-bunkering-facility-at-vizhinjam-port/136944816",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136944816.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Pistiolis hands Chinese shipyard venture its first tanker order",
+      "description": "Greek shipowner Evangelos Pistiolis has returned to Guangzhou Shipyard International (GSI) for four MR product tankers, providing a newly established Chinese shipbuilding venture with its first tanker contract. Pistiolis’ privately held Central Group signed up",
+      "source": "Splash247",
+      "date": "22 Dec 2026",
+      "url": "https://splash247.com/pistiolis-hands-chinese-shipyard-venture-its-first-tanker-order",
+      "image": "https://splash247.com/wp-content/uploads/2021/05/Guangzhou-Shipyard-International-GSI.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Great Eastern offloads ageing MR in tanker fleet reshuffle",
+      "description": "India’s Great Eastern Shipping has moved to offload one of its oldest product tankers, days after striking a deal to acquire a younger MR. The Mumbai-listed shipowner said in a filing it has struck a deal to sell the 2007-built Jag Pushpa to an unrelated third",
+      "source": "Splash247",
+      "date": "22 Dec 2026",
+      "url": "https://splash247.com/great-eastern-offloads-ageing-mr-in-tanker-fleet-reshuffle",
+      "image": "https://splash247.com/wp-content/uploads/2024/02/Great-Eastern-Shipping-e1708333002877.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "DOF lands major North Sea decommissioning deal with TAQA",
+      "description": "Norwegian offshore vessel owner and subsea contractor DOF has landed one of the largest decommissioning contracts in its history, securing work across several UK North Sea fields through 2033. The Oslo-listed company’s UK subsea arm has been tapped by Abu Dhab",
+      "source": "Splash247",
+      "date": "22 Dec 2026",
+      "url": "https://splash247.com/dof-lands-major-north-sea-decommissioning-deal-with-taqa",
+      "image": "https://splash247.com/wp-content/uploads/2023/07/Cormorant-Alpha-TAQA.jpg"
     },
     {
       "category": "Aviation",
@@ -135,6 +243,15 @@
       "date": "21 Dec 2026",
       "url": "https://www.freightwaves.com/news/tow-crew-spots-package-after-illinois-truck-crash-leading-police-to-110-pounds-of-suspected-drugs",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/joliet-seizure-1200x628-1.webp?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Bahrain’s ASRY expands into Oman with shipyard deal",
+      "description": "Bahrain’s Arab Shipbuilding and Repair Yard (ASRY) is expanding into Oman through a joint venture with local industrial and maritime services player Seven Seas Group. The two companies have signed a pair of agreements covering the establishment of ASRY Oman an",
+      "source": "Splash247",
+      "date": "21 Dec 2026",
+      "url": "https://splash247.com/bahrains-asry-expands-into-oman-with-shipyard-deal",
+      "image": "https://splash247.com/wp-content/uploads/2026/05/ASRY.jpg"
     },
     {
       "category": "Aviation",
@@ -255,12 +372,48 @@
     },
     {
       "category": "Shipping",
+      "title": "Knutsen NYK sweetens bid to take KNOT Offshore Partners private",
+      "description": "Knutsen NYK Offshore Tankers has returned with a 25% higher offer to take its New York-listed shuttle tanker arm private, nine months after its previous takeover attempt fell through. The joint venture between Trygve Seglem’s TS Shipping Invest and Japan’s NYK",
+      "source": "Splash247",
+      "date": "21 Dec 2026",
+      "url": "https://splash247.com/knutsen-nyk-sweetens-bid-to-take-knot-offshore-partners-private",
+      "image": "https://splash247.com/wp-content/uploads/2022/07/Ingrid-Knutsen.jpg"
+    },
+    {
+      "category": "Shipping",
       "title": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
       "description": "International Maritime Organization (IMO) Secretary-General Arsenio Dominguez has issued a renewed call for governments to take concrete action to protect merchant shipping after 15 vessels were attacked worldwide last week,...",
       "source": "gCaptain",
       "date": "21 Dec 2026",
       "url": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week",
       "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "EPA’s truck emission rule fix favors engine makers, OOIDA says",
+      "description": "Engine makers say EPA's final truck emission rule keeps costs down. OOIDA says small-business truckers are left holding the bag.",
+      "source": "Land Line",
+      "date": "21 Dec 2026",
+      "url": "https://landline.media/epas-truck-emission-rule-fix-favors-engine-makers-ooida-says",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Vasileiadis upsizes boxship ambitions with Hengli deal",
+      "description": "Greek shipowner Vyron Vasileiadis is stepping up his push into container shipping with a fresh batch of larger feeders at China’s Hengli Shipbuilding. Shipbuilding sources have linked his OceanV Maritime to an order for two 3,200 teu boxships at the Dalian-bas",
+      "source": "Splash247",
+      "date": "21 Dec 2026",
+      "url": "https://splash247.com/vasileiadis-upsizes-boxship-ambitions-with-hengli-deal",
+      "image": "https://splash247.com/wp-content/uploads/2026/01/Hengli-Shipbuilding.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Great Eastern back in the market for MR tonnage",
+      "description": "India’s Great Eastern Shipping has returned to the secondhand tanker market, striking a deal for a 2013-built MR as it continues to expand its diversified fleet. The Mumbai-listed shipowner revealed in a stock exchange announcement that it had contracted to bu",
+      "source": "Splash247",
+      "date": "21 Dec 2026",
+      "url": "https://splash247.com/great-eastern-back-in-the-market-for-mr-tonnage",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping.jpg"
     },
     {
       "category": "Road",
@@ -279,6 +432,15 @@
       "date": "21 Dec 2026",
       "url": "https://gcaptain.com/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast",
       "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Evri fraud investigation public first for Economic Crime and Corporate Transparency Act 2023",
+      "description": "The Serious Fraud Office (SFO) based in the United Kingdom (UK) has launched an investigation into individuals at courier company Evri over an alleged case of significant fraud. Announced last week, the case boils down to claims that individuals defrauded cour",
+      "source": "Air Cargo Week",
+      "date": "21 Dec 2026",
+      "url": "https://aircargoweek.com/evri-fraud-investigation-public-first-for-economic-crime-and-corporate-transparency-act-2023",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Parcels-Pexels-RF-1080x720.jpg"
     },
     {
       "category": "Road",
@@ -324,6 +486,15 @@
       "date": "21 Dec 2026",
       "url": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361",
       "image": "https://imgproxy.divecdn.com/t40JXdLhJ_7gJOe3w8Cy7CZ31kNfN6G1TdxBadE_m-o/g:nowe:170:131/c:2953:1668/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9VTkZJX3RyYWN0b3ItdHJhaWxlci5qcGc=.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "New EU Deforestation Regulations on goods less than 10 days away",
+      "description": "The new EU Deforestation requirements, which become applicable from 30 December 2026, affect large and medium-sized businesses placing certain products on the EU market or exporting them from the EU. This is less than 10 days away, and the Rhenus Group are amo",
+      "source": "Air Cargo Week",
+      "date": "21 Dec 2026",
+      "url": "https://aircargoweek.com/new-eu-deforestation-regulations-on-goods-less-than-10-days-away",
+      "image": "https://aircargoweek.com/wp-content/uploads/2024/02/LATAM-Cargo-Avion-1-1.jpg"
     },
     {
       "category": "Supply Chain",
@@ -506,6 +677,24 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-2615470/136892682.cms"
     },
     {
+      "category": "Aviation",
+      "title": "Airfreight technology emerges as a strategic driver of growth",
+      "description": "Digital platforms, e-commerce and artificial intelligence are reshaping air cargo economics, helping carriers unlock capacity, develop new revenue streams and compete in fast-growing markets. Airfreight technology is increasingly moving beyond […]",
+      "source": "Cargo Newswire",
+      "date": "20 Dec 2026",
+      "url": "https://cargonewswire.com/airfreight-technology-emerges-as-a-strategic-driver-of-growth",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Logistics UK Urges Government to Put Supply Chains at the Heart of Its 10-Year Growth Plan",
+      "description": "Logistics UK has called on the British Government to place efficient and resilient supply chains at the centre of its economic growth strategy, following the publication of Prime Minister Andy […]",
+      "source": "Cargo Newswire",
+      "date": "20 Dec 2026",
+      "url": "https://cargonewswire.com/logistics-uk-urges-government-to-put-supply-chains-at-the-heart-of-its-10-year-growth-plan",
+      "image": ""
+    },
+    {
       "category": "Road",
       "title": "Trucking turns the corner in 2026",
       "description": "As the year progressed, early signs of a market rebound grew into clear evidence that a long-awaited freight recovery was underway.",
@@ -531,195 +720,6 @@
       "date": "18 Dec 2026",
       "url": "https://www.truckingdive.com/news/epa-finalizes-emissions-requirements-for-heavy-duty-truck-engines/886318",
       "image": "https://imgproxy.divecdn.com/vsNuoJchDOxTKRdPdL1sWi8RkxzP7nmalWZDBh9e-a4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg1NzQxMzIyXzEuanBn.webp"
-    },
-    {
-      "category": "Road",
-      "title": "EPA finalizes heavy-duty truck NOx emissions rule",
-      "description": "The final rule spells out the nonconformance penalties manufacturers must pay for selling engines that exceed the tighter NOx standard.",
-      "source": "Transport Topics",
-      "date": "18 Dec 2026",
-      "url": "https://www.ttnews.com/articles/epa-final-nox-rule-2027",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
-      "description": "Deanna Fell will now lead manufacturing, procurement, engineering, planning, transportation, distribution and logistics for the beauty company.",
-      "source": "Supply Chain Dive",
-      "date": "18 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192",
-      "image": "https://imgproxy.divecdn.com/5qqbHIrFzG_hW62NEjckgDdvFZlWZtjjBx-C6b-wIzQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Bc3NldC0xLUoyMDE1NDQ4LUdCLTA0OS1Hcm91cC5qcGc=.webp"
-    },
-    {
-      "category": "Rail",
-      "title": "Georgia Ports orders more cranes for Ocean Terminal",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "18 Dec 2026",
-      "url": "https://www.progressiverailroading.com/intermodal/news/Georgia-Ports-orders-more-cranes-for-Ocean-Terminal--78277",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Rheinmetall to build shipyard at Port Tampa Bay",
-      "description": "The shipyard, which is contingent on the Pentagon buying the firm’s GMF140 warships, would mark Rheinmetall’s entrance into the maritime segment in the U.S.&nbsp;",
-      "source": "Transport Topics",
-      "date": "18 Dec 2026",
-      "url": "https://www.ttnews.com/articles/rheinmetall-shipyard-tampa",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Hormuz war insurance costs rise after latest wave of attacks",
-      "description": "Insuring a $100 million tanker now costs about $7 million, while Middle East oil shipments remain near prewar levels of 23 million barrels daily.",
-      "source": "Transport Topics",
-      "date": "18 Dec 2026",
-      "url": "https://www.ttnews.com/articles/hormuz-war-insurance-costs",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Campbell’s freight costs pushed higher by truck driver shortage",
-      "description": "The food maker’s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.",
-      "source": "Supply Chain Dive",
-      "date": "18 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112",
-      "image": "https://imgproxy.divecdn.com/wQanLxJf45rwePLDQm_K6me04LViH39jg7NzYAbaknQ/g:nowe:0:251/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4MzA5NTIzX1VDRVJmZjMuanBn.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "CONCOR starts domestic container movement from Nhava Sheva to Dadri",
-      "description": "Container Corporation of India (CONCOR), with support from Jawaharlal Nehru Port Authority (JNPA) and Customs, has commenced the transportation of domestic containers from Nhava Sheva to Dadri, marking an expansion of rail-based domestic cargo movement from th",
-      "source": "Indian Transport & Logistics News",
-      "date": "18 Dec 2026",
-      "url": "https://www.itln.in/railway/concor-starts-domestic-container-movement-from-nhava-sheva-to-dadri-12921552",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/jnpa-concor-2026-12-18-15-16-56.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "APEDA facilitates first export of Bengal's GI-tagged rice to USA",
-      "description": "The Agricultural and Processed Food Products Export Development Authority (APEDA) has facilitated the first-ever export of two traditional, GI-tagged rice varieties from West Bengal to the United States. The consignment comprises 5 metric tonnes (MT) of Tulaip",
-      "source": "Indian Transport & Logistics News",
-      "date": "18 Dec 2026",
-      "url": "https://www.itln.in/shipping/apeda-facilitates-first-export-of-bengals-gi-tagged-rice-to-usa-12921192",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/apeda-rice-variety-export-2026-12-18-13-45-06.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "TVS ILP acquires 24 acres in Haridwar for logistics park",
-      "description": "TVS Industrial & Logistics Parks (TVS ILP) has acquired 24 acres of land in Dhanpura, Haridwar, to develop a 600,000 sq. ft. industrial and logistics park, marking its entry into North India. The proposed development is expected to be Uttarakhand's first Grade",
-      "source": "Indian Transport & Logistics News",
-      "date": "18 Dec 2026",
-      "url": "https://www.itln.in/logistics/tvs-ilp-acquires-24-acres-in-haridwar-for-logistics-park-12920444",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/tvs-ilp-haridwar-2026-12-18-10-41-21.png"
-    },
-    {
-      "category": "Rail",
-      "title": "Freight-rail traffic continues upward climb in week 49",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "17 Dec 2026",
-      "url": "https://www.progressiverailroading.com/rail_industry_trends/news/Freightrail-traffic-continues-upward-climb-in-week-49--78275",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Pennsylvania awards grants for 27 freight-rail projects",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "17 Dec 2026",
-      "url": "https://www.progressiverailroading.com/short_lines_regionals/news/Pennsylvania-awards-grants-for-27-freightrail-projects--78274",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "3 trucking businesses file year-end bankruptcies in California, Illinois and Pennsylvania",
-      "description": "Empire Freight Systems, J & L Trucking Service and Tafoya & Sons Transport filed voluntary petitions in court.",
-      "source": "Trucking Dive",
-      "date": "17 Dec 2026",
-      "url": "https://www.truckingdive.com/news/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-and/877370",
-      "image": "https://imgproxy.divecdn.com/X9LbSpGiYEBY1pvancafeyOCremzqCNPHUb3iHF43HU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc2MjI4MDk0LmpwZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Waabi autonomous trucks delivering cement for Crusoe data center project",
-      "description": "The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.",
-      "source": "Trucking Dive",
-      "date": "17 Dec 2026",
-      "url": "https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Pennsylvania Awards $44MM for 27 Rail Infrastructure Projects",
-      "description": "The Pennsylvania Department of Transportation (PennDOT) is investing $44 million in 27 rail freight improvement projects statewide, supporting an estimated 220 jobs and upgrading freight infrastructure. Announced Dec. 16, the funding is The post Pennsylvania A",
-      "source": "Railway Track & Structures",
-      "date": "17 Dec 2026",
-      "url": "https://www.rtands.com/freight/shortline-regional/pennsylvania-awards-44mm-for-27-rail-infrastructure-projects",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "2026’s top supply chain executive hires",
-      "description": "Companies including Target, Nordstrom, Toyota and Hershey welcomed new logistics, procurement and operations leaders to manage their supply chain strategies.",
-      "source": "Supply Chain Dive",
-      "date": "17 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091",
-      "image": "https://imgproxy.divecdn.com/dOYO8ZgagKkgY7L6Y_EVtRH2TrzwuIRvUk6ng5q_VK4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BZGRsLUltYWdlX1RNTUtfSW52ZXN0bWVudC1SZWxlYXNlLTMuMjMuMjZfUkVTSVpFRC5qcGc=.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "Paradip Port declares India's highest major port draft at 18.2 metres",
-      "description": "Paradip Port Authority (PPA) has declared a maximum permissible draft of 18.2 metres at two of its berths, achieving the highest declared draft among India's major ports. The enhanced draft has been declared at Berth No. 19 (Western Dock-1) and Berth No. 23 (W",
-      "source": "Indian Transport & Logistics News",
-      "date": "17 Dec 2026",
-      "url": "https://www.itln.in/shipping/paradip-port-declares-indias-highest-major-port-draft-at-182-metres-12918965",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/paradip-port-2-2026-12-17-18-09-44.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "DP World Mundra handles record 1.49 mn TEUs through November",
-      "description": "DP World's Mundra International Container Terminal (MICT) handled approximately 1.49 million TEUs between January and November 2026, recording its highest-ever year-to-date throughput. The terminal also achieved a monthly record of 161,509 TEUs in October, sur",
-      "source": "Indian Transport & Logistics News",
-      "date": "17 Dec 2026",
-      "url": "https://www.itln.in/shipping/dp-world-mundra-handles-record-149-mn-teus-through-november-12918126",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/mundra-terminal-2026-12-17-14-45-11.jpeg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Edgistify opens fourth Bengaluru warehouse in Nelamangala",
-      "description": "Edgistify has opened a 40,000 sq ft Grade A fulfilment centre in Nelamangala, Bengaluru, taking its total number of warehouses in the city to four. The facility became operational in November and is already handling shipments for customers. The company said th",
-      "source": "Indian Transport & Logistics News",
-      "date": "17 Dec 2026",
-      "url": "https://www.itln.in/warehousing/edgistify-opens-fourth-bengaluru-warehouse-in-nelamangala-12917863",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/bengaluru-warehouse-image-2026-12-17-13-24-57.png"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "India-EU FTA sets stage for wider trade and investment links",
-      "description": "India and the European Union have welcomed the signing of their Free Trade Agreement (FTA), alongside new initiatives to strengthen customs cooperation, maritime security, industrial investment and trade connectivity. Prime Minister Narendra Modi, European Cou",
-      "source": "Indian Transport & Logistics News",
-      "date": "17 Dec 2026",
-      "url": "https://www.itln.in/trade/india-eu-fta-sets-stage-for-wider-trade-and-investment-links-12917672",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/hzrsxxrb0aa_-c2-2026-12-17-12-50-55.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "DHL Supply Chain realigns Asia Pacific leadership structure",
-      "description": "DHL Supply Chain has announced six senior leadership appointments across Asia Pacific, effective 1 January 2027, as the company prepares for the retirement of two long-serving executives at the end of this year. Fanny Huang will become Senior Vice President of",
-      "source": "Indian Transport & Logistics News",
-      "date": "17 Dec 2026",
-      "url": "https://www.itln.in/supply-chain/dhl-supply-chain-realigns-asia-pacific-leadership-structure-12917367",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/17/sg-core-pr-12152026-2-2026-12-17-11-26-45.jpeg"
-    },
-    {
-      "category": "Road",
-      "title": "The Trends That Shaped Trucking in 2026",
-      "description": "Freight rates improved, diesel costs surged, and fleets faced changing rules and new technology. Explore the developments that defined trucking in 2026 — and the questions carrying into 2027.",
-      "source": "Heavy Duty Trucking",
-      "date": "17 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/the-trends-that-shaped-trucking-in-2026",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-12-15-Tracking-the-trends-cover_ceg19f.png"
     }
   ]
 }
