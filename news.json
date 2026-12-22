@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-22T14:10:18.979306+00:00",
+  "updated_at": "2026-12-22T14:58:53.904808+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Allcargo Logistics starts Kalamboli mini hub, explores new facility in Vasai",
+      "description": "Allcargo Logistics has started operations at its mini hub in Kalamboli (Navi Mumbai) in Raigad district of Maharashtra, and is exploring the possibility of setting up another hub in Vasai, north of Mumbai in Palghar district of Maharashtra as part of its effor",
+      "source": "Indian Transport & Logistics News",
+      "date": "22 Dec 2026",
+      "url": "https://www.itln.in/logistics/allcargo-logistics-starts-kalamboli-mini-hub-explores-new-facility-in-vasai-12937566",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/22/cms005-2026-12-22-20-03-16.jpeg"
+    },
+    {
+      "category": "Road",
+      "title": "Montra Electric and Dalmia Cement deploy 110 electric trucks in Assam",
+      "description": "Montra Electric and Dalmia Cement (Bharat) have deployed their 110th Rhino 5538 (4x2) electric truck in Assam under the PM E-DRIVE Scheme, marking the largest deployment of electric heavy-duty trucks in Northeast India. The electric trucks are being used to tr",
+      "source": "Indian Transport & Logistics News",
+      "date": "22 Dec 2026",
+      "url": "https://www.itln.in/logistics/montra-electric-and-dalmia-cement-deploy-110-electric-trucks-in-assam-12937549",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/22/image-2-2026-12-22-19-49-35.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "National Air Cargo opens second office in Malaysia",
+      "description": "National Air Cargo has opened its second office in Malaysia, in Penang, as part of its plans to expand its global network and strengthen its presence across Southeast Asia and the Far East. The new office will serve as a regional gateway for the company's frei",
+      "source": "The STAT Trade Times",
+      "date": "22 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/national-air-cargo-opens-second-office-in-malaysia-12937531",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/assets_ms2057197_000001_26-146-senior-office-staff-2026-12-22-19-41-17.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Blue Dart carries out first 50,000-Cycle Boeing 757 inspection",
@@ -9,6 +36,15 @@
       "date": "22 Dec 2026",
       "url": "https://www.stattimes.com/latest-news/blue-dart-sets-a-global-first-in-boeing-757-maintenance-12937288",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/blue-dart-2026-12-22-19-19-39.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Steven Polmans to depart Swissport",
+      "description": "Steven Polmans is due to depart Swissport at the end of the year. Polmans was appointed to the role of Global Senior Vice President Cargo in November 2025, bringing over two decades of experience in the aviation industry. In the role, he was responsible for le",
+      "source": "Air Cargo Week",
+      "date": "22 Dec 2026",
+      "url": "https://aircargoweek.com/steven-polmans-to-depart-swissport",
+      "image": "https://aircargoweek.com/wp-content/uploads/2019/10/Steven-Polmans_TIACA-chairman-for-web.jpg"
     },
     {
       "category": "Rail",
@@ -153,15 +189,6 @@
       "date": "22 Dec 2026",
       "url": "https://aircargoweek.com/tac-index-shows-rate-decline-as-peak-season-draws-to-a-close",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Page-8-shutterstock_4221970829.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "US court orders wider access to IEEPA tariff refunds",
-      "description": "The US Court of International Trade has ordered CBP to extend its IEEPA tariff refund process to eligible importers that did not file individual lawsuits, potentially unlocking more than US$30bn in recoveries. CBP has 60 days to programme and test the expanded",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/us-court-orders-wider-access-ieepa-tariff-refunds",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/05/Page-1-shutterstock_2209830241.jpg"
     },
     {
       "category": "Aviation",
@@ -596,15 +623,6 @@
       "image": "https://imgproxy.divecdn.com/Qg2CAl8RDKvCt4K5vLxRNmQRcv7LeNaMaRsgGRFEank/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BYm91dERlc2t0b3AtMTQ0MFg3NTItT2Zmc2V0LVVQUzc3Ny5qcGc=.webp"
     },
     {
-      "category": "Aviation",
-      "title": "SATS wins 10-year cargo terminal contract at Macau airport",
-      "description": "SATS Macau, a wholly owned subsidiary of SATS, has secured a 10-year contract to operate the cargo terminal at Macau International Airport. Cargo operations, supported by the Hengqin Upstream Cargo Terminal, are expected to commence in June 2027. The appointme",
-      "source": "The STAT Trade Times",
-      "date": "21 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/sats-wins-10-year-cargo-terminal-contract-at-macau-airport-12933644",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/21/sats-logo-icc1-exterior-3-2026-12-21-18-15-00.jpeg"
-    },
-    {
       "category": "Rail",
       "title": "Central railway tops zonal railways in scrap sales, surpasses annual target",
       "description": "Central Railway topped all railway zones in scrap sales, earning ₹456.23 crore by December 15. It had already exceeded its ₹445 crore annual target with more than three months left in the year.",
@@ -701,24 +719,6 @@
       "source": "Transport Topics",
       "date": "19 Dec 2026",
       "url": "https://www.ttnews.com/articles/fleet-ai-coaching-tools-2027",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "EPA finalizes emissions requirements for heavy-duty truck engines",
-      "description": "The long-awaited action provides carriers, OEMs with clarity that could generate an estimated $18 billion in savings for the trucking industry.",
-      "source": "Trucking Dive",
-      "date": "18 Dec 2026",
-      "url": "https://www.truckingdive.com/news/epa-finalizes-emissions-requirements-for-heavy-duty-truck-engines/886318",
-      "image": "https://imgproxy.divecdn.com/vsNuoJchDOxTKRdPdL1sWi8RkxzP7nmalWZDBh9e-a4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg1NzQxMzIyXzEuanBn.webp"
-    },
-    {
-      "category": "Road",
-      "title": "EPA finalizes heavy-duty truck NOx emissions rule",
-      "description": "The final rule spells out the nonconformance penalties manufacturers must pay for selling engines that exceed the tighter NOx standard.",
-      "source": "Transport Topics",
-      "date": "18 Dec 2026",
-      "url": "https://www.ttnews.com/articles/epa-final-nox-rule-2027",
       "image": ""
     }
   ]
