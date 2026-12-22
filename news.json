@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-22T19:56:10.903425+00:00",
+  "updated_at": "2026-12-22T20:53:18.675158+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
+      "description": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the ",
+      "source": "Splash247",
+      "date": "22 Dec 2026",
+      "url": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market",
+      "image": "https://splash247.com/wp-content/uploads/2023/11/City-Island-Stainless-Tankers.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel",
+      "description": "Ocean Network Express named One Green in Shanghai, the first methanol dual-fuel ship in its owned fleet. The post ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "22 Dec 2026",
+      "url": "https://www.freightwaves.com/news/one-eyes-net-zero-co2-with-first-13000-teu-methanol-ready-container-vessel",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/ONEGreenLaunch-copy.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Supply Chain",
       "title": "Yang Ming’s dry bulk arm seals $32m coal shipping deal",
@@ -9,6 +27,24 @@
       "date": "22 Dec 2026",
       "url": "https://splash247.com/yang-mings-dry-bulk-arm-seals-32m-coal-shipping-deal",
       "image": "https://splash247.com/wp-content/uploads/2025/10/Kuang-Ming-Shipping.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Texas port sets November container record as imports surge 28%",
+      "description": "Port Houston handled a November-record 79,407 TEUs, up 13% year over year. The post Texas port sets November container record as imports surge 28% appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "22 Dec 2026",
+      "url": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/23Port-Houston_NOV26_volumes.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Why Tender Rejections Are Hitting New Highs Right Now",
+      "description": "Tender rejections have climbed to 16.47 percent, signaling tightening capacity and holiday market shifts across the country. Watch the full breakdown on tender rejections, spot rates, and what carriers and shippers should expect heading into the new year. Tend",
+      "source": "FreightWaves",
+      "date": "22 Dec 2026",
+      "url": "https://www.freightwaves.com/news/why-tender-rejections-are-hitting-new-highs-right-now",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/fwtv-GBeJ9Os3ZU.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -407,15 +443,6 @@
       "image": "https://splash247.com/wp-content/uploads/2024/02/Great-Eastern-Shipping-e1708333002877.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "DOF lands major North Sea decommissioning deal with TAQA",
-      "description": "Norwegian offshore vessel owner and subsea contractor DOF has landed one of the largest decommissioning contracts in its history, securing work across several UK North Sea fields through 2033. The Oslo-listed company’s UK subsea arm has been tapped by Abu Dhab",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/dof-lands-major-north-sea-decommissioning-deal-with-taqa",
-      "image": "https://splash247.com/wp-content/uploads/2023/07/Cormorant-Alpha-TAQA.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "EgyptAir Cargo connects Urumqi and Cairo with new cargo service",
       "description": "EgyptAir Cargo has launched a regular air cargo route connecting Urumqi in China with Cairo, marking its first scheduled service dedicated exclusively to cargo transportation between China and Egypt from the Chinese market. The service operates via Urumqi Tian",
@@ -549,33 +576,6 @@
       "date": "21 Dec 2026",
       "url": "https://www.ttnews.com/articles/port-truckers-rail-backlogs",
       "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Why UniUni Shuts Down: The $15M Recovery Lesson",
-      "description": "UniUni’s near-shutdown left over one million parcel deliveries stranded right before Christmas, exposing major vulnerabilities in retail logistics. Anthony Robinson, CEO of ShipScience, joins FreightWaves Today to break down why alternative carrier risk is sur",
-      "source": "FreightWaves",
-      "date": "21 Dec 2026",
-      "url": "https://www.freightwaves.com/news/why-uniuni-shuts-down-the-15m-recovery-lesson",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-NCsJYt8GNJ4.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Automating 10,000 Unanswered Emails in Freight",
-      "description": "Debales AI co-founders Arnav and Sanjay Parihar break down how AI employees are transforming quote-to-cash operations for brokers and 3PLs. Discover why traditional cloud software falls short on adoption and how autonomous agents handle sales quoting, customer",
-      "source": "FreightWaves",
-      "date": "21 Dec 2026",
-      "url": "https://www.freightwaves.com/news/automating-10000-unanswered-emails-in-freight",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-TLGPALLNVeI.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "Shippers Panic as Tender Rejections Jump Before Christmas",
-      "description": "Tender rejections are surging right as the industry hits Christmas week. FreightWaves expert breaks down the latest Tri numbers, national truckload indexes, and what holiday shipping trends mean for carriers and shippers heading into the new year. Freight mark",
-      "source": "FreightWaves",
-      "date": "21 Dec 2026",
-      "url": "https://www.freightwaves.com/news/shippers-panic-as-tender-rejections-jump-before-christmas",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/fwtv-275_2vCONsI.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Road",
