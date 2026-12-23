@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-23T14:31:23.338707+00:00",
+  "updated_at": "2026-12-23T15:29:21.035496+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "A carrier’s guide to vetting freight brokers",
+      "description": "Brokerage shutdowns that have left motor carriers unpaid have highlighted the financial risks of working with brokers that fail to meet their obligations.",
+      "source": "Transport Topics",
+      "date": "23 Dec 2026",
+      "url": "https://www.ttnews.com/articles/carriers-vetting-brokers",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Europe’s e-commerce drop leaves airfreight capacity searching for new markets",
+      "description": "China-Europe e-commerce air cargo volumes have fallen by almost 50 percent following the EU’s introduction of a €3 charge on low-value imports, prompting major reductions in freighter capacity at gateways including Budapest, Madrid and Liège. Rotate’s analysis",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/europes-e-commerce-drop-leaves-airfreight-capacity-searching-for-new-markets",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/europes-e-commerce-drop-leaves-airfreight-capacity-searching-1080x591.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "America enters 2027 with unresolved challenges",
+      "description": "Global air cargo growth is forecast to slow to 3.1 percent in 2027, although the Americas enter the year with strong demand, led by Latin America and Caribbean carriers and growing Asia–North America trade. The outlook remains dependent on developments in the ",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/america-2027-unresolved-challenges",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/09/Page-6-shutterstock_2415845965-1-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Reasons for optimism despite challenges ahead",
+      "description": "Looking ahead to 2027, it is impossible to ignore how 2026 has shaped the airfreight market. New regulatory frameworks, geopolitical disruption and conflict, artificial intelligence (AI) related materials, soaring jet fuel prices, supply bottlenecks and a cont",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/reasons-for-optimism-despite-challenges-ahead",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/reasons-for-optimism-despite-challenges-ahead-1080x308.jpg"
+    },
     {
       "category": "Supply Chain",
       "title": "BonV Aero's heavy-lift drone completes military supply mission in Kargil",
@@ -153,24 +189,6 @@
       "date": "23 Dec 2026",
       "url": "https://aircargoweek.com/cathay-cargo-sees-8-percent-volume-uplift-in-first-11-months-of-2026",
       "image": "https://aircargoweek.com/wp-content/uploads/2024/06/Page-8-Cathay-Cargo-1-1080x810.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Arturo Merino Benítez International Airport sees SAASA and AGUNSA take over cargo terminal operations",
-      "description": "SAASA (Servicios Aeroportuarios Andinos Chile SpA), a subsidiary of Andino Holding, and AGUNSA (Agencias Universales S.A.) have entered into a commercial partnership to jointly operate the air cargo import warehouse located at Arturo Merino Benítez Internation",
-      "source": "Air Cargo Week",
-      "date": "23 Dec 2026",
-      "url": "https://aircargoweek.com/arturo-merino-benitez-international-airport-sees-saasa-and-agunsa-take-over-cargo-terminal-operations",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/SAASA-and-AGUNSA-terminals-1080x463.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Central Asia’s freighter fleets expand as airlines build regional networks",
-      "description": "My Freighter has received its tenth Boeing 767 freighter and plans to add four aircraft in 2026, targeting a fleet of 50 by 2030, while expanding its sales network, European operations and China–Tashkent–Liège truck-to-air corridor. SCAT Airlines is preparing ",
-      "source": "Air Cargo Week",
-      "date": "23 Dec 2026",
-      "url": "https://aircargoweek.com/central-asias-fleet-expand-build-regional-networks",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/MyFreighter-Boeing-767-freigh.jpg"
     },
     {
       "category": "Shipping",
@@ -470,15 +488,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/blue-dart-2026-12-22-19-19-39.jpeg"
     },
     {
-      "category": "Aviation",
-      "title": "Steven Polmans to depart Swissport",
-      "description": "Steven Polmans is due to depart Swissport at the end of the year. Polmans was appointed to the role of Global Senior Vice President Cargo in November 2025, bringing over two decades of experience in the aviation industry. In the role, he was responsible for le",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/steven-polmans-to-depart-swissport",
-      "image": "https://aircargoweek.com/wp-content/uploads/2019/10/Steven-Polmans_TIACA-chairman-for-web.jpg"
-    },
-    {
       "category": "Rail",
       "title": "South Western Railway signs MoU with IIM Bengaluru to boost rail freight share",
       "description": "The study will examine the existing freight market, identify new commodities and untapped business opportunities, assess customer requirements and explore ways to attract more goods traffic to the railway network, the SWR said in a statement.",
@@ -711,15 +720,6 @@
       "date": "21 Dec 2026",
       "url": "https://www.rtands.com/track-construction/government-of-canada-invests-c74-5mm-for-corridorlink-project",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "UPS targets healthcare, tech air freight volumes with 20 new freighters",
-      "description": "The company will acquire eight Boeing B777Fs and 12 B777-8Fs as it moves away from shorter-distance e-commerce shipments to higher value verticals.",
-      "source": "Supply Chain Dive",
-      "date": "21 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/ups-targets-healthcare-tech-air-freight-volumes-with-20-new-freighters/886332",
-      "image": "https://imgproxy.divecdn.com/Qg2CAl8RDKvCt4K5vLxRNmQRcv7LeNaMaRsgGRFEank/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BYm91dERlc2t0b3AtMTQ0MFg3NTItT2Zmc2V0LVVQUzc3Ny5qcGc=.webp"
     }
   ]
 }
