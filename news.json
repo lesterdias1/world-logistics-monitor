@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-23T18:24:21.684030+00:00",
+  "updated_at": "2026-12-23T19:31:09.991409+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Truckers face toll increases of up to 30% in 2027",
+      "description": "Truckers will face toll increases of up to 30% on some highways beginning in January, with higher rates taking effect on freight corridors in several states.",
+      "source": "Transport Topics",
+      "date": "23 Dec 2026",
+      "url": "https://www.ttnews.com/articles/trucker-toll-hikes-2027",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "2026’s Top 10 Truck Equipment Stories",
+      "description": "New truck designs, vocational workhorses, brake materials, and autonomous vehicle platforms drew readers to HDT’s equipment coverage this year.",
+      "source": "Heavy Duty Trucking",
+      "date": "23 Dec 2026",
+      "url": "https://www.truckinginfo.com/articles/2026s-top-10-truck-equipment-stories",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261223-top-equipment-stories_lgzj4l.png"
+    },
     {
       "category": "Aviation",
       "title": "Qatar Airways Cargo unveils special ‘Aerospace’ Product Livery",
@@ -44,6 +62,15 @@
       "source": "Land Line",
       "date": "23 Dec 2026",
       "url": "https://landline.media/broker-transparency-another-line-of-defense-against-cargo-theft",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Five Stories That Shook the Maritime World in 2026",
+      "description": "From war in the Strait of Hormuz to the political impasse over shipping’s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime...",
+      "source": "gCaptain",
+      "date": "23 Dec 2026",
+      "url": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026",
       "image": ""
     },
     {
@@ -462,24 +489,6 @@
     },
     {
       "category": "Shipping",
-      "title": "LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping",
-      "description": "A fresh wave of attacks on commercial shipping across the Middle East has seen seven vessels reported struck since Sunday, including an LNG tanker off the United Arab Emirates and...",
-      "source": "gCaptain",
-      "date": "22 Dec 2026",
-      "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Norway Boosts Shipbuilding Subsidies as Hydrogen and Ammonia Projects Face Rising Costs",
-      "description": "Norway is increasing financial support for hydrogen- and ammonia-powered ships as higher-than-anticipated costs threaten to slow the commercial adoption of zero-emission maritime technologies. Norwegian government funding agency Enova announced a...",
-      "source": "gCaptain",
-      "date": "22 Dec 2026",
-      "url": "https://gcaptain.com/norway-boosts-shipbuilding-subsidies-as-hydrogen-and-ammonia-projects-face-rising-costs",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
       "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
       "description": "The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved.",
       "source": "Supply Chain Dive",
@@ -711,15 +720,6 @@
       "date": "21 Dec 2026",
       "url": "https://www.truckinginfo.com/articles/2026s-top-10-truck-maintenance-stories",
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-1221-top-stories-maintenance_mxtid5.png"
-    },
-    {
-      "category": "Road",
-      "title": "Dry Van Report: The tariff pull-forward is over, and the West Coast feels it first",
-      "description": "Dry van spot linehaul rates paid to carriers averaged $2.55 per mile last week, minus fuel, up 2.5%, or $0.06 The post Dry Van Report: The tariff pull-forward is over, and the West Coast feels it first appeared first on DAT Freight & Analytics - Blog .",
-      "source": "DAT",
-      "date": "21 Dec 2026",
-      "url": "https://www.dat.com/blog/dry-van-report-the-tariff-pull-forward-is-over-and-the-west-coast-feels-it-first",
-      "image": ""
     }
   ]
 }
