@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-23T11:23:58.667145+00:00",
+  "updated_at": "2026-12-23T12:23:27.291140+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "DHL Express doubles SAF deal with SAF One to 500,000 tonnes",
+      "description": "DHL Express has doubled its sustainable aviation fuel (SAF) offtake agreement with Dubai-based SAF producer SAF One to 500,000 metric tonnes over ten years. The entire volume will be sourced from SAF One's planned production facility in Kakinada, Andhra Prades",
+      "source": "The STAT Trade Times",
+      "date": "23 Dec 2026",
+      "url": "https://www.stattimes.com/aviation/dhl-express-doubles-saf-deal-with-saf-one-to-500000-tonnes-12940168",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/23/saf-one-india-2026-12-23-17-04-16.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Thiruvananthapuram North railway station expansion likely to begin in four months",
+      "description": "The proposed work, which involves constructing two additional stabling lines and one pit line, is currently at the estimate-approval stage. Railway sources said the tender would be awarded after the formalities are completed.",
+      "source": "ET Infra · Railways",
+      "date": "23 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/thiruvananthapuram-north-railway-station-expansion-likely-to-begin-in-four-months/136979908",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-872667/136979908.cms"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Logistics SMEs facing an information gap in freight intelligence",
+      "description": "Smaller logistics firms need better access to freight intelligence, with government-developed systems aimed at improving supply chain visibility at risk of leaving SMEs behind. Economist and logistics consultant Walter Kemmsies said efforts to improve real-tim",
+      "source": "The Loadstar",
+      "date": "23 Dec 2026",
+      "url": "https://theloadstar.com/logistics-smes-facing-an-information-gap-in-freight-intelligence",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Due diligence exposes potential risks",
+      "description": "Clarusto Logistics withdrew a proposed £45,000–£50,000 credit facility for a prospective customer after enhanced due diligence uncovered financial and documentation discrepancies missed by an automated credit assessment, despite a low-risk rating and no record",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/due-diligence-exposes-potential-risks",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/due-diligence-exposes-potential-risks-1-1080x487.jpg"
+    },
     {
       "category": "Supply Chain",
       "title": "After Forto: has AI changed the economics of freight technology?",
@@ -9,6 +45,15 @@
       "date": "23 Dec 2026",
       "url": "https://theloadstar.com/after-forto-has-ai-changed-the-economics-of-freight-technology",
       "image": ""
+    },
+    {
+      "category": "Rail",
+      "title": "New Delhi railway station redevelopment set to feature 60,000 sqm elevated concourse",
+      "description": "In a public advisory issued on December 22, Northern Railway said redevelopment work was underway at New Delhi Railway Station and urged passengers to plan their arrival and departure accordingly.",
+      "source": "ET Infra · Railways",
+      "date": "23 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/new-delhi-railway-station-redevelopment-set-to-feature-60000-sqm-elevated-concourse/136979789",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-137758/136979789.cms"
     },
     {
       "category": "Shipping",
@@ -443,15 +488,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "Central Asia’s air cargo expansion faces a test of commercial demand",
-      "description": "Air cargo volumes in Kazakhstan and Uzbekistan increased by 149 percent and 182 percent respectively between 2019 and 2024, according to IATA, while direct transit cargo grew to around 65 percent of the regional total, highlighting the need to develop stronger",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/central-asias-air-cargo-expansion-a-test-demand",
-      "image": "https://aircargoweek.com/wp-content/uploads/2025/10/shutterstock_1707075406-1080x720.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "China exporting cheaper goods to the US as more tariffs loom",
       "description": "Washington’s introduction of new trade measures against Beijing has resulted in a substantive downward shift in the value of goods from China since April 2025, according to economist and logistics consultant Walter Kemmsies. Mr Kemmsies told The Loadstar the v",
@@ -531,15 +567,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.stattimes.com/videos/powertrain-2035-what-will-drive-the-future-of-mobility-12935546",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/5joeWxKrwCg/maxresdefault-928608.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "AI in automotive supply chains: Production, forecasting & after-sales | Auto SCM Summit 2026",
-      "description": "How can AI help automotive manufacturers respond faster to supply-chain disruptions, improve production planning and make better decisions? At Auto SCM Summit 2026 in Chennai, Libin Chacko Kurian moderated a panel on The Connected Assembly Line: AI, Digitalisa",
-      "source": "The STAT Trade Times",
-      "date": "22 Dec 2026",
-      "url": "https://www.stattimes.com/videos/ai-in-automotive-supply-chains-production-forecasting-after-sales-auto-scm-summit-2026-12935521",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/KWpNpSVXwYY/maxresdefault-603515.jpg"
     },
     {
       "category": "Shipping",
@@ -623,15 +650,6 @@
       "image": ""
     },
     {
-      "category": "Rail",
-      "title": "Union Pacific’s transcontinental railroad is being picked apart before it exists",
-      "description": "A dozen withdrawn letters of support are the least of Union Pacific’s problems. The real battle – over 54 applications that could decide who gets to run trains on whose tracks – has just started. The vetting was clumsy. Indeed As you may know well by now, Unio",
-      "source": "The Loadstar",
-      "date": "21 Dec 2026",
-      "url": "https://theloadstar.com/union-pacifics-transcontinental-railroad-is-being-picked-apart-before-it-exists",
-      "image": ""
-    },
-    {
       "category": "Road",
       "title": "EPA’s truck emission rule fix favors engine makers, OOIDA says",
       "description": "Engine makers say EPA's final truck emission rule keeps costs down. OOIDA says small-business truckers are left holding the bag.",
@@ -702,24 +720,6 @@
       "date": "21 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/mumbais-bhayandar-railway-station-gets-2500-sqm-elevated-deck/136917937",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-135418/136917937.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "Etihad Cargo expands freighter fleet with A330-200P2F",
-      "description": "Etihad Cargo has expanded its dedicated freighter fleet with the addition of an Airbus A330-200P2F, bringing more capacity to regional and medium-haul markets within a six-to-seven-hour flying distance of Abu Dhabi. The aircraft operated its first Etihad Cargo",
-      "source": "Indian Transport & Logistics News",
-      "date": "21 Dec 2026",
-      "url": "https://www.itln.in/aviation/etihad-cargo-expands-freighter-fleet-with-a330-200p2f-12932664",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/21/etihad-cargo-a330f-edited-2026-12-21-14-28-26.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "ONGC to order 25 offshore vessels worth ₹7,000 crore from Indian shipyards",
-      "description": "With eight vessels at the tendering stage, ONGC is setting up an in-house shipbuilding team to reduce exposure to volatile charter rates and vessel shortages.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "21 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/ongc-to-order-25-offshore-vessels-worth-7000-crore-from-indian-shipyards/136913175",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-660294/136913175.cms"
     }
   ]
 }
