@@ -1,14 +1,95 @@
 {
-  "updated_at": "2026-12-23T16:30:12.179078+00:00",
+  "updated_at": "2026-12-23T17:28:19.140385+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Agricultural waste could unlock new sources of sustainable aviation fuel",
+      "description": "The UK’s sustainable aviation fuel (SAF) supply remains heavily dependent on used cooking oil, with 99 percent of certified fuel in 2025 produced from this single feedstock and 68 percent originating in China. Research by the Roundtable on Sustainable Biomater",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/agricultural-waste-could-unlock-new-sources-of-sustainable-aviation-fuel",
+      "image": "https://aircargoweek.com/wp-content/uploads/2024/07/935573dd1d202c63_800x800ar.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Former AirBridgeCargo 747 freighter spotted with ACRUX markings ahead of planned return to service",
+      "description": "Two former AirBridgeCargo Boeing 747-400ERFs, acquired by EAS Group, are being prepared for a potential return to service in 2027, with flights planned between Russia, China, India and the UAE. One aircraft, RA-73499, has been spotted at Sheremetyevo carrying ",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/former-abc-747-freighter-acrux-markings",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/former-airbridgecargo-747-freighter-spotted-with-acrux-markings-e1798045670817.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Broker transparency: Another line of defense against cargo theft",
+      "description": "For truckers, broker transparency is about more than just knowing the rates. It can also help defend against cargo theft and freight fraud.",
+      "source": "Land Line",
+      "date": "23 Dec 2026",
+      "url": "https://landline.media/broker-transparency-another-line-of-defense-against-cargo-theft",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "No English, no CDL? Ohio targets truck driver testing",
+      "description": "Ohio lawmakers want English-only driver tests, tougher CDL rules and new penalties for cheating. Here’s what could change for truck drivers.",
+      "source": "Land Line",
+      "date": "23 Dec 2026",
+      "url": "https://landline.media/no-english-no-cdl-ohio-targets-truck-driver-testing",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+      "description": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
+      "source": "gCaptain",
+      "date": "23 Dec 2026",
+      "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Fly Khiva completes first livestock charter from EU to Kazakhstan",
+      "description": "Fly Khiva completed its first livestock charter from the EU to Kazakhstan on 19 December, transporting cattle from Riga to Astana. The operation involved coordination with partners in both cities and the NQZ Airport team. The flight marks a new milestone in Fl",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/fly-khiva-completes-first-livestock-charter-from-eu-to-kazakhstan",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/fly-khiva-completes-first-livestock-charter-from-eu-608x1080.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
+      "description": "Australia’s Woodside Energy has shipped the first liquefied natural gas (LNG) cargo from its $12.5 billion Scarborough Energy Project, bringing a major new source of LNG supply online as disruptions...",
+      "source": "gCaptain",
+      "date": "23 Dec 2026",
+      "url": "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan",
+      "image": ""
+    },
     {
       "category": "Supply Chain",
       "title": "Hub Group accounting firm Ernst & Young to step down",
-      "description": "Matters related to the transportation and logistics firm’s investigation into accounting missteps factored into its decision to end a longstanding relationship as the company’s auditor, per a filing a securities filing.",
+      "description": "Matters related to the transportation and logistics firm’s investigation into accounting missteps factored into its decision to end a longstanding relationship as the company’s auditor, per a filing.",
       "source": "Trucking Dive",
       "date": "23 Dec 2026",
       "url": "https://www.truckingdive.com/news/hub-group-accounting-firm-ernst-young-to-step-down/886679",
       "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Tightening margins and identifying tailwinds",
+      "description": "Market dynamics within air cargo are flexible and maintain their ability to adapt quickly to the changing geopolitical sphere that shapes global trade. With the International Air Transport Association forecasting continued growth in volumes, up 2.7 percent rea",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/tightening-margins-and-identifying-tailwinds",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/tightening-margins-and-identifying-market-tailwinds-1.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Warsaw Cargo takes second Airbus A321 converted freighter from ATSG",
+      "description": "Air Transport Services Group, Inc. (ATSG) has announced the delivery of a second Airbus A321 converted freighter to Warsaw Cargo, a Polish air cargo operator, under a long-term lease agreement. The aircraft joins the first A321 freighter delivered to Warsaw Ca",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/warsaw-cargo-takes-second-airbus-a321-converted-freighter-from-atsg",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/2026-12-21_Warsaw_Cargo-1080x742.jpg"
     },
     {
       "category": "Road",
@@ -47,6 +128,33 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/SONAR-Sitrep-Featured-Image-Load-Boards-as-Brokers.png?w=300&h=300&crop=1"
     },
     {
+      "category": "Aviation",
+      "title": "Europe’s e-commerce drop leaves airfreight capacity searching for new markets",
+      "description": "China-Europe e-commerce air cargo volumes have fallen by almost 50 percent following the EU’s introduction of a €3 charge on low-value imports, prompting major reductions in freighter capacity at gateways including Budapest, Madrid and Liège. Rotate’s analysis",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/europes-e-commerce-drop-leaves-airfreight-capacity-searching-for-new-markets",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/europes-e-commerce-drop-leaves-airfreight-capacity-searching-1080x591.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "America enters 2027 with unresolved challenges",
+      "description": "Global air cargo growth is forecast to slow to 3.1 percent in 2027, although the Americas enter the year with strong demand, led by Latin America and Caribbean carriers and growing Asia–North America trade. The outlook remains dependent on developments in the ",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/america-2027-unresolved-challenges",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/09/Page-6-shutterstock_2415845965-1-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Reasons for optimism despite challenges ahead",
+      "description": "Looking ahead to 2027, it is impossible to ignore how 2026 has shaped the airfreight market. New regulatory frameworks, geopolitical disruption and conflict, artificial intelligence (AI) related materials, soaring jet fuel prices, supply bottlenecks and a cont",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/reasons-for-optimism-despite-challenges-ahead",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/reasons-for-optimism-despite-challenges-ahead-1080x308.jpg"
+    },
+    {
       "category": "Supply Chain",
       "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
       "description": "Container rates rose on every major Asia lane this week as tariff and trade-truce worries add to pre-holiday demand. The post Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811 appeared first on FreightWaves .",
@@ -65,6 +173,15 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/23/bonv-aero-2-2026-12-23-19-45-15.jpeg"
     },
     {
+      "category": "Aviation",
+      "title": "DHL Express doubles SAF offtake agreement to secure 500,000 metric tonnes from India",
+      "description": "Expanded ten-year agreement provides for 50,000 metric tonnes of unblended SAF annually from SAF One’s planned Kakinada facility in Andhra Pradesh, India. Total contracted volume doubles from 250,000 to 500,000 metric tonnes, with expected lifecycle GHG emissi",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/dhl-express-doubles-saf-offtake-agreement-to-secure-500000-metric-tonnes-from-india",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/SAF_One_agreement-1080x608.jpg"
+    },
+    {
       "category": "Supply Chain",
       "title": "BonV Aero drone delivers 30 kg payload to Tololing Peak in Kargil",
       "description": "BonV Aero has successfully delivered a 30 kg payload to a forward military position at Tololing Peak in Kargil using its heavy-lift logistics drone, APM. The drone completed an autonomous landing at the peak and returned to base during capability demonstration",
@@ -72,6 +189,15 @@
       "date": "23 Dec 2026",
       "url": "https://www.itln.in/aviation/bonv-aero-drone-delivers-30-kg-payload-to-tololing-peak-in-kargil-12940768",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/23/bonv-aero-1-2026-12-23-19-38-24.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "David Ambridge to leave TAAG Angola Airlines Cargo",
+      "description": "David Ambridge has announced online that he has taken the decision to leave TAAG Angola Airlines Cargo after three years at the helm as Director of Cargo and Mail. David Ambridge has announced online that he has taken the decision to leave TAAG Angola Airlines",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/david-ambridge-to-leave-taag-angola-airlines-cargo",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/1517741457723.jpg"
     },
     {
       "category": "Shipping",
@@ -147,6 +273,15 @@
     },
     {
       "category": "Shipping",
+      "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
+      "description": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the ",
+      "source": "Splash247",
+      "date": "23 Dec 2026",
+      "url": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market",
+      "image": "https://splash247.com/wp-content/uploads/2023/11/City-Island-Stainless-Tankers.jpg"
+    },
+    {
+      "category": "Shipping",
       "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
       "description": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
       "source": "gCaptain",
@@ -171,6 +306,15 @@
       "date": "23 Dec 2026",
       "url": "https://www.stattimes.com/logistics/nx-group-aramex-sign-mou-to-explore-global-logistics-alliance-12939456",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/23/nx-group-2026-12-23-14-03-06.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Subsea 7 keeps Solstad CSV busy through 2028",
+      "description": "Norwegian offshore vessel owner Solstad Maritime has secured another year of employment for its construction support vessel Normand Subsea with long-standing client Subsea 7. The offshore engineering and construction giant has exercised a one-year option, exte",
+      "source": "Splash247",
+      "date": "23 Dec 2026",
+      "url": "https://splash247.com/subsea-7-keeps-solstad-csv-busy-through-2028",
+      "image": "https://splash247.com/wp-content/uploads/2025/03/Normand_Subsea-Subsea7.jpg"
     },
     {
       "category": "Shipping",
@@ -236,6 +380,15 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/ONEGreenLaunch-copy.jpg?w=300&h=300&crop=1"
     },
     {
+      "category": "Supply Chain",
+      "title": "Yang Ming’s dry bulk arm seals $32m coal shipping deal",
+      "description": "Taiwanese liner giant Yang Ming’s dry bulk subsidiary Kuang Ming Shipping has secured a NT$1.05bn ($31.9m) contract to transport coal from Colombia for state-owned utility Taiwan Power Company. The award, disclosed through Taiwan’s government procurement syste",
+      "source": "Splash247",
+      "date": "22 Dec 2026",
+      "url": "https://splash247.com/yang-mings-dry-bulk-arm-seals-32m-coal-shipping-deal",
+      "image": "https://splash247.com/wp-content/uploads/2025/10/Kuang-Ming-Shipping.jpg"
+    },
+    {
       "category": "Shipping",
       "title": "Texas port sets November container record as imports surge 28%",
       "description": "Port Houston handled a November-record 79,407 TEUs, up 13% year over year. The post Texas port sets November container record as imports surge 28% appeared first on FreightWaves .",
@@ -252,6 +405,15 @@
       "date": "22 Dec 2026",
       "url": "https://www.freightwaves.com/news/why-tender-rejections-are-hitting-new-highs-right-now",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/fwtv-GBeJ9Os3ZU.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Allseas lands $260m pipelayer in Saipem merger fallout",
+      "description": "Swiss offshore contractor Allseas has emerged as the buyer of Subsea7’s Seven Borealis, striking a $260m deal for the heavy-lift and pipelay vessel earmarked for disposal under the Norwegian contractor’s merger with Italy’s Saipem. The transaction comes with a",
+      "source": "Splash247",
+      "date": "22 Dec 2026",
+      "url": "https://splash247.com/allseas-lands-260m-pipelayer-in-saipem-merger-fallout",
+      "image": "https://splash247.com/wp-content/uploads/2021/07/Seven-Borealis-Subsea-7.jpg"
     },
     {
       "category": "Road",
@@ -278,6 +440,15 @@
       "source": "Transport Topics",
       "date": "22 Dec 2026",
       "url": "https://www.ttnews.com/articles/trucking-bills-119-congress",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Industry insiders warn this one factor could create ideal conditions for cargo thieves",
+      "description": "Cargo theft typically spikes around holidays, but this year could be particularly bad. This one factor could create a perfect storm for thieves.",
+      "source": "Land Line",
+      "date": "22 Dec 2026",
+      "url": "https://landline.media/industry-insiders-warn-this-one-factor-could-create-ideal-conditions-for-cargo-thieves",
       "image": ""
     },
     {
@@ -549,177 +720,6 @@
       "date": "21 Dec 2026",
       "url": "https://www.ttnews.com/articles/port-truckers-rail-backlogs",
       "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Refrigerated truckload spot rates hit November record",
-      "description": "DAT Freight &amp; Analytics reported that the average spot rate for refrigerated truckload freight rose to a record $3.64 per mile in November.",
-      "source": "Transport Topics",
-      "date": "21 Dec 2026",
-      "url": "https://www.ttnews.com/articles/freight-november-2026",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Trucking groups voice support, caveats on EPA emissions final rule",
-      "description": "The Owner-Operator Independent Drivers Association said the agency's action helps large fleets and OEMs but misses the mark for small business truckers.",
-      "source": "Trucking Dive",
-      "date": "21 Dec 2026",
-      "url": "https://www.truckingdive.com/news/trucking-groups-voice-support-caveats-on-epa-emissions-final-rule/886405",
-      "image": "https://imgproxy.divecdn.com/dhc06HKG_mjgOTrVxdKKGJb3g1_rgv4IOY2Jzz34Tp8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzQ2NjAyOTkxXzEuanBn.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "UNFI brings full-case automation online at Illinois site",
-      "description": "The grocery distributor has also finished implementing a warehouse management system at 11 facilities, President and COO Giorgio “Matteo” Tarditi said.",
-      "source": "Supply Chain Dive",
-      "date": "21 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361",
-      "image": "https://imgproxy.divecdn.com/t40JXdLhJ_7gJOe3w8Cy7CZ31kNfN6G1TdxBadE_m-o/g:nowe:170:131/c:2953:1668/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9VTkZJX3RyYWN0b3ItdHJhaWxlci5qcGc=.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Campbell’s freight costs pushed higher by truck driver shortage",
-      "description": "The food maker’s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.",
-      "source": "Trucking Dive",
-      "date": "21 Dec 2026",
-      "url": "https://www.truckingdive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886346",
-      "image": "https://imgproxy.divecdn.com/wQanLxJf45rwePLDQm_K6me04LViH39jg7NzYAbaknQ/g:nowe:0:251/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4MzA5NTIzX1VDRVJmZjMuanBn.webp"
-    },
-    {
-      "category": "Rail",
-      "title": "Government of Canada Invests C$74.5MM for CorridorLink Project",
-      "description": "The Government of Canada has invested C$74.5 million through the Trade Diversification Corridors Fund to support the CorridorLink project. The project will build an inland logistics hub to connect road and rail The post Government of Canada Invests C$74.5MM fo",
-      "source": "Railway Track & Structures",
-      "date": "21 Dec 2026",
-      "url": "https://www.rtands.com/track-construction/government-of-canada-invests-c74-5mm-for-corridorlink-project",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Central railway tops zonal railways in scrap sales, surpasses annual target",
-      "description": "Central Railway topped all railway zones in scrap sales, earning ₹456.23 crore by December 15. It had already exceeded its ₹445 crore annual target with more than three months left in the year.",
-      "source": "ET Infra · Railways",
-      "date": "21 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-tops-zonal-railways-in-scrap-sales-surpasses-annual-target/136919408",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-208512/136919408.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Mumbai’s Bhayandar railway station gets 2,500 sqm elevated deck",
-      "description": "The newly constructed deck, located above Platform No. 6, connects the second North FOB with the third FOB, providing commuters with an additional passage to move between different sections of the station.",
-      "source": "ET Infra · Railways",
-      "date": "21 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/mumbais-bhayandar-railway-station-gets-2500-sqm-elevated-deck/136917937",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-135418/136917937.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "Etihad Cargo expands freighter fleet with A330-200P2F",
-      "description": "Etihad Cargo has expanded its dedicated freighter fleet with the addition of an Airbus A330-200P2F, bringing more capacity to regional and medium-haul markets within a six-to-seven-hour flying distance of Abu Dhabi. The aircraft operated its first Etihad Cargo",
-      "source": "Indian Transport & Logistics News",
-      "date": "21 Dec 2026",
-      "url": "https://www.itln.in/aviation/etihad-cargo-expands-freighter-fleet-with-a330-200p2f-12932664",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/21/etihad-cargo-a330f-edited-2026-12-21-14-28-26.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "APSEZ adds over 60 MMT capacity, expands global port network",
-      "description": "Adani Ports and Special Economic Zone (APSEZ) expanded its domestic and international operations during 2026, adding more than 60 million metric tonnes (MMT) of capacity, pursuing strategic acquisitions and strengthening its integrated logistics network. The c",
-      "source": "Indian Transport & Logistics News",
-      "date": "21 Dec 2026",
-      "url": "https://www.itln.in/shipping/apsez-adds-over-60-mmt-capacity-expands-global-port-network-12931835",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/21/1797674297092_picture-02-2026-12-21-10-24-12.jpeg"
-    },
-    {
-      "category": "Road",
-      "title": "EPA finalizes emissions requirements for heavy-duty truck engines",
-      "description": "The long-awaited action provides carriers, OEMs with clarity that could generate an estimated $18 billion in savings for the trucking industry.",
-      "source": "Trucking Dive",
-      "date": "18 Dec 2026",
-      "url": "https://www.truckingdive.com/news/epa-finalizes-emissions-requirements-for-heavy-duty-truck-engines/886318",
-      "image": "https://imgproxy.divecdn.com/vsNuoJchDOxTKRdPdL1sWi8RkxzP7nmalWZDBh9e-a4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg1NzQxMzIyXzEuanBn.webp"
-    },
-    {
-      "category": "Rail",
-      "title": "Georgia Ports orders more cranes for Ocean Terminal",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "18 Dec 2026",
-      "url": "https://www.progressiverailroading.com/intermodal/news/Georgia-Ports-orders-more-cranes-for-Ocean-Terminal--78277",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "CONCOR starts domestic container movement from Nhava Sheva to Dadri",
-      "description": "Container Corporation of India (CONCOR), with support from Jawaharlal Nehru Port Authority (JNPA) and Customs, has commenced the transportation of domestic containers from Nhava Sheva to Dadri, marking an expansion of rail-based domestic cargo movement from th",
-      "source": "Indian Transport & Logistics News",
-      "date": "18 Dec 2026",
-      "url": "https://www.itln.in/railway/concor-starts-domestic-container-movement-from-nhava-sheva-to-dadri-12921552",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/jnpa-concor-2026-12-18-15-16-56.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "APEDA facilitates first export of Bengal's GI-tagged rice to USA",
-      "description": "The Agricultural and Processed Food Products Export Development Authority (APEDA) has facilitated the first-ever export of two traditional, GI-tagged rice varieties from West Bengal to the United States. The consignment comprises 5 metric tonnes (MT) of Tulaip",
-      "source": "Indian Transport & Logistics News",
-      "date": "18 Dec 2026",
-      "url": "https://www.itln.in/shipping/apeda-facilitates-first-export-of-bengals-gi-tagged-rice-to-usa-12921192",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/apeda-rice-variety-export-2026-12-18-13-45-06.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "TVS ILP acquires 24 acres in Haridwar for logistics park",
-      "description": "TVS Industrial & Logistics Parks (TVS ILP) has acquired 24 acres of land in Dhanpura, Haridwar, to develop a 600,000 sq. ft. industrial and logistics park, marking its entry into North India. The proposed development is expected to be Uttarakhand's first Grade",
-      "source": "Indian Transport & Logistics News",
-      "date": "18 Dec 2026",
-      "url": "https://www.itln.in/logistics/tvs-ilp-acquires-24-acres-in-haridwar-for-logistics-park-12920444",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/18/tvs-ilp-haridwar-2026-12-18-10-41-21.png"
-    },
-    {
-      "category": "Rail",
-      "title": "Freight-rail traffic continues upward climb in week 49",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "17 Dec 2026",
-      "url": "https://www.progressiverailroading.com/rail_industry_trends/news/Freightrail-traffic-continues-upward-climb-in-week-49--78275",
-      "image": ""
-    },
-    {
-      "category": "Rail",
-      "title": "Pennsylvania awards grants for 27 freight-rail projects",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "17 Dec 2026",
-      "url": "https://www.progressiverailroading.com/short_lines_regionals/news/Pennsylvania-awards-grants-for-27-freightrail-projects--78274",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "3 trucking businesses file year-end bankruptcies in California, Illinois and Pennsylvania",
-      "description": "Empire Freight Systems, J & L Trucking Service and Tafoya & Sons Transport filed voluntary petitions in court.",
-      "source": "Trucking Dive",
-      "date": "17 Dec 2026",
-      "url": "https://www.truckingdive.com/news/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-and/877370",
-      "image": "https://imgproxy.divecdn.com/X9LbSpGiYEBY1pvancafeyOCremzqCNPHUb3iHF43HU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc2MjI4MDk0LmpwZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Waabi autonomous trucks delivering cement for Crusoe data center project",
-      "description": "The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.",
-      "source": "Trucking Dive",
-      "date": "17 Dec 2026",
-      "url": "https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "The Trends That Shaped Trucking in 2026",
-      "description": "Freight rates improved, diesel costs surged, and fleets faced changing rules and new technology. Explore the developments that defined trucking in 2026 — and the questions carrying into 2027.",
-      "source": "Heavy Duty Trucking",
-      "date": "17 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/the-trends-that-shaped-trucking-in-2026",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-12-15-Tracking-the-trends-cover_ceg19f.png"
     }
   ]
 }
