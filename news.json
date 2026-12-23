@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-23T08:23:08.119512+00:00",
+  "updated_at": "2026-12-23T09:30:31.236461+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Central Asia’s freighter fleets expand as airlines build regional networks",
+      "description": "My Freighter has received its tenth Boeing 767 freighter and plans to add four aircraft in 2026, targeting a fleet of 50 by 2030, while expanding its sales network, European operations and China–Tashkent–Liège truck-to-air corridor. SCAT Airlines is preparing ",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/central-asias-fleet-expand-build-regional-networks",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/MyFreighter-Boeing-767-freigh.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
+      "description": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
+      "source": "gCaptain",
+      "date": "23 Dec 2026",
+      "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "QR Cargo welcomes its 31st B777 freighter with aerospace livery",
+      "description": "Qatar Airways Cargo's new 777F, A7-BTL features an 'Aerospace Delivered' livery, promoting its Aerospace air cargo product. The livery features the bold message 'AEROSPACE DELIVERED' with a design of GE Aerospace's GEnx-1B engine, a visible sign of Qatar Airwa",
+      "source": "The STAT Trade Times",
+      "date": "23 Dec 2026",
+      "url": "https://www.stattimes.com/latest-news/qr-cargo-welcomes-its-31st-b777-freighter-with-aerospace-livery-12939474",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/23/qatar-airways-cargo-boeing-777f-aerospace-livery-2026-12-23-14-49-02.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "NX Group, Aramex sign MoU to explore global logistics alliance",
+      "description": "Nippon Express Holdings (NX Group) has signed a memorandum of understanding (MoU) with Dubai-based logistics company Aramex to explore a strategic alliance in international logistics and expand services across key global markets. The agreement was signed on De",
+      "source": "The STAT Trade Times",
+      "date": "23 Dec 2026",
+      "url": "https://www.stattimes.com/logistics/nx-group-aramex-sign-mou-to-explore-global-logistics-alliance-12939456",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/23/nx-group-2026-12-23-14-03-06.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Subsea 7 keeps Solstad CSV busy through 2028",
+      "description": "Norwegian offshore vessel owner Solstad Maritime has secured another year of employment for its construction support vessel Normand Subsea with long-standing client Subsea 7. The offshore engineering and construction giant has exercised a one-year option, exte",
+      "source": "Splash247",
+      "date": "23 Dec 2026",
+      "url": "https://splash247.com/subsea-7-keeps-solstad-csv-busy-through-2028",
+      "image": "https://splash247.com/wp-content/uploads/2025/03/Normand_Subsea-Subsea7.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "DP World Cochin crosses 800,000 TEUs, surpassing 2025 full-year throughput",
+      "description": "DP World Cochin has surpassed its 2025 full-year throughput before the close of 2026. Its International Container Transshipment Terminal (ICTT) at Vallarpadam handled 809,245 twenty-foot equivalent units (TEUs) between January and November, 13.5% more than in ",
+      "source": "Indian Transport & Logistics News",
+      "date": "23 Dec 2026",
+      "url": "https://www.itln.in/latest-news/dp-world-cochin-crosses-800000-teus-surpassing-2025-full-year-throughput-12939392",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/23/dp-world-cochin_1-2026-12-23-13-37-20.jpg"
+    },
     {
       "category": "Shipping",
       "title": "Knowledge Marine bags ₹443 crore dredging contract from Paradip Port Authority",
@@ -119,15 +173,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/Screenshot-2026-12-22-at-1.27.36-PM.png?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Solstad wraps up $250m financing deal covering flagship CSV",
-      "description": "Norwegian offshore vessel owner Solstad Offshore has secured a $250m financing package covering the refinancing of existing debt and the acquisition of the large construction support vessel Normand Maximus. The Oslo-listed outfit has signed up for $230m in sen",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/solstad-wraps-up-250m-financing-deal-covering-flagship-csv",
-      "image": "https://splash247.com/wp-content/uploads/2022/09/Normand-Maximus.jpg"
-    },
-    {
       "category": "Road",
       "title": "Trucking bills see wins, setbacks as Congress adjourns",
       "description": "Many bills will have to be reintroduced next year in a very different political environment, with Democratic majorities in the House and Senate.",
@@ -137,15 +182,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Havila Shipping sells subsea vessel to tackle debt",
-      "description": "Norwegian offshore vessel owner Havila Shipping has sold one of its subsea vessels to a company controlled by its parent, Havila Holding, ahead of a bond repayment deadline later this month. The Oslo-listed company has offloaded the 2011-built Havila Subsea in",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/havila-shipping-sells-subsea-vessel-to-tackle-debt",
-      "image": "https://splash247.com/wp-content/uploads/2020/08/Reach-Havila-Subsea.jpg"
-    },
-    {
       "category": "Road",
       "title": "Industry insiders warn this one factor could create ideal conditions for cargo thieves",
       "description": "Cargo theft typically spikes around holidays, but this year could be particularly bad. This one factor could create a perfect storm for thieves.",
@@ -153,24 +189,6 @@
       "date": "22 Dec 2026",
       "url": "https://landline.media/industry-insiders-warn-this-one-factor-could-create-ideal-conditions-for-cargo-thieves",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Nam Cheong locks in up to 20 years of work for AHTS newbuild",
-      "description": "Malaysian offshore vessel owner and shipbuilder Nam Cheong has secured a build-and-charter deal worth up to $190m, marking its entry into the Papua New Guinea offshore market. The Singapore-listed company will build a 100-tonne bollard pull anchor handling tug",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/nam-cheong-locks-in-up-to-20-years-of-work-for-ahts-newbuild",
-      "image": "https://splash247.com/wp-content/uploads/2025/04/Nam-Cheong-AHTS.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "BW Offshore buys out Macquarie in Barossa FPSO deal",
-      "description": "Oslo-listed FPSO specialist BW Offshore has struck an $86.75m deal to buy out Macquarie’s interest in the floating production unit serving Santos’ Barossa gas development off northern Australia. The acquisition will lift BW Offshore’s stake in the company owni",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/bw-offshore-buys-out-macquarie-in-barossa-fpso-deal",
-      "image": "https://splash247.com/wp-content/uploads/2026/09/FPSO-BW-Offshore-BW-Opal.jpg"
     },
     {
       "category": "Shipping",
@@ -435,15 +453,6 @@
     },
     {
       "category": "Aviation",
-      "title": "TAC Index shows rate decline as peak season draws to a close",
-      "description": "After a rollercoaster year, global air freight rates appear to have peaked as the traditional peak season period draws to a close in the runup to Christmas according to the latest data from TAC Index. The global Baltic Air Freight Index (BAI00) calculated by T",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/tac-index-shows-rate-decline-as-peak-season-draws-to-a-close",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Page-8-shutterstock_4221970829.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "ATSG delivers second A321 freighter to Warsaw Cargo",
       "description": "Air Transport Services Group has delivered the second A321 converted freighter to Poland’s Warsaw Cargo, expanding its presence in the European air cargo market. Under a long-term lease, the aircraft joins the delivery of the operator’s first A321 freighter in",
       "source": "The STAT Trade Times",
@@ -468,15 +477,6 @@
       "date": "22 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/bpcl-to-begin-work-in-january-on-indias-first-lng-bunkering-facility-at-vizhinjam-port/136944816",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-1876061/136944816.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "Pistiolis hands Chinese shipyard venture its first tanker order",
-      "description": "Greek shipowner Evangelos Pistiolis has returned to Guangzhou Shipyard International (GSI) for four MR product tankers, providing a newly established Chinese shipbuilding venture with its first tanker contract. Pistiolis’ privately held Central Group signed up",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/pistiolis-hands-chinese-shipyard-venture-its-first-tanker-order",
-      "image": "https://splash247.com/wp-content/uploads/2021/05/Guangzhou-Shipyard-International-GSI.jpg"
     },
     {
       "category": "Aviation",
@@ -569,15 +569,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Lawmakers Demand Saltchuk End Refusal to Bargain With U.S. Mariners",
-      "description": "Twenty-four members of Congress are pressing Seattle-based Saltchuk Resources and its tanker subsidiaries to end a nearly three-year labor dispute involving U.S. merchant mariners, raising concerns over the companies’ continued...",
-      "source": "gCaptain",
-      "date": "21 Dec 2026",
-      "url": "https://gcaptain.com/lawmakers-demand-saltchuk-end-refusal-to-bargain-with-u-s-mariners",
-      "image": ""
-    },
-    {
       "category": "Road",
       "title": "Tow crew spots package after Illinois truck crash, leading police to 110 pounds of suspected drugs",
       "description": "A tractor-trailer hauling freight from California struck a railroad bridge in Illinois. Police recovered 50 packages totaling about 110 pounds of suspected cocaine and fentanyl. The post Tow crew spots package after Illinois truck crash, leading police to 110 ",
@@ -659,15 +650,6 @@
       "image": "https://imgproxy.divecdn.com/wQanLxJf45rwePLDQm_K6me04LViH39jg7NzYAbaknQ/g:nowe:0:251/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4MzA5NTIzX1VDRVJmZjMuanBn.webp"
     },
     {
-      "category": "Supply Chain",
-      "title": "DHL Express appoints Rishi Marwah to lead Malaysia and Brunei",
-      "description": "DHL Express has appointed Rishi Marwah as Managing Director for Malaysia and Brunei, effective 1 January 2027. He will be responsible for the strategic growth and overall operations of the company in both markets. Marwah brings 20 years of experience in the lo",
-      "source": "The STAT Trade Times",
-      "date": "21 Dec 2026",
-      "url": "https://www.stattimes.com/logistics/dhl-express-appoints-rishi-marwah-to-lead-malaysia-and-brunei-12934029",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/21/pr-my-rishi-marwah-2026-12-21-19-47-11.jpeg"
-    },
-    {
       "category": "Rail",
       "title": "Government of Canada Invests C$74.5MM for CorridorLink Project",
       "description": "The Government of Canada has invested C$74.5 million through the Trade Diversification Corridors Fund to support the CorridorLink project. The project will build an inland logistics hub to connect road and rail The post Government of Canada Invests C$74.5MM fo",
@@ -684,15 +666,6 @@
       "date": "21 Dec 2026",
       "url": "https://theloadstar.com/extended-box-ship-charters-show-carrier-confidence-for-2027",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Air Atlanta signs long-term Boeing 747-400F charter deal with DSV",
-      "description": "Air Atlanta has entered into a long-term charter agreement with DSV Air Services to operate a Boeing 747-400F freighter in support of the logistics company's global air freight network. Under the agreement, the aircraft will connect key locations across Asia, ",
-      "source": "The STAT Trade Times",
-      "date": "21 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/air-atlanta-signs-long-term-boeing-747-400f-charter-deal-with-dsv-12933742",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/21/air-atlanta-new-2026-12-21-18-28-35.jpeg"
     },
     {
       "category": "Aviation",
@@ -720,6 +693,33 @@
       "date": "21 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/mumbais-bhayandar-railway-station-gets-2500-sqm-elevated-deck/136917937",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-135418/136917937.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "Etihad Cargo expands freighter fleet with A330-200P2F",
+      "description": "Etihad Cargo has expanded its dedicated freighter fleet with the addition of an Airbus A330-200P2F, bringing more capacity to regional and medium-haul markets within a six-to-seven-hour flying distance of Abu Dhabi. The aircraft operated its first Etihad Cargo",
+      "source": "Indian Transport & Logistics News",
+      "date": "21 Dec 2026",
+      "url": "https://www.itln.in/aviation/etihad-cargo-expands-freighter-fleet-with-a330-200p2f-12932664",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/21/etihad-cargo-a330f-edited-2026-12-21-14-28-26.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "ONGC to order 25 offshore vessels worth ₹7,000 crore from Indian shipyards",
+      "description": "With eight vessels at the tendering stage, ONGC is setting up an in-house shipbuilding team to reduce exposure to volatile charter rates and vessel shortages.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "21 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/ongc-to-order-25-offshore-vessels-worth-7000-crore-from-indian-shipyards/136913175",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-660294/136913175.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "APSEZ adds over 60 MMT capacity, expands global port network",
+      "description": "Adani Ports and Special Economic Zone (APSEZ) expanded its domestic and international operations during 2026, adding more than 60 million metric tonnes (MMT) of capacity, pursuing strategic acquisitions and strengthening its integrated logistics network. The c",
+      "source": "Indian Transport & Logistics News",
+      "date": "21 Dec 2026",
+      "url": "https://www.itln.in/shipping/apsez-adds-over-60-mmt-capacity-expands-global-port-network-12931835",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/21/1797674297092_picture-02-2026-12-21-10-24-12.jpeg"
     }
   ]
 }
