@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-23T13:43:09.440469+00:00",
+  "updated_at": "2026-12-23T14:31:23.338707+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "BonV Aero's heavy-lift drone completes military supply mission in Kargil",
+      "description": "BonV Aero has successfully delivered a 30 kg payload to a forward military position at Tololing Peak in Kargil using its heavy-lift logistics drone, APM. The drone completed an autonomous landing at the peak and returned to base during capability demonstration",
+      "source": "The STAT Trade Times",
+      "date": "23 Dec 2026",
+      "url": "https://www.stattimes.com/drones/bonv-aeros-heavy-lift-drone-completes-military-supply-mission-in-kargil-12940786",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/23/bonv-aero-2-2026-12-23-19-45-15.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "DHL Express doubles SAF offtake agreement to secure 500,000 metric tonnes from India",
+      "description": "Expanded ten-year agreement provides for 50,000 metric tonnes of unblended SAF annually from SAF One’s planned Kakinada facility in Andhra Pradesh, India. Total contracted volume doubles from 250,000 to 500,000 metric tonnes, with expected lifecycle GHG emissi",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/dhl-express-doubles-saf-offtake-agreement-to-secure-500000-metric-tonnes-from-india",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/SAF_One_agreement-1080x608.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "BonV Aero drone delivers 30 kg payload to Tololing Peak in Kargil",
+      "description": "BonV Aero has successfully delivered a 30 kg payload to a forward military position at Tololing Peak in Kargil using its heavy-lift logistics drone, APM. The drone completed an autonomous landing at the peak and returned to base during capability demonstration",
+      "source": "Indian Transport & Logistics News",
+      "date": "23 Dec 2026",
+      "url": "https://www.itln.in/aviation/bonv-aero-drone-delivers-30-kg-payload-to-tololing-peak-in-kargil-12940768",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/23/bonv-aero-1-2026-12-23-19-38-24.jpeg"
+    },
     {
       "category": "Aviation",
       "title": "David Ambridge to leave TAAG Angola Airlines Cargo",
@@ -480,15 +507,6 @@
     },
     {
       "category": "Aviation",
-      "title": "IAG Cargo expands Australian network with daily Melbourne service",
-      "description": "IAG Cargo, the cargo division of International Airlines Group (IAG), has announced a new daily service between London Heathrow and Melbourne via Kuala Lumpur, launching on 10 January 2027. Complementing its existing daily service to Sydney via Singapore, the a",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/iag-cargo-expands-australian-network-with-daily-melbourne-service",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/IAG-Cargo-Livery-Plane-14-1080x720.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "Steven Polmans to exit Swissport as Global SVP Cargo at year-end",
       "description": "Steven Polmans will leave Swissport on 31 December 2026, concluding his tenure as Global Senior Vice President Cargo at the aviation services company. Polmans confirmed the exit but did not comment further on his future career plans at this stage. Polmans join",
       "source": "The STAT Trade Times",
@@ -567,15 +585,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.stattimes.com/latest-news/my-freighter-appoints-pacific-air-international-as-south-korea-gsa-12935818",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/h-upload/2026/10/16/102308-myfreighter04-1.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Powertrain 2035: What Will Drive the Future of Mobility?",
-      "description": "What will power the next generation of mobility by 2035? As the automotive industry navigates the transition towards electric vehicles, hydrogen, CNG, LNG and other alternative powertrains, manufacturers and supply chain partners face new challenges around tec",
-      "source": "The STAT Trade Times",
-      "date": "22 Dec 2026",
-      "url": "https://www.stattimes.com/videos/powertrain-2035-what-will-drive-the-future-of-mobility-12935546",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/5joeWxKrwCg/maxresdefault-928608.jpg"
     },
     {
       "category": "Shipping",
@@ -711,15 +720,6 @@
       "date": "21 Dec 2026",
       "url": "https://www.supplychaindive.com/news/ups-targets-healthcare-tech-air-freight-volumes-with-20-new-freighters/886332",
       "image": "https://imgproxy.divecdn.com/Qg2CAl8RDKvCt4K5vLxRNmQRcv7LeNaMaRsgGRFEank/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BYm91dERlc2t0b3AtMTQ0MFg3NTItT2Zmc2V0LVVQUzc3Ny5qcGc=.webp"
-    },
-    {
-      "category": "Rail",
-      "title": "Central railway tops zonal railways in scrap sales, surpasses annual target",
-      "description": "Central Railway topped all railway zones in scrap sales, earning ₹456.23 crore by December 15. It had already exceeded its ₹445 crore annual target with more than three months left in the year.",
-      "source": "ET Infra · Railways",
-      "date": "21 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-tops-zonal-railways-in-scrap-sales-surpasses-annual-target/136919408",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-208512/136919408.cms"
     }
   ]
 }
