@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-23T12:23:27.291140+00:00",
+  "updated_at": "2026-12-23T13:43:09.440469+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "David Ambridge to leave TAAG Angola Airlines Cargo",
+      "description": "David Ambridge has announced online that he has taken the decision to leave TAAG Angola Airlines Cargo after three years at the helm as Director of Cargo and Mail. David Ambridge has announced online that he has taken the decision to leave TAAG Angola Airlines",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/david-ambridge-to-leave-taag-angola-airlines-cargo",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/1517741457723.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Asian port congestion restricts capacity released by Suez transit returns",
+      "description": "Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply and demand as major operators prepare to return services to the Suez Canal. Having started 2026 with uncertai",
+      "source": "The Loadstar",
+      "date": "23 Dec 2026",
+      "url": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Transpacific space squeeze persists despite surge in fleet capacity",
+      "description": "While transpacific freight forwarder and North America importers continue to struggle to find space on eastbound voyages out of Asia, new data from Alphaliner today shows the trade experienced one of the largest capacity increases over the course of this year.",
+      "source": "The Loadstar",
+      "date": "23 Dec 2026",
+      "url": "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "New TIDE flowing into the air cargo sector",
+      "description": "There is a new tide flowing into the air cargo sector, as CEO and Founder Matthew Taylor has announced TIDE Cargo ‘entered the global airfreight industry with a bang,’ in 2026. Its current area of operation is stated to extend from the Northern Baltics and Sca",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/new-tide-on-the-horizon-for-air-cargo",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/new-tide-on-the-horizon-for-air-cargo-1080x540.png"
+    },
+    {
+      "category": "Aviation",
+      "title": "Central Asian airports invest in cargo capacity as competition for freight business intensifies",
+      "description": "Uzbekistan handled 98,000 tonnes of air cargo in 2025, with volumes increasing by a further 33 percent in the first half of 2026, as Tashkent’s UzCargo terminal expanded its annual capacity from 30,000 to 120,000 tonnes and the government set a target of 300,0",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/central-asia-invest-capacity-competition-intensifies",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/airbridgecargos-former-freighters-spare-parts-donors-or-potential-8.jpg"
+    },
     {
       "category": "Shipping",
       "title": "DHL Express doubles SAF deal with SAF One to 500,000 tonnes",
@@ -453,33 +498,6 @@
     },
     {
       "category": "Aviation",
-      "title": "IndiGo Ventures invests in NuPlay AI",
-      "description": "IndiGo Ventures, the corporate venture capital arm of IndiGo has announced its investment in the enterprise agentic AI company NuPlay AI. IndiGo Ventures, the corporate venture capital arm of IndiGo has announced its investment in the enterprise agentic AI com",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/indigo-ventures-invests-in-nuplay-ai",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/02/Bengaluru-Airport-1080x608.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Air cargo’s AI gap",
-      "description": "AI-related goods accounted for 82.6 percent of cross-border trade by airfreight value in the first nine months of 2026, driving demand for freighters, airport automation and cargo capacity. AI adoption across airfreight remains uneven, with applications rangin",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/air-cargos-ai-gap-analysis",
-      "image": "https://aircargoweek.com/wp-content/uploads/2024/12/Page-10-shutterstock_2447483171-1080x540.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Peak season end sees volume retreat while rates inch higher",
-      "description": "Decline in chargeable weight from the previous week’s volume confirmed that the 2026 peak season had reached its high the week before. The latest figures from WorldACD Market Data show that overall chargeable weight dropped -2 percent, driven by declining volu",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/peak-season-end-sees-volume-retreat-while-rates-inch-higher",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/10/Page-6-shutterstock_2187457231.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "Freighter spending spree could squeeze out smaller forwarders",
       "description": "Smaller freight forwarders could find themselves increasingly squeezed out of the main-deck market as the integrators and major forwarders race to secure dedicated freighter capacity, despite forecasts of a softer air cargo market next year. UPS, FedEx, and Uz",
       "source": "The Loadstar",
@@ -494,15 +512,6 @@
       "source": "The Loadstar",
       "date": "22 Dec 2026",
       "url": "https://theloadstar.com/china-exporting-cheaper-goods-to-the-us-as-more-tariffs-loom",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Chinese EVs and car part exports will buck off-peak Asia-Europe trend",
-      "description": "Cosco expects electric vehicles and car components to buck the usual off-season trend in Asia-Europe shipping, as the shortage of car-carriers and demand for Chinese EVs fills ships. Without disclosing figures, Cosco Shipping Holdings said: “In the first three",
-      "source": "The Loadstar",
-      "date": "22 Dec 2026",
-      "url": "https://theloadstar.com/chinese-evs-and-car-part-exports-will-buck-off-season-asia-europe-trend",
       "image": ""
     },
     {
@@ -711,15 +720,6 @@
       "date": "21 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/central-railway-tops-zonal-railways-in-scrap-sales-surpasses-annual-target/136919408",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-208512/136919408.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "Mumbai’s Bhayandar railway station gets 2,500 sqm elevated deck",
-      "description": "The newly constructed deck, located above Platform No. 6, connects the second North FOB with the third FOB, providing commuters with an additional passage to move between different sections of the station.",
-      "source": "ET Infra · Railways",
-      "date": "21 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/mumbais-bhayandar-railway-station-gets-2500-sqm-elevated-deck/136917937",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-135418/136917937.cms"
     }
   ]
 }
