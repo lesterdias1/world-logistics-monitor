@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-23T09:30:31.236461+00:00",
+  "updated_at": "2026-12-23T10:29:49.283437+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Cathay Cargo sees 8 percent volume uplift in first 11 months of 2026",
+      "description": "Cathay Cargo (Cathay) has reported that its airfreight volumes have grown by 8 percent in the first 11 months of 2026, compared with the same period in 2025. The carrier transported 157,713 tonnes of cargo this November, up 0.2 percent year on year. This was e",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/cathay-cargo-sees-8-percent-volume-uplift-in-first-11-months-of-2026",
+      "image": "https://aircargoweek.com/wp-content/uploads/2024/06/Page-8-Cathay-Cargo-1-1080x810.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Arturo Merino Benítez International Airport sees SAASA and AGUNSA take over cargo terminal operations",
+      "description": "SAASA (Servicios Aeroportuarios Andinos Chile SpA), a subsidiary of Andino Holding, and AGUNSA (Agencias Universales S.A.) have entered into a commercial partnership to jointly operate the air cargo import warehouse located at Arturo Merino Benítez Internation",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/arturo-merino-benitez-international-airport-sees-saasa-and-agunsa-take-over-cargo-terminal-operations",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/SAASA-and-AGUNSA-terminals-1080x463.jpeg"
+    },
     {
       "category": "Aviation",
       "title": "Central Asia’s freighter fleets expand as airlines build regional networks",
@@ -21,8 +39,8 @@
     },
     {
       "category": "Aviation",
-      "title": "QR Cargo welcomes its 31st B777 freighter with aerospace livery",
-      "description": "Qatar Airways Cargo's new 777F, A7-BTL features an 'Aerospace Delivered' livery, promoting its Aerospace air cargo product. The livery features the bold message 'AEROSPACE DELIVERED' with a design of GE Aerospace's GEnx-1B engine, a visible sign of Qatar Airwa",
+      "title": "QR Cargo unveils 31st B777 freighter in special aerospace livery",
+      "description": "Qatar Airways Cargo' has unveiled a special livery on its newest Boeing 777 freighter. The livery carries the message \"AEROSPACE DELIVERED\" next to an image of GE Aerospace's GEnx-1B engine, highlighting the airline's commitment to the aerospace industry. Sinc",
       "source": "The STAT Trade Times",
       "date": "23 Dec 2026",
       "url": "https://www.stattimes.com/latest-news/qr-cargo-welcomes-its-31st-b777-freighter-with-aerospace-livery-12939474",
@@ -36,15 +54,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.stattimes.com/logistics/nx-group-aramex-sign-mou-to-explore-global-logistics-alliance-12939456",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/23/nx-group-2026-12-23-14-03-06.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Subsea 7 keeps Solstad CSV busy through 2028",
-      "description": "Norwegian offshore vessel owner Solstad Maritime has secured another year of employment for its construction support vessel Normand Subsea with long-standing client Subsea 7. The offshore engineering and construction giant has exercised a one-year option, exte",
-      "source": "Splash247",
-      "date": "23 Dec 2026",
-      "url": "https://splash247.com/subsea-7-keeps-solstad-csv-busy-through-2028",
-      "image": "https://splash247.com/wp-content/uploads/2025/03/Normand_Subsea-Subsea7.jpg"
     },
     {
       "category": "Shipping",
@@ -102,30 +111,12 @@
     },
     {
       "category": "Shipping",
-      "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
-      "description": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the ",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market",
-      "image": "https://splash247.com/wp-content/uploads/2023/11/City-Island-Stainless-Tankers.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel",
       "description": "Ocean Network Express named One Green in Shanghai, the first methanol dual-fuel ship in its owned fleet. The post ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel appeared first on FreightWaves .",
       "source": "FreightWaves",
       "date": "22 Dec 2026",
       "url": "https://www.freightwaves.com/news/one-eyes-net-zero-co2-with-first-13000-teu-methanol-ready-container-vessel",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/ONEGreenLaunch-copy.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Yang Ming’s dry bulk arm seals $32m coal shipping deal",
-      "description": "Taiwanese liner giant Yang Ming’s dry bulk subsidiary Kuang Ming Shipping has secured a NT$1.05bn ($31.9m) contract to transport coal from Colombia for state-owned utility Taiwan Power Company. The award, disclosed through Taiwan’s government procurement syste",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/yang-mings-dry-bulk-arm-seals-32m-coal-shipping-deal",
-      "image": "https://splash247.com/wp-content/uploads/2025/10/Kuang-Ming-Shipping.jpg"
     },
     {
       "category": "Shipping",
@@ -144,15 +135,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.freightwaves.com/news/why-tender-rejections-are-hitting-new-highs-right-now",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/fwtv-GBeJ9Os3ZU.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Allseas lands $260m pipelayer in Saipem merger fallout",
-      "description": "Swiss offshore contractor Allseas has emerged as the buyer of Subsea7’s Seven Borealis, striking a $260m deal for the heavy-lift and pipelay vessel earmarked for disposal under the Norwegian contractor’s merger with Italy’s Saipem. The transaction comes with a",
-      "source": "Splash247",
-      "date": "22 Dec 2026",
-      "url": "https://splash247.com/allseas-lands-260m-pipelayer-in-saipem-merger-fallout",
-      "image": "https://splash247.com/wp-content/uploads/2021/07/Seven-Borealis-Subsea-7.jpg"
     },
     {
       "category": "Road",
@@ -179,15 +161,6 @@
       "source": "Transport Topics",
       "date": "22 Dec 2026",
       "url": "https://www.ttnews.com/articles/trucking-bills-119-congress",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Industry insiders warn this one factor could create ideal conditions for cargo thieves",
-      "description": "Cargo theft typically spikes around holidays, but this year could be particularly bad. This one factor could create a perfect storm for thieves.",
-      "source": "Land Line",
-      "date": "22 Dec 2026",
-      "url": "https://landline.media/industry-insiders-warn-this-one-factor-could-create-ideal-conditions-for-cargo-thieves",
       "image": ""
     },
     {
@@ -425,24 +398,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "Human or AI agent? When to decide what the best fit approach is",
-      "description": "‘Cargo is a people business’ is a much-stated phrase in the air cargo industry. Yet this is an industry that struggles with a lack of personnel and at the same time one that is on the cusp of true digital transformation. As AI Agents become more developed and ",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/human-or-ai-agent-when-to-decide-what-the-best-fit-approach-is",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-09.38.31-1080x719.png"
-    },
-    {
-      "category": "Aviation",
-      "title": "Freighting, painting and cargo connectivity – Teesside’s diverse 2026",
-      "description": "Teesside International Airport (MME) has reported a diverse year of achievements, from preparing for freighter conversions, to painting aircraft and growing its cargo capabilities. One agreement this year saw MME secure a £50million deal with global aerospace ",
-      "source": "Air Cargo Week",
-      "date": "22 Dec 2026",
-      "url": "https://aircargoweek.com/freighting-painting-and-cargo-connectivity-teessides-diverse-2026",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Airbourne-Coca-Cola-Plane-1080x608.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "Chinese EVs and car part exports will buck off-peak Asia-Europe trend",
       "description": "Cosco expects electric vehicles and car components to buck the usual off-season trend in Asia-Europe shipping, as the shortage of car-carriers and demand for Chinese EVs fills ships. Without disclosing figures, Cosco Shipping Holdings said: “In the first three",
@@ -615,15 +570,6 @@
     },
     {
       "category": "Road",
-      "title": "EPA’s truck emission rule fix favors engine makers, OOIDA says",
-      "description": "Engine makers say EPA's final truck emission rule keeps costs down. OOIDA says small-business truckers are left holding the bag.",
-      "source": "Land Line",
-      "date": "21 Dec 2026",
-      "url": "https://landline.media/epas-truck-emission-rule-fix-favors-engine-makers-ooida-says",
-      "image": ""
-    },
-    {
-      "category": "Road",
       "title": "Trucking groups voice support, caveats on EPA emissions final rule",
       "description": "The Owner-Operator Independent Drivers Association said the agency's action helps large fleets and OEMs but misses the mark for small business truckers.",
       "source": "Trucking Dive",
@@ -720,6 +666,60 @@
       "date": "21 Dec 2026",
       "url": "https://www.itln.in/shipping/apsez-adds-over-60-mmt-capacity-expands-global-port-network-12931835",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/21/1797674297092_picture-02-2026-12-21-10-24-12.jpeg"
+    },
+    {
+      "category": "Rail",
+      "title": "Madurai Junction railway station redevelopment to be completed by December 2027",
+      "description": "The redevelopment also includes three multi-level parking facilities, a subway connecting the railway premises with Periyar bus stand, a dedicated foot overbridge for parcel movement and two skywalks connecting the eastern-side parking facilities.",
+      "source": "ET Infra · Railways",
+      "date": "20 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/madurai-junction-railway-station-redevelopment-to-be-completed-by-december-2027/136895435",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-87152/136895435.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "Airfreight technology emerges as a strategic driver of growth",
+      "description": "Digital platforms, e-commerce and artificial intelligence are reshaping air cargo economics, helping carriers unlock capacity, develop new revenue streams and compete in fast-growing markets. Airfreight technology is increasingly moving beyond […]",
+      "source": "Cargo Newswire",
+      "date": "20 Dec 2026",
+      "url": "https://cargonewswire.com/airfreight-technology-emerges-as-a-strategic-driver-of-growth",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Logistics UK Urges Government to Put Supply Chains at the Heart of Its 10-Year Growth Plan",
+      "description": "Logistics UK has called on the British Government to place efficient and resilient supply chains at the centre of its economic growth strategy, following the publication of Prime Minister Andy […]",
+      "source": "Cargo Newswire",
+      "date": "20 Dec 2026",
+      "url": "https://cargonewswire.com/logistics-uk-urges-government-to-put-supply-chains-at-the-heart-of-its-10-year-growth-plan",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Trucking turns the corner in 2026",
+      "description": "As the year progressed, early signs of a market rebound grew into clear evidence that a long-awaited freight recovery was underway.",
+      "source": "Transport Topics",
+      "date": "19 Dec 2026",
+      "url": "https://www.ttnews.com/articles/trucking-year-review-2026",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Trucking fleets use AI to sharpen driver coaching",
+      "description": "Trucking fleets are using AI to expand driver coaching, identify unsafe behaviors and help safety managers focus on higher-risk drivers and events.",
+      "source": "Transport Topics",
+      "date": "19 Dec 2026",
+      "url": "https://www.ttnews.com/articles/fleet-ai-coaching-tools-2027",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "EPA finalizes emissions requirements for heavy-duty truck engines",
+      "description": "The long-awaited action provides carriers, OEMs with clarity that could generate an estimated $18 billion in savings for the trucking industry.",
+      "source": "Trucking Dive",
+      "date": "18 Dec 2026",
+      "url": "https://www.truckingdive.com/news/epa-finalizes-emissions-requirements-for-heavy-duty-truck-engines/886318",
+      "image": "https://imgproxy.divecdn.com/vsNuoJchDOxTKRdPdL1sWi8RkxzP7nmalWZDBh9e-a4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg1NzQxMzIyXzEuanBn.webp"
     }
   ]
 }
