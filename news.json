@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-23T17:28:19.140385+00:00",
+  "updated_at": "2026-12-23T18:24:21.684030+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Qatar Airways Cargo unveils special ‘Aerospace’ Product Livery",
+      "description": "Qatar Airways Cargo has welcomed its latest Boeing 777 freighter, A7-BTL, featuring a dedicated ‘AEROSPACE DELIVERED’ livery showcasing GE Aerospace’s GEnx-1B engine and its specialist cargo solution. The aircraft is the third 777 freighter delivered since Jan",
+      "source": "Air Cargo Week",
+      "date": "23 Dec 2026",
+      "url": "https://aircargoweek.com/qatar-airways-cargo-unveils-aerospace-livery",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/qatar-airways-cargo-unveils-special-aerospace-product-livery-1080x668.png"
+    },
+    {
+      "category": "Road",
+      "title": "How DOJ's CDL Fraud Crackdown Affects Trucking Fleets",
+      "description": "Federal investigations into CDL fraud and driver qualifications are expanding to motor carriers. Criminal defense attorneys explain when compliance violations could lead to criminal charges — and what fleets can do to protect themselves.",
+      "source": "Heavy Duty Trucking",
+      "date": "23 Dec 2026",
+      "url": "https://www.truckinginfo.com/articles/how-dojs-cdl-fraud-crackdown-affects-trucking-fleets",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261222-doj-in-trucking-hdtgraphic-cspan-doj_djetl0.png"
+    },
     {
       "category": "Aviation",
       "title": "Agricultural waste could unlock new sources of sustainable aviation fuel",
@@ -103,7 +121,7 @@
     {
       "category": "Supply Chain",
       "title": "Court paves path for $30B of additional tariff refunds",
-      "description": "The Court of International Trade tasked Customs and Border Protection with instituting capabilities to return funds paid for unlawful tariffs to importers covered under a class-action lawsuit.",
+      "description": "The Court of International Trade tasked Customs and Border Protection with returning funds to importers that are covered under a class-action lawsuit over unlawful tariffs.",
       "source": "Supply Chain Dive",
       "date": "23 Dec 2026",
       "url": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607",
@@ -189,15 +207,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.itln.in/aviation/bonv-aero-drone-delivers-30-kg-payload-to-tololing-peak-in-kargil-12940768",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/23/bonv-aero-1-2026-12-23-19-38-24.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "David Ambridge to leave TAAG Angola Airlines Cargo",
-      "description": "David Ambridge has announced online that he has taken the decision to leave TAAG Angola Airlines Cargo after three years at the helm as Director of Cargo and Mail. David Ambridge has announced online that he has taken the decision to leave TAAG Angola Airlines",
-      "source": "Air Cargo Week",
-      "date": "23 Dec 2026",
-      "url": "https://aircargoweek.com/david-ambridge-to-leave-taag-angola-airlines-cargo",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/1517741457723.jpg"
     },
     {
       "category": "Shipping",
@@ -710,15 +719,6 @@
       "source": "DAT",
       "date": "21 Dec 2026",
       "url": "https://www.dat.com/blog/dry-van-report-the-tariff-pull-forward-is-over-and-the-west-coast-feels-it-first",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Port truckers face rail backlogs despite import decline",
-      "description": "Descartes Systems Group reported in its monthly global shipping report that U.S. container import volume fell 10% from October’s all-time high.",
-      "source": "Transport Topics",
-      "date": "21 Dec 2026",
-      "url": "https://www.ttnews.com/articles/port-truckers-rail-backlogs",
       "image": ""
     }
   ]
