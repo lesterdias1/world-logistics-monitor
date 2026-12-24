@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-24T11:53:17.805283+00:00",
+  "updated_at": "2026-12-24T13:07:01.338357+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "American Airlines Cargo releases footage wishing happy holidays to all after 100 years of operations",
+      "description": "American Airlines have released much anticipated footage of its cargo team wishing all a happy holiday season this festive period. With cameos from a reindeer, an ugly holiday jumper and Eric’s Holiday Checklist, the team are clearly well-prepared for Christma",
+      "source": "Air Cargo Week",
+      "date": "24 Dec 2026",
+      "url": "https://aircargoweek.com/american-airlines-cargo-releases-footage-wishing-happy-holidays-to-all-after-100-years-of-operations",
+      "image": "https://aircargoweek.com/wp-content/uploads/2024/12/shutterstock_2517453321-1080x810.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Civil Aviation Authority gives Father Christmas the all-clear for Christmas Eve",
@@ -27,6 +36,15 @@
       "date": "24 Dec 2026",
       "url": "https://aircargoweek.com/iata-live-animal-regulations-updated-for-2027",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/05/Page-7-AC-Cargo_Animals_Alpacas_01-810x1080.jpeg"
+    },
+    {
+      "category": "Road",
+      "title": "HDT's Top 10 Trucking Blog Posts in 2026",
+      "description": "Fuel worries and autonomous trucks drew readers to HDT’s blogs this year, along with some personal reflections on life in trucking.",
+      "source": "Heavy Duty Trucking",
+      "date": "24 Dec 2026",
+      "url": "https://www.truckinginfo.com/articles/hdts-top-10-trucking-blog-posts-in-2026",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261224-topcontentof2026-blogs_1fokoh.png"
     },
     {
       "category": "Aviation",
@@ -288,15 +306,6 @@
       "date": "23 Dec 2026",
       "url": "https://aircargoweek.com/agricultural-waste-could-unlock-new-sources-of-sustainable-aviation-fuel",
       "image": "https://aircargoweek.com/wp-content/uploads/2024/07/935573dd1d202c63_800x800ar.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Former AirBridgeCargo 747 freighter spotted with ACRUX markings ahead of planned return to service",
-      "description": "Two former AirBridgeCargo Boeing 747-400ERFs, acquired by EAS Group, are being prepared for a potential return to service in 2027, with flights planned between Russia, China, India and the UAE. One aircraft, RA-73499, has been spotted at Sheremetyevo carrying ",
-      "source": "Air Cargo Week",
-      "date": "23 Dec 2026",
-      "url": "https://aircargoweek.com/former-abc-747-freighter-acrux-markings",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/former-airbridgecargo-747-freighter-spotted-with-acrux-markings-e1798045670817.jpg"
     },
     {
       "category": "Road",
@@ -711,15 +720,6 @@
       "date": "22 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/south-western-railway-signs-mou-with-iim-bengaluru-to-boost-rail-freight-share/136952308",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-2005854/136952308.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "Steven Polmans to exit Swissport as Global SVP Cargo at year-end",
-      "description": "Steven Polmans will leave Swissport on 31 December 2026, concluding his tenure as Global Senior Vice President Cargo at the aviation services company. Polmans confirmed the exit but did not comment further on his future career plans at this stage. Polmans join",
-      "source": "The STAT Trade Times",
-      "date": "22 Dec 2026",
-      "url": "https://www.stattimes.com/latest-news/steven-polmans-to-exit-swissport-as-global-svp-cargo-at-year-end-12937086",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/steven-polmans-2026-12-22-17-25-58.jpg"
     }
   ]
 }
