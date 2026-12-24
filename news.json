@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-24T14:57:52.940686+00:00",
+  "updated_at": "2026-12-24T15:56:06.089687+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Hybrid Air Vehicles announces administration entry on Christmas Eve",
+      "description": "Hybrid Air Vehicles has announced that it has entered administration as it failed to secure the necessary investment to continue the development of its Airlander 10 aircraft. Due to the lack of funding, HAV are not able to ensure the Airlander move forward thr",
+      "source": "Air Cargo Week",
+      "date": "24 Dec 2026",
+      "url": "https://aircargoweek.com/hybrid-air-vehicles-announces-administration-entry-on-christmas-eve",
+      "image": "https://aircargoweek.com/wp-content/uploads/2016/08/Airlander-10-Hybrid-Air-Vehicle-first-flight-for-web.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "East Midlands Airport’s nocturnal operations to support ‘magical’ Christmas",
+      "description": "‘While everyone else is sleeping, an army of busy workers is beavering away throughout the nights running up to Christmas to make sure gifts are delivered across the UK and around the world in time for the big day. But this isn’t Santa’s workshop in the North ",
+      "source": "Air Cargo Week",
+      "date": "24 Dec 2026",
+      "url": "https://aircargoweek.com/east-midlands-airports-nocturnal-operations-to-support-magical-christmas",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/east-midlands-airports-nocturnal-operations-to-support-magic-1080x707.jpg"
+    },
     {
       "category": "Rail",
       "title": "East Coast Railway collects ₹31.57 lakh in fines for cleanliness violations",
@@ -210,15 +228,6 @@
     },
     {
       "category": "Shipping",
-      "title": "Yantian breaks 17m teu barrier amid inland cargo surge",
-      "description": "Hutchison Ports’ Yantian container terminal in southern China has handled more than 17m teu this year, with a growing inland logistics network and stronger cargo flows through Hong Kong helping push volumes to a new record. The Shenzhen gateway reached the mil",
-      "source": "Splash247",
-      "date": "23 Dec 2026",
-      "url": "https://splash247.com/yantian-breaks-17m-teu-barrier-amid-inland-cargo-surge",
-      "image": "https://splash247.com/wp-content/uploads/2024/12/Hutchison-Ports-Yantian.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "Sanctions now cover a fifth of global crude tanker capacity",
       "description": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s late",
       "source": "Splash247",
@@ -299,15 +308,6 @@
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261223-top-equipment-stories_lgzj4l.png"
     },
     {
-      "category": "Aviation",
-      "title": "Qatar Airways Cargo unveils special ‘Aerospace’ Product Livery",
-      "description": "Qatar Airways Cargo has welcomed its latest Boeing 777 freighter, A7-BTL, featuring a dedicated ‘AEROSPACE DELIVERED’ livery showcasing GE Aerospace’s GEnx-1B engine and its specialist cargo solution. The aircraft is the third 777 freighter delivered since Jan",
-      "source": "Air Cargo Week",
-      "date": "23 Dec 2026",
-      "url": "https://aircargoweek.com/qatar-airways-cargo-unveils-aerospace-livery",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/qatar-airways-cargo-unveils-special-aerospace-product-livery-1080x668.png"
-    },
-    {
       "category": "Road",
       "title": "How DOJ's CDL Fraud Crackdown Affects Trucking Fleets",
       "description": "Federal investigations into CDL fraud and driver qualifications are expanding to motor carriers. Criminal defense attorneys explain when compliance violations could lead to criminal charges — and what fleets can do to protect themselves.",
@@ -315,15 +315,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.truckinginfo.com/articles/how-dojs-cdl-fraud-crackdown-affects-trucking-fleets",
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261222-doj-in-trucking-hdtgraphic-cspan-doj_djetl0.png"
-    },
-    {
-      "category": "Aviation",
-      "title": "Agricultural waste could unlock new sources of sustainable aviation fuel",
-      "description": "The UK’s sustainable aviation fuel (SAF) supply remains heavily dependent on used cooking oil, with 99 percent of certified fuel in 2025 produced from this single feedstock and 68 percent originating in China. Research by the Roundtable on Sustainable Biomater",
-      "source": "Air Cargo Week",
-      "date": "23 Dec 2026",
-      "url": "https://aircargoweek.com/agricultural-waste-could-unlock-new-sources-of-sustainable-aviation-fuel",
-      "image": "https://aircargoweek.com/wp-content/uploads/2024/07/935573dd1d202c63_800x800ar.jpg"
     },
     {
       "category": "Road",
@@ -516,15 +507,6 @@
     },
     {
       "category": "Shipping",
-      "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
-      "description": "China’s Jiangsu Zhiyuan Shipbuilding is set to diversify its orderbook with a RMB167.3m ($25m) stainless steel chemical tanker newbuilding for Zhejiang Xinyihai Chemical Transportation. The privately owned shipbuilder has been named the winning bidder for the ",
-      "source": "Splash247",
-      "date": "23 Dec 2026",
-      "url": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market",
-      "image": "https://splash247.com/wp-content/uploads/2023/11/City-Island-Stainless-Tankers.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
       "description": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
       "source": "gCaptain",
@@ -695,6 +677,15 @@
       "image": ""
     },
     {
+      "category": "Shipping",
+      "title": "Allcargo Logistics starts Kalamboli mini hub, explores new facility in Vasai",
+      "description": "Allcargo Logistics has started operations at its mini hub in Kalamboli (Navi Mumbai) in Raigad district of Maharashtra, and is exploring the possibility of setting up another hub in Vasai, north of Mumbai in Palghar district of Maharashtra as part of its effor",
+      "source": "Indian Transport & Logistics News",
+      "date": "22 Dec 2026",
+      "url": "https://www.itln.in/logistics/allcargo-logistics-starts-kalamboli-mini-hub-explores-new-facility-in-vasai-12937566",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/22/cms005-2026-12-22-20-03-16.jpeg"
+    },
+    {
       "category": "Road",
       "title": "Montra Electric and Dalmia Cement deploy 110 electric trucks in Assam",
       "description": "Montra Electric and Dalmia Cement (Bharat) have deployed their 110th Rhino 5538 (4x2) electric truck in Assam under the PM E-DRIVE Scheme, marking the largest deployment of electric heavy-duty trucks in Northeast India. The electric trucks are being used to tr",
@@ -720,6 +711,15 @@
       "date": "22 Dec 2026",
       "url": "https://www.stattimes.com/latest-news/blue-dart-sets-a-global-first-in-boeing-757-maintenance-12937288",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/blue-dart-2026-12-22-19-19-39.jpeg"
+    },
+    {
+      "category": "Rail",
+      "title": "South Western Railway signs MoU with IIM Bengaluru to boost rail freight share",
+      "description": "The study will examine the existing freight market, identify new commodities and untapped business opportunities, assess customer requirements and explore ways to attract more goods traffic to the railway network, the SWR said in a statement.",
+      "source": "ET Infra · Railways",
+      "date": "22 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-western-railway-signs-mou-with-iim-bengaluru-to-boost-rail-freight-share/136952308",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-2005854/136952308.cms"
     }
   ]
 }
