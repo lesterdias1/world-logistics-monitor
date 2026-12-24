@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-24T14:08:09.628477+00:00",
+  "updated_at": "2026-12-24T14:57:52.940686+00:00",
   "articles": [
+    {
+      "category": "Rail",
+      "title": "East Coast Railway collects ₹31.57 lakh in fines for cleanliness violations",
+      "description": "Officials said the action covered offences such as littering, dumping waste in unauthorised areas and other practices that affect sanitation at stations, platforms, circulating areas and adjoining railway property.",
+      "source": "ET Infra · Railways",
+      "date": "24 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/east-coast-railway-collects-31-57-lakh-in-fines-for-cleanliness-violations/137018012",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-3136708/137018012.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Two Tankers Attacked Off Oman, UKMTO Says",
+      "description": "Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran war.",
+      "source": "gCaptain",
+      "date": "24 Dec 2026",
+      "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says",
+      "image": ""
+    },
     {
       "category": "Aviation",
       "title": "American Airlines Cargo releases footage wishing happy holidays to all after 100 years of operations",
@@ -677,15 +695,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Allcargo Logistics starts Kalamboli mini hub, explores new facility in Vasai",
-      "description": "Allcargo Logistics has started operations at its mini hub in Kalamboli (Navi Mumbai) in Raigad district of Maharashtra, and is exploring the possibility of setting up another hub in Vasai, north of Mumbai in Palghar district of Maharashtra as part of its effor",
-      "source": "Indian Transport & Logistics News",
-      "date": "22 Dec 2026",
-      "url": "https://www.itln.in/logistics/allcargo-logistics-starts-kalamboli-mini-hub-explores-new-facility-in-vasai-12937566",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/22/cms005-2026-12-22-20-03-16.jpeg"
-    },
-    {
       "category": "Road",
       "title": "Montra Electric and Dalmia Cement deploy 110 electric trucks in Assam",
       "description": "Montra Electric and Dalmia Cement (Bharat) have deployed their 110th Rhino 5538 (4x2) electric truck in Assam under the PM E-DRIVE Scheme, marking the largest deployment of electric heavy-duty trucks in Northeast India. The electric trucks are being used to tr",
@@ -711,15 +720,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.stattimes.com/latest-news/blue-dart-sets-a-global-first-in-boeing-757-maintenance-12937288",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/blue-dart-2026-12-22-19-19-39.jpeg"
-    },
-    {
-      "category": "Rail",
-      "title": "South Western Railway signs MoU with IIM Bengaluru to boost rail freight share",
-      "description": "The study will examine the existing freight market, identify new commodities and untapped business opportunities, assess customer requirements and explore ways to attract more goods traffic to the railway network, the SWR said in a statement.",
-      "source": "ET Infra · Railways",
-      "date": "22 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-western-railway-signs-mou-with-iim-bengaluru-to-boost-rail-freight-share/136952308",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-2005854/136952308.cms"
     }
   ]
 }
