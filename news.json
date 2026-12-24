@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:14:09.496496+00:00",
+  "updated_at": "2026-12-24T01:17:44.186587+00:00",
   "articles": [
     {
       "category": "Supply Chain",
@@ -605,15 +605,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/assets_ms2057197_000001_26-146-senior-office-staff-2026-12-22-19-41-17.jpg"
     },
     {
-      "category": "Supply Chain",
-      "title": "DHL Supply Chain ramps up robot use during peak season",
-      "description": "The contract logistics provider has kept holiday hiring consistent the past few years by having robots shoulder more of the workload.",
-      "source": "Supply Chain Dive",
-      "date": "22 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "Blue Dart carries out first 50,000-Cycle Boeing 757 inspection",
       "description": "A Boeing 757 freighter operated by Blue Dart Aviation has completed a 50,000-cycle inspection and Heavy Maintenance Check, the first of its kind globally. The nearly two-year programme was led and executed by Blue Dart Aviation's engineering and technical team",
@@ -720,6 +711,15 @@
       "date": "22 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-seeks-atvm-facilitators-at-20-stations-including-ludhiana-to-ease-ticket-queues/136942106",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-135532/136942106.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "My Freighter appoints Pacific Air International as South Korea GSA",
+      "description": "Uzbekistan-based cargo carrier My Freighter has appointed Pacific Air International as its General Sales Agent (GSA) in South Korea, as it seeks to develop cargo business in the market and strengthen connectivity with Central Asia and other destinations across",
+      "source": "The STAT Trade Times",
+      "date": "22 Dec 2026",
+      "url": "https://www.stattimes.com/latest-news/my-freighter-appoints-pacific-air-international-as-south-korea-gsa-12935818",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/h-upload/2026/10/16/102308-myfreighter04-1.webp"
     }
   ]
 }
