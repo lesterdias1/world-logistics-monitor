@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-24T03:30:22.198627+00:00",
+  "updated_at": "2026-12-24T04:34:06.628684+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Centre-State panel to finalise modalities for acquisition of 49% stake in Mulapeta port by Vizag Port Authority",
+      "description": "Besides, some 3,000 acres of salt land adjoining the under-construction port will be developed by an equal SPV between entities of the Government of Andhra Pradesh and Ministry of Ports, Shipping and Waterways for port expansion, industries, logistics and soci",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "24 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/centre-state-panel-to-finalise-modalities-for-acquisition-of-49-stake-in-mulapeta-port-by-vizag-port-authority/137001210",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-508454/137001210.cms"
+    },
     {
       "category": "Supply Chain",
       "title": "US Rail Traffic Up 11.3%: Coal and Intermodal Surprises",
@@ -711,15 +720,6 @@
       "date": "22 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/northern-railway-seeks-atvm-facilitators-at-20-stations-including-ludhiana-to-ease-ticket-queues/136942106",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-135532/136942106.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "My Freighter appoints Pacific Air International as South Korea GSA",
-      "description": "Uzbekistan-based cargo carrier My Freighter has appointed Pacific Air International as its General Sales Agent (GSA) in South Korea, as it seeks to develop cargo business in the market and strengthen connectivity with Central Asia and other destinations across",
-      "source": "The STAT Trade Times",
-      "date": "22 Dec 2026",
-      "url": "https://www.stattimes.com/latest-news/my-freighter-appoints-pacific-air-international-as-south-korea-gsa-12935818",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/h-upload/2026/10/16/102308-myfreighter04-1.webp"
     }
   ]
 }
