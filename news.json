@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-23T23:19:19.675535+00:00",
+  "updated_at": "2026-12-24T00:14:09.496496+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "US Rail Traffic Up 11.3%: Coal and Intermodal Surprises",
+      "description": "Rail traffic volumes just jumped 11.4% overall, with carloads and intermodal units showing major gains across North America. Trains Magazine editor Bill Stephens breaks down the latest Association of American Railroads weekly rail traffic numbers, coal volume ",
+      "source": "FreightWaves",
+      "date": "23 Dec 2026",
+      "url": "https://www.freightwaves.com/news/us-rail-traffic-up-11-3-coal-and-intermodal-surprises",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/23/fwtv-OSXJa7u_3Vs.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "NTI Hits $5.03!",
+      "description": "NTI sits at $5.03 as freight markets navigate holiday week data shifts. Watch for the latest numbers on truckload rejections and spot rates. The National Truckload Index hit a record high of $3.83 per mile as of Wednesday, December 23, rising roughly 5 cents w",
+      "source": "FreightWaves",
+      "date": "23 Dec 2026",
+      "url": "https://www.freightwaves.com/news/nti-hits-5-03",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/23/fwtv-K1g8cZgDZyc.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Shipping",
       "title": "Yantian breaks 17m teu barrier amid inland cargo surge",
@@ -560,15 +578,6 @@
       "image": ""
     },
     {
-      "category": "Supply Chain",
-      "title": "The Year In Freight, Told Through The Stories You Couldn’t Stop Reading",
-      "description": "If you want to understand what actually happened in freight in 2026, the rate charts will not tell you, because the numbers that moved markets were not the ones that moved readers, and across twelve months the stories our audience spent the most time with were",
-      "source": "FreightWaves",
-      "date": "22 Dec 2026",
-      "url": "https://www.freightwaves.com/news/the-year-in-freight-told-through-the-stories-you-couldnt-stop-reading",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/04/29/Wasson-Bot-Auto-Houston-Truck-scaled.jpeg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Shipping",
       "title": "Allcargo Logistics starts Kalamboli mini hub, explores new facility in Vasai",
       "description": "Allcargo Logistics has started operations at its mini hub in Kalamboli (Navi Mumbai) in Raigad district of Maharashtra, and is exploring the possibility of setting up another hub in Vasai, north of Mumbai in Palghar district of Maharashtra as part of its effor",
@@ -576,15 +585,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.itln.in/logistics/allcargo-logistics-starts-kalamboli-mini-hub-explores-new-facility-in-vasai-12937566",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/22/cms005-2026-12-22-20-03-16.jpeg"
-    },
-    {
-      "category": "Road",
-      "title": "Highway Hustlin’ Christmas Party Brings More Than 250 Trucking Professionals Together in Villa Rica",
-      "description": "More than 250 truck drivers, dispatchers, owner-operators, fleet owners and transportation entrepreneurs gathered at Peach State Truck Centers in Villa Rica, Georgia, on Saturday, December 12, for the 2026 Highway Hustlin’ Christmas Party, an evening built by ",
-      "source": "FreightWaves",
-      "date": "22 Dec 2026",
-      "url": "https://www.freightwaves.com/news/highway-hustlin-christmas-party-brings-more-than-250-trucking-professionals-together-in-villa-rica",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/WBS_1147.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Road",
