@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-24T09:57:29.921737+00:00",
+  "updated_at": "2026-12-24T10:59:06.274573+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Aeroflot seeks to freeze assets of aircraft parts supplier",
+      "description": "Aeroflot is seeking almost RUB 2.3bn from Moscow-based aircraft parts distributor Inkoserv in a dispute over supply contracts. The Russian airline has also asked the Moscow Arbitration Court to freeze the supplier’s assets while the claim is considered. Inkose",
+      "source": "Air Cargo Week",
+      "date": "24 Dec 2026",
+      "url": "https://aircargoweek.com/aeroflot-seeks-to-freeze-assets-of-aircraft-parts-supplier",
+      "image": "https://aircargoweek.com/wp-content/uploads/2024/04/Aeroflot-Boeing-737-800-Modest-Mussorgsky-for-web-300x203.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Aramex Strengthens Its Africa Leadership",
+      "description": "Aramex has appointed Moustafa Elbanhawi as CEO, North Africa, and Senior Vice President, Global Industrial Projects, and Egidio Monteiro as CEO, Sub-Saharan Africa, strengthening its regional leadership structure. Elbanhawi will oversee North African operation",
+      "source": "Air Cargo Week",
+      "date": "24 Dec 2026",
+      "url": "https://aircargoweek.com/aramex-strengthens-its-africa-leadership",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Aramex-Strengthens-Its-Africa-Leadership-with-Two-Senior-Appointments-e1798108693423.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Mammoth cuts first China 777 door, plans Jinan site",
+      "description": "STAECO starts cutting metal in Qingdao as DHL flies three 777-200LRMFs and launch customer Qatar Airways Cargo awaits its first. Mammoth Freighters’ China conversion programme has moved from induction to hands-on modification, with STAECO cutting the main deck",
+      "source": "The STAT Trade Times",
+      "date": "24 Dec 2026",
+      "url": "https://www.stattimes.com/latest-news/mammoth-cuts-first-china-777-door-plans-jinan-site-12943612",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/24/1797364389313-2026-12-24-13-25-42.jpeg"
+    },
     {
       "category": "Supply Chain",
       "title": "How to keep freight moving in an outage: lessons from Expeditors",
@@ -353,24 +380,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/SONAR-Sitrep-Featured-Image-Load-Boards-as-Brokers.png?w=300&h=300&crop=1"
     },
     {
-      "category": "Aviation",
-      "title": "Europe’s e-commerce drop leaves airfreight capacity searching for new markets",
-      "description": "China-Europe e-commerce air cargo volumes have fallen by almost 50 percent following the EU’s introduction of a €3 charge on low-value imports, prompting major reductions in freighter capacity at gateways including Budapest, Madrid and Liège. Rotate’s analysis",
-      "source": "Air Cargo Week",
-      "date": "23 Dec 2026",
-      "url": "https://aircargoweek.com/europes-e-commerce-drop-leaves-airfreight-capacity-searching-for-new-markets",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/europes-e-commerce-drop-leaves-airfreight-capacity-searching-1080x591.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "America enters 2027 with unresolved challenges",
-      "description": "Global air cargo growth is forecast to slow to 3.1 percent in 2027, although the Americas enter the year with strong demand, led by Latin America and Caribbean carriers and growing Asia–North America trade. The outlook remains dependent on developments in the ",
-      "source": "Air Cargo Week",
-      "date": "23 Dec 2026",
-      "url": "https://aircargoweek.com/america-2027-unresolved-challenges",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/09/Page-6-shutterstock_2415845965-1-1080x720.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
       "description": "Container rates rose on every major Asia lane this week as tariff and trade-truce worries add to pre-holiday demand. The post Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811 appeared first on FreightWaves .",
@@ -695,15 +704,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-2005854/136952308.cms"
     },
     {
-      "category": "Supply Chain",
-      "title": "EXCLUSIVE: Swissport absorbs global cargo chief role as Steven Polmans exits",
-      "description": "Swissport is to integrate the responsibilities of its global cargo chief into its existing management structure, following the resignation of Steven Polmans, after little more than a year in the role. Mr Polmans confirmed his departure to The Loadstar today, s",
-      "source": "The Loadstar",
-      "date": "22 Dec 2026",
-      "url": "https://theloadstar.com/swissport-absorbs-global-cargo-chief-role-as-steven-polmans-quits",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "Steven Polmans to exit Swissport as Global SVP Cargo at year-end",
       "description": "Steven Polmans will leave Swissport on 31 December 2026, concluding his tenure as Global Senior Vice President Cargo at the aviation services company. Polmans confirmed the exit but did not comment further on his future career plans at this stage. Polmans join",
@@ -713,13 +713,13 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/steven-polmans-2026-12-22-17-25-58.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "ATSG delivers second A321 freighter to Warsaw Cargo",
-      "description": "Air Transport Services Group has delivered the second A321 converted freighter to Poland’s Warsaw Cargo, expanding its presence in the European air cargo market. Under a long-term lease, the aircraft joins the delivery of the operator’s first A321 freighter in",
-      "source": "The STAT Trade Times",
+      "category": "Rail",
+      "title": "East Coast Railway completes fencing along 746 km of tracks",
+      "description": "The fencing project aims to prevent trespassing and reduce accidents involving people and cattle, besides improving the safety of train operations. The work is being carried out in phases, with vulnerable stretches receiving priority, said a spokesperson of th",
+      "source": "ET Infra · Railways",
       "date": "22 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/atsg-delivers-second-a321-freighter-to-warsaw-cargo-12936404",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/warsaw-cargo-2026-12-22-15-24-22.jpg"
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/east-coast-railway-completes-fencing-along-746-km-of-tracks/136946902",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-119794/136946902.cms"
     }
   ]
 }
