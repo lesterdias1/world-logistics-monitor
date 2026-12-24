@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-24T10:59:06.274573+00:00",
+  "updated_at": "2026-12-24T11:53:17.805283+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Civil Aviation Authority gives Father Christmas the all-clear for Christmas Eve",
+      "description": "The UK Civil Aviation Authority has cleared Father Christmas for his annual Christmas Eve flight after confirming that his sleigh, all nine reindeer and ground crew have passed the required safety and airworthiness checks. Inspections covered Rudolph’s navigat",
+      "source": "Air Cargo Week",
+      "date": "24 Dec 2026",
+      "url": "https://aircargoweek.com/caa-father-christmas-all-clear-for-christmas-eve",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Santas-Flight-Check-Approved-copy.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Air India to undertake major expansion of international operations",
+      "description": "Air India plans to expand international operations from Mumbai, restoring the city’s position as a major global hub alongside Delhi and strengthening connectivity for business, tourism and trade. The expansion will be supported by 13 widebody aircraft added in",
+      "source": "Air Cargo Week",
+      "date": "24 Dec 2026",
+      "url": "https://aircargoweek.com/air-india-major-expansion-international-operation",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Air-India-B787-8-Livery-1080x720.avif"
+    },
+    {
+      "category": "Aviation",
+      "title": "IATA live animal regulations updated for 2027",
+      "description": "The International Air Transport Association is updating its live animal regulations, making it the 53rd edition coming out in 2027. The International Air Transport Association is updating its live animal regulations, making it the 53rd edition coming out in 20",
+      "source": "Air Cargo Week",
+      "date": "24 Dec 2026",
+      "url": "https://aircargoweek.com/iata-live-animal-regulations-updated-for-2027",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/05/Page-7-AC-Cargo_Animals_Alpacas_01-810x1080.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Nashik airport terminal, Ring Road projects reviewed for quality and timely completion",
+      "description": "NTKMA Commissioner Shekhar Singh reviewed construction quality and progress at Ozar Airport’s terminal and Nashik Ring Road Package-1. Inspectors checked the terminal, apron, taxiways, parking, drainage, roofing, workmanship and compliance with specifications.",
+      "source": "ET Infra · Aviation",
+      "date": "24 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/aviation/nashik-airport-terminal-ring-road-projects-reviewed-for-quality-and-timely-completion/137012642",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-592350/137012642.cms"
+    },
     {
       "category": "Aviation",
       "title": "Aeroflot seeks to freeze assets of aircraft parts supplier",
@@ -299,15 +335,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "Fly Khiva completes first livestock charter from EU to Kazakhstan",
-      "description": "Fly Khiva completed its first livestock charter from the EU to Kazakhstan on 19 December, transporting cattle from Riga to Astana. The operation involved coordination with partners in both cities and the NQZ Airport team. The flight marks a new milestone in Fl",
-      "source": "Air Cargo Week",
-      "date": "23 Dec 2026",
-      "url": "https://aircargoweek.com/fly-khiva-completes-first-livestock-charter-from-eu-to-kazakhstan",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/fly-khiva-completes-first-livestock-charter-from-eu-608x1080.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
       "description": "Australia’s Woodside Energy has shipped the first liquefied natural gas (LNG) cargo from its $12.5 billion Scarborough Energy Project, bringing a major new source of LNG supply online as disruptions...",
@@ -324,24 +351,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.truckingdive.com/news/hub-group-accounting-firm-ernst-young-to-step-down/886679",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Tightening margins and identifying tailwinds",
-      "description": "Market dynamics within air cargo are flexible and maintain their ability to adapt quickly to the changing geopolitical sphere that shapes global trade. With the International Air Transport Association forecasting continued growth in volumes, up 2.7 percent rea",
-      "source": "Air Cargo Week",
-      "date": "23 Dec 2026",
-      "url": "https://aircargoweek.com/tightening-margins-and-identifying-tailwinds",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/tightening-margins-and-identifying-market-tailwinds-1.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Warsaw Cargo takes second Airbus A321 converted freighter from ATSG",
-      "description": "Air Transport Services Group, Inc. (ATSG) has announced the delivery of a second Airbus A321 converted freighter to Warsaw Cargo, a Polish air cargo operator, under a long-term lease agreement. The aircraft joins the first A321 freighter delivered to Warsaw Ca",
-      "source": "Air Cargo Week",
-      "date": "23 Dec 2026",
-      "url": "https://aircargoweek.com/warsaw-cargo-takes-second-airbus-a321-converted-freighter-from-atsg",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/2026-12-21_Warsaw_Cargo-1080x742.jpg"
     },
     {
       "category": "Road",
@@ -711,15 +720,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.stattimes.com/latest-news/steven-polmans-to-exit-swissport-as-global-svp-cargo-at-year-end-12937086",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/steven-polmans-2026-12-22-17-25-58.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "East Coast Railway completes fencing along 746 km of tracks",
-      "description": "The fencing project aims to prevent trespassing and reduce accidents involving people and cattle, besides improving the safety of train operations. The work is being carried out in phases, with vulnerable stretches receiving priority, said a spokesperson of th",
-      "source": "ET Infra · Railways",
-      "date": "22 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/east-coast-railway-completes-fencing-along-746-km-of-tracks/136946902",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-119794/136946902.cms"
     }
   ]
 }
