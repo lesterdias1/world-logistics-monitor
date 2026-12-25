@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-25T13:58:27.491367+00:00",
+  "updated_at": "2026-12-25T14:52:45.578513+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "FDP Group launches Mexico–Edmonton air cargo service for fresh produce",
+      "description": "Canada-based FDP Group has launched a new air freight programme connecting Mexico City with Edmonton to improve the movement of fresh produce from Latin America to retailers and foodservice customers across Western Canada. The inaugural cargo flight arrived on",
+      "source": "The STAT Trade Times",
+      "date": "25 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/fdp-group-launches-mexicoedmonton-air-cargo-service-for-fresh-produce-12948408",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/25/fdp_group-air-freight-program-december-9-2026-1-1200x900-1-2026-12-25-19-40-27.jpg"
+    },
     {
       "category": "Shipping",
       "title": "Asia-Europe shipping costs surge 39% in a month as port congestion, demand push rates up: Emkay",
@@ -711,15 +720,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/Screenshot-2026-12-22-at-1.27.36-PM.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "Trucking bills see wins, setbacks as Congress adjourns",
-      "description": "Many bills will have to be reintroduced next year in a very different political environment, with Democratic majorities in the House and Senate.",
-      "source": "Transport Topics",
-      "date": "22 Dec 2026",
-      "url": "https://www.ttnews.com/articles/trucking-bills-119-congress",
-      "image": ""
     }
   ]
 }
