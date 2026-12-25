@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-25T10:53:29.289334+00:00",
+  "updated_at": "2026-12-25T11:47:30.330156+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Asia-Europe shipping costs surge 39% in a month as port congestion, demand push rates up: Emkay",
+      "description": "Shipping costs on the Shanghai-Rotterdam route have surged 39 per cent in a month and are likely to rise further in the coming weeks, as stronger demand, congestion at major ports and additional charges by shipping companies push up the cost of moving goods be",
+      "source": "ET Infra · Roads & Highways",
+      "date": "25 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/asia-europe-shipping-costs-surge-39-in-a-month-as-port-congestion-demand-push-rates-up-emkay/137039104",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-193702/137039104.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Taiwan urges ships to ignore China's maritime orders amid rising tensions",
+      "description": "Taiwan’s bureau rejected China’s jurisdiction under UNCLOS, advising vessels facing interference to contact its coast guard or radio stations. Taipei said the drills could widen Beijing’s influence, while G7 ministers warned of threats to stability and navigat",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "25 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/taiwan-urges-ships-to-ignore-chinas-maritime-orders-amid-rising-tensions/137038918",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-392485/137038918.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Hormuz tensions escalate as three vessels hit, Iran claims US drones downed",
+      "description": "Meanwhile, an oil tanker carrying 13 Indian crew members came under attack near Shinas, off the coast of Oman.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "25 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/hormuz-tensions-escalate-as-three-vessels-hit-iran-claims-us-drones-downed/137038222",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-60334/137038222.cms"
+    },
     {
       "category": "Shipping",
       "title": "Scan Global: The freight market paradox heading into 2027",
@@ -560,15 +587,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/23/dp-world-cochin_1-2026-12-23-13-37-20.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "Knowledge Marine bags ₹443 crore dredging contract from Paradip Port Authority",
-      "description": "The three-year contract involves dredging approximately 12.42 million cubic metres and takes the company’s overall unexecuted order book to ₹2,064 crore.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "23 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/knowledge-marine-bags-443-crore-dredging-contract-from-paradip-port-authority/136974612",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-189956/136974612.cms"
-    },
-    {
       "category": "Aviation",
       "title": "SAASA and AGUNSA Form Joint Venture to Operate Cargo Import Terminal in Santiago",
       "description": "SAASA and AGUNSA have entered into a strategic partnership to jointly operate the air cargo import warehouse at Arturo Merino Benítez International Airport in Santiago, Chile, strengthening their presence in […]",
@@ -702,24 +720,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.ttnews.com/articles/trucking-bills-119-congress",
       "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Industry insiders warn this one factor could create ideal conditions for cargo thieves",
-      "description": "Cargo theft typically spikes around holidays, but this year could be particularly bad. This one factor could create a perfect storm for thieves.",
-      "source": "Land Line",
-      "date": "22 Dec 2026",
-      "url": "https://landline.media/industry-insiders-warn-this-one-factor-could-create-ideal-conditions-for-cargo-thieves",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
-      "description": "The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved.",
-      "source": "Supply Chain Dive",
-      "date": "22 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445",
-      "image": "https://imgproxy.divecdn.com/flrWD-JJ0CIjDIj1OaGPyO_xWW4faL_NlOFUPfKUL1Q/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYzODg5OTE0LmpwZw==.webp"
     }
   ]
 }
