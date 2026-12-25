@@ -90,6 +90,47 @@ class ArticleScreeningTests(unittest.TestCase):
         text = "Texas-based carrier with 71 trucks, 66 drivers shuts down after losing freight business"
         self.assertEqual(fetch_news.category(text, "Shipping"), "Road")
 
+    def test_seasonal_greeting_is_rejected(self):
+        self.assertFalse(fetch_news.article_is_relevant(
+            "Merry Christmas from the Air Cargo Week team",
+            "The editorial team wishes readers a happy festive period."
+        ))
+
+    def test_christmas_quiz_is_rejected(self):
+        self.assertFalse(fetch_news.article_is_relevant(
+            "The Loadstar Christmas Quiz 2026",
+            "A year-end quiz about supply chain news."
+        ))
+
+    def test_summary_is_not_cut_at_an_arbitrary_word(self):
+        summary = "A useful logistics update. " + ("Additional detail " * 30)
+        cleaned = fetch_news.clean_summary(summary, limit=100)
+        self.assertLessEqual(len(cleaned), 100)
+        self.assertTrue(cleaned.endswith("…") or cleaned.endswith("."))
+
+    def test_summary_prefers_a_complete_sentence(self):
+        summary = "First sentence is complete. " + ("Further details continue here. " * 20)
+        cleaned = fetch_news.clean_summary(summary, limit=100)
+        self.assertLessEqual(len(cleaned), 100)
+        self.assertTrue(cleaned.endswith(".") or cleaned.endswith("!") or cleaned.endswith("?"))
+        self.assertFalse(cleaned.endswith("…"))
+
+    def test_empty_summary_uses_neutral_fallback(self):
+        self.assertEqual(
+            fetch_news.clean_summary(" "),
+            "Read the original report from the publisher."
+        )
+
+    def test_image_url_rejects_non_http_schemes(self):
+        self.assertEqual(fetch_news.clean_image_url("javascript:alert(1)"), "")
+        self.assertEqual(fetch_news.clean_image_url("data:image/png;base64,abc"), "")
+
+    def test_image_url_accepts_absolute_https_url(self):
+        self.assertEqual(
+            fetch_news.clean_image_url("https://cdn.example.com/image.jpg"),
+            "https://cdn.example.com/image.jpg"
+        )
+
     def test_url_tracking_parameters_are_removed(self):
         self.assertEqual(
             fetch_news.clean_url("https://EXAMPLE.com/story/?utm_source=rss&ref=feed"),
