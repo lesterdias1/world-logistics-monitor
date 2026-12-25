@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-25T07:50:52.132137+00:00",
+  "updated_at": "2026-12-25T08:56:45.407134+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Scan Global: The freight market paradox heading into 2027",
+      "description": "The Scan Global team writes: “As we approach the end of 2026, the global economy has once again proven remarkably resilient against an array of geopolitical and macroeconomic headwinds. Accordingly, demand levels have also exceeded even the most optimistic exp",
+      "source": "The Loadstar",
+      "date": "25 Dec 2026",
+      "url": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027",
+      "image": ""
+    },
     {
       "category": "Aviation",
       "title": "Merry Christmas from the Air Cargo Week team",
@@ -173,6 +182,15 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Navoi-International-Airport-e1797420151758.jpg"
     },
     {
+      "category": "Supply Chain",
+      "title": "Dachser to acquire Chabas in France",
+      "description": "German 3PL Dachser said this week the planned acquisition of French group Société Chabas SAS would allow its food logistics unit to expand its network to southern and western France. It added it plans to acquire all shares in the target company. “Based in Cava",
+      "source": "The Loadstar",
+      "date": "24 Dec 2026",
+      "url": "https://theloadstar.com/dachser-to-acquire-chabas-in-france",
+      "image": ""
+    },
+    {
       "category": "Shipping",
       "title": "SDHI wins four dry cargo vessel order from Norway’s Wilson ASA",
       "description": "The 9,000 DWT methanol ready dry cargo vessel order is SDHI’s fifth consecutive export contract in 12 months, reinforcing the company’s growing export competitiveness.",
@@ -207,6 +225,15 @@
       "date": "24 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/western-railway-extends-mumbai-central-indore-special-trains-until-january-2027/137004431",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-616490/137004431.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "WestJet Cargo Appoints Jereme Kincaid as Director, Cargo & Charter",
+      "description": "CNW CALGARY, Alberta – WestJet Cargo has appointed Jereme Kincaid as Director, Cargo & Charter, with the new role set to take effect on 1 January 2027. The appointment strengthens the […]",
+      "source": "Cargo Newswire",
+      "date": "24 Dec 2026",
+      "url": "https://cargonewswire.com/westjet-cargo-appoints-jereme-kincaid-as-director-cargo-charter",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -479,24 +506,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-872667/136979908.cms"
     },
     {
-      "category": "Supply Chain",
-      "title": "Logistics SMEs facing an information gap in freight intelligence",
-      "description": "Smaller logistics firms need better access to freight intelligence, with government-developed systems aimed at improving supply chain visibility at risk of leaving SMEs behind. Economist and logistics consultant Walter Kemmsies said efforts to improve real-tim",
-      "source": "The Loadstar",
-      "date": "23 Dec 2026",
-      "url": "https://theloadstar.com/logistics-smes-facing-an-information-gap-in-freight-intelligence",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "After Forto: has AI changed the economics of freight technology?",
-      "description": "The new generation of AI freight technology start-ups appears to have learnt one important lesson from the demise of Forto: selling technology to freight forwarders may be a better business than competing with them. But while artificial intelligence may have l",
-      "source": "The Loadstar",
-      "date": "23 Dec 2026",
-      "url": "https://theloadstar.com/after-forto-has-ai-changed-the-economics-of-freight-technology",
-      "image": ""
-    },
-    {
       "category": "Rail",
       "title": "New Delhi railway station redevelopment set to feature 60,000 sqm elevated concourse",
       "description": "In a public advisory issued on December 22, Northern Railway said redevelopment work was underway at New Delhi Railway Station and urged passengers to plan their arrival and departure accordingly.",
@@ -558,6 +567,51 @@
       "date": "23 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/knowledge-marine-bags-443-crore-dredging-contract-from-paradip-port-authority/136974612",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-189956/136974612.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "SAASA and AGUNSA Form Joint Venture to Operate Cargo Import Terminal in Santiago",
+      "description": "SAASA and AGUNSA have entered into a strategic partnership to jointly operate the air cargo import warehouse at Arturo Merino Benítez International Airport in Santiago, Chile, strengthening their presence in […]",
+      "source": "Cargo Newswire",
+      "date": "23 Dec 2026",
+      "url": "https://cargonewswire.com/saasa-and-agunsa-form-joint-venture-to-operate-cargo-import-terminal-in-santiago",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "TIDE Cargo Enters European Air Freight Market with Ambitions to Challenge Established GSSAs",
+      "description": "A new player has entered the global air cargo industry, with TIDE Cargo positioning itself as a challenger General Sales and Service Agent (GSSA), targeting opportunities across Europe through a […]",
+      "source": "Cargo Newswire",
+      "date": "23 Dec 2026",
+      "url": "https://cargonewswire.com/tide-cargo-enters-european-air-freight-market-with-ambitions-to-challenge-established-gssas",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Air Charter Service Transports 36 Huskies from Oslo to Alaska for Iditarod Sled Race",
+      "description": "Moving 36 sled dogs across the Atlantic requires more than aircraft capacity. It demands careful coordination of animal welfare, regulatory documentation, ground handling and flight logistics. Air Charter Service (ACS) […]",
+      "source": "Cargo Newswire",
+      "date": "23 Dec 2026",
+      "url": "https://cargonewswire.com/air-charter-service-transports-36-huskies-from-oslo-to-alaska-for-iditarod-sled-race",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Cathay Cargo Records 8% Growth in Freight Volumes During First 11 Months of 2026",
+      "description": "Cathay Cargo recorded an 8 per cent increase in cargo volumes during the first 11 months of 2026 compared with the corresponding period last year, supported by resilient export demand […]",
+      "source": "Cargo Newswire",
+      "date": "23 Dec 2026",
+      "url": "https://cargonewswire.com/cathay-cargo-records-8-growth-in-freight-volumes-during-first-11-months-of-2026",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Warsaw Cargo Expands Fleet with Second Airbus A321 Converted Freighter from ATSG",
+      "description": "Warsaw Cargo is strengthening its fleet and expanding its European air freight capabilities with the delivery of a second Airbus A321 converted freighter from Air Transport Services Group (ATSG) under […]",
+      "source": "Cargo Newswire",
+      "date": "23 Dec 2026",
+      "url": "https://cargonewswire.com/warsaw-cargo-expands-fleet-with-second-airbus-a321-converted-freighter-from-atsg",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -666,60 +720,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445",
       "image": "https://imgproxy.divecdn.com/flrWD-JJ0CIjDIj1OaGPyO_xWW4faL_NlOFUPfKUL1Q/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYzODg5OTE0LmpwZw==.webp"
-    },
-    {
-      "category": "Road",
-      "title": "Truckload Spot Rates Hit Record $3.81 as Rejections Surge",
-      "description": "Spot rates rose to $3.81 a mile, their highest reading in the five-year PPI data series, while the rejection rate climbed to 16.47%—its highest since July—and accepted truckload volume dropped to the 7th percentile as the Christmas holiday shutdown begins. Thi",
-      "source": "FreightWaves",
-      "date": "22 Dec 2026",
-      "url": "https://www.freightwaves.com/news/truckload-spot-rates-hit-record-3-81-as-rejections-surge",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/10/13/SONAR-PPI-Header-1200x628-1.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Port of Los Angeles: Cargo momentum expected through February",
-      "description": "Importers have already locked in factory time and vessel capacity ahead of Lunar New Year closures, Executive Director Gene Seroka said.",
-      "source": "Supply Chain Dive",
-      "date": "22 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/port-of-los-angeles-cargo-momentum-expected-through-february/886475",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Allcargo Logistics starts Kalamboli mini hub, explores new facility in Vasai",
-      "description": "Allcargo Logistics has started operations at its mini hub in Kalamboli (Navi Mumbai) in Raigad district of Maharashtra, and is exploring the possibility of setting up another hub in Vasai, north of Mumbai in Palghar district of Maharashtra as part of its effor",
-      "source": "Indian Transport & Logistics News",
-      "date": "22 Dec 2026",
-      "url": "https://www.itln.in/logistics/allcargo-logistics-starts-kalamboli-mini-hub-explores-new-facility-in-vasai-12937566",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/22/cms005-2026-12-22-20-03-16.jpeg"
-    },
-    {
-      "category": "Road",
-      "title": "Montra Electric and Dalmia Cement deploy 110 electric trucks in Assam",
-      "description": "Montra Electric and Dalmia Cement (Bharat) have deployed their 110th Rhino 5538 (4x2) electric truck in Assam under the PM E-DRIVE Scheme, marking the largest deployment of electric heavy-duty trucks in Northeast India. The electric trucks are being used to tr",
-      "source": "Indian Transport & Logistics News",
-      "date": "22 Dec 2026",
-      "url": "https://www.itln.in/logistics/montra-electric-and-dalmia-cement-deploy-110-electric-trucks-in-assam-12937549",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/22/image-2-2026-12-22-19-49-35.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "National Air Cargo opens second office in Malaysia",
-      "description": "National Air Cargo has opened its second office in Malaysia, in Penang, as part of its plans to expand its global network and strengthen its presence across Southeast Asia and the Far East. The new office will serve as a regional gateway for the company's frei",
-      "source": "The STAT Trade Times",
-      "date": "22 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/national-air-cargo-opens-second-office-in-malaysia-12937531",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/assets_ms2057197_000001_26-146-senior-office-staff-2026-12-22-19-41-17.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Blue Dart carries out first 50,000-Cycle Boeing 757 inspection",
-      "description": "A Boeing 757 freighter operated by Blue Dart Aviation has completed a 50,000-cycle inspection and Heavy Maintenance Check, the first of its kind globally. The nearly two-year programme was led and executed by Blue Dart Aviation's engineering and technical team",
-      "source": "The STAT Trade Times",
-      "date": "22 Dec 2026",
-      "url": "https://www.stattimes.com/latest-news/blue-dart-sets-a-global-first-in-boeing-757-maintenance-12937288",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/blue-dart-2026-12-22-19-19-39.jpeg"
     }
   ]
 }
