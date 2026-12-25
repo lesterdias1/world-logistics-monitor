@@ -52,7 +52,10 @@ EXCLUDE = re.compile(
     r"flight attendant|cabin crew|passenger experience|tourism campaign|"
     r"road markings?|street markings?|municipal beautification|"
     r"school bus|commuter rail timetable|sports sponsorship|"
-    r"celebrity|award winners|obituary|rocket fuel|space launch|launch vehicle|spacecraft propulsion"
+    r"celebrity|award winners|obituary|rocket fuel|space launch|launch vehicle|spacecraft propulsion|"
+    r"christmas quiz|holiday quiz|merry christmas from|happy holidays from|season greetings from|"
+    r"father christmas|santa claus|festive greetings|holiday wishes|christmas wishes|"
+    r"top 10 .* blog posts|year.?end quiz"
     r")\b", re.I
 )
 ROAD_EDITORIAL_EXCLUDE = re.compile(
@@ -75,6 +78,32 @@ INFRA_SIGNAL = re.compile(
 def plain(value):
     value = re.sub(r"<[^>]+>", " ", value or "")
     return re.sub(r"\s+", " ", html.unescape(value)).strip()
+
+def clean_summary(value, limit=360):
+    """Return a readable feed summary without cutting a word or sentence."""
+    value = plain(value)
+    value = re.sub(r"\\s+", " ", value).strip()
+    if not value:
+        return "Read the original report from the publisher."
+    if len(value) <= limit:
+        return value
+    boundary = max(value.rfind(mark, 0, limit + 1) for mark in (". ", "! ", "? "))
+    if boundary >= int(limit * 0.55):
+        return value[:boundary + 1].rstrip()
+    cut = value.rfind(" ", 0, limit - 1)
+    return (value[:cut if cut > 0 else limit - 1].rstrip(" ,;:-") + "…")
+
+
+def clean_image_url(url):
+    """Accept only absolute HTTP(S) image URLs from publisher feeds."""
+    try:
+        parts = urlsplit((url or "").strip())
+        if parts.scheme.lower() not in ("http", "https") or not parts.netloc:
+            return ""
+        return urlunsplit((parts.scheme.lower(), parts.netloc, parts.path, parts.query, ""))
+    except Exception:
+        return ""
+
 
 def clean_url(url):
     try:
@@ -192,11 +221,11 @@ def main():
                 collected.append({
                     "category": category(title + " " + summary, preferred_category),
                     "title": title[:180],
-                    "description": (summary or "Read the original report from the publisher.")[:260],
+                    "description": clean_summary(summary),
                     "source": source,
                     "date": datetime.fromtimestamp(timestamp, timezone.utc).strftime("%d %b %Y") if timestamp else "Recent",
                     "url": link,
-                    "image": image_for(item),
+                    "image": clean_image_url(image_for(item)),
                     "_sort": timestamp,
                 })
                 accepted += 1
