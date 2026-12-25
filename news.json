@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:16:07.753656+00:00",
+  "updated_at": "2026-12-25T01:23:04.989555+00:00",
   "articles": [
     {
       "category": "Aviation",
@@ -236,6 +236,51 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/23/fwtv-K1g8cZgDZyc.jpg?w=300&h=300&crop=1"
     },
     {
+      "category": "Shipping",
+      "title": "Sanctions now cover a fifth of global crude tanker capacity",
+      "description": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s late",
+      "source": "Splash247",
+      "date": "23 Dec 2026",
+      "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity",
+      "image": "https://splash247.com/wp-content/uploads/2024/02/Sovcomflot-tanker.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Cuba-bound shipping faces mounting US enforcement risks",
+      "description": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outf",
+      "source": "Splash247",
+      "date": "23 Dec 2026",
+      "url": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks",
+      "image": "https://splash247.com/wp-content/uploads/2023/04/Mariel-Container-Terminal-TCM-Cuba.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
+      "description": "Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product an",
+      "source": "Splash247",
+      "date": "23 Dec 2026",
+      "url": "https://splash247.com/abu-dhabi-investor-swoops-for-control-of-gulf-energy-maritime",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Gulf-Energy-Maritime.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Great Eastern steps up tanker expansion with MR newbuild pair",
+      "description": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 d",
+      "source": "Splash247",
+      "date": "23 Dec 2026",
+      "url": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Seong Ho ups chemical tanker order at SK Oceanplant",
+      "description": "South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800",
+      "source": "Splash247",
+      "date": "23 Dec 2026",
+      "url": "https://splash247.com/seong-ho-ups-chemical-tanker-order-at-sk-oceanplant",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Seong-Ho-Shipping-chemical-tanker.jpg"
+    },
+    {
       "category": "Road",
       "title": "Truck Orders Surge as Fleets Replace Equipment",
       "description": "November truck and trailer orders point to stronger fleet investment, but rising costs and supply constraints could complicate the production recovery.",
@@ -243,6 +288,15 @@
       "date": "23 Dec 2026",
       "url": "https://www.truckinginfo.com/news/truck-orders-surge-as-fleets-replace-equipment",
       "image": "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/truck-sales-hdt_sb3blo.png"
+    },
+    {
+      "category": "Road",
+      "title": "2 dead, 1 critically injured in head-on crash during cargo theft investigation",
+      "description": "A cargo theft investigation in Pennsylvania turned deadly after a police chase ended in a head-on crash. Here’s what we know.",
+      "source": "Land Line",
+      "date": "23 Dec 2026",
+      "url": "https://landline.media/2-dead-1-critically-injured-in-head-on-crash-during-cargo-theft-investigation",
+      "image": ""
     },
     {
       "category": "Road",
@@ -272,12 +326,30 @@
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261222-doj-in-trucking-hdtgraphic-cspan-doj_djetl0.png"
     },
     {
+      "category": "Road",
+      "title": "Broker transparency: Another line of defense against cargo theft",
+      "description": "For truckers, broker transparency is about more than just knowing the rates. It can also help defend against cargo theft and freight fraud.",
+      "source": "Land Line",
+      "date": "23 Dec 2026",
+      "url": "https://landline.media/broker-transparency-another-line-of-defense-against-cargo-theft",
+      "image": ""
+    },
+    {
       "category": "Shipping",
       "title": "Five Stories That Shook the Maritime World in 2026",
       "description": "From war in the Strait of Hormuz to the political impasse over shipping’s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime...",
       "source": "gCaptain",
       "date": "23 Dec 2026",
       "url": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "No English, no CDL? Ohio targets truck driver testing",
+      "description": "Ohio lawmakers want English-only driver tests, tougher CDL rules and new penalties for cheating. Here’s what could change for truck drivers.",
+      "source": "Land Line",
+      "date": "23 Dec 2026",
+      "url": "https://landline.media/no-english-no-cdl-ohio-targets-truck-driver-testing",
       "image": ""
     },
     {
@@ -578,6 +650,15 @@
       "image": ""
     },
     {
+      "category": "Road",
+      "title": "Industry insiders warn this one factor could create ideal conditions for cargo thieves",
+      "description": "Cargo theft typically spikes around holidays, but this year could be particularly bad. This one factor could create a perfect storm for thieves.",
+      "source": "Land Line",
+      "date": "22 Dec 2026",
+      "url": "https://landline.media/industry-insiders-warn-this-one-factor-could-create-ideal-conditions-for-cargo-thieves",
+      "image": ""
+    },
+    {
       "category": "Shipping",
       "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
       "description": "The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved.",
@@ -639,87 +720,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.stattimes.com/latest-news/blue-dart-sets-a-global-first-in-boeing-757-maintenance-12937288",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/22/blue-dart-2026-12-22-19-19-39.jpeg"
-    },
-    {
-      "category": "Rail",
-      "title": "South Western Railway signs MoU with IIM Bengaluru to boost rail freight share",
-      "description": "The study will examine the existing freight market, identify new commodities and untapped business opportunities, assess customer requirements and explore ways to attract more goods traffic to the railway network, the SWR said in a statement.",
-      "source": "ET Infra · Railways",
-      "date": "22 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-western-railway-signs-mou-with-iim-bengaluru-to-boost-rail-freight-share/136952308",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-2005854/136952308.cms"
-    },
-    {
-      "category": "Rail",
-      "title": "East Coast Railway completes fencing along 746 km of tracks",
-      "description": "The fencing project aims to prevent trespassing and reduce accidents involving people and cattle, besides improving the safety of train operations. The work is being carried out in phases, with vulnerable stretches receiving priority, said a spokesperson of th",
-      "source": "ET Infra · Railways",
-      "date": "22 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/east-coast-railway-completes-fencing-along-746-km-of-tracks/136946902",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-119794/136946902.cms"
-    },
-    {
-      "category": "Road",
-      "title": "Reefer Report: California rates to the East Coast jump as much as 27% week over week while Chicago falls",
-      "description": "Reefer spot linehaul rates paid to carriers averaged $2.90 per mile last week, minus fuel, up 1.6%, or $0.04 per The post Reefer Report: California rates to the East Coast jump as much as 27% week over week while Chicago falls appeared first on DAT Freight & A",
-      "source": "DAT",
-      "date": "21 Dec 2026",
-      "url": "https://www.dat.com/blog/reefer-report-california-rates-to-the-east-coast-jump-as-much-as-27-week-over-week-while-chicago-falls",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Flatbed Report: Rates are outrunning freight volume, and capacity is the reason",
-      "description": "Flatbed spot linehaul rates paid to carriers averaged $2.79 per mile last week, minus fuel, up 3.1%, or $0.09 per The post Flatbed Report: Rates are outrunning freight volume, and capacity is the reason appeared first on DAT Freight & Analytics - Blog .",
-      "source": "DAT",
-      "date": "21 Dec 2026",
-      "url": "https://www.dat.com/blog/flatbed-report-rates-are-outrunning-freight-volume-and-capacity-is-the-reason",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "2026’s Top 10 Truck Maintenance Stories",
-      "description": "Longer oil drains, new oil specifications, DEF problems and brake wear were among the maintenance topics that drew HDT readers this year.",
-      "source": "Heavy Duty Trucking",
-      "date": "21 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/2026s-top-10-truck-maintenance-stories",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/2026-1221-top-stories-maintenance_mxtid5.png"
-    },
-    {
-      "category": "Road",
-      "title": "Dry Van Report: The tariff pull-forward is over, and the West Coast feels it first",
-      "description": "Dry van spot linehaul rates paid to carriers averaged $2.55 per mile last week, minus fuel, up 2.5%, or $0.06 The post Dry Van Report: The tariff pull-forward is over, and the West Coast feels it first appeared first on DAT Freight & Analytics - Blog .",
-      "source": "DAT",
-      "date": "21 Dec 2026",
-      "url": "https://www.dat.com/blog/dry-van-report-the-tariff-pull-forward-is-over-and-the-west-coast-feels-it-first",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Port truckers face rail backlogs despite import decline",
-      "description": "Descartes Systems Group reported in its monthly global shipping report that U.S. container import volume fell 10% from October’s all-time high.",
-      "source": "Transport Topics",
-      "date": "21 Dec 2026",
-      "url": "https://www.ttnews.com/articles/port-truckers-rail-backlogs",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Refrigerated truckload spot rates hit November record",
-      "description": "DAT Freight &amp; Analytics reported that the average spot rate for refrigerated truckload freight rose to a record $3.64 per mile in November.",
-      "source": "Transport Topics",
-      "date": "21 Dec 2026",
-      "url": "https://www.ttnews.com/articles/freight-november-2026",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Trucking groups voice support, caveats on EPA emissions final rule",
-      "description": "The Owner-Operator Independent Drivers Association said the agency's action helps large fleets and OEMs but misses the mark for small business truckers.",
-      "source": "Trucking Dive",
-      "date": "21 Dec 2026",
-      "url": "https://www.truckingdive.com/news/trucking-groups-voice-support-caveats-on-epa-emissions-final-rule/886405",
-      "image": "https://imgproxy.divecdn.com/dhc06HKG_mjgOTrVxdKKGJb3g1_rgv4IOY2Jzz34Tp8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzQ2NjAyOTkxXzEuanBn.webp"
     }
   ]
 }
