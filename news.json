@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-25T01:23:04.989555+00:00",
+  "updated_at": "2026-12-25T02:29:02.804801+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Merry Christmas from the Air Cargo Week team",
+      "description": "A spokesperson for the Air Cargo Week team has stated, ‘the whole team wishes all of our readers a Merry Christmas for those celebrating, and a happy festive period.’ This 25th December and 28th December, the editorial team would like to wish everyone a restfu",
+      "source": "Air Cargo Week",
+      "date": "25 Dec 2026",
+      "url": "https://aircargoweek.com/merry-christmas-from-the-air-cargo-week-team",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/ACW-Christmas-1013x1080.jpeg"
+    },
     {
       "category": "Aviation",
       "title": "Christmas on a clock: When festive cargo misses its flight",
@@ -162,15 +171,6 @@
       "date": "24 Dec 2026",
       "url": "https://aircargoweek.com/airport-investment-battle-central-asias-cargo-hub",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Navoi-International-Airport-e1797420151758.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Centrum Holding pursues Boeing 777 freighter deal",
-      "description": "Centrum Holding is negotiating with Boeing to acquire up to 15 777 freighters as it targets a fleet of 100 aircraft by 2030. The Uzbek group is expanding its passenger, cargo and rail operations, alongside a US$500 million investment in dry ports and logistics",
-      "source": "Air Cargo Week",
-      "date": "24 Dec 2026",
-      "url": "https://aircargoweek.com/centrum-holding-pursues-boeing-777-freighter-deal",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/09/Boeing-777F-1-1080x608.jpg"
     },
     {
       "category": "Shipping",
