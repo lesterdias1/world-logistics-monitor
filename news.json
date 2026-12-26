@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-26T15:14:30.337708+00:00",
+  "updated_at": "2026-12-26T15:44:59.972472+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Alaska Air Cargo flies Christmas toys to remote towns",
+      "description": "For the children of Kotzebue, a small Alaskan town about 30 miles north of the Arctic Circle, Christmas begins as an air cargo shipment. This December they gathered on their school floor until Santa read out their names, and each went home with something they ",
+      "source": "The STAT Trade Times",
+      "date": "26 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/alaska-air-cargo-flies-christmas-toys-to-remote-towns-12951358",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/26/photo-1-2026-12-26-19-20-25.jpg"
+    },
     {
       "category": "Aviation",
       "title": "The thief who arrives with the right paperwork",
@@ -585,15 +594,6 @@
       "date": "23 Dec 2026",
       "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "QR Cargo unveils 31st B777 freighter in special aerospace livery",
-      "description": "Qatar Airways Cargo' has unveiled a special livery on its newest Boeing 777 freighter. The livery carries the message \"AEROSPACE DELIVERED\" next to an image of GE Aerospace's GEnx-1B engine, highlighting the airline's commitment to the aerospace industry. Sinc",
-      "source": "The STAT Trade Times",
-      "date": "23 Dec 2026",
-      "url": "https://www.stattimes.com/latest-news/qr-cargo-welcomes-its-31st-b777-freighter-with-aerospace-livery-12939474",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/23/qatar-airways-cargo-boeing-777f-aerospace-livery-2026-12-23-14-49-02.jpg"
     },
     {
       "category": "Shipping",
