@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:44:11.435154+00:00",
+  "updated_at": "2026-12-26T20:11:22.958874+00:00",
   "articles": [
     {
       "category": "Aviation",
@@ -47,6 +47,15 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-193702/137039104.cms"
     },
     {
+      "category": "Aviation",
+      "title": "Air India to undertake major expansion of international operations",
+      "description": "Air India plans to expand international operations from Mumbai, restoring the city’s position as a major global hub alongside Delhi and strengthening connectivity for business, tourism and trade. The expansion will be supported by 13 widebody aircraft added in",
+      "source": "Air Cargo Week",
+      "date": "25 Dec 2026",
+      "url": "https://aircargoweek.com/air-india-major-expansion-international-operation",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Air-India-B787-8-Livery-1080x720.avif"
+    },
+    {
       "category": "Shipping",
       "title": "Taiwan urges ships to ignore China's maritime orders amid rising tensions",
       "description": "Taiwan’s bureau rejected China’s jurisdiction under UNCLOS, advising vessels facing interference to contact its coast guard or radio stations. Taipei said the drills could widen Beijing’s influence, while G7 ministers warned of threats to stability and navigat",
@@ -56,6 +65,15 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-392485/137038918.cms"
     },
     {
+      "category": "Aviation",
+      "title": "Aramex Strengthens Its Africa Leadership",
+      "description": "Aramex has appointed Moustafa Elbanhawi as CEO, North Africa, and Senior Vice President, Global Industrial Projects, and Egidio Monteiro as CEO, Sub-Saharan Africa, strengthening its regional leadership structure. Elbanhawi will oversee North African operation",
+      "source": "Air Cargo Week",
+      "date": "25 Dec 2026",
+      "url": "https://aircargoweek.com/aramex-strengthens-its-africa-leadership",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Aramex-Strengthens-Its-Africa-Leadership-with-Two-Senior-Appointments-e1798108693423.jpg"
+    },
+    {
       "category": "Shipping",
       "title": "Hormuz tensions escalate as three vessels hit, Iran claims US drones downed",
       "description": "Meanwhile, an oil tanker carrying 13 Indian crew members came under attack near Shinas, off the coast of Oman.",
@@ -63,6 +81,15 @@
       "date": "25 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/hormuz-tensions-escalate-as-three-vessels-hit-iran-claims-us-drones-downed/137038222",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-60334/137038222.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "Qatar Airways Cargo unveils special ‘Aerospace’ Product Livery",
+      "description": "Qatar Airways Cargo has welcomed its latest Boeing 777 freighter, A7-BTL, featuring a dedicated ‘AEROSPACE DELIVERED’ livery showcasing GE Aerospace’s GEnx-1B engine and its specialist cargo solution. The aircraft is the third 777 freighter delivered since Jan",
+      "source": "Air Cargo Week",
+      "date": "25 Dec 2026",
+      "url": "https://aircargoweek.com/qatar-airways-cargo-unveils-aerospace-livery",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/qatar-airways-cargo-unveils-special-aerospace-product-livery-1080x668.png"
     },
     {
       "category": "Shipping",
@@ -147,15 +174,6 @@
     },
     {
       "category": "Aviation",
-      "title": "Air India to undertake major expansion of international operations",
-      "description": "Air India plans to expand international operations from Mumbai, restoring the city’s position as a major global hub alongside Delhi and strengthening connectivity for business, tourism and trade. The expansion will be supported by 13 widebody aircraft added in",
-      "source": "Air Cargo Week",
-      "date": "24 Dec 2026",
-      "url": "https://aircargoweek.com/air-india-major-expansion-international-operation",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Air-India-B787-8-Livery-1080x720.avif"
-    },
-    {
-      "category": "Aviation",
       "title": "IATA live animal regulations updated for 2027",
       "description": "The International Air Transport Association is updating its live animal regulations, making it the 53rd edition coming out in 2027. The International Air Transport Association is updating its live animal regulations, making it the 53rd edition coming out in 20",
       "source": "Air Cargo Week",
@@ -192,15 +210,6 @@
     },
     {
       "category": "Aviation",
-      "title": "Aramex Strengthens Its Africa Leadership",
-      "description": "Aramex has appointed Moustafa Elbanhawi as CEO, North Africa, and Senior Vice President, Global Industrial Projects, and Egidio Monteiro as CEO, Sub-Saharan Africa, strengthening its regional leadership structure. Elbanhawi will oversee North African operation",
-      "source": "Air Cargo Week",
-      "date": "24 Dec 2026",
-      "url": "https://aircargoweek.com/aramex-strengthens-its-africa-leadership",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Aramex-Strengthens-Its-Africa-Leadership-with-Two-Senior-Appointments-e1798108693423.jpg"
-    },
-    {
-      "category": "Aviation",
       "title": "Mammoth cuts first China 777 door, plans Jinan site",
       "description": "STAECO starts cutting metal in Qingdao as DHL flies three 777-200LRMFs and launch customer Qatar Airways Cargo awaits its first. Mammoth Freighters’ China conversion programme has moved from induction to hands-on modification, with STAECO cutting the main deck",
       "source": "The STAT Trade Times",
@@ -234,15 +243,6 @@
       "date": "24 Dec 2026",
       "url": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Airport Investment and the Battle to Become Central Asia’s Cargo Hub",
-      "description": "Uzbekistan’s air cargo volumes rose 182 percent between 2019 and 2024, reaching 98,000 tonnes in 2025, as investment expanded Tashkent’s handling capacity and advanced plans for a new US$4.8 billion airport due to open in 2031. Navoi is developing a specialise",
-      "source": "Air Cargo Week",
-      "date": "24 Dec 2026",
-      "url": "https://aircargoweek.com/airport-investment-battle-central-asias-cargo-hub",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Navoi-International-Airport-e1797420151758.jpg"
     },
     {
       "category": "Supply Chain",
