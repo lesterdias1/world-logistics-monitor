@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-26T07:38:35.854840+00:00",
+  "updated_at": "2026-12-26T08:24:15.860064+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "The thief who arrives with the right paperwork",
+      "description": "The truck arrives on time. The driver has the correct booking reference. The documents are in order. The warehouse team loads the consignment and the truck pulls away. Nobody has broken a lock or forced a gate, and nobody suspects a thing. The theft comes to l",
+      "source": "The STAT Trade Times",
+      "date": "26 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/the-thief-who-arrives-with-the-right-paperwork-12950223",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/26/pi7-image-cropper-8-2026-12-26-13-04-33.png"
+    },
     {
       "category": "Supply Chain",
       "title": "DHL outlines logistics challenges in Asia's data centre growth",
@@ -308,51 +317,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/23/fwtv-K1g8cZgDZyc.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Sanctions now cover a fifth of global crude tanker capacity",
-      "description": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s late",
-      "source": "Splash247",
-      "date": "23 Dec 2026",
-      "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity",
-      "image": "https://splash247.com/wp-content/uploads/2024/02/Sovcomflot-tanker.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Cuba-bound shipping faces mounting US enforcement risks",
-      "description": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outf",
-      "source": "Splash247",
-      "date": "23 Dec 2026",
-      "url": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks",
-      "image": "https://splash247.com/wp-content/uploads/2023/04/Mariel-Container-Terminal-TCM-Cuba.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Abu Dhabi investor swoops for control of Gulf Energy Maritime",
-      "description": "Abu Dhabi-based investment company EXG has struck a deal to acquire a controlling 51% stake in Dubai tanker owner Gulf Energy Maritime (GEM) in a transaction valuing the business at $875m. The deal, which puts an enterprise value of AED3.21bn on the product an",
-      "source": "Splash247",
-      "date": "23 Dec 2026",
-      "url": "https://splash247.com/abu-dhabi-investor-swoops-for-control-of-gulf-energy-maritime",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Gulf-Energy-Maritime.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Great Eastern steps up tanker expansion with MR newbuild pair",
-      "description": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted to acquire two vessels of around 50,000 d",
-      "source": "Splash247",
-      "date": "23 Dec 2026",
-      "url": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Jag-Priya-MR-tanker-great-eastern-shipping.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Seong Ho ups chemical tanker order at SK Oceanplant",
-      "description": "South Korean chemical tanker specialist Seong Ho Shipping has exercised an option for a third stainless steel newbuilding at compatriot shipbuilder SK Oceanplant in a deal worth $24.9m. The Seoul-listed shipbuilder disclosed this week that the additional 6,800",
-      "source": "Splash247",
-      "date": "23 Dec 2026",
-      "url": "https://splash247.com/seong-ho-ups-chemical-tanker-order-at-sk-oceanplant",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Seong-Ho-Shipping-chemical-tanker.jpg"
-    },
-    {
       "category": "Road",
       "title": "Truck Orders Surge as Fleets Replace Equipment",
       "description": "November truck and trailer orders point to stronger fleet investment, but rising costs and supply constraints could complicate the production recovery.",
@@ -360,15 +324,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.truckinginfo.com/news/truck-orders-surge-as-fleets-replace-equipment",
       "image": "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/truck-sales-hdt_sb3blo.png"
-    },
-    {
-      "category": "Road",
-      "title": "2 dead, 1 critically injured in head-on crash during cargo theft investigation",
-      "description": "A cargo theft investigation in Pennsylvania turned deadly after a police chase ended in a head-on crash. Here’s what we know.",
-      "source": "Land Line",
-      "date": "23 Dec 2026",
-      "url": "https://landline.media/2-dead-1-critically-injured-in-head-on-crash-during-cargo-theft-investigation",
-      "image": ""
     },
     {
       "category": "Road",
@@ -398,30 +353,12 @@
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261222-doj-in-trucking-hdtgraphic-cspan-doj_djetl0.png"
     },
     {
-      "category": "Road",
-      "title": "Broker transparency: Another line of defense against cargo theft",
-      "description": "For truckers, broker transparency is about more than just knowing the rates. It can also help defend against cargo theft and freight fraud.",
-      "source": "Land Line",
-      "date": "23 Dec 2026",
-      "url": "https://landline.media/broker-transparency-another-line-of-defense-against-cargo-theft",
-      "image": ""
-    },
-    {
       "category": "Shipping",
       "title": "Five Stories That Shook the Maritime World in 2026",
       "description": "From war in the Strait of Hormuz to the political impasse over shipping’s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime...",
       "source": "gCaptain",
       "date": "23 Dec 2026",
       "url": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "No English, no CDL? Ohio targets truck driver testing",
-      "description": "Ohio lawmakers want English-only driver tests, tougher CDL rules and new penalties for cheating. Here’s what could change for truck drivers.",
-      "source": "Land Line",
-      "date": "23 Dec 2026",
-      "url": "https://landline.media/no-english-no-cdl-ohio-targets-truck-driver-testing",
       "image": ""
     },
     {
@@ -587,15 +524,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/23/qatar-airways-cargo-boeing-777f-aerospace-livery-2026-12-23-14-49-02.jpg"
     },
     {
-      "category": "Supply Chain",
-      "title": "NX Group, Aramex sign MoU to explore global logistics alliance",
-      "description": "Nippon Express Holdings (NX Group) has signed a memorandum of understanding (MoU) with Dubai-based logistics company Aramex to explore a strategic alliance in international logistics and expand services across key global markets. The agreement was signed on De",
-      "source": "The STAT Trade Times",
-      "date": "23 Dec 2026",
-      "url": "https://www.stattimes.com/logistics/nx-group-aramex-sign-mou-to-explore-global-logistics-alliance-12939456",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/23/nx-group-2026-12-23-14-03-06.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "DP World Cochin crosses 800,000 TEUs, surpassing 2025 full-year throughput",
       "description": "DP World Cochin has surpassed its 2025 full-year throughput before the close of 2026. Its International Container Transshipment Terminal (ICTT) at Vallarpadam handled 809,245 twenty-foot equivalent units (TEUs) between January and November, 13.5% more than in ",
@@ -719,6 +647,78 @@
       "source": "Transport Topics",
       "date": "22 Dec 2026",
       "url": "https://www.ttnews.com/articles/ata-truck-tonnage-november-2026",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
+      "description": "Strikes on shipping near NATO waters are squeezing a vital grain corridor and pushing up costs. The post Wave of Russian attacks on Black Sea cargo ships escalate trade crisis appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "22 Dec 2026",
+      "url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/Screenshot-2026-12-22-at-1.27.36-PM.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Trucking bills see wins, setbacks as Congress adjourns",
+      "description": "Many bills will have to be reintroduced next year in a very different political environment, with Democratic majorities in the House and Senate.",
+      "source": "Transport Topics",
+      "date": "22 Dec 2026",
+      "url": "https://www.ttnews.com/articles/trucking-bills-119-congress",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
+      "description": "The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved.",
+      "source": "Supply Chain Dive",
+      "date": "22 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445",
+      "image": "https://imgproxy.divecdn.com/flrWD-JJ0CIjDIj1OaGPyO_xWW4faL_NlOFUPfKUL1Q/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYzODg5OTE0LmpwZw==.webp"
+    },
+    {
+      "category": "Road",
+      "title": "Truckload Spot Rates Hit Record $3.81 as Rejections Surge",
+      "description": "Spot rates rose to $3.81 a mile, their highest reading in the five-year PPI data series, while the rejection rate climbed to 16.47%—its highest since July—and accepted truckload volume dropped to the 7th percentile as the Christmas holiday shutdown begins. Thi",
+      "source": "FreightWaves",
+      "date": "22 Dec 2026",
+      "url": "https://www.freightwaves.com/news/truckload-spot-rates-hit-record-3-81-as-rejections-surge",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/10/13/SONAR-PPI-Header-1200x628-1.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Port of Los Angeles: Cargo momentum expected through February",
+      "description": "Importers have already locked in factory time and vessel capacity ahead of Lunar New Year closures, Executive Director Gene Seroka said.",
+      "source": "Supply Chain Dive",
+      "date": "22 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/port-of-los-angeles-cargo-momentum-expected-through-february/886475",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Allcargo Logistics starts Kalamboli mini hub, explores new facility in Vasai",
+      "description": "Allcargo Logistics has started operations at its mini hub in Kalamboli (Navi Mumbai) in Raigad district of Maharashtra, and is exploring the possibility of setting up another hub in Vasai, north of Mumbai in Palghar district of Maharashtra as part of its effor",
+      "source": "Indian Transport & Logistics News",
+      "date": "22 Dec 2026",
+      "url": "https://www.itln.in/logistics/allcargo-logistics-starts-kalamboli-mini-hub-explores-new-facility-in-vasai-12937566",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/22/cms005-2026-12-22-20-03-16.jpeg"
+    },
+    {
+      "category": "Road",
+      "title": "Montra Electric and Dalmia Cement deploy 110 electric trucks in Assam",
+      "description": "Montra Electric and Dalmia Cement (Bharat) have deployed their 110th Rhino 5538 (4x2) electric truck in Assam under the PM E-DRIVE Scheme, marking the largest deployment of electric heavy-duty trucks in Northeast India. The electric trucks are being used to tr",
+      "source": "Indian Transport & Logistics News",
+      "date": "22 Dec 2026",
+      "url": "https://www.itln.in/logistics/montra-electric-and-dalmia-cement-deploy-110-electric-trucks-in-assam-12937549",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/22/image-2-2026-12-22-19-49-35.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Reefer Report: California rates to the East Coast jump as much as 27% week over week while Chicago falls",
+      "description": "Reefer spot linehaul rates paid to carriers averaged $2.90 per mile last week, minus fuel, up 1.6%, or $0.04 per The post Reefer Report: California rates to the East Coast jump as much as 27% week over week while Chicago falls appeared first on DAT Freight & A",
+      "source": "DAT",
+      "date": "21 Dec 2026",
+      "url": "https://www.dat.com/blog/reefer-report-california-rates-to-the-east-coast-jump-as-much-as-27-week-over-week-while-chicago-falls",
       "image": ""
     }
   ]
