@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-26T06:18:10.244236+00:00",
+  "updated_at": "2026-12-26T07:38:35.854840+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "DHL outlines logistics challenges in Asia's data centre growth",
+      "description": "The growing demand for artificial intelligence (AI) and cloud computing is increasing the need for data centres, creating new challenges for the logistics and supply chains supporting their construction and operations, according to DHL. In two articles publish",
+      "source": "The STAT Trade Times",
+      "date": "26 Dec 2026",
+      "url": "https://www.stattimes.com/logistics/dhl-outlines-logistics-challenges-in-asias-data-centre-growth-12950037",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/26/lot-2026-12-26-12-10-39.jpg"
+    },
     {
       "category": "Aviation",
       "title": "FDP Group launches Mexico–Edmonton air cargo service for fresh produce",
@@ -711,15 +720,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.ttnews.com/articles/ata-truck-tonnage-november-2026",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
-      "description": "Strikes on shipping near NATO waters are squeezing a vital grain corridor and pushing up costs. The post Wave of Russian attacks on Black Sea cargo ships escalate trade crisis appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "22 Dec 2026",
-      "url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/Screenshot-2026-12-22-at-1.27.36-PM.png?w=300&h=300&crop=1"
     }
   ]
 }
