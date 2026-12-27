@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-27T12:14:46.305655+00:00",
+  "updated_at": "2026-12-27T13:02:12.132771+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "Borderlands Mexico: US risks alienating key trade partners",
+      "description": "Former U.S. Ambassador Ken Salazar warned that Washington's trade policies are potentially weakening North America's competitive position in the global supply chain. The post Borderlands Mexico: US risks alienating key trade partners appeared first on FreightW",
+      "source": "FreightWaves",
+      "date": "27 Dec 2026",
+      "url": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/26/14Borderlands_Salazar_webinar.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Aviation",
       "title": "AOG logistics and engine transport draw investor interest",
@@ -710,15 +719,6 @@
       "source": "Transport Topics",
       "date": "22 Dec 2026",
       "url": "https://www.ttnews.com/articles/trucking-bills-119-congress",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Industry insiders warn this one factor could create ideal conditions for cargo thieves",
-      "description": "Cargo theft typically spikes around holidays, but this year could be particularly bad. This one factor could create a perfect storm for thieves.",
-      "source": "Land Line",
-      "date": "22 Dec 2026",
-      "url": "https://landline.media/industry-insiders-warn-this-one-factor-could-create-ideal-conditions-for-cargo-thieves",
       "image": ""
     }
   ]
