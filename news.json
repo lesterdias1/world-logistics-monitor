@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-27T18:52:16.443787+00:00",
+  "updated_at": "2026-12-27T19:45:00.691937+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+      "description": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
+      "source": "gCaptain",
+      "date": "27 Dec 2026",
+      "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+      "description": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and...",
+      "source": "gCaptain",
+      "date": "27 Dec 2026",
+      "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents",
+      "image": ""
+    },
     {
       "category": "Shipping",
       "title": "Russia Struggles To Restore Heating And Water In Key Arctic Port",
@@ -488,15 +506,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
-      "description": "Australia’s Woodside Energy has shipped the first liquefied natural gas (LNG) cargo from its $12.5 billion Scarborough Energy Project, bringing a major new source of LNG supply online as disruptions...",
-      "source": "gCaptain",
-      "date": "23 Dec 2026",
-      "url": "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "Hub Group accounting firm Ernst & Young to step down",
       "description": "Matters related to the transportation and logistics firm’s investigation into accounting missteps factored into its decision to end a longstanding relationship as the company’s auditor, per a filing.",
@@ -711,15 +720,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/Screenshot-2026-12-22-at-1.27.36-PM.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "Trucking bills see wins, setbacks as Congress adjourns",
-      "description": "Many bills will have to be reintroduced next year in a very different political environment, with Democratic majorities in the House and Senate.",
-      "source": "Transport Topics",
-      "date": "22 Dec 2026",
-      "url": "https://www.ttnews.com/articles/trucking-bills-119-congress",
-      "image": ""
     }
   ]
 }
