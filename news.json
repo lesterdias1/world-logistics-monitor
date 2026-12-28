@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-28T13:11:26.217610+00:00",
+  "updated_at": "2026-12-28T14:18:18.472457+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Hapag-Lloyd and Maersk update Gemini network for 2027",
+      "description": "Hapag-Lloyd and Maersk are updating their shared Gemini shipping network for 2027 to improve schedule reliability and strengthen supply chains, with the partners aiming to achieve reliability levels of above 90%. The changes will cover the Asia-Europe and Indi",
+      "source": "Indian Transport & Logistics News",
+      "date": "28 Dec 2026",
+      "url": "https://www.itln.in/shipping/hapag-lloyd-and-maersk-update-gemini-network-for-2027-12957730",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/serviceexplorer-2026-12-28-19-03-33.webp"
+    },
     {
       "category": "Aviation",
       "title": "Changing priorities of air freight in 2027",
@@ -9,6 +18,15 @@
       "date": "28 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/changing-priorities-of-air-freight-in-2027-12957358",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/28/dwc-cargo-loading-2026-12-28-17-57-57.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Drinking water at Chhatrapati Sambhajinagar railway station safe, says South Central Railway",
+      "description": "Water is sourced from the municipal corporation and stored in ground-level reservoirs and high-level reservoirs before being distributed through the station’s drinking water network.",
+      "source": "ET Infra · Railways",
+      "date": "28 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/drinking-water-at-chhatrapati-sambhajinagar-railway-station-safe-says-south-central-railway/137109983",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-73358/137109983.cms"
     },
     {
       "category": "Shipping",
@@ -452,15 +470,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "SDHI wins four dry cargo vessel order from Norway’s Wilson ASA",
-      "description": "The 9,000 DWT methanol ready dry cargo vessel order is SDHI’s fifth consecutive export contract in 12 months, reinforcing the company’s growing export competitiveness.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "24 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/sdhi-wins-four-dry-cargo-vessel-order-from-norways-wilson-asa/137006133",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-159318/137006133.cms"
-    },
-    {
       "category": "Aviation",
       "title": "35 more 777Fs: Boeing’s art & science explained",
       "description": "Why did Boeing ask for exactly 35 more 777 Freighters? At TIACA’s Air Cargo Forum in Miami, Boeing’s Darren Hulst explained to The STAT Trade Times that the number is “a little bit of art, a little bit of science.” Boeing needed enough aircraft to meet cargo d",
@@ -711,15 +720,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.itln.in/latest-news/dp-world-cochin-crosses-800000-teus-surpassing-2025-full-year-throughput-12939392",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/23/dp-world-cochin_1-2026-12-23-13-37-20.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "Tighter Trucking Capacity Supports Rates",
-      "description": "November freight reports show modest demand gains, but shrinking capacity is strengthening carriers' pricing position as they head into 2027.",
-      "source": "Heavy Duty Trucking",
-      "date": "22 Dec 2026",
-      "url": "https://www.truckinginfo.com/news/tighter-trucking-capacity-supports-rates",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/tonnage_dispatch_november26_d8qe7s.jpg"
     }
   ]
 }
