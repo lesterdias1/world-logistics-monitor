@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:28:07.941632+00:00",
+  "updated_at": "2026-12-28T16:31:05.980574+00:00",
   "articles": [
     {
       "category": "Aviation",
@@ -117,33 +117,6 @@
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/latest-news/hellmann-motherson-jv-incorporates-new-logistics-subsidiary-in-dubai-12956510",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/h-upload/2026/05/13/95984-hellmann-2021-revenue-above-4bn-on-volume-boost.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "South Korea sweetens newbuild financing for smaller shipowners",
-      "description": "South Korea is stepping up financial incentives for smaller domestic shipowners to order vessels at home, offering preferential borrowing terms alongside an expansion of state-backed shipbuilding guarantees. The Korea Ocean Business Corporation (KOBC) unveiled",
-      "source": "Splash247",
-      "date": "28 Dec 2026",
-      "url": "https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners",
-      "image": "https://splash247.com/wp-content/uploads/2015/02/Dae_Sun_Shipyard_Busan_Korea-e1601097864772.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "Wilson goes bigger with Indian newbuild quartet",
-      "description": "Norwegian shortsea shipping heavyweight Wilson has extended its newbuilding drive in India, turning to Swan Defence and Heavy Industries for four ships that will become the largest in its fleet. The Bergen-based owner has contracted four 9,000 dwt methanol-rea",
-      "source": "Splash247",
-      "date": "28 Dec 2026",
-      "url": "https://splash247.com/wilson-goes-bigger-with-indian-newbuild-quartet",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Wilson.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "ADNOC L&S splashes $525m on VLGC quartet",
-      "description": "Abu Dhabi-listed ADNOC Logistics & Services has returned to the secondhand market with a $525m deal for four very large gas carriers, extending one of the biggest fleet expansion drives in energy shipping. The company said that all four ships, equivalent to an",
-      "source": "Splash247",
-      "date": "28 Dec 2026",
-      "url": "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet",
-      "image": "https://splash247.com/wp-content/uploads/2026/10/ADNOC-LS-VLGC.jpg"
     },
     {
       "category": "Shipping",
@@ -542,24 +515,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/23/fwtv-K1g8cZgDZyc.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Sanctions now cover a fifth of global crude tanker capacity",
-      "description": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s late",
-      "source": "Splash247",
-      "date": "23 Dec 2026",
-      "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity",
-      "image": "https://splash247.com/wp-content/uploads/2024/02/Sovcomflot-tanker.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Cuba-bound shipping faces mounting US enforcement risks",
-      "description": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outf",
-      "source": "Splash247",
-      "date": "23 Dec 2026",
-      "url": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks",
-      "image": "https://splash247.com/wp-content/uploads/2023/04/Mariel-Container-Terminal-TCM-Cuba.jpg"
-    },
-    {
       "category": "Road",
       "title": "Truck Orders Surge as Fleets Replace Equipment",
       "description": "November truck and trailer orders point to stronger fleet investment, but rising costs and supply constraints could complicate the production recovery.",
@@ -567,15 +522,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.truckinginfo.com/news/truck-orders-surge-as-fleets-replace-equipment",
       "image": "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/truck-sales-hdt_sb3blo.png"
-    },
-    {
-      "category": "Road",
-      "title": "2 dead, 1 critically injured in head-on crash during cargo theft investigation",
-      "description": "A cargo theft investigation in Pennsylvania turned deadly after a police chase ended in a head-on crash. Here’s what we know.",
-      "source": "Land Line",
-      "date": "23 Dec 2026",
-      "url": "https://landline.media/2-dead-1-critically-injured-in-head-on-crash-during-cargo-theft-investigation",
-      "image": ""
     },
     {
       "category": "Road",
@@ -603,24 +549,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.truckinginfo.com/articles/how-dojs-cdl-fraud-crackdown-affects-trucking-fleets",
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261222-doj-in-trucking-hdtgraphic-cspan-doj_djetl0.png"
-    },
-    {
-      "category": "Road",
-      "title": "Broker transparency: Another line of defense against cargo theft",
-      "description": "For truckers, broker transparency is about more than just knowing the rates. It can also help defend against cargo theft and freight fraud.",
-      "source": "Land Line",
-      "date": "23 Dec 2026",
-      "url": "https://landline.media/broker-transparency-another-line-of-defense-against-cargo-theft",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "No English, no CDL? Ohio targets truck driver testing",
-      "description": "Ohio lawmakers want English-only driver tests, tougher CDL rules and new penalties for cheating. Here’s what could change for truck drivers.",
-      "source": "Land Line",
-      "date": "23 Dec 2026",
-      "url": "https://landline.media/no-english-no-cdl-ohio-targets-truck-driver-testing",
-      "image": ""
     },
     {
       "category": "Supply Chain",
@@ -720,6 +648,78 @@
       "date": "23 Dec 2026",
       "url": "https://www.itln.in/latest-news/dp-world-cochin-crosses-800000-teus-surpassing-2025-full-year-throughput-12939392",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/23/dp-world-cochin_1-2026-12-23-13-37-20.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Tighter Trucking Capacity Supports Rates",
+      "description": "November freight reports show modest demand gains, but shrinking capacity is strengthening carriers' pricing position as they head into 2027.",
+      "source": "Heavy Duty Trucking",
+      "date": "22 Dec 2026",
+      "url": "https://www.truckinginfo.com/news/tighter-trucking-capacity-supports-rates",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/tonnage_dispatch_november26_d8qe7s.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel",
+      "description": "Ocean Network Express named One Green in Shanghai, the first methanol dual-fuel ship in its owned fleet. The post ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "22 Dec 2026",
+      "url": "https://www.freightwaves.com/news/one-eyes-net-zero-co2-with-first-13000-teu-methanol-ready-container-vessel",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/ONEGreenLaunch-copy.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Texas port sets November container record as imports surge 28%",
+      "description": "Port Houston handled a November-record 79,407 TEUs, up 13% year over year. The post Texas port sets November container record as imports surge 28% appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "22 Dec 2026",
+      "url": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/23Port-Houston_NOV26_volumes.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Why Tender Rejections Are Hitting New Highs Right Now",
+      "description": "Tender rejections have climbed to 16.47 percent, signaling tightening capacity and holiday market shifts across the country. Watch the full breakdown on tender rejections, spot rates, and what carriers and shippers should expect heading into the new year. Tend",
+      "source": "FreightWaves",
+      "date": "22 Dec 2026",
+      "url": "https://www.freightwaves.com/news/why-tender-rejections-are-hitting-new-highs-right-now",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/fwtv-GBeJ9Os3ZU.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Truck tonnage rebounds 1.1% in November from October",
+      "description": "U.S. for-hire truck tonnage rose 1.1% in November, recovering some of October’s decline. ATA said tonnage remains on pace for its strongest annual gain since 2022.",
+      "source": "Transport Topics",
+      "date": "22 Dec 2026",
+      "url": "https://www.ttnews.com/articles/ata-truck-tonnage-november-2026",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
+      "description": "Strikes on shipping near NATO waters are squeezing a vital grain corridor and pushing up costs. The post Wave of Russian attacks on Black Sea cargo ships escalate trade crisis appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "22 Dec 2026",
+      "url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/Screenshot-2026-12-22-at-1.27.36-PM.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Trucking bills see wins, setbacks as Congress adjourns",
+      "description": "Many bills will have to be reintroduced next year in a very different political environment, with Democratic majorities in the House and Senate.",
+      "source": "Transport Topics",
+      "date": "22 Dec 2026",
+      "url": "https://www.ttnews.com/articles/trucking-bills-119-congress",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
+      "description": "The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved.",
+      "source": "Supply Chain Dive",
+      "date": "22 Dec 2026",
+      "url": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445",
+      "image": "https://imgproxy.divecdn.com/flrWD-JJ0CIjDIj1OaGPyO_xWW4faL_NlOFUPfKUL1Q/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYzODg5OTE0LmpwZw==.webp"
     }
   ]
 }
