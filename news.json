@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-28T04:48:29.005715+00:00",
+  "updated_at": "2026-12-28T06:08:06.305665+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Glasgow Prestwick Sets Sights on Cargo Diversification in 2027",
+      "description": "After a sharp rise in e-commerce volumes and the expansion of its China network, Glasgow Prestwick Airport is looking to strengthen outbound cargo flows and broaden its freight portfolio in […]",
+      "source": "Cargo Newswire",
+      "date": "28 Dec 2026",
+      "url": "https://cargonewswire.com/glasgow-prestwick-sets-sights-on-cargo-diversification-in-2027",
+      "image": ""
+    },
     {
       "category": "Shipping",
       "title": "J N Port Authority seeks proposal from DP World on extending NSICT tenure by 4 years on O&M model",
@@ -170,6 +179,15 @@
       "source": "The Loadstar",
       "date": "25 Dec 2026",
       "url": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Merry Christmas and Best Wishes for the New Year From Team Cargo Newswire",
+      "description": "As the year draws to a close, Team Cargo Newswire extends its warmest Christmas greetings and best wishes for the festive season to readers, industry partners, contributors and the wider global […]",
+      "source": "Cargo Newswire",
+      "date": "25 Dec 2026",
+      "url": "https://cargonewswire.com/merry-christmas-and-best-wishes-for-the-new-year-from-team-cargo-newswire",
       "image": ""
     },
     {
@@ -354,6 +372,42 @@
     },
     {
       "category": "Aviation",
+      "title": "My Freighter Advances Boeing 777-8F Deal as Centrum Holding Targets Major Fleet Expansion",
+      "description": "Centrum Holding is negotiating with Boeing to acquire up to 15 777 freighters as it targets a fleet of 100 aircraft by 2030.The Uzbek group is expanding its passenger, cargo […]",
+      "source": "Cargo Newswire",
+      "date": "24 Dec 2026",
+      "url": "https://cargonewswire.com/my-freighter-advances-boeing-777-8f-deal-as-centrum-holding-targets-major-fleet-expansion",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "IATA Updates Live Animals Regulations for 2027, Introducing New Handling and Compliance Requirements",
+      "description": "The International Air Transport Association (IATA) has introduced significant updates to its Live Animals Regulations (LAR), with the 53rd edition taking effect on 1 January 2027. The revisions strengthen container […]",
+      "source": "Cargo Newswire",
+      "date": "24 Dec 2026",
+      "url": "https://cargonewswire.com/iata-updates-live-animals-regulations-for-2027-introducing-new-handling-and-compliance-requirements",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "American Airlines Cargo Celebrates the Festive Season Following Its Centennial Year",
+      "description": "American Airlines Cargo has shared a festive holiday video featuring members of its cargo team, extending seasonal greetings to customers, partners and the wider aviation community. The light-hearted production follows […]",
+      "source": "Cargo Newswire",
+      "date": "24 Dec 2026",
+      "url": "https://cargonewswire.com/american-airlines-cargo-celebrates-the-festive-season-following-its-centennial-year",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "East Midlands Airport’s Night-Time Cargo Operations Keep Christmas Deliveries Moving",
+      "description": "East Midlands Airport is playing a pivotal role in the UK’s Christmas delivery network, with more than 50 daily cargo flights operating during the festive peak and an estimated one […]",
+      "source": "Cargo Newswire",
+      "date": "24 Dec 2026",
+      "url": "https://cargonewswire.com/east-midlands-airports-night-time-cargo-operations-keep-christmas-deliveries-moving",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
       "title": "WestJet Cargo Appoints Jereme Kincaid as Director, Cargo & Charter",
       "description": "CNW CALGARY, Alberta – WestJet Cargo has appointed Jereme Kincaid as Director, Cargo & Charter, with the new role set to take effect on 1 January 2027. The appointment strengthens the […]",
       "source": "Cargo Newswire",
@@ -497,15 +551,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
-      "description": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
-      "source": "gCaptain",
-      "date": "23 Dec 2026",
-      "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "Hub Group accounting firm Ernst & Young to step down",
       "description": "Matters related to the transportation and logistics firm’s investigation into accounting missteps factored into its decision to end a longstanding relationship as the company’s auditor, per a filing.",
@@ -621,51 +666,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.itln.in/latest-news/dp-world-cochin-crosses-800000-teus-surpassing-2025-full-year-throughput-12939392",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/23/dp-world-cochin_1-2026-12-23-13-37-20.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "SAASA and AGUNSA Form Joint Venture to Operate Cargo Import Terminal in Santiago",
-      "description": "SAASA and AGUNSA have entered into a strategic partnership to jointly operate the air cargo import warehouse at Arturo Merino Benítez International Airport in Santiago, Chile, strengthening their presence in […]",
-      "source": "Cargo Newswire",
-      "date": "23 Dec 2026",
-      "url": "https://cargonewswire.com/saasa-and-agunsa-form-joint-venture-to-operate-cargo-import-terminal-in-santiago",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "TIDE Cargo Enters European Air Freight Market with Ambitions to Challenge Established GSSAs",
-      "description": "A new player has entered the global air cargo industry, with TIDE Cargo positioning itself as a challenger General Sales and Service Agent (GSSA), targeting opportunities across Europe through a […]",
-      "source": "Cargo Newswire",
-      "date": "23 Dec 2026",
-      "url": "https://cargonewswire.com/tide-cargo-enters-european-air-freight-market-with-ambitions-to-challenge-established-gssas",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Air Charter Service Transports 36 Huskies from Oslo to Alaska for Iditarod Sled Race",
-      "description": "Moving 36 sled dogs across the Atlantic requires more than aircraft capacity. It demands careful coordination of animal welfare, regulatory documentation, ground handling and flight logistics. Air Charter Service (ACS) […]",
-      "source": "Cargo Newswire",
-      "date": "23 Dec 2026",
-      "url": "https://cargonewswire.com/air-charter-service-transports-36-huskies-from-oslo-to-alaska-for-iditarod-sled-race",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Cathay Cargo Records 8% Growth in Freight Volumes During First 11 Months of 2026",
-      "description": "Cathay Cargo recorded an 8 per cent increase in cargo volumes during the first 11 months of 2026 compared with the corresponding period last year, supported by resilient export demand […]",
-      "source": "Cargo Newswire",
-      "date": "23 Dec 2026",
-      "url": "https://cargonewswire.com/cathay-cargo-records-8-growth-in-freight-volumes-during-first-11-months-of-2026",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Warsaw Cargo Expands Fleet with Second Airbus A321 Converted Freighter from ATSG",
-      "description": "Warsaw Cargo is strengthening its fleet and expanding its European air freight capabilities with the delivery of a second Airbus A321 converted freighter from Air Transport Services Group (ATSG) under […]",
-      "source": "Cargo Newswire",
-      "date": "23 Dec 2026",
-      "url": "https://cargonewswire.com/warsaw-cargo-expands-fleet-with-second-airbus-a321-converted-freighter-from-atsg",
-      "image": ""
     },
     {
       "category": "Road",
