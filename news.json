@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-28T11:55:33.827849+00:00",
+  "updated_at": "2026-12-28T13:11:26.217610+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Changing priorities of air freight in 2027",
+      "description": "Air cargo is entering 2027 with an unusual contradiction as the demand growth is slowing, but freight rates remain high with changing trade patterns, the rise of technology shipments and uneven capacity. Picture a December evening at Hong Kong’s cargo terminal",
+      "source": "The STAT Trade Times",
+      "date": "28 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/changing-priorities-of-air-freight-in-2027-12957358",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/28/dwc-cargo-loading-2026-12-28-17-57-57.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Deendayal Port Authority signs 30-year pact with Essar for ₹2,276 crore Tuna Tekra terminal",
+      "description": "The terminal will add 18.33 million metric tonnes per annum (MMTPA) to the port's cargo-handling capacity.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "28 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/deendayal-port-authority-signs-30-year-pact-with-essar-for-2276-crore-tuna-tekra-terminal/137110476",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1362524/137110476.cms"
+    },
     {
       "category": "Aviation",
       "title": "India-US trade deal: The door is opening, can the cargo get through?",
@@ -22,7 +40,7 @@
     {
       "category": "Rail",
       "title": "Indian Railways freight loading rises 4.17% as new DFC plans advance",
-      "description": "Indian Railways recorded revenue-earning freight loading of 1,572.57 million tonnes between January and November 2026, registering a 4.17% increase compared with the corresponding period a year earlier. The railway loaded 1,670 million tonnes of freight in 202",
+      "description": "Indian Railways recorded revenue-earning freight loading of 1.57 billion tonnes between January and November 2026, registering a 4.17% increase compared with the corresponding period a year earlier. The railway loaded 1.67 billion tonnes of freight in 2025-26,",
       "source": "Indian Transport & Logistics News",
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/railway/indian-railways-freight-loading-rises-417-as-new-dfc-plans-advance-12956386",
@@ -488,15 +506,6 @@
       "image": ""
     },
     {
-      "category": "Rail",
-      "title": "Western Railway extends Mumbai Central-Indore special trains until January 2027",
-      "description": "To accommodate passenger demand, Western Railway has extended two pairs of Mumbai Central–Indore special trains through January 2027. Train 09079 and return service 09080 will operate until January 28 and 29, while services 09085 and 09086 continue through Jan",
-      "source": "ET Infra · Railways",
-      "date": "24 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/western-railway-extends-mumbai-central-indore-special-trains-until-january-2027/137004431",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-616490/137004431.cms"
-    },
-    {
       "category": "Aviation",
       "title": "My Freighter Advances Boeing 777-8F Deal as Centrum Holding Targets Major Fleet Expansion",
       "description": "Centrum Holding is negotiating with Boeing to acquire up to 15 777 freighters as it targets a fleet of 100 aircraft by 2030.The Uzbek group is expanding its passenger, cargo […]",
@@ -657,15 +666,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/23/HZm5hVXWcAAp1us.jpeg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "BonV Aero's heavy-lift drone completes military supply mission in Kargil",
-      "description": "BonV Aero has successfully delivered a 30 kg payload to a forward military position at Tololing Peak in Kargil using its heavy-lift logistics drone, APM. The drone completed an autonomous landing at the peak and returned to base during capability demonstration",
-      "source": "The STAT Trade Times",
-      "date": "23 Dec 2026",
-      "url": "https://www.stattimes.com/drones/bonv-aeros-heavy-lift-drone-completes-military-supply-mission-in-kargil-12940786",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/23/bonv-aero-2-2026-12-23-19-45-15.jpeg"
     },
     {
       "category": "Supply Chain",
