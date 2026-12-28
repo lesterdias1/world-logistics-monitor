@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-28T14:18:18.472457+00:00",
+  "updated_at": "2026-12-28T15:28:07.941632+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Canada: Eastbound and down on Washington",
+      "description": "Canada is seeking to diversify its export markets towards Europe amid stalled US trade negotiations and the threat of higher American tariffs, with exports to the EU rising 14.6 percent in the first nine months of 2026. Air cargo links remain limited, with Car",
+      "source": "Air Cargo Week",
+      "date": "28 Dec 2026",
+      "url": "https://aircargoweek.com/canada-eastbound-and-down-on-washington",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/canada-eastbound-and-down-on-washington.jpg"
+    },
     {
       "category": "Shipping",
       "title": "Hapag-Lloyd and Maersk update Gemini network for 2027",
@@ -396,15 +405,6 @@
       "date": "24 Dec 2026",
       "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "American Airlines Cargo releases footage wishing happy holidays to all after 100 years of operations",
-      "description": "American Airlines have released much anticipated footage of its cargo team wishing all a happy holiday season this festive period. With cameos from a reindeer, an ugly holiday jumper and Eric’s Holiday Checklist, the team are clearly well-prepared for Christma",
-      "source": "Air Cargo Week",
-      "date": "24 Dec 2026",
-      "url": "https://aircargoweek.com/american-airlines-cargo-releases-footage-wishing-happy-holidays-to-all-after-100-years-of-operations",
-      "image": "https://aircargoweek.com/wp-content/uploads/2024/12/shutterstock_2517453321-1080x810.jpg"
     },
     {
       "category": "Road",
