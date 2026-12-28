@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-28T16:31:05.980574+00:00",
+  "updated_at": "2026-12-28T17:28:32.014584+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Your truck passes a camera. Who gets to follow its trail?",
+      "description": "Every license plate reader scan can add to a truck’s travel history. See why lawmakers are fighting over who can track, store and use that data.",
+      "source": "Land Line",
+      "date": "28 Dec 2026",
+      "url": "https://landline.media/your-truck-passes-a-camera-who-gets-to-follow-its-trail",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Top Ships cashes in on sole suezmax",
+      "description": "Evangelos Pistiolis-led Top Ships is set to pocket around $31m from the sale of its sole suezmax tanker in a $70m related-party transaction. The US-listed Greek owner revealed on Monday that Central Tankers Chartering had exercised its purchase option on the 2",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Eco-Oceano-CA-V.-Tonic-Marine-Traffic.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Cyan Sentinel takes offshore orderbook to seven",
+      "description": "Aberdeen-based offshore vessel owner Cyan Sentinel has more than doubled its newbuilding programme with an order for four multipurpose support vessels in China. The Singapore-backed company has signed up for a quartet of 65 m DP2 multirole vessels at Yuexin Sh",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/cyan-sentinel-takes-offshore-orderbook-to-seven",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Cyan-Sentinel.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Cadeler lines up two vessels for European foundation job",
+      "description": "BW Group and Scorpio-backed offshore wind vessel heavyweight Cadeler has secured a contract worth between €200m and €300m ($214m and $321m) to transport and install foundations at an undisclosed European wind farm. The Oslo- and New York-listed contractor will",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/cadeler-lines-up-two-vessels-for-european-foundation-job",
+      "image": "https://splash247.com/wp-content/uploads/2026/08/T-Class-Cadeler.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Seagems builds on Brazilian contract haul",
+      "description": "Brazilian subsea contractor Seagems has lined up additional work for its pipelay support vessel Jade ahead of the vessel’s four-year charter with Petrobras. The joint venture between Oslo-listed Paratus Energy Services and Malaysia’s Vantris Energy has receive",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/seagems-builds-on-brazilian-contract-haul",
+      "image": "https://splash247.com/wp-content/uploads/2026/09/Sapura-Jade-Seagems.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "COSCO Shareholders Approve Massive 36-Supertanker Fleet Expansion",
+      "description": "China’s COSCO Shipping Energy Transportation has secured shareholder approval for a major fleet expansion involving 36 new very large crude carriers (VLCCs), strengthening its position among the world’s largest oil...",
+      "source": "gCaptain",
+      "date": "28 Dec 2026",
+      "url": "https://gcaptain.com/cosco-shareholders-approve-massive-36-supertanker-fleet-expansion",
+      "image": ""
+    },
     {
       "category": "Aviation",
       "title": "Canada: Eastbound and down on Washington",
@@ -9,6 +63,15 @@
       "date": "28 Dec 2026",
       "url": "https://aircargoweek.com/canada-eastbound-and-down-on-washington",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/canada-eastbound-and-down-on-washington.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "$13M cargo theft case reveals how crews targeted trucks with drivers behind the wheel",
+      "description": "One trucker stopped at a red light. Another waited outside a logistics facility. Court documents detail how crews allegedly unloaded freight and threatened drivers who intervened. The post $13M cargo theft case reveals how crews targeted trucks with drivers be",
+      "source": "FreightWaves",
+      "date": "28 Dec 2026",
+      "url": "https://www.freightwaves.com/news/13m-cargo-theft-case-reveals-how-crews-targeted-trucks-with-drivers-behind-the-wheel",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/28/cargo-theft-1200x628-2.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -54,6 +117,15 @@
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/trade/india-us-trade-deal-the-door-is-opening-can-the-cargo-get-through-12956949",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/indiaandusaflagsatsunrise-1797342213218-300kb-2026-12-28-16-48-37.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Denmark forwarder gets regulatory OK to acquire OIA Global of US in its largest-ever deal",
+      "description": "Scan Global Logistics will buy Portland-based OIA Global in the largest deal in its history. The post Denmark forwarder gets regulatory OK to acquire OIA Global of US in its largest-ever deal appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "28 Dec 2026",
+      "url": "https://www.freightwaves.com/news/denmark-forwarder-gets-regulatory-ok-to-acquire-oia-global-of-us-in-its-largest-ever-deal",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/28/scan-global-logistics-company-presentation-flags-copy.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Supply Chain",
@@ -117,6 +189,33 @@
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/latest-news/hellmann-motherson-jv-incorporates-new-logistics-subsidiary-in-dubai-12956510",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/h-upload/2026/05/13/95984-hellmann-2021-revenue-above-4bn-on-volume-boost.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "South Korea sweetens newbuild financing for smaller shipowners",
+      "description": "South Korea is stepping up financial incentives for smaller domestic shipowners to order vessels at home, offering preferential borrowing terms alongside an expansion of state-backed shipbuilding guarantees. The Korea Ocean Business Corporation (KOBC) unveiled",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners",
+      "image": "https://splash247.com/wp-content/uploads/2015/02/Dae_Sun_Shipyard_Busan_Korea-e1601097864772.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Wilson goes bigger with Indian newbuild quartet",
+      "description": "Norwegian shortsea shipping heavyweight Wilson has extended its newbuilding drive in India, turning to Swan Defence and Heavy Industries for four ships that will become the largest in its fleet. The Bergen-based owner has contracted four 9,000 dwt methanol-rea",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/wilson-goes-bigger-with-indian-newbuild-quartet",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Wilson.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "ADNOC L&S splashes $525m on VLGC quartet",
+      "description": "Abu Dhabi-listed ADNOC Logistics & Services has returned to the secondhand market with a $525m deal for four very large gas carriers, extending one of the biggest fleet expansion drives in energy shipping. The company said that all four ships, equivalent to an",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet",
+      "image": "https://splash247.com/wp-content/uploads/2026/10/ADNOC-LS-VLGC.jpg"
     },
     {
       "category": "Shipping",
@@ -371,15 +470,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-3136708/137018012.cms"
     },
     {
-      "category": "Shipping",
-      "title": "Two Tankers Attacked Off Oman, UKMTO Says",
-      "description": "Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran war.",
-      "source": "gCaptain",
-      "date": "24 Dec 2026",
-      "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says",
-      "image": ""
-    },
-    {
       "category": "Road",
       "title": "HDT's Top 10 Trucking Blog Posts in 2026",
       "description": "Fuel worries and autonomous trucks drew readers to HDT’s blogs this year, along with some personal reflections on life in trucking.",
@@ -525,6 +615,15 @@
     },
     {
       "category": "Road",
+      "title": "2 dead, 1 critically injured in head-on crash during cargo theft investigation",
+      "description": "A cargo theft investigation in Pennsylvania turned deadly after a police chase ended in a head-on crash. Here’s what we know.",
+      "source": "Land Line",
+      "date": "23 Dec 2026",
+      "url": "https://landline.media/2-dead-1-critically-injured-in-head-on-crash-during-cargo-theft-investigation",
+      "image": ""
+    },
+    {
+      "category": "Road",
       "title": "Truckers face toll increases of up to 30% in 2027",
       "description": "Truckers will face toll increases of up to 30% on some highways beginning in January, with higher rates taking effect on freight corridors in several states.",
       "source": "Transport Topics",
@@ -549,6 +648,24 @@
       "date": "23 Dec 2026",
       "url": "https://www.truckinginfo.com/articles/how-dojs-cdl-fraud-crackdown-affects-trucking-fleets",
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261222-doj-in-trucking-hdtgraphic-cspan-doj_djetl0.png"
+    },
+    {
+      "category": "Road",
+      "title": "Broker transparency: Another line of defense against cargo theft",
+      "description": "For truckers, broker transparency is about more than just knowing the rates. It can also help defend against cargo theft and freight fraud.",
+      "source": "Land Line",
+      "date": "23 Dec 2026",
+      "url": "https://landline.media/broker-transparency-another-line-of-defense-against-cargo-theft",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "No English, no CDL? Ohio targets truck driver testing",
+      "description": "Ohio lawmakers want English-only driver tests, tougher CDL rules and new penalties for cheating. Here’s what could change for truck drivers.",
+      "source": "Land Line",
+      "date": "23 Dec 2026",
+      "url": "https://landline.media/no-english-no-cdl-ohio-targets-truck-driver-testing",
+      "image": ""
     },
     {
       "category": "Supply Chain",
@@ -603,123 +720,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/23/HZm5hVXWcAAp1us.jpeg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "BonV Aero drone delivers 30 kg payload to Tololing Peak in Kargil",
-      "description": "BonV Aero has successfully delivered a 30 kg payload to a forward military position at Tololing Peak in Kargil using its heavy-lift logistics drone, APM. The drone completed an autonomous landing at the peak and returned to base during capability demonstration",
-      "source": "Indian Transport & Logistics News",
-      "date": "23 Dec 2026",
-      "url": "https://www.itln.in/aviation/bonv-aero-drone-delivers-30-kg-payload-to-tololing-peak-in-kargil-12940768",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/23/bonv-aero-1-2026-12-23-19-38-24.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Asian port congestion restricts capacity released by Suez transit returns",
-      "description": "Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply and demand as major operators prepare to return services to the Suez Canal. Having started 2026 with uncertai",
-      "source": "The Loadstar",
-      "date": "23 Dec 2026",
-      "url": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Transpacific space squeeze persists despite surge in fleet capacity",
-      "description": "While transpacific freight forwarder and North America importers continue to struggle to find space on eastbound voyages out of Asia, new data from Alphaliner today shows the trade experienced one of the largest capacity increases over the course of this year.",
-      "source": "The Loadstar",
-      "date": "23 Dec 2026",
-      "url": "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "DHL Express doubles SAF deal to 500,000 tonnes from India",
-      "description": "DHL Express has doubled its sustainable aviation fuel (SAF) offtake agreement with Dubai-based SAF producer SAF One to 500,000 metric tonnes over ten years. The entire volume will be sourced from SAF One's planned production facility in Kakinada, Andhra Prades",
-      "source": "Indian Transport & Logistics News",
-      "date": "23 Dec 2026",
-      "url": "https://www.itln.in/aviation/dhl-express-doubles-saf-deal-to-500000-tonnes-from-india-12939904",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/23/saf-one-india-2026-12-23-16-09-22.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "DP World Cochin crosses 800,000 TEUs, surpassing 2025 full-year throughput",
-      "description": "DP World Cochin has surpassed its 2025 full-year throughput before the close of 2026. Its International Container Transshipment Terminal (ICTT) at Vallarpadam handled 809,245 twenty-foot equivalent units (TEUs) between January and November, 13.5% more than in ",
-      "source": "Indian Transport & Logistics News",
-      "date": "23 Dec 2026",
-      "url": "https://www.itln.in/latest-news/dp-world-cochin-crosses-800000-teus-surpassing-2025-full-year-throughput-12939392",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/23/dp-world-cochin_1-2026-12-23-13-37-20.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "Tighter Trucking Capacity Supports Rates",
-      "description": "November freight reports show modest demand gains, but shrinking capacity is strengthening carriers' pricing position as they head into 2027.",
-      "source": "Heavy Duty Trucking",
-      "date": "22 Dec 2026",
-      "url": "https://www.truckinginfo.com/news/tighter-trucking-capacity-supports-rates",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/tonnage_dispatch_november26_d8qe7s.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel",
-      "description": "Ocean Network Express named One Green in Shanghai, the first methanol dual-fuel ship in its owned fleet. The post ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "22 Dec 2026",
-      "url": "https://www.freightwaves.com/news/one-eyes-net-zero-co2-with-first-13000-teu-methanol-ready-container-vessel",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/ONEGreenLaunch-copy.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
-      "title": "Texas port sets November container record as imports surge 28%",
-      "description": "Port Houston handled a November-record 79,407 TEUs, up 13% year over year. The post Texas port sets November container record as imports surge 28% appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "22 Dec 2026",
-      "url": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/23Port-Houston_NOV26_volumes.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "Why Tender Rejections Are Hitting New Highs Right Now",
-      "description": "Tender rejections have climbed to 16.47 percent, signaling tightening capacity and holiday market shifts across the country. Watch the full breakdown on tender rejections, spot rates, and what carriers and shippers should expect heading into the new year. Tend",
-      "source": "FreightWaves",
-      "date": "22 Dec 2026",
-      "url": "https://www.freightwaves.com/news/why-tender-rejections-are-hitting-new-highs-right-now",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/fwtv-GBeJ9Os3ZU.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "Truck tonnage rebounds 1.1% in November from October",
-      "description": "U.S. for-hire truck tonnage rose 1.1% in November, recovering some of October’s decline. ATA said tonnage remains on pace for its strongest annual gain since 2022.",
-      "source": "Transport Topics",
-      "date": "22 Dec 2026",
-      "url": "https://www.ttnews.com/articles/ata-truck-tonnage-november-2026",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
-      "description": "Strikes on shipping near NATO waters are squeezing a vital grain corridor and pushing up costs. The post Wave of Russian attacks on Black Sea cargo ships escalate trade crisis appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "22 Dec 2026",
-      "url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/Screenshot-2026-12-22-at-1.27.36-PM.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "Trucking bills see wins, setbacks as Congress adjourns",
-      "description": "Many bills will have to be reintroduced next year in a very different political environment, with Democratic majorities in the House and Senate.",
-      "source": "Transport Topics",
-      "date": "22 Dec 2026",
-      "url": "https://www.ttnews.com/articles/trucking-bills-119-congress",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
-      "description": "The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved.",
-      "source": "Supply Chain Dive",
-      "date": "22 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445",
-      "image": "https://imgproxy.divecdn.com/flrWD-JJ0CIjDIj1OaGPyO_xWW4faL_NlOFUPfKUL1Q/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDYzODg5OTE0LmpwZw==.webp"
     }
   ]
 }
