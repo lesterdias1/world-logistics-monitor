@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-28T17:28:32.014584+00:00",
+  "updated_at": "2026-12-28T18:23:46.592007+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Norway’s Eitzen hands shipping reins to next generation",
+      "description": "Norwegian shipping dynasty Eitzen has unveiled a management reshuffle that will see the fifth generation of the founding family take on separate leadership roles across its shipping, investment and maritime technology businesses. Nicolai Eitzen has been appoin",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation",
+      "image": "https://splash247.com/wp-content/uploads/2022/07/Christiania-Shipping.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Truck traffic in the crosshairs of a Connecticut city",
+      "description": "The construction of a new bridge could result in truck traffic being significantly altered in one Northeast state.",
+      "source": "Land Line",
+      "date": "28 Dec 2026",
+      "url": "https://landline.media/truck-traffic-in-the-crosshairs-of-a-connecticut-city",
+      "image": ""
+    },
     {
       "category": "Road",
       "title": "Your truck passes a camera. Who gets to follow its trail?",
@@ -702,24 +720,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.ttnews.com/articles/carriers-vetting-brokers",
       "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "LOAD BOARDS AS BROKERS",
-      "description": "What FMCSA’s revised broker transparency proposal means for shippers, carriers, brokers and freight tech EXECUTIVE SUMMARYOn December 10, 2026, FMCSA published a supplemental proposal (SNPRM) that rewrites its 2024 broker transparency plan. The focus has moved",
-      "source": "FreightWaves",
-      "date": "23 Dec 2026",
-      "url": "https://www.freightwaves.com/news/load-boards-as-brokers",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/SONAR-Sitrep-Featured-Image-Load-Boards-as-Brokers.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
-      "description": "Container rates rose on every major Asia lane this week as tariff and trade-truce worries add to pre-holiday demand. The post Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811 appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "23 Dec 2026",
-      "url": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/23/HZm5hVXWcAAp1us.jpeg?w=300&h=300&crop=1"
     }
   ]
 }
