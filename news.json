@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-28T11:00:38.320460+00:00",
+  "updated_at": "2026-12-28T11:55:33.827849+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "India-US trade deal: The door is opening, can the cargo get through?",
+      "description": "Here is a puzzle for an Indian exporter. New Delhi and Washington have just announced a breakthrough on trade, with a headline tariff of 17%. Yet most Indian goods entering the United States today pay an additional duty of only 10%. So why is a higher number b",
+      "source": "Indian Transport & Logistics News",
+      "date": "28 Dec 2026",
+      "url": "https://www.itln.in/trade/india-us-trade-deal-the-door-is-opening-can-the-cargo-get-through-12956949",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/indiaandusaflagsatsunrise-1797342213218-300kb-2026-12-28-16-48-37.jpg"
+    },
     {
       "category": "Supply Chain",
       "title": "ElasticRun unveils new brand identity to sharpen logistics focus",
@@ -8,7 +17,7 @@
       "source": "Indian Transport & Logistics News",
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/logistics/elasticrun-unveils-new-brand-identity-to-sharpen-logistics-focus-12957079",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/elasticrun-2026-12-28-16-18-47.png"
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/elasticrun-2026-12-28-16-30-40.jpeg"
     },
     {
       "category": "Rail",
@@ -711,15 +720,6 @@
       "date": "22 Dec 2026",
       "url": "https://www.truckinginfo.com/news/tighter-trucking-capacity-supports-rates",
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/tonnage_dispatch_november26_d8qe7s.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel",
-      "description": "Ocean Network Express named One Green in Shanghai, the first methanol dual-fuel ship in its owned fleet. The post ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "22 Dec 2026",
-      "url": "https://www.freightwaves.com/news/one-eyes-net-zero-co2-with-first-13000-teu-methanol-ready-container-vessel",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/ONEGreenLaunch-copy.jpg?w=300&h=300&crop=1"
     }
   ]
 }
