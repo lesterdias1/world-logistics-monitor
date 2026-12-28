@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-28T20:19:44.683957+00:00",
+  "updated_at": "2026-12-28T21:18:47.955686+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes",
+      "description": "The Trump administration is citing the security of American energy exports as part of its justification for Monday’s military strikes on Cuba, highlighting the island’s strategic position alongside shipping lanes...",
+      "source": "gCaptain",
+      "date": "28 Dec 2026",
+      "url": "https://gcaptain.com/trump-administration-cites-u-s-lng-export-security-in-justifying-cuba-strikes",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Police link truck driver to $1.27M in cargo theft reports across six states",
+      "description": "A driver presented his California CDL at pickup, but investigators later connected his truck to multiple carrier identities. The post Police link truck driver to $1.27M in cargo theft reports across six states appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "28 Dec 2026",
+      "url": "https://www.freightwaves.com/news/police-link-truck-driver-to-1-27m-in-cargo-theft-reports-across-six-states",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/28/indiana-cargo-theft-cover-1200x628-1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027",
+      "description": "Surveys of finance chiefs show freight and logistics costs moving to the center of 2027 budgeting. Tariff worries are fading as shipping and fuel costs rise. The post Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027 appeared f",
+      "source": "FreightWaves",
+      "date": "28 Dec 2026",
+      "url": "https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/28/airtraintruck-copy.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Shipping",
       "title": "Norway’s Eitzen hands shipping reins to next generation",
@@ -693,33 +720,6 @@
       "date": "23 Dec 2026",
       "url": "https://landline.media/broker-transparency-another-line-of-defense-against-cargo-theft",
       "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "No English, no CDL? Ohio targets truck driver testing",
-      "description": "Ohio lawmakers want English-only driver tests, tougher CDL rules and new penalties for cheating. Here’s what could change for truck drivers.",
-      "source": "Land Line",
-      "date": "23 Dec 2026",
-      "url": "https://landline.media/no-english-no-cdl-ohio-targets-truck-driver-testing",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Hub Group accounting firm Ernst & Young to step down",
-      "description": "Matters related to the transportation and logistics firm’s investigation into accounting missteps factored into its decision to end a longstanding relationship as the company’s auditor, per a filing.",
-      "source": "Trucking Dive",
-      "date": "23 Dec 2026",
-      "url": "https://www.truckingdive.com/news/hub-group-accounting-firm-ernst-young-to-step-down/886679",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Carriers Are Pulling Trucks Away From Los Angeles, and Shippers Moving Freight East Are Paying for It",
-      "description": "Carriers in Los Angeles are turning down contracted van freight at a much higher rate than they were a year ago, and the timing of the pickup in the fall, along with spot rates on long eastbound lanes running hundreds or thousands of dollars over contract, poi",
-      "source": "FreightWaves",
-      "date": "23 Dec 2026",
-      "url": "https://www.freightwaves.com/news/carriers-are-pulling-trucks-away-from-los-angeles-and-shippers-moving-freight-east-are-paying-for-it",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2021/11/Pier-400-Aerial.jpeg?w=300&h=300&crop=1"
     }
   ]
 }
