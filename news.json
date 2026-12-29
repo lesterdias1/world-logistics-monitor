@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-29T10:58:22.228342+00:00",
+  "updated_at": "2026-12-29T11:53:16.167466+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Air India targets cargo boost through digital capacity and allotment upgrade",
+      "description": "Air India (AI) has implemented Velocity across its domestic and international network. Velocity is a cargo capacity and allotment management solution from Revenue Technology Services (RTS). Air India Group’s cargo business handled over 500,000 tonnes of cargo ",
+      "source": "Air Cargo Week",
+      "date": "29 Dec 2026",
+      "url": "https://aircargoweek.com/air-india-targets-cargo-boost-through-digital-capacity-and-allotment-upgrade",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/08/Air-India-Cargo-1-1-1080x608.avif"
+    },
+    {
+      "category": "Aviation",
+      "title": "Airlines extend Saudi flight suspensions as regional disruption continues",
+      "description": "Airlines including Etihad, KLM, Cathay Pacific, British Airways and IndiGo have extended flight suspensions to Saudi Arabia, with some cancellations affecting Riyadh and Dammam through March 2027 amid continuing regional security concerns. While several carrie",
+      "source": "Air Cargo Week",
+      "date": "29 Dec 2026",
+      "url": "https://aircargoweek.com/airlines-extend-saudi-suspensions-disruption",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/04/Page-14-shutterstock_2753890725-1080x720.jpg"
+    },
     {
       "category": "Supply Chain",
       "title": "Allcargo Logistics' Kalamboli hub, Vasai expansion plans & express growth",
@@ -389,15 +407,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Ben-Fletcher-1080x720.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "Flying the routes widebodies are rarely seen: the role of the regional freighter",
-      "description": "Cargo flying into small regional airports and remote locations can be critical for the surrounding local communities that are isolated from main transit routes. This smaller market does, however, present unique challenges. From landing restrictions to lack of ",
-      "source": "Air Cargo Week",
-      "date": "28 Dec 2026",
-      "url": "https://aircargoweek.com/flying-the-routes-widebodies-are-rarely-seen-the-role-of-the-regional-freighter",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Australia-Outback-Pexels-RF-1080x608.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Hellmann-Motherson JV incorporates new logistics subsidiary in Dubai",
       "description": "Samvardhana Motherson International has incorporated a new logistics subsidiary, MHSCL JVC Logistics Services FZE, in Jebel Ali Free Zone, Dubai, United Arab Emirates, on 24 December 2026. The new entity will operate in the logistics solutions sector, with a f",
@@ -495,15 +504,6 @@
       "date": "27 Dec 2026",
       "url": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/26/14Borderlands_Salazar_webinar.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Aviation",
-      "title": "AOG logistics and engine transport draw investor interest",
-      "description": "Ageing aircraft fleets, delivery backlogs of 18,100 units and rising maintenance requirements are creating investment opportunities in specialist aviation logistics, particularly AOG services, engine transportation and time-critical component movements. Privat",
-      "source": "Air Cargo Week",
-      "date": "27 Dec 2026",
-      "url": "https://aircargoweek.com/aog-logistics-engine-transport-interest",
-      "image": "https://aircargoweek.com/wp-content/uploads/2025/09/Page-10-Aircraft-maintenance-dismantled-plane-engine-1080x720.jpg"
     },
     {
       "category": "Rail",
