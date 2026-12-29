@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-29T07:56:58.730038+00:00",
+  "updated_at": "2026-12-29T09:03:26.880499+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "How shipping lines turned global disruption into pricing power",
+      "description": "In the second of our three-part review of the container shipping market in 2026, we examine how carriers translated global disruption into pricing power, following our analysis of individual shipping lines’ pricing strategies in part one. Perhaps one of the mo",
+      "source": "The Loadstar",
+      "date": "29 Dec 2026",
+      "url": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+      "description": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
+      "source": "gCaptain",
+      "date": "29 Dec 2026",
+      "url": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Indian seafarer killed in drone attack on Antigua and Barbuda-flagged vessel",
+      "description": "The vessel, carrying 17 Indian seafarers, was diverted to Khor Fakkan in the UAE following the attack.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "29 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/indian-seafarer-killed-in-drone-attack-on-antigua-and-barbuda-flagged-vessel/137132013",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-374035/137132013.cms"
+    },
     {
       "category": "Road",
       "title": "The warehouse worker that never gets sore feet",
@@ -488,15 +515,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Aramex-Strengthens-Its-Africa-Leadership-with-Two-Senior-Appointments-e1798108693423.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "Hormuz tensions escalate as three vessels hit, Iran claims US drones downed",
-      "description": "Meanwhile, an oil tanker carrying 13 Indian crew members came under attack near Shinas, off the coast of Oman.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "25 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/hormuz-tensions-escalate-as-three-vessels-hit-iran-claims-us-drones-downed/137038222",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-60334/137038222.cms"
-    },
-    {
       "category": "Aviation",
       "title": "Qatar Airways Cargo unveils special ‘Aerospace’ Product Livery",
       "description": "Qatar Airways Cargo has welcomed its latest Boeing 777 freighter, A7-BTL, featuring a dedicated ‘AEROSPACE DELIVERED’ livery showcasing GE Aerospace’s GEnx-1B engine and its specialist cargo solution. The aircraft is the third 777 freighter delivered since Jan",
@@ -702,24 +720,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.truckinginfo.com/articles/2026s-top-10-truck-equipment-stories",
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261223-top-equipment-stories_lgzj4l.png"
-    },
-    {
-      "category": "Road",
-      "title": "How DOJ's CDL Fraud Crackdown Affects Trucking Fleets",
-      "description": "Federal investigations into CDL fraud and driver qualifications are expanding to motor carriers. Criminal defense attorneys explain when compliance violations could lead to criminal charges — and what fleets can do to protect themselves.",
-      "source": "Heavy Duty Trucking",
-      "date": "23 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/how-dojs-cdl-fraud-crackdown-affects-trucking-fleets",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261222-doj-in-trucking-hdtgraphic-cspan-doj_djetl0.png"
-    },
-    {
-      "category": "Road",
-      "title": "Broker transparency: Another line of defense against cargo theft",
-      "description": "For truckers, broker transparency is about more than just knowing the rates. It can also help defend against cargo theft and freight fraud.",
-      "source": "Land Line",
-      "date": "23 Dec 2026",
-      "url": "https://landline.media/broker-transparency-another-line-of-defense-against-cargo-theft",
-      "image": ""
     }
   ]
 }
