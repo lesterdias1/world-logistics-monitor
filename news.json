@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-29T15:56:49.482262+00:00",
+  "updated_at": "2026-12-29T16:57:30.504591+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "PIL adds to Hudong-Zhonghua newbuild series",
+      "description": "Singapore’s Pacific International Lines (PIL) has reportedly extended its newbuilding drive in China with an order for two more 13,000 teu LNG dual-fuel containerships at Hudong-Zhonghua Shipbuilding. Chinese shipbuilding sources identified this week’s agreeme",
+      "source": "Splash247",
+      "date": "29 Dec 2026",
+      "url": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series",
+      "image": "https://splash247.com/wp-content/uploads/2024/11/PIL-LNG-boxship.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Samudera extends newbuild push with Japanese boxship deal",
+      "description": "Singapore-listed Samudera Shipping Line has returned to Japanese shipbuilding, ordering two containerships less than two months after contracting a similar-sized pair in China. The Indonesian-controlled carrier has signed contracts with Naikai Zosen for two 2,",
+      "source": "Splash247",
+      "date": "29 Dec 2026",
+      "url": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal",
+      "image": "https://splash247.com/wp-content/uploads/2023/06/Samudera-Shipping-Line.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "FMC Launches Investigation Into $317 Million-a-Year Southern California Port Fee Program",
+      "description": "The Federal Maritime Commission (FMC) has launched an investigation into the fees and truck congestion mitigation policies established by container terminal operators at the ports of Los Angeles and Long...",
+      "source": "gCaptain",
+      "date": "29 Dec 2026",
+      "url": "https://gcaptain.com/fmc-launches-investigation-into-317-million-a-year-southern-california-port-fee-program",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Cuba’s airspace curbs: how hard could they hit air cargo?",
+      "description": "The US Federal Aviation Administration (FAA) barred American operators from Havana’s airspace at all altitudes after Monday’s US military strike on the Cuban capital, citing safety risks from “ongoing military activity”. The ban has been extended twice, first ",
+      "source": "The STAT Trade Times",
+      "date": "29 Dec 2026",
+      "url": "https://www.stattimes.com/latest-news/cubas-airspace-curbs-how-hard-could-they-hit-air-cargo-12961523",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/29/opening-image-2026-12-29-21-23-14.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+      "description": "Qatar’s liquefied natural gas shipping fleet is coming under increasingly frequent attack as Iran’s campaign against commercial shipping intensifies in the final days of 2026, with another Nakilat LNG carrier...",
+      "source": "gCaptain",
+      "date": "29 Dec 2026",
+      "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens",
+      "image": ""
+    },
+    {
+      "category": "Rail",
+      "title": "U.S. intermodal, carload traffic climbs in Week 50",
+      "description": "Read the original report from the publisher.",
+      "source": "Progressive Railroading",
+      "date": "29 Dec 2026",
+      "url": "https://www.progressiverailroading.com/rail_industry_trends/news/US-intermodal-carload-traffic-climbs-in-Week-50--78308",
+      "image": ""
+    },
     {
       "category": "Aviation",
       "title": "CEO and Senior Leadership: ACW 2026 Air Cargo Transfer Review (Volume Two)",
@@ -506,24 +560,6 @@
       "image": "https://splash247.com/wp-content/uploads/2015/02/Dae_Sun_Shipyard_Busan_Korea-e1601097864772.jpg"
     },
     {
-      "category": "Road",
-      "title": "Wilson goes bigger with Indian newbuild quartet",
-      "description": "Norwegian shortsea shipping heavyweight Wilson has extended its newbuilding drive in India, turning to Swan Defence and Heavy Industries for four ships that will become the largest in its fleet. The Bergen-based owner has contracted four 9,000 dwt methanol-rea",
-      "source": "Splash247",
-      "date": "28 Dec 2026",
-      "url": "https://splash247.com/wilson-goes-bigger-with-indian-newbuild-quartet",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Wilson.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "ADNOC L&S splashes $525m on VLGC quartet",
-      "description": "Abu Dhabi-listed ADNOC Logistics & Services has returned to the secondhand market with a $525m deal for four very large gas carriers, extending one of the biggest fleet expansion drives in energy shipping. The company said that all four ships, equivalent to an",
-      "source": "Splash247",
-      "date": "28 Dec 2026",
-      "url": "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet",
-      "image": "https://splash247.com/wp-content/uploads/2026/10/ADNOC-LS-VLGC.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "CMA CGM outlines MIDAS 3 service linking India and West Africa",
       "description": "CMA CGM has outlined its MIDAS 3 service, connecting India, the Middle East Gulf and West Africa, with direct links to Luanda in Angola and faster transit times to Kribi in Cameroon. The service connects Mundra and Nhava Sheva in India, and Colombo in Sri Lank",
@@ -551,24 +587,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-672347/137094996.cms"
     },
     {
-      "category": "Shipping",
-      "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
-      "description": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
-      "source": "gCaptain",
-      "date": "27 Dec 2026",
-      "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
-      "description": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and...",
-      "source": "gCaptain",
-      "date": "27 Dec 2026",
-      "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents",
-      "image": ""
-    },
-    {
       "category": "Rail",
       "title": "Railway connectivity to reach Bilawar-Basohli-Bani-Bhaderwah belt of J&K soon? Jitendra Singh takes up proposal with Vaishnaw",
       "description": "Final Location Surveys for two proposed railway lines in Jammu & Kashmir are being sanctioned, Dr. Jitendra Singh said.",
@@ -594,15 +612,6 @@
       "date": "26 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/alaska-air-cargo-flies-christmas-toys-to-remote-towns-12951358",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/26/photo-1-2026-12-26-19-20-25.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "The thief who arrives with the right paperwork",
-      "description": "The truck arrives on time. The driver has the correct booking reference. The documents are in order. The warehouse team loads the consignment and the truck pulls away. Nobody has broken a lock or forced a gate, and nobody suspects a thing. The theft comes to l",
-      "source": "The STAT Trade Times",
-      "date": "26 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/the-thief-who-arrives-with-the-right-paperwork-12950223",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/26/pi7-image-cropper-8-2026-12-26-13-04-33.png"
     },
     {
       "category": "Aviation",
@@ -711,15 +720,6 @@
       "date": "24 Dec 2026",
       "url": "https://cargonewswire.com/my-freighter-advances-boeing-777-8f-deal-as-centrum-holding-targets-major-fleet-expansion",
       "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Truck Orders Surge as Fleets Replace Equipment",
-      "description": "November truck and trailer orders point to stronger fleet investment, but rising costs and supply constraints could complicate the production recovery.",
-      "source": "Heavy Duty Trucking",
-      "date": "23 Dec 2026",
-      "url": "https://www.truckinginfo.com/news/truck-orders-surge-as-fleets-replace-equipment",
-      "image": "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/truck-sales-hdt_sb3blo.png"
     }
   ]
 }
