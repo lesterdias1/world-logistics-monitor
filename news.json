@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:16:01.397707+00:00",
+  "updated_at": "2026-12-29T23:50:16.043290+00:00",
   "articles": [
     {
       "category": "Road",
@@ -9,6 +9,15 @@
       "date": "29 Dec 2026",
       "url": "https://www.truckinginfo.com/articles/what-yard-cameras-helped-uncover-as-cargo-losses-rose-in-2026",
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/tracking-the-trends-yard-security_nvb5p0.png"
+    },
+    {
+      "category": "Road",
+      "title": "Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard",
+      "description": "Surveillance cameras captured a Goodyear service truck entering an Amazon yard empty and leaving with a covered load. Investigators recovered none of the missing Apple Watches. The post Police say tire company employee used work truck to steal $200K in Apple W",
+      "source": "FreightWaves",
+      "date": "29 Dec 2026",
+      "url": "https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/29/Goodyear-Rialto-1200x628-1.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -414,15 +423,6 @@
       "date": "28 Dec 2026",
       "url": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation",
       "image": "https://splash247.com/wp-content/uploads/2022/07/Christiania-Shipping.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "DHL forwarder adds dedicated Africa-Europe air freight connection",
-      "description": "DHL Global Forwarding is leaning on a sister company to provide dedicated cargo jets for a new service between Kenya and Europe. The post DHL forwarder adds dedicated Africa-Europe air freight connection appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "28 Dec 2026",
-      "url": "https://www.freightwaves.com/news/dhl-forwarder-adds-dedicated-africa-europe-air-freight-connection",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/28/dhl-nairobi-lige-connection.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Road",
