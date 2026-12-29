@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-29T21:50:21.858645+00:00",
+  "updated_at": "2026-12-29T22:43:56.447568+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "What Yard Cameras Helped Uncover as Cargo Losses Rose in 2026",
+      "description": "Gate records helped trace loads tied to a $60,000 shortage. In 2027, carriers could face more identity checks at pickup and tighter controls on delivery changes.",
+      "source": "Heavy Duty Trucking",
+      "date": "29 Dec 2026",
+      "url": "https://www.truckinginfo.com/articles/what-yard-cameras-helped-uncover-as-cargo-losses-rose-in-2026",
+      "image": "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/tracking-the-trends-yard-security_nvb5p0.png"
+    },
     {
       "category": "Shipping",
       "title": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
@@ -710,15 +719,6 @@
       "source": "Cargo Newswire",
       "date": "24 Dec 2026",
       "url": "https://cargonewswire.com/srilankan-airlines-seeks-dedicated-freighter-capacity-through-six-month-acmi-tender",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "TIDE Cargo Appointed GSSA for LATAM Cargo Across Four European Markets – Hungary, Romania, Bulgaria and Moldova",
-      "description": "Estonian newcomer TIDE Cargo enters the air cargo market as LATAM Cargo’s General Sales and Service Agent in four Eastern European countries from 1 January 2027. TIDE Cargo, an Estonian […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/tide-cargo-appointed-gssa-for-latam-cargo-across-four-european-markets-hungary-romania-bulgaria-and-moldova",
       "image": ""
     }
   ]
