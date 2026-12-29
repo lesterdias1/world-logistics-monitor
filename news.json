@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-29T20:52:52.670965+00:00",
+  "updated_at": "2026-12-29T21:50:21.858645+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
+      "description": "Two LNG tankers have changed course away from the Florida Straits and towards the Yucatan Channel, ship tracking data showed on Tuesday, in a possible sign of rising concerns about maritime security in the region after US forces struck military facilities in C",
+      "source": "gCaptain",
+      "date": "29 Dec 2026",
+      "url": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
+      "description": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.",
+      "source": "gCaptain",
+      "date": "29 Dec 2026",
+      "url": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz",
+      "image": ""
+    },
     {
       "category": "Aviation",
       "title": "FAA fines freighter operator 21 Air for lax drug and alcohol testing",
@@ -142,7 +160,7 @@
       "description": "Hybrid Air Vehicles Limited (HAV), the developer of the Airlander 10, entered administration on 23 December 2026 Established in 2007, HAV is a Bedford-based aerospace manufacturer that has specialised in developing dual-use hybrid aircraft and employs 50 membe",
       "source": "Air Cargo Week",
       "date": "29 Dec 2026",
-      "url": "https://aircargoweek.com/airlander-10-developer-releases-statement-following-administration-announcement",
+      "url": "https://aircargoweek.com/airlander-10-developer-statement-administration",
       "image": "https://aircargoweek.com/wp-content/uploads/2024/09/Airlander10-G-PHRG-20170704-Cardington-017494-1080x720.jpg"
     },
     {
@@ -196,7 +214,7 @@
       "description": "Air India (AI) has implemented Velocity across its domestic and international network. Velocity is a cargo capacity and allotment management solution from Revenue Technology Services (RTS). Air India Group’s cargo business handled over 500,000 tonnes of cargo ",
       "source": "Air Cargo Week",
       "date": "29 Dec 2026",
-      "url": "https://aircargoweek.com/air-india-targets-cargo-boost-through-digital-capacity-and-allotment-upgrade",
+      "url": "https://aircargoweek.com/air-india-cargo-boost-digital-capacity-allotment",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/08/Air-India-Cargo-1-1-1080x608.avif"
     },
     {
@@ -533,15 +551,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/28/hellmann-airfreight-2026-12-28-15-08-14.jpg"
     },
     {
-      "category": "Road",
-      "title": "Russian LNG Tankers Race to Beat EU Ban as Yamal Fleet Faces Insurance Disruption",
-      "description": "Russian LNG carriers are racing to deliver the final cargoes from the Arctic Yamal LNG project to European terminals before a European Union import ban takes effect January 1. Uncertainty over insurance coverage is already disrupting the project's specialized ",
-      "source": "gCaptain",
-      "date": "28 Dec 2026",
-      "url": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption",
-      "image": ""
-    },
-    {
       "category": "Supply Chain",
       "title": "Hellmann-Motherson JV incorporates new logistics subsidiary in Dubai",
       "description": "Samvardhana Motherson International has incorporated a new logistics subsidiary, MHSCL JVC Logistics Services FZE, in Jebel Ali Free Zone, Dubai, United Arab Emirates, on 24 December 2026. The new entity will operate in the logistics solutions sector, with a f",
@@ -710,15 +719,6 @@
       "source": "Cargo Newswire",
       "date": "24 Dec 2026",
       "url": "https://cargonewswire.com/tide-cargo-appointed-gssa-for-latam-cargo-across-four-european-markets-hungary-romania-bulgaria-and-moldova",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "My Freighter Advances Boeing 777-8F Deal as Centrum Holding Targets Major Fleet Expansion",
-      "description": "Centrum Holding is negotiating with Boeing to acquire up to 15 777 freighters as it targets a fleet of 100 aircraft by 2030.The Uzbek group is expanding its passenger, cargo […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/my-freighter-advances-boeing-777-8f-deal-as-centrum-holding-targets-major-fleet-expansion",
       "image": ""
     }
   ]
