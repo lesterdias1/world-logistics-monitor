@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-29T19:57:13.794835+00:00",
+  "updated_at": "2026-12-29T20:52:52.670965+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "FAA fines freighter operator 21 Air for lax drug and alcohol testing",
+      "description": "The Federal Aviation Administration has fined 21 Air, the company that operated an Amazon-branded Boeing 767-300 cargo jet that killed five people when it hurtled off the runway at Miami International Airport on Sept. 6, $65,000 for violating drug and alcohol ",
+      "source": "FreightWaves",
+      "date": "29 Dec 2026",
+      "url": "https://www.freightwaves.com/news/faa-fines-freighter-operator-21-air-for-lax-drug-and-alcohol-testing",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/29/21-Air-FAA-fine_1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "Battery boom drives overhaul of US hazmat transport rules",
+      "description": "Trucking companies transporting batteries, chemicals and other hazardous cargo may need to revise shipping documentation and operating procedures. The post Battery boom drives overhaul of US hazmat transport rules appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "29 Dec 2026",
+      "url": "https://www.freightwaves.com/news/battery-boom-drives-overhaul-of-us-hazmat-transport-rules",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/29/New_hazmat_regs_2027.webp?w=300&h=300&crop=1"
+    },
     {
       "category": "Shipping",
       "title": "PIL adds to Hudong-Zhonghua newbuild series",
@@ -57,11 +75,11 @@
     },
     {
       "category": "Aviation",
-      "title": "CEO and Senior Leadership: ACW 2026 Air Cargo Transfer Review (Volume Two)",
+      "title": "CEO and Senior Leadership: ACW 2026 Air Cargo Transfer Review",
       "description": "As we reflect on 2026, Air Cargo Week is looking back at the most important aspect of airfreight, the people that keep the cargo moving. The past 12 months brought changes to the leadership structures of airlines, cargo handlers, airports, freight forwarders, ",
       "source": "Air Cargo Week",
       "date": "29 Dec 2026",
-      "url": "https://aircargoweek.com/119394-2",
+      "url": "https://aircargoweek.com/ceo-senior-leadership-air-cargo-transfer-review",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/ceo-and-senior-leadership-acw-2026-air-cargo-8.png"
     },
     {
@@ -93,11 +111,11 @@
     },
     {
       "category": "Aviation",
-      "title": "Cargo and operational: ACW 2026 Air Cargo Transfer Review (Volume One)",
+      "title": "Cargo and operational: ACW 2026 Air Cargo Transfer Review",
       "description": "As we reflect on 2026, Air Cargo Week is looking back at the most important aspect of airfreight, the people that keep the cargo moving. In this series we will highlight some of the biggest movements in the air cargo sector this year, with this ‘volume one’ sh",
       "source": "Air Cargo Week",
       "date": "29 Dec 2026",
-      "url": "https://aircargoweek.com/cargo-and-operational-acw-2026-air-cargo-transfer-review-volume-one",
+      "url": "https://aircargoweek.com/cargo-and-operational-2026-transfer-review",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Cargo-and-Operations-Banner-1080x540.webp"
     },
     {
@@ -443,15 +461,6 @@
       "image": ""
     },
     {
-      "category": "Road",
-      "title": "$13M cargo theft case reveals how crews targeted trucks with drivers behind the wheel",
-      "description": "One trucker stopped at a red light. Another waited outside a logistics facility. Court documents detail how crews allegedly unloaded freight and threatened drivers who intervened. The post $13M cargo theft case reveals how crews targeted trucks with drivers be",
-      "source": "FreightWaves",
-      "date": "28 Dec 2026",
-      "url": "https://www.freightwaves.com/news/13m-cargo-theft-case-reveals-how-crews-targeted-trucks-with-drivers-behind-the-wheel",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/28/cargo-theft-1200x628-2.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Shipping",
       "title": "Hapag-Lloyd and Maersk update Gemini network for 2027",
       "description": "Hapag-Lloyd and Maersk are updating their shared Gemini shipping network for 2027 to improve schedule reliability and strengthen supply chains, with the partners aiming to achieve reliability levels of above 90%. The changes will cover the Asia-Europe and Indi",
@@ -486,15 +495,6 @@
       "date": "28 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/deendayal-port-authority-signs-30-year-pact-with-essar-for-2276-crore-tuna-tekra-terminal/137110476",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-1362524/137110476.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "Port of New York and New Jersey awards $126M contract for bulk cargo rebuild project",
-      "description": "The busiest East Coast port will rebuild a key berth to restore heavy bulk cargo capacity and free up space for container operations. The post Port of New York and New Jersey awards $126M contract for bulk cargo rebuild project appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "28 Dec 2026",
-      "url": "https://www.freightwaves.com/news/port-of-new-york-and-new-jersey-awards-126m-contract-for-bulk-cargo-rebuild-project",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/28/Screenshot-2026-12-28-at-12.24.59-PM.png?w=300&h=300&crop=1"
     },
     {
       "category": "Aviation",
