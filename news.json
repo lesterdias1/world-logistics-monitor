@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-29T09:59:01.203341+00:00",
+  "updated_at": "2026-12-29T10:58:22.228342+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "Allcargo Logistics' Kalamboli hub, Vasai expansion plans & express growth",
+      "description": "Allcargo Logistics has started operations at its new mini hub in Kalamboli, Navi Mumbai, and is exploring a new facility in Vasai to strengthen its express distribution network across western India. In this exclusive conversation with Indian Transport and Logi",
+      "source": "Indian Transport & Logistics News",
+      "date": "29 Dec 2026",
+      "url": "https://www.itln.in/videos/allcargo-logistics-kalamboli-hub-vasai-expansion-plans-express-growth-12960440",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_library/vi/tEhocDtuXss/maxresdefault-455510.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Navi Mumbai reaches almost 45,000 tonnes in first year of operations",
+      "description": "Navi Mumbai International Airport (NMI) 37,593 aircraft movements (combined passenger and cargo) with 44,947 metric tonnes of cargo as of 20 December 2026. Inaugurated by Honourable Prime Minister Shri Narendra Modi on October 8, 2025, NMI commenced commercial",
+      "source": "Air Cargo Week",
+      "date": "29 Dec 2026",
+      "url": "https://aircargoweek.com/navi-mumbai-reaches-almost-45000-tonnes-in-first-year-of-operations",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/adani-scraps-plan-to-move-12-foreign-airlines.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Tripoli International Airport reopens after 12 years",
+      "description": "Tripoli International Airport has resumed commercial operations after 12 years of closure, with a second terminal planned to increase annual passenger capacity to 20 million through a Libyan-Qatari-Turkish investment partnership. The Libyan government is also ",
+      "source": "Air Cargo Week",
+      "date": "29 Dec 2026",
+      "url": "https://aircargoweek.com/tripoli-international-airport-reopens-12-years",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Tripoli-International-Airport-1080x725.webp"
+    },
     {
       "category": "Aviation",
       "title": "Cuba aviation cancellations and delays following US strikes",
@@ -36,6 +63,15 @@
       "date": "29 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/khalilabad-railway-station-undergoes-19-2-crore-redevelopment/137134421",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-298750/137134421.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms",
+      "description": "Russia is sending a liquefied natural gas tanker east along the Northern Sea Route in the depths of winter, nearly four years after the last comparable voyages.",
+      "source": "gCaptain",
+      "date": "29 Dec 2026",
+      "url": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms",
+      "image": ""
     },
     {
       "category": "Aviation",
@@ -443,15 +479,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Russia Struggles To Restore Heating And Water In Key Arctic Port",
-      "description": "By Bloomberg News Dec 27, 2026 (Bloomberg) –Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power...",
-      "source": "gCaptain",
-      "date": "27 Dec 2026",
-      "url": "https://gcaptain.com/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
-      "image": ""
-    },
-    {
       "category": "Rail",
       "title": "Railway connectivity to reach Bilawar-Basohli-Bani-Bhaderwah belt of J&K soon? Jitendra Singh takes up proposal with Vaishnaw",
       "description": "Final Location Surveys for two proposed railway lines in Jammu & Kashmir are being sanctioned, Dr. Jitendra Singh said.",
@@ -540,24 +567,6 @@
       "date": "25 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/asia-europe-shipping-costs-surge-39-in-a-month-as-port-congestion-demand-push-rates-up-emkay/137039104",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-193702/137039104.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "Air India to undertake major expansion of international operations",
-      "description": "Air India plans to expand international operations from Mumbai, restoring the city’s position as a major global hub alongside Delhi and strengthening connectivity for business, tourism and trade. The expansion will be supported by 13 widebody aircraft added in",
-      "source": "Air Cargo Week",
-      "date": "25 Dec 2026",
-      "url": "https://aircargoweek.com/air-india-major-expansion-international-operation",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Air-India-B787-8-Livery-1080x720.avif"
-    },
-    {
-      "category": "Aviation",
-      "title": "Aramex Strengthens Its Africa Leadership",
-      "description": "Aramex has appointed Moustafa Elbanhawi as CEO, North Africa, and Senior Vice President, Global Industrial Projects, and Egidio Monteiro as CEO, Sub-Saharan Africa, strengthening its regional leadership structure. Elbanhawi will oversee North African operation",
-      "source": "Air Cargo Week",
-      "date": "25 Dec 2026",
-      "url": "https://aircargoweek.com/aramex-strengthens-its-africa-leadership",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Aramex-Strengthens-Its-Africa-Leadership-with-Two-Senior-Appointments-e1798108693423.jpg"
     },
     {
       "category": "Shipping",
@@ -711,15 +720,6 @@
       "date": "23 Dec 2026",
       "url": "https://www.ttnews.com/articles/trucker-toll-hikes-2027",
       "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "2026’s Top 10 Truck Equipment Stories",
-      "description": "New truck designs, vocational workhorses, brake materials, and autonomous vehicle platforms drew readers to HDT’s equipment coverage this year.",
-      "source": "Heavy Duty Trucking",
-      "date": "23 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/2026s-top-10-truck-equipment-stories",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261223-top-equipment-stories_lgzj4l.png"
     }
   ]
 }
