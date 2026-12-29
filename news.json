@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-29T06:34:57.949843+00:00",
+  "updated_at": "2026-12-29T07:56:58.730038+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "The warehouse worker that never gets sore feet",
+      "description": "In a warehouse that runs without much automation, the person picking your order may walk up to 14.5 kilometres a day. That is roughly nine miles, much of it spent simply getting from one shelf to the next. Now picture the shelf-side walking being shared. A rob",
+      "source": "The STAT Trade Times",
+      "date": "29 Dec 2026",
+      "url": "https://www.stattimes.com/logistics/the-warehouse-worker-that-never-gets-sore-feet-12959591",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/29/pi7-image-cropper-12-2026-12-29-13-00-58.png"
+    },
+    {
+      "category": "Shipping",
+      "title": "APSEZ to impose new levies at Mundra port from 15 January",
+      "description": "New gateway and security fees will apply to export and import containers, with the charges expected to increase logistics costs for the trade.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "29 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/apsez-to-impose-new-levies-at-mundra-port-from-15-january/137129771",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-1818625/137129771.cms"
+    },
+    {
+      "category": "Shipping",
+      "title": "Andaman sees strategic push, maritime engagement and welfare initiatives in 2026",
+      "description": "During 2026, the Andaman and Nicobar Islands advanced infrastructure, welfare and Southeast Asian maritime ties. Plans encompassed a transhipment port, airport, renewable energy and connectivity, as Great Nicobar’s environmental impact drew debate.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "29 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/andaman-sees-strategic-push-maritime-engagement-and-welfare-initiatives-in-2026/137129235",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-39822/137129235.cms"
+    },
     {
       "category": "Aviation",
       "title": "Cargo Shots by The STAT Trade Times presented by HACTL - 25 December 2026",
@@ -533,15 +560,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/east-midlands-airports-nocturnal-operations-to-support-magic-1080x707.jpg"
     },
     {
-      "category": "Rail",
-      "title": "East Coast Railway collects ₹31.57 lakh in fines for cleanliness violations",
-      "description": "Officials said the action covered offences such as littering, dumping waste in unauthorised areas and other practices that affect sanitation at stations, platforms, circulating areas and adjoining railway property.",
-      "source": "ET Infra · Railways",
-      "date": "24 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/east-coast-railway-collects-31-57-lakh-in-fines-for-cleanliness-violations/137018012",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-3136708/137018012.cms"
-    },
-    {
       "category": "Road",
       "title": "HDT's Top 10 Trucking Blog Posts in 2026",
       "description": "Fuel worries and autonomous trucks drew readers to HDT’s blogs this year, along with some personal reflections on life in trucking.",
@@ -549,15 +567,6 @@
       "date": "24 Dec 2026",
       "url": "https://www.truckinginfo.com/articles/hdts-top-10-trucking-blog-posts-in-2026",
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261224-topcontentof2026-blogs_1fokoh.png"
-    },
-    {
-      "category": "Aviation",
-      "title": "Nashik airport terminal, Ring Road projects reviewed for quality and timely completion",
-      "description": "NTKMA Commissioner Shekhar Singh reviewed construction quality and progress at Ozar Airport’s terminal and Nashik Ring Road Package-1. Inspectors checked the terminal, apron, taxiways, parking, drainage, roofing, workmanship and compliance with specifications.",
-      "source": "ET Infra · Aviation",
-      "date": "24 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/aviation/nashik-airport-terminal-ring-road-projects-reviewed-for-quality-and-timely-completion/137012642",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-592350/137012642.cms"
     },
     {
       "category": "Aviation",
@@ -603,15 +612,6 @@
       "date": "24 Dec 2026",
       "url": "https://theloadstar.com/dachser-to-acquire-chabas-in-france",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "35 more 777Fs: Boeing’s art & science explained",
-      "description": "Why did Boeing ask for exactly 35 more 777 Freighters? At TIACA’s Air Cargo Forum in Miami, Boeing’s Darren Hulst explained to The STAT Trade Times that the number is “a little bit of art, a little bit of science.” Boeing needed enough aircraft to meet cargo d",
-      "source": "The STAT Trade Times",
-      "date": "24 Dec 2026",
-      "url": "https://www.stattimes.com/videos/short-haul/35-more-777fs-boeings-art-science-explained-12943205",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/Mu-uo1lE3GU/sddefault-903116.jpg"
     },
     {
       "category": "Aviation",
