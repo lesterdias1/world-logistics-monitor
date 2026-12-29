@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-29T09:03:26.880499+00:00",
+  "updated_at": "2026-12-29T09:59:01.203341+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Cuba aviation cancellations and delays following US strikes",
+      "description": "Carriers including American Airlines cancelled flights to Cuba yesterday amid reported delays and cancellations on other routes according to Reuters. Flightradar24 indicated a clearing airspace and diversions, with the US Federal Aviation Administration and th",
+      "source": "Air Cargo Week",
+      "date": "29 Dec 2026",
+      "url": "https://aircargoweek.com/cuba-aviation-cancellations-and-delays-following-us-strikes",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/cuba-aviation-cancellations-and-delays-following-us-strikes-1080x720.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Amazon signs Zipline to expand US drone delivery",
+      "description": "Amazon has signed an agreement with drone delivery operator Zipline to fly customer orders from locations around the United States, opening its ultrafast delivery network to an outside drone company alongside its own Prime Air operation. The agreement, announc",
+      "source": "The STAT Trade Times",
+      "date": "29 Dec 2026",
+      "url": "https://www.stattimes.com/drones/amazon-signs-zipline-to-expand-us-drone-delivery-12960037",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/29/zip-delivery-in-a-backyard-1-900kb-2026-12-29-14-52-55.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Air Cargo Delay: Predictable, but Rarely Measured",
+      "description": "CargoAi’s 2025 report recorded an industry Delivery As Promised score of 62.7 percent, with recurring delays driven by peak-season pressure, congested hubs and ground-handling constraints. Air cargo operators can move from reactive reporting to predictive moni",
+      "source": "Air Cargo Week",
+      "date": "29 Dec 2026",
+      "url": "https://aircargoweek.com/air-cargo-delay-predictable-but-rarely-measured",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/03/Page-8-shutterstock_2284564759.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "Khalilabad railway station undergoes ₹19.2 crore redevelopment",
+      "description": "The station has direct rail connectivity with major cities, including Lucknow, Varanasi, Ayodhya, Delhi, Mumbai, Pune, Kolkata, Chennai, Bengaluru, Hyderabad, Bhopal, Chandigarh, Patna and Guwahati, among others.",
+      "source": "ET Infra · Railways",
+      "date": "29 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/khalilabad-railway-station-undergoes-19-2-crore-redevelopment/137134421",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-298750/137134421.cms"
+    },
+    {
+      "category": "Aviation",
+      "title": "Blocked airline funds add to financial pressure",
+      "description": "The International Air Transport Association (IATA) expects airline profitability to come under further pressure in 2027, with net profit margins forecast to fall to 1.1 percent from 1.8 percent in 2026. Rising fuel prices and operating costs, alongside recover",
+      "source": "Air Cargo Week",
+      "date": "29 Dec 2026",
+      "url": "https://aircargoweek.com/blocked-airline-funds-add-to-financial-pressure",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/page-1-Airline-Financing.jpg-1.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Adani scraps plan to move 12 foreign airlines from Mumbai airport",
+      "description": "Adani Airport Holdings has abandoned plans to transfer 12 foreign airlines from Mumbai airport to Navi Mumbai from April 2027, following intervention by Maharashtra’s chief minister and strong opposition from affected carriers. The revised agreement also repla",
+      "source": "Air Cargo Week",
+      "date": "29 Dec 2026",
+      "url": "https://aircargoweek.com/adani-abandons-plan-to-move-foreign-airlines",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/adani-scraps-plan-to-move-12-foreign-airlines.jpg"
+    },
     {
       "category": "Shipping",
       "title": "How shipping lines turned global disruption into pricing power",
@@ -497,15 +551,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Air-India-B787-8-Livery-1080x720.avif"
     },
     {
-      "category": "Shipping",
-      "title": "Taiwan urges ships to ignore China's maritime orders amid rising tensions",
-      "description": "Taiwan’s bureau rejected China’s jurisdiction under UNCLOS, advising vessels facing interference to contact its coast guard or radio stations. Taipei said the drills could widen Beijing’s influence, while G7 ministers warned of threats to stability and navigat",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "25 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/taiwan-urges-ships-to-ignore-chinas-maritime-orders-amid-rising-tensions/137038918",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-392485/137038918.cms"
-    },
-    {
       "category": "Aviation",
       "title": "Aramex Strengthens Its Africa Leadership",
       "description": "Aramex has appointed Moustafa Elbanhawi as CEO, North Africa, and Senior Vice President, Global Industrial Projects, and Egidio Monteiro as CEO, Sub-Saharan Africa, strengthening its regional leadership structure. Elbanhawi will oversee North African operation",
@@ -513,15 +558,6 @@
       "date": "25 Dec 2026",
       "url": "https://aircargoweek.com/aramex-strengthens-its-africa-leadership",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Aramex-Strengthens-Its-Africa-Leadership-with-Two-Senior-Appointments-e1798108693423.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Qatar Airways Cargo unveils special ‘Aerospace’ Product Livery",
-      "description": "Qatar Airways Cargo has welcomed its latest Boeing 777 freighter, A7-BTL, featuring a dedicated ‘AEROSPACE DELIVERED’ livery showcasing GE Aerospace’s GEnx-1B engine and its specialist cargo solution. The aircraft is the third 777 freighter delivered since Jan",
-      "source": "Air Cargo Week",
-      "date": "25 Dec 2026",
-      "url": "https://aircargoweek.com/qatar-airways-cargo-unveils-aerospace-livery",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/qatar-airways-cargo-unveils-special-aerospace-product-livery-1080x668.png"
     },
     {
       "category": "Shipping",
@@ -543,39 +579,12 @@
     },
     {
       "category": "Aviation",
-      "title": "Merry Christmas from the Air Cargo Week team",
-      "description": "A spokesperson for the Air Cargo Week team has stated, ‘the whole team wishes all of our readers a Merry Christmas for those celebrating, and a happy festive period.’ This 25th December and 28th December, the editorial team would like to wish everyone a restfu",
-      "source": "Air Cargo Week",
-      "date": "25 Dec 2026",
-      "url": "https://aircargoweek.com/merry-christmas-from-the-air-cargo-week-team",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/ACW-Christmas-1013x1080.jpeg"
-    },
-    {
-      "category": "Aviation",
       "title": "Christmas on a clock: When festive cargo misses its flight",
       "description": "Picture a Christmas table in London. There are candles, a platter of pomegranate seeds glittering beside the roast, a vase of fresh flowers on the mantelpiece, and a bowl of cherries that look far too summery for December. Much of it arrived by air. Some of it",
       "source": "The STAT Trade Times",
       "date": "24 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/christmas-on-a-clock-when-festive-cargo-misses-its-flight-12945633",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/24/perishable_center_blumen_und_pflanzen-2026-12-24-21-53-33.png"
-    },
-    {
-      "category": "Aviation",
-      "title": "Airlander 10 developer Hybrid Air Vehicles enters administration",
-      "description": "Hybrid Air Vehicles has announced that it has entered administration as it failed to secure the necessary investment to continue the development of its Airlander 10 aircraft. Due to the lack of funding, HAV are not able to ensure the Airlander move forward thr",
-      "source": "Air Cargo Week",
-      "date": "24 Dec 2026",
-      "url": "https://aircargoweek.com/hybrid-air-vehicles-announces-administration-entry-on-christmas-eve",
-      "image": "https://aircargoweek.com/wp-content/uploads/2016/08/Airlander-10-Hybrid-Air-Vehicle-first-flight-for-web.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "East Midlands Airport’s nocturnal operations to support ‘magical’ Christmas",
-      "description": "‘While everyone else is sleeping, an army of busy workers is beavering away throughout the nights running up to Christmas to make sure gifts are delivered across the UK and around the world in time for the big day. But this isn’t Santa’s workshop in the North ",
-      "source": "Air Cargo Week",
-      "date": "24 Dec 2026",
-      "url": "https://aircargoweek.com/east-midlands-airports-nocturnal-operations-to-support-magical-christmas",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/east-midlands-airports-nocturnal-operations-to-support-magic-1080x707.jpg"
     },
     {
       "category": "Road",
@@ -585,15 +594,6 @@
       "date": "24 Dec 2026",
       "url": "https://www.truckinginfo.com/articles/hdts-top-10-trucking-blog-posts-in-2026",
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261224-topcontentof2026-blogs_1fokoh.png"
-    },
-    {
-      "category": "Aviation",
-      "title": "Mammoth cuts first China 777 door, plans Jinan site",
-      "description": "STAECO starts cutting metal in Qingdao as DHL flies three 777-200LRMFs and launch customer Qatar Airways Cargo awaits its first. Mammoth Freighters’ China conversion programme has moved from induction to hands-on modification, with STAECO cutting the main deck",
-      "source": "The STAT Trade Times",
-      "date": "24 Dec 2026",
-      "url": "https://www.stattimes.com/latest-news/mammoth-cuts-first-china-777-door-plans-jinan-site-12943612",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/24/1797364389313-2026-12-24-13-25-42.jpeg"
     },
     {
       "category": "Supply Chain",
