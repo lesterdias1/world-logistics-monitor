@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-30T08:22:09.939609+00:00",
+  "updated_at": "2026-12-30T09:30:27.765435+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Air India launches dedicated domestic pharma cargo service",
+      "description": "Air India has introduced Pharma Domestic, a dedicated cargo product for transporting pharmaceutical and healthcare shipments across India. The service is available across the airline's Good Distribution Practice (GDP)-certified stations and is designed to meet",
+      "source": "Indian Transport & Logistics News",
+      "date": "30 Dec 2026",
+      "url": "https://www.itln.in/pharma/air-india-launches-dedicated-domestic-pharma-cargo-service-12963227",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/30/untitled-design-3-2026-12-30-13-00-44.png"
+    },
+    {
+      "category": "Aviation",
+      "title": "Former Air India chief calls for intervention as Indian airlines come under pressure",
+      "description": "India’s struggling airlines need urgent government support to ease financial pressures and prevent further carrier failures, according to a former Air India chief. Three measures are proposed: reducing ATF taxes to 4 percent, introducing minimum airfares to cu",
+      "source": "Air Cargo Week",
+      "date": "30 Dec 2026",
+      "url": "https://aircargoweek.com/former-air-india-chief-calls-for-intervention",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/02/Article-6-shutterstock_2505516057-1080x720.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "New US importer rules heap more liability on customs brokers",
+      "description": "US customs brokers face additional verification duties under new rules for foreign importers of record, as US Customs and Border Protection (CBP) moves to tighten oversight of companies bringing goods into the country. Senior associate at law firm ArentFox Sch",
+      "source": "The Loadstar",
+      "date": "30 Dec 2026",
+      "url": "https://theloadstar.com/new-us-importer-rules-heap-more-liability-on-customs-brokers",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "The Gemini paradox: the premium network that became a price disruptor",
+      "description": "In the final part of our three-part review of the container shipping market in 2026, we examine how Gemini’s operating model may have given Maersk and Hapag-Lloyd a competitive advantage on price, as well as reliability. When Maersk and Hapag-Lloyd launched th",
+      "source": "The Loadstar",
+      "date": "30 Dec 2026",
+      "url": "https://theloadstar.com/the-gemini-paradox-the-premium-network-that-became-a-price-disruptor",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "IndiGo to launch international flights from Navi Mumbai in February 2027",
+      "description": "IndiGo will launch international flights from Navi Mumbai International Airport on 15 February 2027, beginning with daily services to Kathmandu. Existing services to Fujairah and Ras Al Khaimah will also transfer from Mumbai’s CSMIA to the new airport. The air",
+      "source": "Air Cargo Week",
+      "date": "30 Dec 2026",
+      "url": "https://aircargoweek.com/indigo-international-flights-navi-mumbai-february",
+      "image": "https://aircargoweek.com/wp-content/uploads/2025/10/Page-3-Main-ACW-China-India-Bilateral-ASA-Indigos-position-in-context-1080x720.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Air India adopts Velocity cargo system to improve cargo capacity planning",
@@ -326,15 +371,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/29/zip-delivery-in-a-backyard-1-900kb-2026-12-29-14-52-55.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "Air Cargo Delay: Predictable, but Rarely Measured",
-      "description": "CargoAi’s 2025 report recorded an industry Delivery As Promised score of 62.7 percent, with recurring delays driven by peak-season pressure, congested hubs and ground-handling constraints. Air cargo operators can move from reactive reporting to predictive moni",
-      "source": "Air Cargo Week",
-      "date": "29 Dec 2026",
-      "url": "https://aircargoweek.com/air-cargo-delay-predictable-but-rarely-measured",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/03/Page-8-shutterstock_2284564759.jpg"
-    },
-    {
       "category": "Rail",
       "title": "Khalilabad railway station undergoes ₹19.2 crore redevelopment",
       "description": "The station has direct rail connectivity with major cities, including Lucknow, Varanasi, Ayodhya, Delhi, Mumbai, Pune, Kolkata, Chennai, Bengaluru, Hyderabad, Bhopal, Chandigarh, Patna and Guwahati, among others.",
@@ -351,15 +387,6 @@
       "date": "29 Dec 2026",
       "url": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Blocked airline funds add to financial pressure",
-      "description": "The International Air Transport Association (IATA) expects airline profitability to come under further pressure in 2027, with net profit margins forecast to fall to 1.1 percent from 1.8 percent in 2026. Rising fuel prices and operating costs, alongside recover",
-      "source": "Air Cargo Week",
-      "date": "29 Dec 2026",
-      "url": "https://aircargoweek.com/blocked-airline-funds-add-to-financial-pressure",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/page-1-Airline-Financing.jpg-1.webp"
     },
     {
       "category": "Shipping",
@@ -692,33 +719,6 @@
       "source": "The Loadstar",
       "date": "24 Dec 2026",
       "url": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "The Loadstar Christmas Quiz 2026",
-      "description": "As is traditional, The Loadstar is now on a skeleton crew until 4 January, and we will only be publishing once or twice a day until then. But, as is also traditional this time of year, we’ve condensed 2026’s year of supply chain news into 12 quick quiz questio",
-      "source": "The Loadstar",
-      "date": "24 Dec 2026",
-      "url": "https://theloadstar.com/the-loadstar-christmas-quiz-2026",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "The price-setters and the price-breakers: how shipping lines played the market in 2026",
-      "description": "In mid-August, as Asia-Europe container freight rates entered their fifth consecutive week of decline, MSC was preparing to introduce a new freight all kinds (FAK) rate of $7,800 per 40ft on shipments to North Europe. Maersk, meanwhile, had just cancelled a pl",
-      "source": "The Loadstar",
-      "date": "24 Dec 2026",
-      "url": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Dachser to acquire Chabas in France",
-      "description": "German 3PL Dachser said this week the planned acquisition of French group Société Chabas SAS would allow its food logistics unit to expand its network to southern and western France. It added it plans to acquire all shares in the target company. “Based in Cava",
-      "source": "The Loadstar",
-      "date": "24 Dec 2026",
-      "url": "https://theloadstar.com/dachser-to-acquire-chabas-in-france",
       "image": ""
     }
   ]
