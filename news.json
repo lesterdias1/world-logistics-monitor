@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-29T23:50:16.043290+00:00",
+  "updated_at": "2026-12-30T01:09:46.823945+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
+      "description": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...",
+      "source": "gCaptain",
+      "date": "29 Dec 2026",
+      "url": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat",
+      "image": ""
+    },
     {
       "category": "Road",
       "title": "What Yard Cameras Helped Uncover as Cargo Losses Rose in 2026",
@@ -710,15 +719,6 @@
       "source": "Cargo Newswire",
       "date": "24 Dec 2026",
       "url": "https://cargonewswire.com/mammoth-freighters-completes-first-two-777-200lrmf-conversions-for-qatar-airways-cargo",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "SriLankan Airlines Seeks Dedicated Freighter Capacity Through Six-Month ACMI Tender",
-      "description": "SriLankan Airlines is taking steps towards expanding its dedicated air cargo operations, inviting international aircraft operators, lessors and ACMI providers to submit proposals for freighter capacity under a six-month wet-lease […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/srilankan-airlines-seeks-dedicated-freighter-capacity-through-six-month-acmi-tender",
       "image": ""
     }
   ]
