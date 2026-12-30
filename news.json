@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-30T10:28:19.347518+00:00",
+  "updated_at": "2026-12-30T11:24:16.119347+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Board and Associations: ACW 2026 Air Cargo Transfer Review",
+      "description": "As we reflect on 2026, Air Cargo Week is looking back at the most important aspect of airfreight, the people that keep the cargo moving. In this series we will highlight some of the biggest movements in the air cargo sector this year, with ‘volume four’ showca",
+      "source": "Air Cargo Week",
+      "date": "30 Dec 2026",
+      "url": "https://aircargoweek.com/board-and-association-transfers-2026",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/board-and-associations-acw-2026-air-cargo-transfer-1080x540.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Global airfreight rates fall 11 percent as peak season ends",
+      "description": "Global airfreight rates fell 11 percent last week as the peak season ended, returning to late-October levels China-North America prices dropped 15 percent to US$7.07 per kg, while China-Northern Europe rates fell four percent to US$4.02 per kg Transatlantic ra",
+      "source": "Air Cargo Week",
+      "date": "30 Dec 2026",
+      "url": "https://aircargoweek.com/global-airfreight-rates-2027-peak-season-ends",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/08/Page-2.-shutterstock_1836506026-1.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Hacis' Bert Ng on how SuperLink China Direct connects Vietnam to global markets | ALMAC 2026",
+      "description": "In this exclusive interview recorded at ALMAC 2026 in Hong Kong, Bert Ng, Director of Hacis, speaks with Rajarshi Chatterjee of STAT Publishing Group about the expansion of SuperLink China Direct into Vietnam, following its pilot shipment from Hanoi. Bert expl",
+      "source": "The STAT Trade Times",
+      "date": "30 Dec 2026",
+      "url": "https://www.stattimes.com/videos/hacis-bert-ng-on-how-superlink-china-direct-connects-vietnam-to-global-markets-almac-2026-12964427",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/lX8D_6g56P0/maxresdefault-842742.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "CDB Leasing puts GasLog LNG carrier up for auction",
+      "description": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzho",
+      "source": "Splash247",
+      "date": "30 Dec 2026",
+      "url": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/GasLog-Skagen.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Air India upgrades smarter cargo allotment with Velocity",
@@ -9,6 +45,15 @@
       "date": "30 Dec 2026",
       "url": "https://www.stattimes.com/latest-news/air-india-upgrades-smarter-cargo-allotment-with-velocity-12963680",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/30/air-india-cargo-2026-12-30-15-27-14.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
+      "description": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
+      "source": "gCaptain",
+      "date": "30 Dec 2026",
+      "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -45,15 +90,6 @@
       "date": "30 Dec 2026",
       "url": "https://www.itln.in/pharma/air-india-launches-dedicated-domestic-pharma-cargo-service-12963227",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/30/untitled-design-3-2026-12-30-13-00-44.png"
-    },
-    {
-      "category": "Shipping",
-      "title": "ICTSI revises terms of Brazilian terminal acquisition",
-      "description": "International Container Terminal Services (ICTSI) has revised the payment terms of its planned acquisition of two dry bulk terminals at Brazil’s port of Aratu. Brazilian infrastructure group Simpar confirmed the amended agreement retains the original enterpris",
-      "source": "Splash247",
-      "date": "30 Dec 2026",
-      "url": "https://splash247.com/ictsi-revises-terms-of-brazilian-terminal-acquisition",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Aratu-port-Bahia-Pilots.jpg"
     },
     {
       "category": "Aviation",
@@ -144,6 +180,15 @@
       "date": "29 Dec 2026",
       "url": "https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/29/Goodyear-Rialto-1200x628-1.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Aviation",
+      "title": "Technology, GSSA, Handler and Forwarder: ACW 2026 Air Cargo Transfer Review",
+      "description": "As we reflect on 2026, Air Cargo Week is looking back at the most important aspect of airfreight, the people that keep the cargo moving. The past 12 months brought changes to the leadership structures of airlines, cargo handlers, airports, freight forwarders, ",
+      "source": "Air Cargo Week",
+      "date": "29 Dec 2026",
+      "url": "https://aircargoweek.com/handling-technology-forwarder-gssa-cargo-transfer",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Technology-GSSA-Handler-Transfer-Review-1080x540.webp"
     },
     {
       "category": "Shipping",
@@ -380,33 +425,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_library/vi/tEhocDtuXss/maxresdefault-455510.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "Navi Mumbai reaches almost 45,000 tonnes in first year of operations",
-      "description": "Navi Mumbai International Airport (NMI) 37,593 aircraft movements (combined passenger and cargo) with 44,947 metric tonnes of cargo as of 20 December 2026. Inaugurated by Honourable Prime Minister Shri Narendra Modi on October 8, 2025, NMI commenced commercial",
-      "source": "Air Cargo Week",
-      "date": "29 Dec 2026",
-      "url": "https://aircargoweek.com/navi-mumbai-reaches-almost-45000-tonnes-in-first-year-of-operations",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/adani-scraps-plan-to-move-12-foreign-airlines.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Tripoli International Airport reopens after 12 years",
-      "description": "Tripoli International Airport has resumed commercial operations after 12 years of closure, with a second terminal planned to increase annual passenger capacity to 20 million through a Libyan-Qatari-Turkish investment partnership. The Libyan government is also ",
-      "source": "Air Cargo Week",
-      "date": "29 Dec 2026",
-      "url": "https://aircargoweek.com/tripoli-international-airport-reopens-12-years",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Tripoli-International-Airport-1080x725.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "Cuba aviation cancellations and delays following US strikes",
-      "description": "Carriers including American Airlines cancelled flights to Cuba yesterday amid reported delays and cancellations on other routes according to Reuters. Flightradar24 indicated a clearing airspace and diversions, with the US Federal Aviation Administration and th",
-      "source": "Air Cargo Week",
-      "date": "29 Dec 2026",
-      "url": "https://aircargoweek.com/cuba-aviation-cancellations-and-delays-following-us-strikes",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/cuba-aviation-cancellations-and-delays-following-us-strikes-1080x720.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "Amazon signs Zipline to expand US drone delivery",
       "description": "Amazon has signed an agreement with drone delivery operator Zipline to fly customer orders from locations around the United States, opening its ultrafast delivery network to an outside drone company alongside its own Prime Air operation. The agreement, announc",
@@ -488,15 +506,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-39822/137129235.cms"
     },
     {
-      "category": "Aviation",
-      "title": "Cargo Shots by The STAT Trade Times presented by HACTL - 25 December 2026",
-      "description": "Cargo Shots by The STAT Trade Times presented by HACTL - 25 December 2026",
-      "source": "The STAT Trade Times",
-      "date": "29 Dec 2026",
-      "url": "https://www.stattimes.com/videos/cargo-shots/cargo-shots-by-the-stat-trade-times-presented-by-hactl-25-december-2026-12959040",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/LpYC57tXH_I/maxresdefault-541317.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes",
       "description": "The Trump administration is citing the security of American energy exports as part of its justification for Monday’s military strikes on Cuba, highlighting the island’s strategic position alongside shipping lanes...",
@@ -548,24 +557,6 @@
       "source": "Land Line",
       "date": "28 Dec 2026",
       "url": "https://landline.media/your-truck-passes-a-camera-who-gets-to-follow-its-trail",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Top Ships cashes in on sole suezmax",
-      "description": "Evangelos Pistiolis-led Top Ships is set to pocket around $31m from the sale of its sole suezmax tanker in a $70m related-party transaction. The US-listed Greek owner revealed on Monday that Central Tankers Chartering had exercised its purchase option on the 2",
-      "source": "Splash247",
-      "date": "28 Dec 2026",
-      "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Eco-Oceano-CA-V.-Tonic-Marine-Traffic.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "COSCO Shareholders Approve Massive 36-Supertanker Fleet Expansion",
-      "description": "China’s COSCO Shipping Energy Transportation has secured shareholder approval for a major fleet expansion involving 36 new very large crude carriers (VLCCs), strengthening its position among the world’s largest oil...",
-      "source": "gCaptain",
-      "date": "28 Dec 2026",
-      "url": "https://gcaptain.com/cosco-shareholders-approve-massive-36-supertanker-fleet-expansion",
       "image": ""
     },
     {
@@ -719,6 +710,15 @@
       "source": "The Loadstar",
       "date": "24 Dec 2026",
       "url": "https://theloadstar.com/the-loadstar-christmas-quiz-2026",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "The price-setters and the price-breakers: how shipping lines played the market in 2026",
+      "description": "In mid-August, as Asia-Europe container freight rates entered their fifth consecutive week of decline, MSC was preparing to introduce a new freight all kinds (FAK) rate of $7,800 per 40ft on shipments to North Europe. Maersk, meanwhile, had just cancelled a pl",
+      "source": "The Loadstar",
+      "date": "24 Dec 2026",
+      "url": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026",
       "image": ""
     }
   ]
