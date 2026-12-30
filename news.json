@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-30T09:30:27.765435+00:00",
+  "updated_at": "2026-12-30T10:28:19.347518+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Air India upgrades smarter cargo allotment with Velocity",
+      "description": "Air India has now introduced Velocity, from Revenue Technology Services (RTS), across its domestic and international network to sharpen these forecasts and guide how capacity is allotted. The system, from Revenue Technology Services (RTS), has been implemented",
+      "source": "The STAT Trade Times",
+      "date": "30 Dec 2026",
+      "url": "https://www.stattimes.com/latest-news/air-india-upgrades-smarter-cargo-allotment-with-velocity-12963680",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/30/air-india-cargo-2026-12-30-15-27-14.jpeg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Houthis demand evacuation of Saudi Red Sea ports",
+      "description": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on",
+      "source": "Splash247",
+      "date": "30 Dec 2026",
+      "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports",
+      "image": "https://splash247.com/wp-content/uploads/2022/06/Jeddah-Islamic-Port-Saudi-Arabia.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Air India introduces specialised pharma cargo service in India",
+      "description": "Air India has introduced Pharma Domestic, a dedicated cargo product for transporting pharmaceutical and healthcare shipments across India. The service is available across the airline's Good Distribution Practice (GDP)-certified stations and is designed to meet",
+      "source": "The STAT Trade Times",
+      "date": "30 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/air-india-introduces-specialised-pharma-cargo-service-in-india-12964066",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/30/untitled-design-3-2026-12-30-15-08-38.png"
+    },
+    {
+      "category": "Shipping",
+      "title": "Shipping Corp of India locks in five-year boxship charter",
+      "description": "State-owned Shipping Corporation of India (SCI) has turned to the charter market to secure containership capacity amid a broader multibillion-dollar fleet expansion drive. The Mumbai-listed owner has fixed a 1,800 teu boxship on a time charter of around five y",
+      "source": "Splash247",
+      "date": "30 Dec 2026",
+      "url": "https://splash247.com/shipping-corp-of-india-locks-in-five-year-boxship-charter",
+      "image": "https://splash247.com/wp-content/uploads/2026/08/Shipping-Corp-of-India-boxship.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Air India launches dedicated domestic pharma cargo service",
@@ -9,6 +45,15 @@
       "date": "30 Dec 2026",
       "url": "https://www.itln.in/pharma/air-india-launches-dedicated-domestic-pharma-cargo-service-12963227",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/30/untitled-design-3-2026-12-30-13-00-44.png"
+    },
+    {
+      "category": "Shipping",
+      "title": "ICTSI revises terms of Brazilian terminal acquisition",
+      "description": "International Container Terminal Services (ICTSI) has revised the payment terms of its planned acquisition of two dry bulk terminals at Brazil’s port of Aratu. Brazilian infrastructure group Simpar confirmed the amended agreement retains the original enterpris",
+      "source": "Splash247",
+      "date": "30 Dec 2026",
+      "url": "https://splash247.com/ictsi-revises-terms-of-brazilian-terminal-acquisition",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Aratu-port-Bahia-Pilots.jpg"
     },
     {
       "category": "Aviation",
@@ -515,33 +560,6 @@
       "image": "https://splash247.com/wp-content/uploads/2026/12/Eco-Oceano-CA-V.-Tonic-Marine-Traffic.jpg"
     },
     {
-      "category": "Shipping",
-      "title": "Cyan Sentinel takes offshore orderbook to seven",
-      "description": "Aberdeen-based offshore vessel owner Cyan Sentinel has more than doubled its newbuilding programme with an order for four multipurpose support vessels in China. The Singapore-backed company has signed up for a quartet of 65 m DP2 multirole vessels at Yuexin Sh",
-      "source": "Splash247",
-      "date": "28 Dec 2026",
-      "url": "https://splash247.com/cyan-sentinel-takes-offshore-orderbook-to-seven",
-      "image": "https://splash247.com/wp-content/uploads/2026/12/Cyan-Sentinel.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Cadeler lines up two vessels for European foundation job",
-      "description": "BW Group and Scorpio-backed offshore wind vessel heavyweight Cadeler has secured a contract worth between €200m and €300m ($214m and $321m) to transport and install foundations at an undisclosed European wind farm. The Oslo- and New York-listed contractor will",
-      "source": "Splash247",
-      "date": "28 Dec 2026",
-      "url": "https://splash247.com/cadeler-lines-up-two-vessels-for-european-foundation-job",
-      "image": "https://splash247.com/wp-content/uploads/2026/08/T-Class-Cadeler.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Seagems builds on Brazilian contract haul",
-      "description": "Brazilian subsea contractor Seagems has lined up additional work for its pipelay support vessel Jade ahead of the vessel’s four-year charter with Petrobras. The joint venture between Oslo-listed Paratus Energy Services and Malaysia’s Vantris Energy has receive",
-      "source": "Splash247",
-      "date": "28 Dec 2026",
-      "url": "https://splash247.com/seagems-builds-on-brazilian-contract-haul",
-      "image": "https://splash247.com/wp-content/uploads/2026/09/Sapura-Jade-Seagems.jpg"
-    },
-    {
       "category": "Road",
       "title": "COSCO Shareholders Approve Massive 36-Supertanker Fleet Expansion",
       "description": "China’s COSCO Shipping Energy Transportation has secured shareholder approval for a major fleet expansion involving 36 new very large crude carriers (VLCCs), strengthening its position among the world’s largest oil...",
@@ -558,15 +576,6 @@
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/shipping/hapag-lloyd-and-maersk-update-gemini-network-for-2027-12957730",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/serviceexplorer-2026-12-28-19-03-33.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "Changing priorities of air freight in 2027",
-      "description": "Air cargo is entering 2027 with an unusual contradiction as the demand growth is slowing, but freight rates remain high with changing trade patterns, the rise of technology shipments and uneven capacity. Picture a December evening at Hong Kong’s cargo terminal",
-      "source": "The STAT Trade Times",
-      "date": "28 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/changing-priorities-of-air-freight-in-2027-12957358",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/28/dwc-cargo-loading-2026-12-28-17-57-57.jpg"
     },
     {
       "category": "Rail",
@@ -615,30 +624,12 @@
     },
     {
       "category": "Supply Chain",
-      "title": "Motherson sets up Dubai logistics subsidiary with Hellmann",
-      "description": "Samvardhana Motherson International has incorporated a new logistics subsidiary, MHSCL JVC Logistics Services FZE, in Jebel Ali Free Zone, Dubai, United Arab Emirates, on 24 December 2026. The new entity will operate in the logistics solutions sector, with a f",
-      "source": "The STAT Trade Times",
-      "date": "28 Dec 2026",
-      "url": "https://www.stattimes.com/latest-news/motherson-sets-up-dubai-logistics-subsidiary-with-hellmann-12956699",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/28/hellmann-airfreight-2026-12-28-15-08-14.jpg"
-    },
-    {
-      "category": "Supply Chain",
       "title": "Hellmann-Motherson JV incorporates new logistics subsidiary in Dubai",
       "description": "Samvardhana Motherson International has incorporated a new logistics subsidiary, MHSCL JVC Logistics Services FZE, in Jebel Ali Free Zone, Dubai, United Arab Emirates, on 24 December 2026. The new entity will operate in the logistics solutions sector, with a f",
       "source": "Indian Transport & Logistics News",
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/latest-news/hellmann-motherson-jv-incorporates-new-logistics-subsidiary-in-dubai-12956510",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/h-upload/2026/05/13/95984-hellmann-2021-revenue-above-4bn-on-volume-boost.webp"
-    },
-    {
-      "category": "Shipping",
-      "title": "South Korea sweetens newbuild financing for smaller shipowners",
-      "description": "South Korea is stepping up financial incentives for smaller domestic shipowners to order vessels at home, offering preferential borrowing terms alongside an expansion of state-backed shipbuilding guarantees. The Korea Ocean Business Corporation (KOBC) unveiled",
-      "source": "Splash247",
-      "date": "28 Dec 2026",
-      "url": "https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners",
-      "image": "https://splash247.com/wp-content/uploads/2015/02/Dae_Sun_Shipyard_Busan_Korea-e1601097864772.jpg"
     },
     {
       "category": "Shipping",
@@ -719,6 +710,15 @@
       "source": "The Loadstar",
       "date": "24 Dec 2026",
       "url": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "The Loadstar Christmas Quiz 2026",
+      "description": "As is traditional, The Loadstar is now on a skeleton crew until 4 January, and we will only be publishing once or twice a day until then. But, as is also traditional this time of year, we’ve condensed 2026’s year of supply chain news into 12 quick quiz questio",
+      "source": "The Loadstar",
+      "date": "24 Dec 2026",
+      "url": "https://theloadstar.com/the-loadstar-christmas-quiz-2026",
       "image": ""
     }
   ]
