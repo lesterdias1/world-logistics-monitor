@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-30T18:20:06.739555+00:00",
+  "updated_at": "2026-12-30T19:34:01.833146+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "Weekly rail traffic climbs 6.1%, led by intermodal and metals",
+      "description": "U.S. rail traffic rose 6.1% year over year in the latest week, driven by double-digit intermodal gains. The post Weekly rail traffic climbs 6.1%, led by intermodal and metals appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "30 Dec 2026",
+      "url": "https://www.freightwaves.com/news/weekly-rail-traffic-climbs-6-1-led-by-intermodal-and-metals",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2023/05/22/112421-492.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
+      "description": "Distribution center closures, acquisitions and corporate restructuring are putting 1,750 on the chopping block across the U.S. The post Over 1,700 transportation, logistics-related workers laid off as 2027 looms appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "30 Dec 2026",
+      "url": "https://www.freightwaves.com/news/over-1700-transportation-logistics-related-workers-laid-off-as-2027-looms",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/30/3Saddle-Creek-Logistics1.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Road",
       "title": "Freight report: What can truckers expect in 2027?",
@@ -8,6 +26,33 @@
       "source": "Land Line",
       "date": "30 Dec 2026",
       "url": "https://landline.media/freight-report-what-can-truckers-expect-in-2027",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Small brands, individuals fear shipping losses as UniUni liquidation proceeds",
+      "description": "As the UniUni bankruptcy process unfolds in the U.S. and Canada, small businesses are worried they could be big losers unless they can quickly retrieve e-commerce orders. The post Small brands, individuals fear shipping losses as UniUni liquidation proceeds ap",
+      "source": "FreightWaves",
+      "date": "30 Dec 2026",
+      "url": "https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/30/UniUni-court-cases_1-prepared.jpg?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+      "description": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.",
+      "source": "gCaptain",
+      "date": "30 Dec 2026",
+      "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
+      "description": "The U.S. Navy is assessing the threat to commercial shipping near Cuba as “low” following Monday’s U.S. military strikes in Havana, even as the Trump administration continues to invoke maritime...",
+      "source": "gCaptain",
+      "date": "30 Dec 2026",
+      "url": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low",
       "image": ""
     },
     {
@@ -398,33 +443,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2025/05/12/Tractors-pulling-ocean-containers-outside-Port-of-Los-Angeles.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Road",
-      "title": "SONAR PPI Falls to 71 as Holiday Shutdown Pushes Spot Rates to Record High",
-      "description": "Accepted truckload volume fell to near-historic lows as the Christmas shutdown idled freight networks, while rail volume declined with the typical seasonal pattern and spot rates climbed to $3.92 a mile—a new high in the five-year PPI data series. The three-mo",
-      "source": "FreightWaves",
-      "date": "29 Dec 2026",
-      "url": "https://www.freightwaves.com/news/ppi-drops-to-71",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/10/13/SONAR-PPI-Header-1200x628-1.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Asia-US West Coast container rates climb for second week on pre-Lunar New Year demand, tariff fears",
-      "description": "Container rates rise on every major Asia lane as last week. Asia-US West Coast prices jump 9%. The post Asia-US West Coast container rates climb for second week on pre-Lunar New Year demand, tariff fears appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "29 Dec 2026",
-      "url": "https://www.freightwaves.com/news/asia-us-west-coast-container-rates-climb-for-second-week-on-pre-lunar-new-year-demand-tariff-fears",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/29/Por-of-LA-Pier-300-channel-aerial-credit-POLA.webp?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Carriers, Brokers And Load Boards Are Already Fighting Over The New Broker Transparency Rule, And The Battle Line Is Waivers",
-      "description": "The federal government’s latest attempt to rewrite the rules of the brokered freight transaction has been open for public comment for less than three weeks, and the docket is already filling with the same argument that has split carriers and brokers for years,",
-      "source": "FreightWaves",
-      "date": "29 Dec 2026",
-      "url": "https://www.freightwaves.com/news/carriers-brokers-and-load-boards-are-already-fighting-over-the-new-broker-transparency-rule-and-the-battle-line-is-waivers",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/28/55156423966_0e18e92814_k.jpg?w=300&h=300&crop=1"
-    },
-    {
       "category": "Aviation",
       "title": "Qatar's new Boeing 777F has a 787 engine on its side",
       "description": "Qatar Airways Cargo's newest Boeing 777 freighter has a giant jet engine painted on both sides. But it isn't the engine that powers the aircraft. The 777F flies on GE90 engines. The one on the fuselage is a GEnx-1B, which powers the Boeing 787 Dreamliner. So w",
@@ -503,15 +521,6 @@
       "source": "The Loadstar",
       "date": "29 Dec 2026",
       "url": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
-      "description": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
-      "source": "gCaptain",
-      "date": "29 Dec 2026",
-      "url": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
       "image": ""
     },
     {
@@ -674,15 +683,6 @@
       "source": "Cargo Newswire",
       "date": "26 Dec 2026",
       "url": "https://cargonewswire.com/alaska-air-cargo-delivers-christmas-cheer-to-remote-alaskan-communities",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Scan Global: The freight market paradox heading into 2027",
-      "description": "The Scan Global team writes: “As we approach the end of 2026, the global economy has once again proven remarkably resilient against an array of geopolitical and macroeconomic headwinds. Accordingly, demand levels have also exceeded even the most optimistic exp",
-      "source": "The Loadstar",
-      "date": "25 Dec 2026",
-      "url": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027",
       "image": ""
     },
     {
