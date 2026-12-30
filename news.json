@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-30T19:34:01.833146+00:00",
+  "updated_at": "2026-12-30T20:26:27.216586+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "A fast track to trucking: Feds seek to extend waiver for military veterans",
+      "description": "Recruiting military veterans into trucking has become a focus amid a push to clean up the industry. Now, FMCSA is looking to extend those efforts.",
+      "source": "Land Line",
+      "date": "30 Dec 2026",
+      "url": "https://landline.media/a-fast-track-to-trucking-feds-seek-to-extend-waiver-for-military-veterans",
+      "image": ""
+    },
     {
       "category": "Supply Chain",
       "title": "Weekly rail traffic climbs 6.1%, led by intermodal and metals",
@@ -569,24 +578,6 @@
       "image": "https://splash247.com/wp-content/uploads/2022/07/Christiania-Shipping.jpg"
     },
     {
-      "category": "Road",
-      "title": "Truck traffic in the crosshairs of a Connecticut city",
-      "description": "The construction of a new bridge could result in truck traffic being significantly altered in one Northeast state.",
-      "source": "Land Line",
-      "date": "28 Dec 2026",
-      "url": "https://landline.media/truck-traffic-in-the-crosshairs-of-a-connecticut-city",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Your truck passes a camera. Who gets to follow its trail?",
-      "description": "Every license plate reader scan can add to a truck’s travel history. See why lawmakers are fighting over who can track, store and use that data.",
-      "source": "Land Line",
-      "date": "28 Dec 2026",
-      "url": "https://landline.media/your-truck-passes-a-camera-who-gets-to-follow-its-trail",
-      "image": ""
-    },
-    {
       "category": "Shipping",
       "title": "Hapag-Lloyd and Maersk update Gemini network for 2027",
       "description": "Hapag-Lloyd and Maersk are updating their shared Gemini shipping network for 2027 to improve schedule reliability and strengthen supply chains, with the partners aiming to achieve reliability levels of above 90%. The changes will cover the Asia-Europe and Indi",
@@ -719,6 +710,15 @@
       "source": "The Loadstar",
       "date": "24 Dec 2026",
       "url": "https://theloadstar.com/the-loadstar-christmas-quiz-2026",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Mammoth Freighters Completes First Two 777-200LRMF Conversions for Qatar Airways Cargo",
+      "description": "Mammoth Freighters has completed the first two Boeing 777-200LRMF freighter conversions ordered by Jetran for onward delivery to Qatar Airways Cargo. Both aircraft are now undergoing additional post-conversion work ahead […]",
+      "source": "Cargo Newswire",
+      "date": "24 Dec 2026",
+      "url": "https://cargonewswire.com/mammoth-freighters-completes-first-two-777-200lrmf-conversions-for-qatar-airways-cargo",
       "image": ""
     }
   ]
