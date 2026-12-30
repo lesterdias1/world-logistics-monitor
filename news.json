@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-30T14:32:25.586642+00:00",
+  "updated_at": "2026-12-30T15:30:21.640516+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Medieval cargo theft – did you know?",
+      "description": "Back in 1180, a law was passed allowing London’s Bermondsey street Market to open between dawn to sunset. This became known as the “thieves charter” as devious criminals knowing that respectable citizens would not be awake so early, openly traded stolen goods.",
+      "source": "Air Cargo Week",
+      "date": "30 Dec 2026",
+      "url": "https://aircargoweek.com/medieval-cargo-theft-did-you-know",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/medieval-cargo-theft-did-you-know-1080x721.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Saudia Airbus XLR financing first ANPI policy by Saudia EXIM",
+      "description": "Saudia, the national flag carrier of the Kingdom of Saudi Arabia, took delivery of its first A321XLR this year, as the first airline in the Middle East and Africa to operate Airbus’ newest extra-long-range aircraft. The aircraft, powered by CFM International L",
+      "source": "Air Cargo Week",
+      "date": "30 Dec 2026",
+      "url": "https://aircargoweek.com/saudia-airbus-xlr-financing-first-anpi-policy-by-saudia-exim",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/saudia-takes-delivery-of-its-first-a321xlr-1080x607.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Air India first Indian carrier to launch dedicated domestic pharma product",
@@ -317,15 +335,6 @@
       "image": ""
     },
     {
-      "category": "Aviation",
-      "title": "CEO and Senior Leadership: ACW 2026 Air Cargo Transfer Review",
-      "description": "As we reflect on 2026, Air Cargo Week is looking back at the most important aspect of airfreight, the people that keep the cargo moving. The past 12 months brought changes to the leadership structures of airlines, cargo handlers, airports, freight forwarders, ",
-      "source": "Air Cargo Week",
-      "date": "29 Dec 2026",
-      "url": "https://aircargoweek.com/ceo-senior-leadership-air-cargo-transfer-review",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/ceo-and-senior-leadership-acw-2026-air-cargo-8.png"
-    },
-    {
       "category": "Shipping",
       "title": "The other chokepoint: Cuba strike puts America’s Gulf gateway on watch",
       "description": "US F-35s bombed a naval shipyard and other military facilities in the Cuban capital early on 28 December. President Donald Trump said the operation was meant to eliminate Cuba’s offensive drone and missile programme . Cuban President Miguel Díaz-Canel called t",
@@ -351,15 +360,6 @@
       "date": "29 Dec 2026",
       "url": "https://www.freightwaves.com/news/ppi-drops-to-71",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/10/13/SONAR-PPI-Header-1200x628-1.png?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Aviation",
-      "title": "Cargo and operational: ACW 2026 Air Cargo Transfer Review",
-      "description": "As we reflect on 2026, Air Cargo Week is looking back at the most important aspect of airfreight, the people that keep the cargo moving. In this series we will highlight some of the biggest movements in the air cargo sector this year, with this ‘volume one’ sh",
-      "source": "Air Cargo Week",
-      "date": "29 Dec 2026",
-      "url": "https://aircargoweek.com/cargo-and-operational-2026-transfer-review",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Cargo-and-Operations-Banner-1080x540.webp"
     },
     {
       "category": "Supply Chain",
@@ -551,24 +551,6 @@
       "image": "https://splash247.com/wp-content/uploads/2022/07/Christiania-Shipping.jpg"
     },
     {
-      "category": "Road",
-      "title": "Truck traffic in the crosshairs of a Connecticut city",
-      "description": "The construction of a new bridge could result in truck traffic being significantly altered in one Northeast state.",
-      "source": "Land Line",
-      "date": "28 Dec 2026",
-      "url": "https://landline.media/truck-traffic-in-the-crosshairs-of-a-connecticut-city",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Your truck passes a camera. Who gets to follow its trail?",
-      "description": "Every license plate reader scan can add to a truck’s travel history. See why lawmakers are fighting over who can track, store and use that data.",
-      "source": "Land Line",
-      "date": "28 Dec 2026",
-      "url": "https://landline.media/your-truck-passes-a-camera-who-gets-to-follow-its-trail",
-      "image": ""
-    },
-    {
       "category": "Shipping",
       "title": "Hapag-Lloyd and Maersk update Gemini network for 2027",
       "description": "Hapag-Lloyd and Maersk are updating their shared Gemini shipping network for 2027 to improve schedule reliability and strengthen supply chains, with the partners aiming to achieve reliability levels of above 90%. The changes will cover the Asia-Europe and Indi",
@@ -719,6 +701,24 @@
       "source": "The Loadstar",
       "date": "24 Dec 2026",
       "url": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Mammoth Freighters Completes First Two 777-200LRMF Conversions for Qatar Airways Cargo",
+      "description": "Mammoth Freighters has completed the first two Boeing 777-200LRMF freighter conversions ordered by Jetran for onward delivery to Qatar Airways Cargo. Both aircraft are now undergoing additional post-conversion work ahead […]",
+      "source": "Cargo Newswire",
+      "date": "24 Dec 2026",
+      "url": "https://cargonewswire.com/mammoth-freighters-completes-first-two-777-200lrmf-conversions-for-qatar-airways-cargo",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "SriLankan Airlines Seeks Dedicated Freighter Capacity Through Six-Month ACMI Tender",
+      "description": "SriLankan Airlines is taking steps towards expanding its dedicated air cargo operations, inviting international aircraft operators, lessors and ACMI providers to submit proposals for freighter capacity under a six-month wet-lease […]",
+      "source": "Cargo Newswire",
+      "date": "24 Dec 2026",
+      "url": "https://cargonewswire.com/srilankan-airlines-seeks-dedicated-freighter-capacity-through-six-month-acmi-tender",
       "image": ""
     }
   ]
