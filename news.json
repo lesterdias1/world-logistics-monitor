@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:30:21.640516+00:00",
+  "updated_at": "2026-12-30T16:28:07.956446+00:00",
   "articles": [
     {
       "category": "Aviation",
@@ -72,6 +72,15 @@
       "date": "30 Dec 2026",
       "url": "https://aircargoweek.com/global-airfreight-rates-2027-peak-season-ends",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/08/Page-2.-shutterstock_1836506026-1.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "SSA Panama terminal handles record 3 million TEUs in 2026",
+      "description": "SSA Marine's MIT terminal in Colon, Panama, for the first time handled 3 million TEUs in a year. The post SSA Panama terminal handles record 3 million TEUs in 2026 appeared first on FreightWaves .",
+      "source": "FreightWaves",
+      "date": "30 Dec 2026",
+      "url": "https://www.freightwaves.com/news/ssa-panama-terminal-handles-record-3-million-teus-in-2026",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/30/HQlzAUFXsAAqega.jpeg?w=300&h=300&crop=1"
     },
     {
       "category": "Aviation",
@@ -534,21 +543,30 @@
     },
     {
       "category": "Shipping",
-      "title": "Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027",
-      "description": "Surveys of finance chiefs show freight and logistics costs moving to the center of 2027 budgeting. Tariff worries are fading as shipping and fuel costs rise. The post Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027 appeared f",
-      "source": "FreightWaves",
-      "date": "28 Dec 2026",
-      "url": "https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/28/airtraintruck-copy.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Shipping",
       "title": "Norway’s Eitzen hands shipping reins to next generation",
       "description": "Norwegian shipping dynasty Eitzen has unveiled a management reshuffle that will see the fifth generation of the founding family take on separate leadership roles across its shipping, investment and maritime technology businesses. Nicolai Eitzen has been appoin",
       "source": "Splash247",
       "date": "28 Dec 2026",
       "url": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation",
       "image": "https://splash247.com/wp-content/uploads/2022/07/Christiania-Shipping.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Truck traffic in the crosshairs of a Connecticut city",
+      "description": "The construction of a new bridge could result in truck traffic being significantly altered in one Northeast state.",
+      "source": "Land Line",
+      "date": "28 Dec 2026",
+      "url": "https://landline.media/truck-traffic-in-the-crosshairs-of-a-connecticut-city",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Your truck passes a camera. Who gets to follow its trail?",
+      "description": "Every license plate reader scan can add to a truck’s travel history. See why lawmakers are fighting over who can track, store and use that data.",
+      "source": "Land Line",
+      "date": "28 Dec 2026",
+      "url": "https://landline.media/your-truck-passes-a-camera-who-gets-to-follow-its-trail",
+      "image": ""
     },
     {
       "category": "Shipping",
@@ -701,24 +719,6 @@
       "source": "The Loadstar",
       "date": "24 Dec 2026",
       "url": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Mammoth Freighters Completes First Two 777-200LRMF Conversions for Qatar Airways Cargo",
-      "description": "Mammoth Freighters has completed the first two Boeing 777-200LRMF freighter conversions ordered by Jetran for onward delivery to Qatar Airways Cargo. Both aircraft are now undergoing additional post-conversion work ahead […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/mammoth-freighters-completes-first-two-777-200lrmf-conversions-for-qatar-airways-cargo",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "SriLankan Airlines Seeks Dedicated Freighter Capacity Through Six-Month ACMI Tender",
-      "description": "SriLankan Airlines is taking steps towards expanding its dedicated air cargo operations, inviting international aircraft operators, lessors and ACMI providers to submit proposals for freighter capacity under a six-month wet-lease […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/srilankan-airlines-seeks-dedicated-freighter-capacity-through-six-month-acmi-tender",
       "image": ""
     }
   ]
