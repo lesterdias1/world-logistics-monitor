@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-30T07:17:02.414389+00:00",
+  "updated_at": "2026-12-30T08:22:09.939609+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Air India adopts Velocity cargo system to improve cargo capacity planning",
+      "description": "Air India has implemented Velocity, a cargo capacity and allotment management system from Revenue Technology Services (RTS), across its domestic and international network. The system helps the airline manage cargo inventory more accurately and allot space base",
+      "source": "Indian Transport & Logistics News",
+      "date": "30 Dec 2026",
+      "url": "https://www.itln.in/latest-news/air-india-adopts-velocity-cargo-system-to-improve-cargo-capacity-planning-12963170",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/30/ai_cargo-2026-12-30-12-47-30.jpg"
+    },
     {
       "category": "Road",
       "title": "Cleaner jet fuel works. Now there has to be enough of it",
@@ -81,6 +90,24 @@
       "date": "29 Dec 2026",
       "url": "https://www.freightwaves.com/news/battery-boom-drives-overhaul-of-us-hazmat-transport-rules",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/29/New_hazmat_regs_2027.webp?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Shipping",
+      "title": "PIL adds to Hudong-Zhonghua newbuild series",
+      "description": "Singapore’s Pacific International Lines (PIL) has reportedly extended its newbuilding drive in China with an order for two more 13,000 teu LNG dual-fuel containerships at Hudong-Zhonghua Shipbuilding. Chinese shipbuilding sources identified this week’s agreeme",
+      "source": "Splash247",
+      "date": "29 Dec 2026",
+      "url": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series",
+      "image": "https://splash247.com/wp-content/uploads/2024/11/PIL-LNG-boxship.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Samudera extends newbuild push with Japanese boxship deal",
+      "description": "Singapore-listed Samudera Shipping Line has returned to Japanese shipbuilding, ordering two containerships less than two months after contracting a similar-sized pair in China. The Indonesian-controlled carrier has signed contracts with Naikai Zosen for two 2,",
+      "source": "Splash247",
+      "date": "29 Dec 2026",
+      "url": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal",
+      "image": "https://splash247.com/wp-content/uploads/2023/06/Samudera-Shipping-Line.jpg"
     },
     {
       "category": "Shipping",
@@ -425,6 +452,69 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/28/airtraintruck-copy.jpg?w=300&h=300&crop=1"
     },
     {
+      "category": "Shipping",
+      "title": "Norway’s Eitzen hands shipping reins to next generation",
+      "description": "Norwegian shipping dynasty Eitzen has unveiled a management reshuffle that will see the fifth generation of the founding family take on separate leadership roles across its shipping, investment and maritime technology businesses. Nicolai Eitzen has been appoin",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation",
+      "image": "https://splash247.com/wp-content/uploads/2022/07/Christiania-Shipping.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Truck traffic in the crosshairs of a Connecticut city",
+      "description": "The construction of a new bridge could result in truck traffic being significantly altered in one Northeast state.",
+      "source": "Land Line",
+      "date": "28 Dec 2026",
+      "url": "https://landline.media/truck-traffic-in-the-crosshairs-of-a-connecticut-city",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Your truck passes a camera. Who gets to follow its trail?",
+      "description": "Every license plate reader scan can add to a truck’s travel history. See why lawmakers are fighting over who can track, store and use that data.",
+      "source": "Land Line",
+      "date": "28 Dec 2026",
+      "url": "https://landline.media/your-truck-passes-a-camera-who-gets-to-follow-its-trail",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Top Ships cashes in on sole suezmax",
+      "description": "Evangelos Pistiolis-led Top Ships is set to pocket around $31m from the sale of its sole suezmax tanker in a $70m related-party transaction. The US-listed Greek owner revealed on Monday that Central Tankers Chartering had exercised its purchase option on the 2",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Eco-Oceano-CA-V.-Tonic-Marine-Traffic.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Cyan Sentinel takes offshore orderbook to seven",
+      "description": "Aberdeen-based offshore vessel owner Cyan Sentinel has more than doubled its newbuilding programme with an order for four multipurpose support vessels in China. The Singapore-backed company has signed up for a quartet of 65 m DP2 multirole vessels at Yuexin Sh",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/cyan-sentinel-takes-offshore-orderbook-to-seven",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/Cyan-Sentinel.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Cadeler lines up two vessels for European foundation job",
+      "description": "BW Group and Scorpio-backed offshore wind vessel heavyweight Cadeler has secured a contract worth between €200m and €300m ($214m and $321m) to transport and install foundations at an undisclosed European wind farm. The Oslo- and New York-listed contractor will",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/cadeler-lines-up-two-vessels-for-european-foundation-job",
+      "image": "https://splash247.com/wp-content/uploads/2026/08/T-Class-Cadeler.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Seagems builds on Brazilian contract haul",
+      "description": "Brazilian subsea contractor Seagems has lined up additional work for its pipelay support vessel Jade ahead of the vessel’s four-year charter with Petrobras. The joint venture between Oslo-listed Paratus Energy Services and Malaysia’s Vantris Energy has receive",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/seagems-builds-on-brazilian-contract-haul",
+      "image": "https://splash247.com/wp-content/uploads/2026/09/Sapura-Jade-Seagems.jpg"
+    },
+    {
       "category": "Road",
       "title": "COSCO Shareholders Approve Massive 36-Supertanker Fleet Expansion",
       "description": "China’s COSCO Shipping Energy Transportation has secured shareholder approval for a major fleet expansion involving 36 new very large crude carriers (VLCCs), strengthening its position among the world’s largest oil...",
@@ -513,6 +603,15 @@
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/latest-news/hellmann-motherson-jv-incorporates-new-logistics-subsidiary-in-dubai-12956510",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/h-upload/2026/05/13/95984-hellmann-2021-revenue-above-4bn-on-volume-boost.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "South Korea sweetens newbuild financing for smaller shipowners",
+      "description": "South Korea is stepping up financial incentives for smaller domestic shipowners to order vessels at home, offering preferential borrowing terms alongside an expansion of state-backed shipbuilding guarantees. The Korea Ocean Business Corporation (KOBC) unveiled",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners",
+      "image": "https://splash247.com/wp-content/uploads/2015/02/Dae_Sun_Shipyard_Busan_Korea-e1601097864772.jpg"
     },
     {
       "category": "Shipping",
@@ -620,105 +719,6 @@
       "source": "The Loadstar",
       "date": "24 Dec 2026",
       "url": "https://theloadstar.com/dachser-to-acquire-chabas-in-france",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Mammoth Freighters Completes First Two 777-200LRMF Conversions for Qatar Airways Cargo",
-      "description": "Mammoth Freighters has completed the first two Boeing 777-200LRMF freighter conversions ordered by Jetran for onward delivery to Qatar Airways Cargo. Both aircraft are now undergoing additional post-conversion work ahead […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/mammoth-freighters-completes-first-two-777-200lrmf-conversions-for-qatar-airways-cargo",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "SriLankan Airlines Seeks Dedicated Freighter Capacity Through Six-Month ACMI Tender",
-      "description": "SriLankan Airlines is taking steps towards expanding its dedicated air cargo operations, inviting international aircraft operators, lessors and ACMI providers to submit proposals for freighter capacity under a six-month wet-lease […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/srilankan-airlines-seeks-dedicated-freighter-capacity-through-six-month-acmi-tender",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "TIDE Cargo Appointed GSSA for LATAM Cargo Across Four European Markets – Hungary, Romania, Bulgaria and Moldova",
-      "description": "Estonian newcomer TIDE Cargo enters the air cargo market as LATAM Cargo’s General Sales and Service Agent in four Eastern European countries from 1 January 2027. TIDE Cargo, an Estonian […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/tide-cargo-appointed-gssa-for-latam-cargo-across-four-european-markets-hungary-romania-bulgaria-and-moldova",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "My Freighter Advances Boeing 777-8F Deal as Centrum Holding Targets Major Fleet Expansion",
-      "description": "Centrum Holding is negotiating with Boeing to acquire up to 15 777 freighters as it targets a fleet of 100 aircraft by 2030.The Uzbek group is expanding its passenger, cargo […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/my-freighter-advances-boeing-777-8f-deal-as-centrum-holding-targets-major-fleet-expansion",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Truck Orders Surge as Fleets Replace Equipment",
-      "description": "November truck and trailer orders point to stronger fleet investment, but rising costs and supply constraints could complicate the production recovery.",
-      "source": "Heavy Duty Trucking",
-      "date": "23 Dec 2026",
-      "url": "https://www.truckinginfo.com/news/truck-orders-surge-as-fleets-replace-equipment",
-      "image": "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/truck-sales-hdt_sb3blo.png"
-    },
-    {
-      "category": "Road",
-      "title": "2026’s Top 10 Truck Equipment Stories",
-      "description": "New truck designs, vocational workhorses, brake materials, and autonomous vehicle platforms drew readers to HDT’s equipment coverage this year.",
-      "source": "Heavy Duty Trucking",
-      "date": "23 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/2026s-top-10-truck-equipment-stories",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261223-top-equipment-stories_lgzj4l.png"
-    },
-    {
-      "category": "Road",
-      "title": "How DOJ's CDL Fraud Crackdown Affects Trucking Fleets",
-      "description": "Federal investigations into CDL fraud and driver qualifications are expanding to motor carriers. Criminal defense attorneys explain when compliance violations could lead to criminal charges — and what fleets can do to protect themselves.",
-      "source": "Heavy Duty Trucking",
-      "date": "23 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/how-dojs-cdl-fraud-crackdown-affects-trucking-fleets",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261222-doj-in-trucking-hdtgraphic-cspan-doj_djetl0.png"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Hub Group accounting firm Ernst & Young to step down",
-      "description": "Matters related to the transportation and logistics firm’s investigation into accounting missteps factored into its decision to end a longstanding relationship as the company’s auditor, per a filing.",
-      "source": "Trucking Dive",
-      "date": "23 Dec 2026",
-      "url": "https://www.truckingdive.com/news/hub-group-accounting-firm-ernst-young-to-step-down/886679",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Court paves path for $30B of additional tariff refunds",
-      "description": "The Court of International Trade tasked Customs and Border Protection with returning funds to importers that are covered under a class-action lawsuit over unlawful tariffs.",
-      "source": "Supply Chain Dive",
-      "date": "23 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607",
-      "image": "https://imgproxy.divecdn.com/TlPQr1CHQMXcdcDCKzYCQTh3tKCxO6qVyIIyrgAuAz8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE3NjcwNTQ5LmpwZw==.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "BonV Aero drone delivers 30 kg payload to Tololing Peak in Kargil",
-      "description": "BonV Aero has successfully delivered a 30 kg payload to a forward military position at Tololing Peak in Kargil using its heavy-lift logistics drone, APM. The drone completed an autonomous landing at the peak and returned to base during capability demonstration",
-      "source": "Indian Transport & Logistics News",
-      "date": "23 Dec 2026",
-      "url": "https://www.itln.in/aviation/bonv-aero-drone-delivers-30-kg-payload-to-tololing-peak-in-kargil-12940768",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/23/bonv-aero-1-2026-12-23-19-38-24.jpeg"
-    },
-    {
-      "category": "Shipping",
-      "title": "Asian port congestion restricts capacity released by Suez transit returns",
-      "description": "Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply and demand as major operators prepare to return services to the Suez Canal. Having started 2026 with uncertai",
-      "source": "The Loadstar",
-      "date": "23 Dec 2026",
-      "url": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns",
       "image": ""
     }
   ]
