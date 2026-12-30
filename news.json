@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-30T12:22:45.192259+00:00",
+  "updated_at": "2026-12-30T13:41:48.527352+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Air India first Indian carrier to launch dedicated domestic pharma product",
+      "description": "Air India is the first Indian carrier to introduce a dedicated domestic pharma product. It has introduced Pharma Domestic, a dedicated domestic cargo product designed to cater to the specialised transportation requirements of India’s pharmaceutical and healthc",
+      "source": "Air Cargo Week",
+      "date": "30 Dec 2026",
+      "url": "https://aircargoweek.com/air-india-first-pharma",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Domestic-Pharma_AI-Cargo-1080x608.jpg"
+    },
     {
       "category": "Aviation",
       "title": "Ethiopian Airlines to manage Mozambique national carrier",
@@ -56,6 +65,15 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/lX8D_6g56P0/maxresdefault-842742.jpg"
     },
     {
+      "category": "Shipping",
+      "title": "CDB Leasing puts GasLog LNG carrier up for auction",
+      "description": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzho",
+      "source": "Splash247",
+      "date": "30 Dec 2026",
+      "url": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction",
+      "image": "https://splash247.com/wp-content/uploads/2026/12/GasLog-Skagen.jpg"
+    },
+    {
       "category": "Aviation",
       "title": "Air India upgrades smarter cargo allotment with Velocity",
       "description": "Air India has now introduced Velocity, from Revenue Technology Services (RTS), across its domestic and international network to sharpen these forecasts and guide how capacity is allotted. The system, from Revenue Technology Services (RTS), has been implemented",
@@ -74,6 +92,15 @@
       "image": ""
     },
     {
+      "category": "Shipping",
+      "title": "Houthis demand evacuation of Saudi Red Sea ports",
+      "description": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on",
+      "source": "Splash247",
+      "date": "30 Dec 2026",
+      "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports",
+      "image": "https://splash247.com/wp-content/uploads/2022/06/Jeddah-Islamic-Port-Saudi-Arabia.jpg"
+    },
+    {
       "category": "Aviation",
       "title": "Air India introduces specialised pharma cargo service in India",
       "description": "Air India has introduced Pharma Domestic, a dedicated cargo product for transporting pharmaceutical and healthcare shipments across India. The service is available across the airline's Good Distribution Practice (GDP)-certified stations and is designed to meet",
@@ -81,6 +108,15 @@
       "date": "30 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/air-india-introduces-specialised-pharma-cargo-service-in-india-12964066",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/30/untitled-design-3-2026-12-30-15-08-38.png"
+    },
+    {
+      "category": "Shipping",
+      "title": "Shipping Corp of India locks in five-year boxship charter",
+      "description": "State-owned Shipping Corporation of India (SCI) has turned to the charter market to secure containership capacity amid a broader multibillion-dollar fleet expansion drive. The Mumbai-listed owner has fixed a 1,800 teu boxship on a time charter of around five y",
+      "source": "Splash247",
+      "date": "30 Dec 2026",
+      "url": "https://splash247.com/shipping-corp-of-india-locks-in-five-year-boxship-charter",
+      "image": "https://splash247.com/wp-content/uploads/2026/08/Shipping-Corp-of-India-boxship.jpg"
     },
     {
       "category": "Aviation",
@@ -228,6 +264,24 @@
     },
     {
       "category": "Shipping",
+      "title": "PIL adds to Hudong-Zhonghua newbuild series",
+      "description": "Singapore’s Pacific International Lines (PIL) has reportedly extended its newbuilding drive in China with an order for two more 13,000 teu LNG dual-fuel containerships at Hudong-Zhonghua Shipbuilding. Chinese shipbuilding sources identified this week’s agreeme",
+      "source": "Splash247",
+      "date": "29 Dec 2026",
+      "url": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series",
+      "image": "https://splash247.com/wp-content/uploads/2024/11/PIL-LNG-boxship.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Samudera extends newbuild push with Japanese boxship deal",
+      "description": "Singapore-listed Samudera Shipping Line has returned to Japanese shipbuilding, ordering two containerships less than two months after contracting a similar-sized pair in China. The Indonesian-controlled carrier has signed contracts with Naikai Zosen for two 2,",
+      "source": "Splash247",
+      "date": "29 Dec 2026",
+      "url": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal",
+      "image": "https://splash247.com/wp-content/uploads/2023/06/Samudera-Shipping-Line.jpg"
+    },
+    {
+      "category": "Shipping",
       "title": "FMC Launches Investigation Into $317 Million-a-Year Southern California Port Fee Program",
       "description": "The Federal Maritime Commission (FMC) has launched an investigation into the fees and truck congestion mitigation policies established by container terminal operators at the ports of Los Angeles and Long...",
       "source": "gCaptain",
@@ -251,6 +305,15 @@
       "source": "gCaptain",
       "date": "29 Dec 2026",
       "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens",
+      "image": ""
+    },
+    {
+      "category": "Rail",
+      "title": "U.S. intermodal, carload traffic climbs in Week 50",
+      "description": "Read the original report from the publisher.",
+      "source": "Progressive Railroading",
+      "date": "29 Dec 2026",
+      "url": "https://www.progressiverailroading.com/rail_industry_trends/news/US-intermodal-carload-traffic-climbs-in-Week-50--78308",
       "image": ""
     },
     {
@@ -315,15 +378,6 @@
       "date": "29 Dec 2026",
       "url": "https://www.freightwaves.com/news/carriers-brokers-and-load-boards-are-already-fighting-over-the-new-broker-transparency-rule-and-the-battle-line-is-waivers",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/28/55156423966_0e18e92814_k.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Aviation",
-      "title": "Airlander 10 developer releases statement following administration announcement",
-      "description": "Hybrid Air Vehicles Limited (HAV), the developer of the Airlander 10, entered administration on 23 December 2026 Established in 2007, HAV is a Bedford-based aerospace manufacturer that has specialised in developing dual-use hybrid aircraft and employs 50 membe",
-      "source": "Air Cargo Week",
-      "date": "29 Dec 2026",
-      "url": "https://aircargoweek.com/airlander-10-developer-statement-administration",
-      "image": "https://aircargoweek.com/wp-content/uploads/2024/09/Airlander10-G-PHRG-20170704-Cardington-017494-1080x720.jpg"
     },
     {
       "category": "Aviation",
@@ -489,6 +543,33 @@
     },
     {
       "category": "Shipping",
+      "title": "Norway’s Eitzen hands shipping reins to next generation",
+      "description": "Norwegian shipping dynasty Eitzen has unveiled a management reshuffle that will see the fifth generation of the founding family take on separate leadership roles across its shipping, investment and maritime technology businesses. Nicolai Eitzen has been appoin",
+      "source": "Splash247",
+      "date": "28 Dec 2026",
+      "url": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation",
+      "image": "https://splash247.com/wp-content/uploads/2022/07/Christiania-Shipping.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Truck traffic in the crosshairs of a Connecticut city",
+      "description": "The construction of a new bridge could result in truck traffic being significantly altered in one Northeast state.",
+      "source": "Land Line",
+      "date": "28 Dec 2026",
+      "url": "https://landline.media/truck-traffic-in-the-crosshairs-of-a-connecticut-city",
+      "image": ""
+    },
+    {
+      "category": "Road",
+      "title": "Your truck passes a camera. Who gets to follow its trail?",
+      "description": "Every license plate reader scan can add to a truck’s travel history. See why lawmakers are fighting over who can track, store and use that data.",
+      "source": "Land Line",
+      "date": "28 Dec 2026",
+      "url": "https://landline.media/your-truck-passes-a-camera-who-gets-to-follow-its-trail",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
       "title": "Hapag-Lloyd and Maersk update Gemini network for 2027",
       "description": "Hapag-Lloyd and Maersk are updating their shared Gemini shipping network for 2027 to improve schedule reliability and strengthen supply chains, with the partners aiming to achieve reliability levels of above 90%. The changes will cover the Asia-Europe and Indi",
       "source": "Indian Transport & Logistics News",
@@ -639,87 +720,6 @@
       "date": "24 Dec 2026",
       "url": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Mammoth Freighters Completes First Two 777-200LRMF Conversions for Qatar Airways Cargo",
-      "description": "Mammoth Freighters has completed the first two Boeing 777-200LRMF freighter conversions ordered by Jetran for onward delivery to Qatar Airways Cargo. Both aircraft are now undergoing additional post-conversion work ahead […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/mammoth-freighters-completes-first-two-777-200lrmf-conversions-for-qatar-airways-cargo",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "SriLankan Airlines Seeks Dedicated Freighter Capacity Through Six-Month ACMI Tender",
-      "description": "SriLankan Airlines is taking steps towards expanding its dedicated air cargo operations, inviting international aircraft operators, lessors and ACMI providers to submit proposals for freighter capacity under a six-month wet-lease […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/srilankan-airlines-seeks-dedicated-freighter-capacity-through-six-month-acmi-tender",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "TIDE Cargo Appointed GSSA for LATAM Cargo Across Four European Markets – Hungary, Romania, Bulgaria and Moldova",
-      "description": "Estonian newcomer TIDE Cargo enters the air cargo market as LATAM Cargo’s General Sales and Service Agent in four Eastern European countries from 1 January 2027. TIDE Cargo, an Estonian […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/tide-cargo-appointed-gssa-for-latam-cargo-across-four-european-markets-hungary-romania-bulgaria-and-moldova",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "My Freighter Advances Boeing 777-8F Deal as Centrum Holding Targets Major Fleet Expansion",
-      "description": "Centrum Holding is negotiating with Boeing to acquire up to 15 777 freighters as it targets a fleet of 100 aircraft by 2030.The Uzbek group is expanding its passenger, cargo […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/my-freighter-advances-boeing-777-8f-deal-as-centrum-holding-targets-major-fleet-expansion",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "Truck Orders Surge as Fleets Replace Equipment",
-      "description": "November truck and trailer orders point to stronger fleet investment, but rising costs and supply constraints could complicate the production recovery.",
-      "source": "Heavy Duty Trucking",
-      "date": "23 Dec 2026",
-      "url": "https://www.truckinginfo.com/news/truck-orders-surge-as-fleets-replace-equipment",
-      "image": "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/truck-sales-hdt_sb3blo.png"
-    },
-    {
-      "category": "Road",
-      "title": "2026’s Top 10 Truck Equipment Stories",
-      "description": "New truck designs, vocational workhorses, brake materials, and autonomous vehicle platforms drew readers to HDT’s equipment coverage this year.",
-      "source": "Heavy Duty Trucking",
-      "date": "23 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/2026s-top-10-truck-equipment-stories",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261223-top-equipment-stories_lgzj4l.png"
-    },
-    {
-      "category": "Road",
-      "title": "How DOJ's CDL Fraud Crackdown Affects Trucking Fleets",
-      "description": "Federal investigations into CDL fraud and driver qualifications are expanding to motor carriers. Criminal defense attorneys explain when compliance violations could lead to criminal charges — and what fleets can do to protect themselves.",
-      "source": "Heavy Duty Trucking",
-      "date": "23 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/how-dojs-cdl-fraud-crackdown-affects-trucking-fleets",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261222-doj-in-trucking-hdtgraphic-cspan-doj_djetl0.png"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Hub Group accounting firm Ernst & Young to step down",
-      "description": "Matters related to the transportation and logistics firm’s investigation into accounting missteps factored into its decision to end a longstanding relationship as the company’s auditor, per a filing.",
-      "source": "Trucking Dive",
-      "date": "23 Dec 2026",
-      "url": "https://www.truckingdive.com/news/hub-group-accounting-firm-ernst-young-to-step-down/886679",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Court paves path for $30B of additional tariff refunds",
-      "description": "The Court of International Trade tasked Customs and Border Protection with returning funds to importers that are covered under a class-action lawsuit over unlawful tariffs.",
-      "source": "Supply Chain Dive",
-      "date": "23 Dec 2026",
-      "url": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607",
-      "image": "https://imgproxy.divecdn.com/TlPQr1CHQMXcdcDCKzYCQTh3tKCxO6qVyIIyrgAuAz8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE3NjcwNTQ5LmpwZw==.webp"
     }
   ]
 }
