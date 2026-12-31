@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-31T09:33:01.519247+00:00",
+  "updated_at": "2026-12-31T10:31:25.495622+00:00",
   "articles": [
+    {
+      "category": "Shipping",
+      "title": "COSCO rounds off year with $1bn boxship order",
+      "description": "China’s COSCO Shipping is closing out a bumper year of containership contracting with a $1bn order for 12 newbuilds at compatriot Huangpu Wenchong Shipbuilding. The Shanghai- and Hong Kong-listed liner heavyweight has approved the construction of a dozen 6,000",
+      "source": "Splash247",
+      "date": "31 Dec 2026",
+      "url": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order",
+      "image": "https://splash247.com/wp-content/uploads/2019/11/Cosco-Shipping.jpg"
+    },
+    {
+      "category": "Rail",
+      "title": "South Western Railway to speed up 96 trains under new timetable",
+      "description": "Additionally, South Western Railway (SWR) stated it is introducing a host of operational upgrades, faster train services, and revised schedules for passengers in 2027.",
+      "source": "ET Infra · Railways",
+      "date": "31 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/south-western-railway-to-speed-up-96-trains-under-new-timetable/137192685",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-231114/137192685.cms"
+    },
     {
       "category": "Supply Chain",
       "title": "Forwarders warned over customs liability as US enforcement bites",
@@ -669,15 +687,6 @@
     },
     {
       "category": "Shipping",
-      "title": "Norway’s Eitzen hands shipping reins to next generation",
-      "description": "Norwegian shipping dynasty Eitzen has unveiled a management reshuffle that will see the fifth generation of the founding family take on separate leadership roles across its shipping, investment and maritime technology businesses. Nicolai Eitzen has been appoin",
-      "source": "Splash247",
-      "date": "28 Dec 2026",
-      "url": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation",
-      "image": "https://splash247.com/wp-content/uploads/2022/07/Christiania-Shipping.jpg"
-    },
-    {
-      "category": "Shipping",
       "title": "Hapag-Lloyd and Maersk update Gemini network for 2027",
       "description": "Hapag-Lloyd and Maersk are updating their shared Gemini shipping network for 2027 to improve schedule reliability and strengthen supply chains, with the partners aiming to achieve reliability levels of above 90%. The changes will cover the Asia-Europe and Indi",
       "source": "Indian Transport & Logistics News",
@@ -693,15 +702,6 @@
       "date": "28 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/railways/drinking-water-at-chhatrapati-sambhajinagar-railway-station-safe-says-south-central-railway/137109983",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-73358/137109983.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "Deendayal Port Authority signs 30-year pact with Essar for ₹2,276 crore Tuna Tekra terminal",
-      "description": "The terminal will add 18.33 million metric tonnes per annum (MMTPA) to the port's cargo-handling capacity.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "28 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/deendayal-port-authority-signs-30-year-pact-with-essar-for-2276-crore-tuna-tekra-terminal/137110476",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-1362524/137110476.cms"
     },
     {
       "category": "Aviation",
