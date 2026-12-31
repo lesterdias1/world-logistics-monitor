@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-31T07:20:30.514731+00:00",
+  "updated_at": "2026-12-31T08:34:29.420474+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Chicago Rockford Sets Sights on Sustained Cargo Growth in 2027",
+      "description": "Chicago Rockford International Airport (RFD) is looking to build on a year of significant achievements, with plans to strengthen its position as a leading cargo gateway in the United States […]",
+      "source": "Cargo Newswire",
+      "date": "31 Dec 2026",
+      "url": "https://cargonewswire.com/chicago-rockford-sets-sights-on-sustained-cargo-growth-in-2027",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Global GSA Group Targets Further Expansion in 2027",
+      "description": "Following a year of commercial growth and new airline partnerships, Global GSA Group is preparing for another period of strategic expansion in 2027, despite an increasingly unpredictable global air cargo […]",
+      "source": "Cargo Newswire",
+      "date": "31 Dec 2026",
+      "url": "https://cargonewswire.com/global-gsa-group-targets-further-expansion-in-2027",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "DHL Showcases Five of Its Most Unusual Deliveries in 2026",
+      "description": "From relocating a rescued gorilla in Central Africa and shipping thousands of beer mugs to South Korea to safeguarding Ukrainian seed collections and transporting oversized industrial components by air, DHL’s […]",
+      "source": "Cargo Newswire",
+      "date": "31 Dec 2026",
+      "url": "https://cargonewswire.com/dhl-showcases-five-of-its-most-unusual-deliveries-in-2026",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Air India Deploys RTS Velocity to Strengthen Cargo Capacity Management",
+      "description": "Air India has implemented Velocity, an advanced cargo capacity and allotment management solution from Revenue Technology Services (RTS), across its domestic and international network, strengthening its Air India cargo operations. […]",
+      "source": "Cargo Newswire",
+      "date": "31 Dec 2026",
+      "url": "https://cargonewswire.com/air-india-deploys-rts-velocity-to-strengthen-cargo-capacity-management",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Cuba Airspace Restrictions Threaten to Disrupt Miami–Latin America Cargo Operations",
+      "description": "Flight restrictions and regional security warnings affecting Cuban airspace are forcing airlines to reconsider routes between Miami and Latin America, adding flight time, fuel costs and operational complexity. While the […]",
+      "source": "Cargo Newswire",
+      "date": "31 Dec 2026",
+      "url": "https://cargonewswire.com/cuba-airspace-restrictions-threaten-to-disrupt-miami-latin-america-cargo-operations",
+      "image": ""
+    },
+    {
+      "category": "Aviation",
+      "title": "Air India Launches Dedicated Pharma Domestic Cargo Service Across India",
+      "description": "Air India has introduced Pharma Domestic, a dedicated domestic cargo product designed to cater to the specialised transportation requirements of India’s pharmaceutical and healthcare industries. Available across Air India’s GDP-certified […]",
+      "source": "Cargo Newswire",
+      "date": "31 Dec 2026",
+      "url": "https://cargonewswire.com/air-india-launches-dedicated-pharma-domestic-cargo-service-across-india",
+      "image": ""
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Motherson Establishes Dubai Logistics Subsidiary Through Hellmann Joint Venture",
+      "description": "Samvardhana Motherson International has established a new logistics subsidiary in Dubai through its joint venture with Germany’s Hellmann Worldwide Logistics, strengthening its plans to develop integrated supply-chain solutions for the […]",
+      "source": "Cargo Newswire",
+      "date": "31 Dec 2026",
+      "url": "https://cargonewswire.com/motherson-establishes-dubai-logistics-subsidiary-through-hellmann-joint-venture",
+      "image": ""
+    },
+    {
+      "category": "Shipping",
+      "title": "Gujarat to showcase six greenfield ports, three shipyards at VGGS 2027",
+      "description": "At the 2027 Vibrant Gujarat Global Summit, Gujarat will present six proposed ports and three shipyards. The Gujarat Maritime Board’s January 10 seminar at Mahatma Mandir, Gandhinagar, will connect public and private-sector stakeholders around maritime investme",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "31 Dec 2026",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/gujarat-to-showcase-six-greenfield-ports-three-shipyards-at-vggs-2027/137190364",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-226668/137190364.cms"
+    },
     {
       "category": "Supply Chain",
       "title": "Air India adds event logistics to its domestic cargo portfolio",
@@ -648,78 +720,6 @@
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/railway/indian-railways-freight-loading-rises-417-as-new-dfc-plans-advance-12956386",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/102182-indian-railways-all-india-container-1-2026-12-28-15-14-44.webp"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Hellmann-Motherson JV incorporates new logistics subsidiary in Dubai",
-      "description": "Samvardhana Motherson International has incorporated a new logistics subsidiary, MHSCL JVC Logistics Services FZE, in Jebel Ali Free Zone, Dubai, United Arab Emirates, on 24 December 2026. The new entity will operate in the logistics solutions sector, with a f",
-      "source": "Indian Transport & Logistics News",
-      "date": "28 Dec 2026",
-      "url": "https://www.itln.in/latest-news/hellmann-motherson-jv-incorporates-new-logistics-subsidiary-in-dubai-12956510",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/h-upload/2026/05/13/95984-hellmann-2021-revenue-above-4bn-on-volume-boost.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "Glasgow Prestwick Sets Sights on Cargo Diversification in 2027",
-      "description": "After a sharp rise in e-commerce volumes and the expansion of its China network, Glasgow Prestwick Airport is looking to strengthen outbound cargo flows and broaden its freight portfolio in […]",
-      "source": "Cargo Newswire",
-      "date": "28 Dec 2026",
-      "url": "https://cargonewswire.com/glasgow-prestwick-sets-sights-on-cargo-diversification-in-2027",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "J N Port Authority seeks proposal from DP World on extending NSICT tenure by 4 years on O&M model",
-      "description": "The single party tender will have non-negotiable conditions such as retaining the current royalty of Rs5,610 per TEU and holding the Minimum Guaranteed Throughput (MGT) for the terminal at 6 lakh TEUs a year.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "28 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/j-n-port-authority-seeks-proposal-from-dp-world-on-extending-nsict-tenure-by-4-years-on-om-model/137094996",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-672347/137094996.cms"
-    },
-    {
-      "category": "Aviation",
-      "title": "Alaska Air Cargo Delivers Christmas Cheer to Remote Alaskan Communities",
-      "description": "Alaska Air Cargo has transported more than 3.2 tonnes of donated Christmas toys to remote communities across Alaska, supporting an annual humanitarian initiative carried out in partnership with the United […]",
-      "source": "Cargo Newswire",
-      "date": "26 Dec 2026",
-      "url": "https://cargonewswire.com/alaska-air-cargo-delivers-christmas-cheer-to-remote-alaskan-communities",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Scan Global: The freight market paradox heading into 2027",
-      "description": "The Scan Global team writes: “As we approach the end of 2026, the global economy has once again proven remarkably resilient against an array of geopolitical and macroeconomic headwinds. Accordingly, demand levels have also exceeded even the most optimistic exp",
-      "source": "The Loadstar",
-      "date": "25 Dec 2026",
-      "url": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Merry Christmas and Best Wishes for the New Year From Team Cargo Newswire",
-      "description": "As the year draws to a close, Team Cargo Newswire extends its warmest Christmas greetings and best wishes for the festive season to readers, industry partners, contributors and the wider global […]",
-      "source": "Cargo Newswire",
-      "date": "25 Dec 2026",
-      "url": "https://cargonewswire.com/merry-christmas-and-best-wishes-for-the-new-year-from-team-cargo-newswire",
-      "image": ""
-    },
-    {
-      "category": "Road",
-      "title": "HDT's Top 10 Trucking Blog Posts in 2026",
-      "description": "Fuel worries and autonomous trucks drew readers to HDT’s blogs this year, along with some personal reflections on life in trucking.",
-      "source": "Heavy Duty Trucking",
-      "date": "24 Dec 2026",
-      "url": "https://www.truckinginfo.com/articles/hdts-top-10-trucking-blog-posts-in-2026",
-      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261224-topcontentof2026-blogs_1fokoh.png"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "How to keep freight moving in an outage: lessons from Expeditors",
-      "description": "On Sunday 20 February 2022, Susan Kargel was learning to ice a digital birthday cake in PowerPoint for a presentation when her husband called her to lunch. She took three steps away from her desk, went back to switch off her computer, and sat down to eat. Shor",
-      "source": "The Loadstar",
-      "date": "24 Dec 2026",
-      "url": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors",
-      "image": ""
     }
   ]
 }
