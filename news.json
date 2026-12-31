@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-30T23:49:27.147130+00:00",
+  "updated_at": "2026-12-31T01:06:24.943679+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "2026’s Top 10 Trucking Regulatory Stories",
+      "description": "From diesel emissions to driver licensing, these were the regulatory stories HDT readers spent time with in 2026.",
+      "source": "Heavy Duty Trucking",
+      "date": "30 Dec 2026",
+      "url": "https://www.truckinginfo.com/articles/2026s-top-10-trucking-regulatory-stories",
+      "image": "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261230-top-regulatory-stories-hdt_9br3b4.png"
+    },
     {
       "category": "Road",
       "title": "Cargo theft incident linked to $1.27M scheme across six states",
@@ -710,15 +719,6 @@
       "source": "The Loadstar",
       "date": "24 Dec 2026",
       "url": "https://theloadstar.com/the-loadstar-christmas-quiz-2026",
-      "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "Mammoth Freighters Completes First Two 777-200LRMF Conversions for Qatar Airways Cargo",
-      "description": "Mammoth Freighters has completed the first two Boeing 777-200LRMF freighter conversions ordered by Jetran for onward delivery to Qatar Airways Cargo. Both aircraft are now undergoing additional post-conversion work ahead […]",
-      "source": "Cargo Newswire",
-      "date": "24 Dec 2026",
-      "url": "https://cargonewswire.com/mammoth-freighters-completes-first-two-777-200lrmf-conversions-for-qatar-airways-cargo",
       "image": ""
     }
   ]
