@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-31T12:26:00.148826+00:00",
+  "updated_at": "2026-12-31T13:43:11.833695+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "Two cargo aircraft declare emergencies over European airspace",
+      "description": "Two cargo aircraft operated by Cargolux and FedEx declared emergencies over Europe on 30 December, prompting both to return to their departure airports. A Cargolux Boeing 747-400 flying from Luxembourg to Miami returned to Luxembourg, while a FedEx Boeing 767 ",
+      "source": "Air Cargo Week",
+      "date": "31 Dec 2026",
+      "url": "https://aircargoweek.com/two-cargo-aircraft-emergencies-european-airspace",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/two-cargo-aircraft-declare-emergencies-over-european-airspace.webp"
+    },
+    {
+      "category": "Aviation",
+      "title": "Air India introduces dedicated cargo product for large-scale events",
+      "description": "The new offering caters to the transportation requirements of sporting events, entertainment productions and large-scale events across India. Covers the movement of team kits, sporting equipment, event infrastructure, merchandise and other event-related consig",
+      "source": "Air Cargo Week",
+      "date": "31 Dec 2026",
+      "url": "https://aircargoweek.com/air-india-dedicated-product-large-scale-events",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Air-India_Event-Logistics-1080x607.avif"
+    },
+    {
+      "category": "Aviation",
+      "title": "Aeromexico targets connectivity following 2026 uplift",
+      "description": "Aeroméxico has showcased its increased connection portfolio plans for 2027 following a connectivity uplift in 2026. Speaking to Mexico Business News in 2025, the airline confirmed its Aeroméxico Cargo division grew 20 percent in 2025. The airline currently con",
+      "source": "Air Cargo Week",
+      "date": "31 Dec 2026",
+      "url": "https://aircargoweek.com/aeromexico-targets-connectivity-following-2026-uplift",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/07/ECS-Group-drives-Aeromexico-Cargos-enhanced-European-connections-1080x720.jpg"
+    },
+    {
+      "category": "Road",
+      "title": "Trucking company owner collected $4.75 million for shipments that never happened",
+      "description": "Internal emails obtained by FreightWaves reveal how $106,000 in questionable freight invoices raised suspicions about a scheme spanning more than four years. The post Trucking company owner collected $4.75 million for shipments that never happened appeared fir",
+      "source": "FreightWaves",
+      "date": "31 Dec 2026",
+      "url": "https://www.freightwaves.com/news/trucking-company-owner-collected-4-75-million-for-shipments-that-never-happened",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/30/FreightWaves-photo-beneath-an-open-sky.png?w=300&h=300&crop=1"
+    },
     {
       "category": "Aviation",
       "title": "Inside the extraordinary world of special air cargo in 2026",
@@ -371,15 +407,6 @@
       "image": "https://etimg.etb2bimg.com/thumb/img-size-176597/137168074.cms"
     },
     {
-      "category": "Aviation",
-      "title": "Global airfreight rates fall 11 percent as peak season ends",
-      "description": "Global airfreight rates fell 11 percent last week as the peak season ended, returning to late-October levels China-North America prices dropped 15 percent to US$7.07 per kg, while China-Northern Europe rates fell four percent to US$4.02 per kg Transatlantic ra",
-      "source": "Air Cargo Week",
-      "date": "30 Dec 2026",
-      "url": "https://aircargoweek.com/global-airfreight-rates-2027-peak-season-ends",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/08/Page-2.-shutterstock_1836506026-1.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "SSA Panama terminal handles record 3 million TEUs in 2026",
       "description": "SSA Marine's MIT terminal in Colon, Panama, for the first time handled 3 million TEUs in a year. The post SSA Panama terminal handles record 3 million TEUs in 2026 appeared first on FreightWaves .",
@@ -461,15 +488,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/30/untitled-design-3-2026-12-30-13-00-44.png"
     },
     {
-      "category": "Aviation",
-      "title": "Former Air India chief calls for intervention as Indian airlines come under pressure",
-      "description": "India’s struggling airlines need urgent government support to ease financial pressures and prevent further carrier failures, according to a former Air India chief. Three measures are proposed: reducing ATF taxes to 4 percent, introducing minimum airfares to cu",
-      "source": "Air Cargo Week",
-      "date": "30 Dec 2026",
-      "url": "https://aircargoweek.com/former-air-india-chief-calls-for-intervention",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/02/Article-6-shutterstock_2505516057-1080x720.jpg"
-    },
-    {
       "category": "Supply Chain",
       "title": "New US importer rules heap more liability on customs brokers",
       "description": "US customs brokers face additional verification duties under new rules for foreign importers of record, as US Customs and Border Protection (CBP) moves to tighten oversight of companies bringing goods into the country. Senior associate at law firm ArentFox Sch",
@@ -486,15 +504,6 @@
       "date": "30 Dec 2026",
       "url": "https://theloadstar.com/the-gemini-paradox-the-premium-network-that-became-a-price-disruptor",
       "image": ""
-    },
-    {
-      "category": "Aviation",
-      "title": "IndiGo to launch international flights from Navi Mumbai in February 2027",
-      "description": "IndiGo will launch international flights from Navi Mumbai International Airport on 15 February 2027, beginning with daily services to Kathmandu. Existing services to Fujairah and Ras Al Khaimah will also transfer from Mumbai’s CSMIA to the new airport. The air",
-      "source": "Air Cargo Week",
-      "date": "30 Dec 2026",
-      "url": "https://aircargoweek.com/indigo-international-flights-navi-mumbai-february",
-      "image": "https://aircargoweek.com/wp-content/uploads/2025/10/Page-3-Main-ACW-China-India-Bilateral-ASA-Indigos-position-in-context-1080x720.jpg"
     },
     {
       "category": "Aviation",
@@ -560,15 +569,6 @@
       "image": ""
     },
     {
-      "category": "Shipping",
-      "title": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
-      "description": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.",
-      "source": "gCaptain",
-      "date": "29 Dec 2026",
-      "url": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "FAA fines freighter operator 21 Air for lax drug and alcohol testing",
       "description": "The Federal Aviation Administration has fined 21 Air, the company that operated an Amazon-branded Boeing 767-300 cargo jet that killed five people when it hurtled off the runway at Miami International Airport on Sept. 6, $65,000 for violating drug and alcohol ",
@@ -621,15 +621,6 @@
       "date": "29 Dec 2026",
       "url": "https://www.itln.in/trade/the-other-chokepoint-cuba-strike-puts-americas-gulf-gateway-on-watch-12961295",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/29/1280-x-720-1-2026-12-29-20-37-55.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "FMC opens investigation Into truck appointments, gate fees at Los Angeles and Long Beach ports",
-      "description": "The Federal Maritime Commission has opened a probe of gate access rules and traffic fees at the Los Angeles and Long Beach terminals. The post FMC opens investigation Into truck appointments, gate fees at Los Angeles and Long Beach ports appeared first on Frei",
-      "source": "FreightWaves",
-      "date": "29 Dec 2026",
-      "url": "https://www.freightwaves.com/news/fmc-opens-investigation-into-truck-appointments-gate-fees-at-los-angeles-and-long-beach-ports",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2025/05/12/Tractors-pulling-ocean-containers-outside-Port-of-Los-Angeles.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Road",
@@ -720,6 +711,15 @@
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/logistics/elasticrun-unveils-new-brand-identity-to-sharpen-logistics-focus-12957079",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/elasticrun-2026-12-28-16-30-40.jpeg"
+    },
+    {
+      "category": "Rail",
+      "title": "Indian Railways freight loading rises 4.17% as new DFC plans advance",
+      "description": "Indian Railways recorded revenue-earning freight loading of 1.57 billion tonnes between January and November 2026, registering a 4.17% increase compared with the corresponding period a year earlier. The railway loaded 1.67 billion tonnes of freight in 2025-26,",
+      "source": "Indian Transport & Logistics News",
+      "date": "28 Dec 2026",
+      "url": "https://www.itln.in/railway/indian-railways-freight-loading-rises-417-as-new-dfc-plans-advance-12956386",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/102182-indian-railways-all-india-container-1-2026-12-28-15-14-44.webp"
     }
   ]
 }
