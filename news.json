@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-31T05:59:26.717644+00:00",
+  "updated_at": "2026-12-31T07:20:30.514731+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "Air India adds event logistics to its domestic cargo portfolio",
+      "description": "Air India has introduced Event Logistics, a dedicated domestic cargo product designed to handle transportation requirements for sporting events, entertainment productions and large-scale gatherings across India. The offering covers the movement of team kits, s",
+      "source": "The STAT Trade Times",
+      "date": "31 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/air-india-adds-event-logistics-to-its-domestic-cargo-portfolio-12968754",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/31/air-india-event-logistics-2026-12-31-12-40-38.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "Air India launches dedicated domestic cargo product for events",
+      "description": "Air India has introduced Event Logistics, a dedicated domestic cargo product designed to handle transportation requirements for sporting events, entertainment productions and large-scale gatherings across India. The offering covers the movement of team kits, s",
+      "source": "Indian Transport & Logistics News",
+      "date": "31 Dec 2026",
+      "url": "https://www.itln.in/event-logistics/air-india-launches-dedicated-domestic-cargo-product-for-events-12968694",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/31/air-india-event-logistics-2026-12-31-12-35-59.jpg"
+    },
+    {
+      "category": "Supply Chain",
+      "title": "On the trail of the world's coldest races",
+      "description": "Ever imagined running a marathon at the North Pole or across the icy landscapes of Antarctica? While it may sound like an impossible feat, one man has turned both dreams into reality. From running marathons at both the North and South Poles to crossing entire ",
+      "source": "The STAT Trade Times",
+      "date": "31 Dec 2026",
+      "url": "https://www.stattimes.com/air-cargo/on-the-trail-of-the-worlds-coldest-races-12962819",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/30/year-end-story-2-2026-12-30-11-24-40.jpg"
+    },
     {
       "category": "Rail",
       "title": "How logistics rewrites rules of war",
@@ -497,15 +524,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/KfNHiCkMI20/maxresdefault-202713.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "35 more 777Fs: Boeing’s art & science explained",
-      "description": "Why did Boeing ask for exactly 35 more 777 Freighters? At TIACA’s Air Cargo Forum in Miami, Boeing’s Darren Hulst explained to The STAT Trade Times that the number is “a little bit of art, a little bit of science.” Boeing needed enough aircraft to meet cargo d",
-      "source": "The STAT Trade Times",
-      "date": "29 Dec 2026",
-      "url": "https://www.stattimes.com/videos/short-haul/35-more-777fs-boeings-art-science-explained-12943205",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/Mu-uo1lE3GU/sddefault-903116.jpg"
-    },
-    {
       "category": "Road",
       "title": "The Great Eastern Shipping Co unit orders two Platform Supply Vessels at L&T Shipyard for over ₹600 crore",
       "description": "The PSV building order placed by India’s biggest private ocean carrier at the Kattupalli yard near Chennai run by Larsen & Toubro Ltd, demonstrates the rising confidence of fleet owners in the Indian shipbuilding industry.",
@@ -522,15 +540,6 @@
       "date": "29 Dec 2026",
       "url": "https://www.itln.in/videos/allcargo-logistics-kalamboli-hub-vasai-expansion-plans-express-growth-12960440",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_library/vi/tEhocDtuXss/maxresdefault-455510.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Amazon signs Zipline to expand US drone delivery",
-      "description": "Amazon has signed an agreement with drone delivery operator Zipline to fly customer orders from locations around the United States, opening its ultrafast delivery network to an outside drone company alongside its own Prime Air operation. The agreement, announc",
-      "source": "The STAT Trade Times",
-      "date": "29 Dec 2026",
-      "url": "https://www.stattimes.com/drones/amazon-signs-zipline-to-expand-us-drone-delivery-12960037",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/29/zip-delivery-in-a-backyard-1-900kb-2026-12-29-14-52-55.jpg"
     },
     {
       "category": "Rail",
@@ -650,15 +659,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/h-upload/2026/05/13/95984-hellmann-2021-revenue-above-4bn-on-volume-boost.webp"
     },
     {
-      "category": "Shipping",
-      "title": "CMA CGM outlines MIDAS 3 service linking India and West Africa",
-      "description": "CMA CGM has outlined its MIDAS 3 service, connecting India, the Middle East Gulf and West Africa, with direct links to Luanda in Angola and faster transit times to Kribi in Cameroon. The service connects Mundra and Nhava Sheva in India, and Colombo in Sri Lank",
-      "source": "Indian Transport & Logistics News",
-      "date": "28 Dec 2026",
-      "url": "https://www.itln.in/shipping/cma-cgm-outlines-midas-3-service-linking-india-and-west-africa-12956127",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/cma-cgm-midas-3-2026-12-28-12-34-05.jpg"
-    },
-    {
       "category": "Aviation",
       "title": "Glasgow Prestwick Sets Sights on Cargo Diversification in 2027",
       "description": "After a sharp rise in e-commerce volumes and the expansion of its China network, Glasgow Prestwick Airport is looking to strengthen outbound cargo flows and broaden its freight portfolio in […]",
@@ -686,6 +686,15 @@
       "image": ""
     },
     {
+      "category": "Shipping",
+      "title": "Scan Global: The freight market paradox heading into 2027",
+      "description": "The Scan Global team writes: “As we approach the end of 2026, the global economy has once again proven remarkably resilient against an array of geopolitical and macroeconomic headwinds. Accordingly, demand levels have also exceeded even the most optimistic exp",
+      "source": "The Loadstar",
+      "date": "25 Dec 2026",
+      "url": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027",
+      "image": ""
+    },
+    {
       "category": "Aviation",
       "title": "Merry Christmas and Best Wishes for the New Year From Team Cargo Newswire",
       "description": "As the year draws to a close, Team Cargo Newswire extends its warmest Christmas greetings and best wishes for the festive season to readers, industry partners, contributors and the wider global […]",
@@ -710,15 +719,6 @@
       "source": "The Loadstar",
       "date": "24 Dec 2026",
       "url": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors",
-      "image": ""
-    },
-    {
-      "category": "Supply Chain",
-      "title": "The Loadstar Christmas Quiz 2026",
-      "description": "As is traditional, The Loadstar is now on a skeleton crew until 4 January, and we will only be publishing once or twice a day until then. But, as is also traditional this time of year, we’ve condensed 2026’s year of supply chain news into 12 quick quiz questio",
-      "source": "The Loadstar",
-      "date": "24 Dec 2026",
-      "url": "https://theloadstar.com/the-loadstar-christmas-quiz-2026",
       "image": ""
     }
   ]
