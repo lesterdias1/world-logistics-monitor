@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-31T15:29:32.333803+00:00",
+  "updated_at": "2026-12-31T16:29:53.953272+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "FMCSA loses key figure in fight against trucking fraud",
+      "description": "Ken Riddle, who spearheaded FMCSA’s registration modernization and worked closely with carrier vetting companies to combat freight fraud, is reportedly stepping down. The post FMCSA loses key figure in fight against trucking fraud appeared first on FreightWave",
+      "source": "FreightWaves",
+      "date": "31 Dec 2026",
+      "url": "https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/31/Ken_Riddle_Motus2026.jpg?w=300&h=300&crop=1"
+    },
     {
       "category": "Supply Chain",
       "title": "TQL backed by appellate court in transparency fight with Pink Cheetah",
@@ -585,15 +594,6 @@
       "date": "29 Dec 2026",
       "url": "https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/29/Goodyear-Rialto-1200x628-1.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Aviation",
-      "title": "FAA fines freighter operator 21 Air for lax drug and alcohol testing",
-      "description": "The Federal Aviation Administration has fined 21 Air, the company that operated an Amazon-branded Boeing 767-300 cargo jet that killed five people when it hurtled off the runway at Miami International Airport on Sept. 6, $65,000 for violating drug and alcohol ",
-      "source": "FreightWaves",
-      "date": "29 Dec 2026",
-      "url": "https://www.freightwaves.com/news/faa-fines-freighter-operator-21-air-for-lax-drug-and-alcohol-testing",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/29/21-Air-FAA-fine_1.jpg?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
