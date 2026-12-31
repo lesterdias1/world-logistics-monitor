@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-31T08:34:29.420474+00:00",
+  "updated_at": "2026-12-31T09:33:01.519247+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "Forwarders warned over customs liability as US enforcement bites",
+      "description": "Amid intensifying customs enforcement, which has seen BMW hit with a $24m settlement, lawyers have warned forwarders and customs brokers to independently verify information supplied by importers and overseas manufacturers, rather than rely on customer assuranc",
+      "source": "The Loadstar",
+      "date": "31 Dec 2026",
+      "url": "https://theloadstar.com/forwarders-warned-over-customs-liability-as-us-enforcement-bites",
+      "image": ""
+    },
     {
       "category": "Aviation",
       "title": "Chicago Rockford Sets Sights on Sustained Cargo Growth in 2027",
@@ -84,7 +93,7 @@
     },
     {
       "category": "Supply Chain",
-      "title": "Air India launches dedicated domestic cargo product for events",
+      "title": "Air India strengthens domestic cargo portfolio with event logistics",
       "description": "Air India has introduced Event Logistics, a dedicated domestic cargo product designed to handle transportation requirements for sporting events, entertainment productions and large-scale gatherings across India. The offering covers the movement of team kits, s",
       "source": "Indian Transport & Logistics News",
       "date": "31 Dec 2026",
@@ -711,15 +720,6 @@
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/logistics/elasticrun-unveils-new-brand-identity-to-sharpen-logistics-focus-12957079",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/elasticrun-2026-12-28-16-30-40.jpeg"
-    },
-    {
-      "category": "Rail",
-      "title": "Indian Railways freight loading rises 4.17% as new DFC plans advance",
-      "description": "Indian Railways recorded revenue-earning freight loading of 1.57 billion tonnes between January and November 2026, registering a 4.17% increase compared with the corresponding period a year earlier. The railway loaded 1.67 billion tonnes of freight in 2025-26,",
-      "source": "Indian Transport & Logistics News",
-      "date": "28 Dec 2026",
-      "url": "https://www.itln.in/railway/indian-railways-freight-loading-rises-417-as-new-dfc-plans-advance-12956386",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/102182-indian-railways-all-india-container-1-2026-12-28-15-14-44.webp"
     }
   ]
 }
