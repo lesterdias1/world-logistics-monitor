@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:59:35.981584+00:00",
+  "updated_at": "2026-12-31T05:03:39.166117+00:00",
   "provider": "LinerIndex",
   "disclaimer": "Derived third-party indicators, not live freight quotes. Missing or unavailable data is not estimated.",
   "datasets": [
@@ -11,7 +11,7 @@
       "source": "LinerIndex",
       "status": "available",
       "http_status": 200,
-      "checked_at": "2026-12-31T03:59:32.537364+00:00",
+      "checked_at": "2026-12-31T05:03:35.173024+00:00",
       "data": {
         "geo": "USA",
         "base_year": 2019,
@@ -17879,7 +17879,7 @@
       "source": "Freightos Baltic Index via LinerIndex",
       "status": "available",
       "http_status": 200,
-      "checked_at": "2026-12-31T03:59:32.920081+00:00",
+      "checked_at": "2026-12-31T05:03:35.693771+00:00",
       "data": {
         "count": 13,
         "threshold_pct": 10.0,
@@ -18048,7 +18048,7 @@
       "source": "LinerIndex / Freightos",
       "status": "available",
       "http_status": 200,
-      "checked_at": "2026-12-31T03:59:33.276820+00:00",
+      "checked_at": "2026-12-31T05:03:36.178073+00:00",
       "data": {
         "count": 12,
         "data": [
@@ -18204,9 +18204,9 @@
       "source": "IMF PortWatch via LinerIndex",
       "status": "available",
       "http_status": 200,
-      "checked_at": "2026-12-31T03:59:34.971580+00:00",
+      "checked_at": "2026-12-31T05:03:37.836968+00:00",
       "data": {
-        "generated_at": "2026-12-31T03:59:33.974958+00:00",
+        "generated_at": "2026-12-31T05:03:36.816314+00:00",
         "window": {
           "from": "2025-09",
           "to": "2026-08"
@@ -18585,9 +18585,9 @@
       "source": "LinerIndex",
       "status": "available",
       "http_status": 200,
-      "checked_at": "2026-12-31T03:59:35.981554+00:00",
+      "checked_at": "2026-12-31T05:03:39.166090+00:00",
       "data": {
-        "generated_at": "2026-12-31T03:59:35.925150+00:00",
+        "generated_at": "2026-12-31T05:03:39.093456+00:00",
         "note": "Effective data dates per source. AIS-derived figures are last observed calls, not a live position feed.",
         "sources": {
           "portwatch": {
