@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-31T14:32:56.073869+00:00",
+  "updated_at": "2026-12-31T15:29:32.333803+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "TQL backed by appellate court in transparency fight with Pink Cheetah",
+      "description": "Not even a week after the Federal Motor Carrier Safety Administration revealed its proposed rule on broker transparency, Total Quality Logistics (TQL) won another victory over the issue of whether it was required to disclose a raft of data to a carrier it hire",
+      "source": "FreightWaves",
+      "date": "31 Dec 2026",
+      "url": "https://www.freightwaves.com/news/tql-backed-by-appellate-court-in-transparency-fight-with-pink-cheetah",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/31/image-2.png?w=300&h=300&crop=1"
+    },
+    {
+      "category": "Road",
+      "title": "2026’s Top 10 Trucking Safety Stories",
+      "description": "HDT stories about liability concerns drew plenty of attention in the trucking industry in 2026, along with stories about driver health, driver impairment, and the everyday decisions behind a safer fleet.",
+      "source": "Heavy Duty Trucking",
+      "date": "31 Dec 2026",
+      "url": "https://www.truckinginfo.com/articles/2026s-top-10-trucking-safety-stories",
+      "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261231-top2026content-safety_txfqe2.png"
+    },
     {
       "category": "Aviation",
       "title": "Etihad Airways welcomes A350-1000 marking record fleet expansion in 2026",
@@ -54,6 +72,15 @@
       "date": "31 Dec 2026",
       "url": "https://aircargoweek.com/two-cargo-aircraft-emergencies-european-airspace",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/two-cargo-aircraft-declare-emergencies-over-european-airspace.webp"
+    },
+    {
+      "category": "Shipping",
+      "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
+      "description": "A Russian Arctic icebreaking LNG tanker is preparing for an apparent ship-to-ship cargo transfer off the coast of Morocco, opening a potential new chapter in Moscow’s global liquefied natural gas trade just hours before a European Union import ban takes full e",
+      "source": "gCaptain",
+      "date": "31 Dec 2026",
+      "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban",
+      "image": ""
     },
     {
       "category": "Road",
@@ -560,15 +587,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/29/Goodyear-Rialto-1200x628-1.jpg?w=300&h=300&crop=1"
     },
     {
-      "category": "Shipping",
-      "title": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
-      "description": "Two LNG tankers have changed course away from the Florida Straits and towards the Yucatan Channel, ship tracking data showed on Tuesday, in a possible sign of rising concerns about maritime security in the region after US forces struck military facilities in C",
-      "source": "gCaptain",
-      "date": "29 Dec 2026",
-      "url": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba",
-      "image": ""
-    },
-    {
       "category": "Aviation",
       "title": "FAA fines freighter operator 21 Air for lax drug and alcohol testing",
       "description": "The Federal Aviation Administration has fined 21 Air, the company that operated an Amazon-branded Boeing 767-300 cargo jet that killed five people when it hurtled off the runway at Miami International Airport on Sept. 6, $65,000 for violating drug and alcohol ",
@@ -576,15 +594,6 @@
       "date": "29 Dec 2026",
       "url": "https://www.freightwaves.com/news/faa-fines-freighter-operator-21-air-for-lax-drug-and-alcohol-testing",
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/29/21-Air-FAA-fine_1.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Road",
-      "title": "Battery boom drives overhaul of US hazmat transport rules",
-      "description": "Trucking companies transporting batteries, chemicals and other hazardous cargo may need to revise shipping documentation and operating procedures. The post Battery boom drives overhaul of US hazmat transport rules appeared first on FreightWaves .",
-      "source": "FreightWaves",
-      "date": "29 Dec 2026",
-      "url": "https://www.freightwaves.com/news/battery-boom-drives-overhaul-of-us-hazmat-transport-rules",
-      "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/29/New_hazmat_regs_2027.webp?w=300&h=300&crop=1"
     },
     {
       "category": "Shipping",
@@ -603,15 +612,6 @@
       "date": "29 Dec 2026",
       "url": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal",
       "image": "https://splash247.com/wp-content/uploads/2023/06/Samudera-Shipping-Line.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "U.S. intermodal, carload traffic climbs in Week 50",
-      "description": "Read the original report from the publisher.",
-      "source": "Progressive Railroading",
-      "date": "29 Dec 2026",
-      "url": "https://www.progressiverailroading.com/rail_industry_trends/news/US-intermodal-carload-traffic-climbs-in-Week-50--78308",
-      "image": ""
     },
     {
       "category": "Shipping",
