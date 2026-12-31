@@ -1,23 +1,14 @@
 {
-  "updated_at": "2026-12-31T13:43:11.833695+00:00",
+  "updated_at": "2026-12-31T14:32:56.073869+00:00",
   "articles": [
     {
       "category": "Aviation",
-      "title": "Two cargo aircraft declare emergencies over European airspace",
-      "description": "Two cargo aircraft operated by Cargolux and FedEx declared emergencies over Europe on 30 December, prompting both to return to their departure airports. A Cargolux Boeing 747-400 flying from Luxembourg to Miami returned to Luxembourg, while a FedEx Boeing 767 ",
+      "title": "Etihad Airways welcomes A350-1000 marking record fleet expansion in 2026",
+      "description": "Etihad Airways has welcomed its latest A350-1000, bringing its total fleet to 150 aircraft at the end of 2026. The arrival marks the largest annual fleet expansion in its history, delivering another record year of growth with 27 aircraft joining the fleet in 2",
       "source": "Air Cargo Week",
       "date": "31 Dec 2026",
-      "url": "https://aircargoweek.com/two-cargo-aircraft-emergencies-european-airspace",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/two-cargo-aircraft-declare-emergencies-over-european-airspace.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "Air India introduces dedicated cargo product for large-scale events",
-      "description": "The new offering caters to the transportation requirements of sporting events, entertainment productions and large-scale events across India. Covers the movement of team kits, sporting equipment, event infrastructure, merchandise and other event-related consig",
-      "source": "Air Cargo Week",
-      "date": "31 Dec 2026",
-      "url": "https://aircargoweek.com/air-india-dedicated-product-large-scale-events",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Air-India_Event-Logistics-1080x607.avif"
+      "url": "https://aircargoweek.com/etihad-airways-a350-1000-record-fleet-2026",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Etihad-Airways-welcomes-A350-1000-1-1080x720.jpg"
     },
     {
       "category": "Aviation",
@@ -27,6 +18,42 @@
       "date": "31 Dec 2026",
       "url": "https://aircargoweek.com/aeromexico-targets-connectivity-following-2026-uplift",
       "image": "https://aircargoweek.com/wp-content/uploads/2026/07/ECS-Group-drives-Aeromexico-Cargos-enhanced-European-connections-1080x720.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "TAP Air Cargo breaks annual freight record",
+      "description": "TAP Air Cargo transported more than 100,000 tonnes of freight in 2026, exceeding the milestone for the first time. Its shipments included pharmaceuticals, perishables, live animals, high-value goods, mail and e-commerce parcels. Network expansion included new ",
+      "source": "Air Cargo Week",
+      "date": "31 Dec 2026",
+      "url": "https://aircargoweek.com/tap-air-cargo-breaks-annual-freight-record",
+      "image": "https://aircargoweek.com/wp-content/uploads/2024/12/Wiremind-Cargo-and-TAP-Air-Cargo-connect-Cargospot-and-SKYPALLET-1080x721.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Pune Airport records 39 percent growth in airfreight volumes as international cargo surges",
+      "description": "Pune Airport handled 65,244 tonnes of airfreight between January and November 2026, up 39.2 percent year on year, according to Airports Authority of India figures. International cargo rose by approximately 340 percent, while domestic engineering goods shipment",
+      "source": "Air Cargo Week",
+      "date": "31 Dec 2026",
+      "url": "https://aircargoweek.com/pune-airport-2026-record-growth-airfreight",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/pune-airport-records-39-percent-growth-in-airfreight.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Airlines resume flights over Cuba after military strikes disrupt air traffic",
+      "description": "Two American Airlines aircraft flew over central Cuba on 30 December, marking the first US carrier movements across the island since American military strikes disrupted air traffic earlier in the week. The FAA has eased restrictions on parts of Cuban airspace,",
+      "source": "Air Cargo Week",
+      "date": "31 Dec 2026",
+      "url": "https://aircargoweek.com/airlines-resume-flights-over-cuba-after-military-strikes-disrupt-air-traffic",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/us-airlines-resume-flights-over-cuba-after-military.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Two cargo aircraft declare emergencies over European airspace",
+      "description": "Two cargo aircraft operated by Cargolux and FedEx declared emergencies over Europe on 30 December, prompting both to return to their departure airports. A Cargolux Boeing 747-400 flying from Luxembourg to Miami returned to Luxembourg, while a FedEx Boeing 767 ",
+      "source": "Air Cargo Week",
+      "date": "31 Dec 2026",
+      "url": "https://aircargoweek.com/two-cargo-aircraft-emergencies-european-airspace",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/two-cargo-aircraft-declare-emergencies-over-european-airspace.webp"
     },
     {
       "category": "Road",
@@ -72,6 +99,15 @@
       "date": "31 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/centrum-holding-navoi-airport-explore-aircraft-mro-centre-in-uzbekistan-12970453",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/31/untitled-design-1-2026-12-31-16-12-38.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Air Atlanta secures long-term Boeing 747 freighter charter",
+      "description": "Air Atlanta Icelandic has signed a long-term charter agreement with DSV Air Services to operate a Boeing 747-400F freighter for the Danish logistics group’s international airfreight network. Announced on 30 December, the deal does not specify its duration or t",
+      "source": "Air Cargo Week",
+      "date": "31 Dec 2026",
+      "url": "https://aircargoweek.com/air-atlanta-long-term-boeing-747-freighter-charter",
+      "image": "https://aircargoweek.com/wp-content/uploads/2015/06/Air-Atlanta-747_400-large.jpg"
     },
     {
       "category": "Shipping",
@@ -198,6 +234,15 @@
       "date": "31 Dec 2026",
       "url": "https://www.itln.in/event-logistics/air-india-launches-dedicated-domestic-cargo-product-for-events-12968694",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/31/air-india-event-logistics-2026-12-31-12-35-59.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Air India introduces dedicated cargo product for large-scale events",
+      "description": "The new offering caters to the transportation requirements of sporting events, entertainment productions and large-scale events across India. Covers the movement of team kits, sporting equipment, event infrastructure, merchandise and other event-related consig",
+      "source": "Air Cargo Week",
+      "date": "31 Dec 2026",
+      "url": "https://aircargoweek.com/air-india-dedicated-product-large-scale-events",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Air-India_Event-Logistics-1080x607.avif"
     },
     {
       "category": "Supply Chain",
@@ -344,15 +389,6 @@
       "image": "https://aircargoweek.com/wp-content/uploads/2026/12/medieval-cargo-theft-did-you-know-1080x721.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "Saudia Airbus XLR financing first ANPI policy by Saudia EXIM",
-      "description": "Saudia, the national flag carrier of the Kingdom of Saudi Arabia, took delivery of its first A321XLR this year, as the first airline in the Middle East and Africa to operate Airbus’ newest extra-long-range aircraft. The aircraft, powered by CFM International L",
-      "source": "Air Cargo Week",
-      "date": "30 Dec 2026",
-      "url": "https://aircargoweek.com/saudia-airbus-xlr-financing-first-anpi-policy-by-saudia-exim",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/saudia-takes-delivery-of-its-first-a321xlr-1080x607.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "FMC urged to modernize NVOCC rules for LCL shipping",
       "description": "Leading NVOCCs are urging the Federal Maritime Commission to regulate volume incentive discounts and modernize rules that govern freight consolidators. The post FMC urged to modernize NVOCC rules for LCL shipping appeared first on FreightWaves .",
@@ -360,42 +396,6 @@
       "date": "30 Dec 2026",
       "url": "https://www.freightwaves.com/news/fmc-urged-to-modernize-nvocc-rules-for-lcl-shipping",
       "image": "https://www.freightwaves.com/wp-content/uploads/2024/06/03/050323-535-Edit.jpg?w=300&h=300&crop=1"
-    },
-    {
-      "category": "Aviation",
-      "title": "Air India first Indian carrier to launch dedicated domestic pharma product",
-      "description": "Air India is the first Indian carrier to introduce a dedicated domestic pharma product. It has introduced Pharma Domestic, a dedicated domestic cargo product designed to cater to the specialised transportation requirements of India’s pharmaceutical and healthc",
-      "source": "Air Cargo Week",
-      "date": "30 Dec 2026",
-      "url": "https://aircargoweek.com/air-india-first-pharma",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/Domestic-Pharma_AI-Cargo-1080x608.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Ethiopian Airlines to manage Mozambique national carrier",
-      "description": "Ethiopian Airlines (ET) has signed a long-term airline management agreement to manage Mozambique’s National Airline. The agreement was signed by Ethiopian Airlines Group CEO and the Chairman of the Board of Directors of Mozambique’s IGEPE (Instituto de Gestão ",
-      "source": "Air Cargo Week",
-      "date": "30 Dec 2026",
-      "url": "https://aircargoweek.com/eithiopian-airlines-mozambique-carrier",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/ET-Mozambique-agreement-signing-1080x810.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Strategy and Finance: ACW 2026 Air Cargo Transfer Review",
-      "description": "As we reflect on 2026, Air Cargo Week is looking back at the most important aspect of airfreight, the people that keep the cargo moving. The past 12 months brought changes to the leadership structures of airlines, cargo handlers, airports, freight forwarders, ",
-      "source": "Air Cargo Week",
-      "date": "30 Dec 2026",
-      "url": "https://aircargoweek.com/strategy-finance-transfer-review",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/strategy-and-finance-acw-2026-air-cargo-transfer-1080x540.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "Board and Associations: ACW 2026 Air Cargo Transfer Review",
-      "description": "As we reflect on 2026, Air Cargo Week is looking back at the most important aspect of airfreight, the people that keep the cargo moving. In this series we will highlight some of the biggest movements in the air cargo sector this year, with ‘volume four’ showca",
-      "source": "Air Cargo Week",
-      "date": "30 Dec 2026",
-      "url": "https://aircargoweek.com/board-and-association-transfers-2026",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/board-and-associations-acw-2026-air-cargo-transfer-1080x540.webp"
     },
     {
       "category": "Rail",
