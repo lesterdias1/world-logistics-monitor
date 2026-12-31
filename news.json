@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:29:53.953272+00:00",
+  "updated_at": "2026-12-31T17:28:18.035150+00:00",
   "articles": [
     {
       "category": "Road",
@@ -614,6 +614,15 @@
       "image": "https://splash247.com/wp-content/uploads/2023/06/Samudera-Shipping-Line.jpg"
     },
     {
+      "category": "Rail",
+      "title": "U.S. intermodal, carload traffic climbs in Week 50",
+      "description": "Read the original report from the publisher.",
+      "source": "Progressive Railroading",
+      "date": "29 Dec 2026",
+      "url": "https://www.progressiverailroading.com/rail_industry_trends/news/US-intermodal-carload-traffic-climbs-in-Week-50--78308",
+      "image": ""
+    },
+    {
       "category": "Shipping",
       "title": "The other chokepoint: Cuba strike puts America’s Gulf gateway on watch",
       "description": "US F-35s bombed a naval shipyard and other military facilities in the Cuban capital early on 28 December. President Donald Trump said the operation was meant to eliminate Cuba’s offensive drone and missile programme . Cuban President Miguel Díaz-Canel called t",
@@ -711,15 +720,6 @@
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/logistics/elasticrun-unveils-new-brand-identity-to-sharpen-logistics-focus-12957079",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/elasticrun-2026-12-28-16-30-40.jpeg"
-    },
-    {
-      "category": "Rail",
-      "title": "Indian Railways freight loading rises 4.17% as new DFC plans advance",
-      "description": "Indian Railways recorded revenue-earning freight loading of 1.57 billion tonnes between January and November 2026, registering a 4.17% increase compared with the corresponding period a year earlier. The railway loaded 1.67 billion tonnes of freight in 2025-26,",
-      "source": "Indian Transport & Logistics News",
-      "date": "28 Dec 2026",
-      "url": "https://www.itln.in/railway/indian-railways-freight-loading-rises-417-as-new-dfc-plans-advance-12956386",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/102182-indian-railways-all-india-container-1-2026-12-28-15-14-44.webp"
     }
   ]
 }
