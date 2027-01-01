@@ -1,6 +1,15 @@
 {
-  "updated_at": "2027-01-01T11:50:07.892906+00:00",
+  "updated_at": "2027-01-01T13:01:37.612058+00:00",
   "articles": [
+    {
+      "category": "Rail",
+      "title": "Northeast Frontier Railway introduces new timetable with 34 new train services",
+      "description": "The revised timetable includes new train services, extension of existing trains, increased frequencies, additional stoppages, reduction in journey times and rationalisation of train timings, along with safety-related operational measures, an official statement",
+      "source": "ET Infra · Railways",
+      "date": "01 Jan 2027",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/northeast-frontier-railway-introduces-new-timetable-with-34-new-train-services/137223149",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-184984/137223149.cms"
+    },
     {
       "category": "Road",
       "title": "How are Indians changing the face of global logistics?",
@@ -684,15 +693,6 @@
       "date": "29 Dec 2026",
       "url": "https://www.itln.in/videos/allcargo-logistics-kalamboli-hub-vasai-expansion-plans-express-growth-12960440",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_library/vi/tEhocDtuXss/maxresdefault-455510.jpg"
-    },
-    {
-      "category": "Rail",
-      "title": "Khalilabad railway station undergoes ₹19.2 crore redevelopment",
-      "description": "The station has direct rail connectivity with major cities, including Lucknow, Varanasi, Ayodhya, Delhi, Mumbai, Pune, Kolkata, Chennai, Bengaluru, Hyderabad, Bhopal, Chandigarh, Patna and Guwahati, among others.",
-      "source": "ET Infra · Railways",
-      "date": "29 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/railways/khalilabad-railway-station-undergoes-19-2-crore-redevelopment/137134421",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-298750/137134421.cms"
     },
     {
       "category": "Shipping",
