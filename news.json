@@ -1,6 +1,15 @@
 {
-  "updated_at": "2027-01-01T13:01:37.612058+00:00",
+  "updated_at": "2027-01-01T14:01:58.421853+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "The AI that does not wait to be asked",
+      "description": "A temperature-controlled shipment is moving across Latin America. Somewhere along the way, the reading drifts outside its limit. A sensor catches it. Nobody has to spot the alert on a screen or hunt for a phone number. An AI agent sends the notification, makes",
+      "source": "The STAT Trade Times",
+      "date": "01 Jan 2027",
+      "url": "https://www.stattimes.com/air-cargo/the-ai-that-does-not-wait-to-be-asked-12976477",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2027/01/01/human-and-tech-2027-01-01-18-52-46.jpg"
+    },
     {
       "category": "Rail",
       "title": "Northeast Frontier Railway introduces new timetable with 34 new train services",
@@ -531,15 +540,6 @@
       "date": "30 Dec 2026",
       "url": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction",
       "image": "https://splash247.com/wp-content/uploads/2026/12/GasLog-Skagen.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Air India upgrades smarter cargo allotment with Velocity",
-      "description": "Air India has now introduced Velocity, from Revenue Technology Services (RTS), across its domestic and international network to sharpen these forecasts and guide how capacity is allotted. The system, from Revenue Technology Services (RTS), has been implemented",
-      "source": "The STAT Trade Times",
-      "date": "30 Dec 2026",
-      "url": "https://www.stattimes.com/latest-news/air-india-upgrades-smarter-cargo-allotment-with-velocity-12963680",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/30/air-india-cargo-2026-12-30-15-27-14.jpeg"
     },
     {
       "category": "Shipping",
