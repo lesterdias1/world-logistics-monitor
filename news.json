@@ -1,6 +1,24 @@
 {
-  "updated_at": "2027-01-01T04:40:51.980268+00:00",
+  "updated_at": "2027-01-01T05:39:02.263405+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "Miles away from home, the lives behind India's trucking network",
+      "description": "A truck loaded with apples left Ganderbal in Kashmir and took four days to reach the Agricultural Produce Market Committee (APMC) market in Vashi, Navi Mumbai. One driver, Mohammad Shafiq, drove the entire way. Eight days after setting off, the truck was still",
+      "source": "Indian Transport & Logistics News",
+      "date": "01 Jan 2027",
+      "url": "https://www.itln.in/logistics/miles-away-from-home-the-lives-behind-indias-trucking-network-12960029",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/29/truck-driver-2026-12-29-16-28-11.jpg"
+    },
+    {
+      "category": "Aviation",
+      "title": "The cargo manifest of the impossible: Air cargo's most unusual shipments of 2026",
+      "description": "While most passengers are busy locating their gates, checking departure screens or making one last stop at the coffee shop, I often find myself distracted by whatever is parked outside. Sometimes, it is a private jet of a billionaire. At other times, it is an ",
+      "source": "The STAT Trade Times",
+      "date": "01 Jan 2027",
+      "url": "https://www.stattimes.com/latest-news/the-cargo-manifest-of-the-impossible-air-cargos-most-unusual-shipments-of-2026-12971613",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/31/1-unusual-shipments-of-2026-2026-12-31-18-53-42.jpg"
+    },
     {
       "category": "Road",
       "title": "FMCSA loses key figure in fight against trucking fraud",
@@ -551,15 +569,6 @@
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/30/ai_cargo-2026-12-30-12-47-30.jpg"
     },
     {
-      "category": "Road",
-      "title": "Cleaner jet fuel works. Now there has to be enough of it",
-      "description": "Aviation’s cleaner fuel is moving from promise to obligation. The European Union and the United Kingdom already require it. Singapore and India have set targets that begin in 2027. The mandatory phase of CORSIA, Carbon Offsetting and Reduction Scheme for Inter",
-      "source": "The STAT Trade Times",
-      "date": "30 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/cleaner-jet-fuel-works-now-there-has-to-be-enough-of-it-12962979",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/30/untitled-design-2-2026-12-30-12-14-05.png"
-    },
-    {
       "category": "Shipping",
       "title": "Govt eases port clearance process to cut vessel turnaround time",
       "description": "The Customs Department will henceforth collect only three documents -- No-Objection Certificate from the Income Tax Department; Marine Aids to Navigation Dues Certificate and the Port Health Officer Certificate – ahead of granting port clearance.",
@@ -711,15 +720,6 @@
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/trade/india-us-trade-deal-the-door-is-opening-can-the-cargo-get-through-12956949",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/indiaandusaflagsatsunrise-1797342213218-300kb-2026-12-28-16-48-37.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "ElasticRun unveils new brand identity to sharpen logistics focus",
-      "description": "ElasticRun has unveiled a new brand identity as it seeks to strengthen its focus on logistics and fulfilment, marking a shift in how the company positions its business and services. Announced on 28 December, the refreshed identity is built around the philosoph",
-      "source": "Indian Transport & Logistics News",
-      "date": "28 Dec 2026",
-      "url": "https://www.itln.in/logistics/elasticrun-unveils-new-brand-identity-to-sharpen-logistics-focus-12957079",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/elasticrun-2026-12-28-16-30-40.jpeg"
     }
   ]
 }
