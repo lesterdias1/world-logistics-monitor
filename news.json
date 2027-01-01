@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:14:04.454551+00:00",
+  "updated_at": "2027-01-01T23:45:05.057874+00:00",
   "articles": [
     {
       "category": "Aviation",
@@ -92,6 +92,24 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/31/image-2.png?w=300&h=300&crop=1"
     },
     {
+      "category": "Aviation",
+      "title": "Silk Way West Airlines continues New Year charity tradition supporting Alat and Khidirli",
+      "description": "Silk Way West Airlines has announced that, following ‘its long-standing tradition’, the carrier held its annual charity initiative ahead of World Azerbaijanis Solidarity Day and the New Year celebrations, with the support of the Azerbaijan Red Crescent Society",
+      "source": "Air Cargo Week",
+      "date": "31 Dec 2026",
+      "url": "https://aircargoweek.com/silk-way-west-charity",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/NY_charity2026-1080x720.jpeg"
+    },
+    {
+      "category": "Aviation",
+      "title": "Air Atlanta secures long-term Boeing 747 freighter charter",
+      "description": "Air Atlanta Icelandic has signed a long-term charter agreement with DSV Air Services to operate a Boeing 747-400F freighter for the Danish logistics group’s international airfreight network. Announced on 30 December, the deal does not specify its duration or t",
+      "source": "Air Cargo Week",
+      "date": "31 Dec 2026",
+      "url": "https://aircargoweek.com/air-atlanta-long-term-boeing-747-freighter-charter",
+      "image": "https://aircargoweek.com/wp-content/uploads/2015/06/Air-Atlanta-747_400-large.jpg"
+    },
+    {
       "category": "Road",
       "title": "2026’s Top 10 Trucking Safety Stories",
       "description": "HDT stories about liability concerns drew plenty of attention in the trucking industry in 2026, along with stories about driver health, driver impairment, and the everyday decisions behind a safer fleet.",
@@ -99,6 +117,15 @@
       "date": "31 Dec 2026",
       "url": "https://www.truckinginfo.com/articles/2026s-top-10-trucking-safety-stories",
       "image": "https://transportation-assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_fill,g_auto,w_1200,h_630/20261231-top2026content-safety_txfqe2.png"
+    },
+    {
+      "category": "Aviation",
+      "title": "Pune Airport records 39 percent growth in airfreight volumes as international cargo surges",
+      "description": "Pune Airport handled 65,244 tonnes of airfreight between January and November 2026, up 39.2 percent year on year, according to Airports Authority of India figures. International cargo rose by approximately 340 percent, while domestic engineering goods shipment",
+      "source": "Air Cargo Week",
+      "date": "31 Dec 2026",
+      "url": "https://aircargoweek.com/pune-airport-2026-record-growth-airfreight",
+      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/pune-airport-records-39-percent-growth-in-airfreight.jpg"
     },
     {
       "category": "Aviation",
@@ -126,15 +153,6 @@
       "date": "31 Dec 2026",
       "url": "https://aircargoweek.com/tap-air-cargo-breaks-annual-freight-record",
       "image": "https://aircargoweek.com/wp-content/uploads/2024/12/Wiremind-Cargo-and-TAP-Air-Cargo-connect-Cargospot-and-SKYPALLET-1080x721.jpeg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Pune Airport records 39 percent growth in airfreight volumes as international cargo surges",
-      "description": "Pune Airport handled 65,244 tonnes of airfreight between January and November 2026, up 39.2 percent year on year, according to Airports Authority of India figures. International cargo rose by approximately 340 percent, while domestic engineering goods shipment",
-      "source": "Air Cargo Week",
-      "date": "31 Dec 2026",
-      "url": "https://aircargoweek.com/pune-airport-2026-record-growth-airfreight",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/pune-airport-records-39-percent-growth-in-airfreight.jpg"
     },
     {
       "category": "Aviation",
@@ -192,30 +210,12 @@
     },
     {
       "category": "Aviation",
-      "title": "Silk Way West Airlines continues New Year charity tradition supporting Alat and Khidirli",
-      "description": "Silk Way West Airlines has announced that, following ‘its long-standing tradition’, the carrier held its annual charity initiative ahead of World Azerbaijanis Solidarity Day and the New Year celebrations, with the support of the Azerbaijan Red Crescent Society",
-      "source": "Air Cargo Week",
-      "date": "31 Dec 2026",
-      "url": "https://aircargoweek.com/silk-way-west-charity",
-      "image": "https://aircargoweek.com/wp-content/uploads/2026/12/NY_charity2026-1080x720.jpeg"
-    },
-    {
-      "category": "Aviation",
       "title": "Centrum Holding, Navoi Airport explore aircraft MRO centre in Uzbekistan",
       "description": "Centrum Holding, the parent company of cargo carrier My Freighter and passenger airline Centrum Air, has signed a memorandum of understanding (MoU) with Navoi International Airport to explore the development of an aircraft maintenance, repair and overhaul (MRO",
       "source": "The STAT Trade Times",
       "date": "31 Dec 2026",
       "url": "https://www.stattimes.com/air-cargo/centrum-holding-navoi-airport-explore-aircraft-mro-centre-in-uzbekistan-12970453",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/31/untitled-design-1-2026-12-31-16-12-38.jpg"
-    },
-    {
-      "category": "Aviation",
-      "title": "Air Atlanta secures long-term Boeing 747 freighter charter",
-      "description": "Air Atlanta Icelandic has signed a long-term charter agreement with DSV Air Services to operate a Boeing 747-400F freighter for the Danish logistics group’s international airfreight network. Announced on 30 December, the deal does not specify its duration or t",
-      "source": "Air Cargo Week",
-      "date": "31 Dec 2026",
-      "url": "https://aircargoweek.com/air-atlanta-long-term-boeing-747-freighter-charter",
-      "image": "https://aircargoweek.com/wp-content/uploads/2015/06/Air-Atlanta-747_400-large.jpg"
     },
     {
       "category": "Shipping",
