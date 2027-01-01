@@ -1,6 +1,24 @@
 {
-  "updated_at": "2027-01-01T10:54:33.157298+00:00",
+  "updated_at": "2027-01-01T11:50:07.892906+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "How are Indians changing the face of global logistics?",
+      "description": "Are Indians leading the world? Look at the companies people interact with every day. A Google search, a video on YouTube , a Microsoft application or a parcel delivered by FedEx may not appear to have much in common. Yet each connects to a business led by an e",
+      "source": "The STAT Trade Times",
+      "date": "01 Jan 2027",
+      "url": "https://www.stattimes.com/latest-news/how-are-indians-changing-the-face-of-global-logistics-12969800",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/31/stat-indian-leaders-in-global-logistics-leadership-2026-12-31-15-02-13.jpg"
+    },
+    {
+      "category": "Shipping",
+      "title": "Kerala sanctions ₹50 crore for ₹150.6 crore cruise terminal project at Cochin Port",
+      "description": "Kerala approved ₹50 crore toward Cochin Port’s proposed ₹150.60 crore cruise terminal on Willingdon Island.",
+      "source": "ET Infra · Ports & Shipping",
+      "date": "01 Jan 2027",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/kerala-sanctions-50-crore-for-150-6-crore-cruise-terminal-project-at-cochin-port/137222093",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-624475/137222093.cms"
+    },
     {
       "category": "Rail",
       "title": "Sambhajinagar-Ahilyanagar, Chalisgaon railway links still stuck at survey stage",
@@ -533,15 +551,6 @@
       "image": "https://splash247.com/wp-content/uploads/2022/06/Jeddah-Islamic-Port-Saudi-Arabia.jpg"
     },
     {
-      "category": "Aviation",
-      "title": "Air India introduces specialised pharma cargo service in India",
-      "description": "Air India has introduced Pharma Domestic, a dedicated cargo product for transporting pharmaceutical and healthcare shipments across India. The service is available across the airline's Good Distribution Practice (GDP)-certified stations and is designed to meet",
-      "source": "The STAT Trade Times",
-      "date": "30 Dec 2026",
-      "url": "https://www.stattimes.com/air-cargo/air-india-introduces-specialised-pharma-cargo-service-in-india-12964066",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2026/12/30/untitled-design-3-2026-12-30-15-08-38.png"
-    },
-    {
       "category": "Shipping",
       "title": "Shipping Corp of India locks in five-year boxship charter",
       "description": "State-owned Shipping Corporation of India (SCI) has turned to the charter market to secure containership capacity amid a broader multibillion-dollar fleet expansion drive. The Mumbai-listed owner has fixed a 1,800 teu boxship on a time charter of around five y",
@@ -693,15 +702,6 @@
       "date": "29 Dec 2026",
       "url": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power",
       "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Indian seafarer killed in drone attack on Antigua and Barbuda-flagged vessel",
-      "description": "The vessel, carrying 17 Indian seafarers, was diverted to Khor Fakkan in the UAE following the attack.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "29 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/indian-seafarer-killed-in-drone-attack-on-antigua-and-barbuda-flagged-vessel/137132013",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-374035/137132013.cms"
     },
     {
       "category": "Shipping",
