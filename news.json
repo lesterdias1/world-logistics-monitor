@@ -1,6 +1,15 @@
 {
-  "updated_at": "2027-01-01T07:54:47.614317+00:00",
+  "updated_at": "2027-01-01T08:57:43.029381+00:00",
   "articles": [
+    {
+      "category": "Rail",
+      "title": "Sambhajinagar-Ahilyanagar, Chalisgaon railway links still stuck at survey stage",
+      "description": "Parliament was told that proposed railway links connecting Chhatrapati Sambhajinagar with Ahilyanagar and Chalisgaon have yet to receive approval, despite completed surveys and a project report for the Chalisgaon route.",
+      "source": "ET Infra · Railways",
+      "date": "01 Jan 2027",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/sambhajinagar-ahilyanagar-chalisgaon-railway-links-still-stuck-at-survey-stage/137217131",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-166466/137217131.cms"
+    },
     {
       "category": "Rail",
       "title": "President Murmu to inaugurate redeveloped Badampahad, Rairangpur railway stations",
@@ -693,15 +702,6 @@
       "date": "29 Dec 2026",
       "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/indian-seafarer-killed-in-drone-attack-on-antigua-and-barbuda-flagged-vessel/137132013",
       "image": "https://etimg.etb2bimg.com/thumb/img-size-374035/137132013.cms"
-    },
-    {
-      "category": "Shipping",
-      "title": "APSEZ to impose new levies at Mundra port from 15 January",
-      "description": "New gateway and security fees will apply to export and import containers, with the charges expected to increase logistics costs for the trade.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "29 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/apsez-to-impose-new-levies-at-mundra-port-from-15-january/137129771",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-1818625/137129771.cms"
     },
     {
       "category": "Shipping",
