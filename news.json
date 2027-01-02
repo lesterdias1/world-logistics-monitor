@@ -1,6 +1,15 @@
 {
-  "updated_at": "2027-01-02T11:43:55.183139+00:00",
+  "updated_at": "2027-01-02T12:14:57.671486+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "The year India’s logistics ran out of slack",
+      "description": "In October, Allcargo Terminals recorded the highest monthly volumes in its history. Volumes were climbing at JNPA, Chennai and Kolkata. Its terminals were running almost full. Seven months earlier, the picture elsewhere had looked very different. The Strait of",
+      "source": "Indian Transport & Logistics News",
+      "date": "02 Jan 2027",
+      "url": "https://www.itln.in/logistics/the-year-indias-logistics-ran-out-of-slack-12980098",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2027/01/02/xycw12_icmynjcvitrdfyoic2g3yk0ndmp7vk8hapybdszex75fxvid_bpa_mrmvuuh2phtqmrfou9iqs8n-4lufdlzvv1cjqoho3asabdyerae69u__1tyw3rbotyawtp_f7ih_s3yduxk6mbr_qio1gyilj6d_pisb0nlsyshvd_mdy45epyfmcvozh56k-2027-01-02-17-24-12.jpeg"
+    },
     {
       "category": "Supply Chain",
       "title": "India extends cotton import duty exemption until June 2027",
@@ -711,15 +720,6 @@
       "date": "29 Dec 2026",
       "url": "https://www.itln.in/trade/the-other-chokepoint-cuba-strike-puts-americas-gulf-gateway-on-watch-12961295",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/29/1280-x-720-1-2026-12-29-20-37-55.jpg"
-    },
-    {
-      "category": "Supply Chain",
-      "title": "Allcargo Logistics' Kalamboli hub, Vasai expansion plans & express growth",
-      "description": "Allcargo Logistics has started operations at its new mini hub in Kalamboli, Navi Mumbai, and is exploring a new facility in Vasai to strengthen its express distribution network across western India. In this exclusive conversation with Indian Transport and Logi",
-      "source": "Indian Transport & Logistics News",
-      "date": "29 Dec 2026",
-      "url": "https://www.itln.in/videos/allcargo-logistics-kalamboli-hub-vasai-expansion-plans-express-growth-12960440",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_library/vi/tEhocDtuXss/maxresdefault-455510.jpg"
     }
   ]
 }
