@@ -1,6 +1,24 @@
 {
-  "updated_at": "2027-01-02T05:50:27.442928+00:00",
+  "updated_at": "2027-01-02T07:03:30.955295+00:00",
   "articles": [
+    {
+      "category": "Aviation",
+      "title": "From resin tables to server halls: What the data centre boom asks of air cargo",
+      "description": "The river of blue in a resin table has a working relative. Epoxy, the material artists pour into wood and moulds, also coats floors in some data centres and helps build the electronics inside them. Follow that thread and it leads from a craft studio to a cargo",
+      "source": "The STAT Trade Times",
+      "date": "02 Jan 2027",
+      "url": "https://www.stattimes.com/air-cargo/from-resin-tables-to-server-halls-what-the-data-centre-boom-asks-of-air-cargo-12978631",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_files/2027/01/02/untitled-design-5-2027-01-02-11-51-17.png"
+    },
+    {
+      "category": "Rail",
+      "title": "RVNL gets ₹614-crore Central Railway order for wagon workshop",
+      "description": "The state-owned company has 60 months to execute the turnkey contract at Badnera.",
+      "source": "ET Infra · Railways",
+      "date": "02 Jan 2027",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/rvnl-gets-614-crore-central-railway-order-for-wagon-workshop/137240202",
+      "image": "https://etimg.etb2bimg.com/thumb/img-size-602844/137240202.cms"
+    },
     {
       "category": "Road",
       "title": "From India to the top of global logistics",
@@ -533,15 +551,6 @@
       "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/30/HQlzAUFXsAAqega.jpeg?w=300&h=300&crop=1"
     },
     {
-      "category": "Aviation",
-      "title": "Hacis' Bert Ng on how SuperLink China Direct connects Vietnam to global markets | ALMAC 2026",
-      "description": "In this exclusive interview recorded at ALMAC 2026 in Hong Kong, Bert Ng, Director of Hacis, speaks with Rajarshi Chatterjee of STAT Publishing Group about the expansion of SuperLink China Direct into Vietnam, following its pilot shipment from Hanoi. Bert expl",
-      "source": "The STAT Trade Times",
-      "date": "30 Dec 2026",
-      "url": "https://www.stattimes.com/videos/hacis-bert-ng-on-how-superlink-china-direct-connects-vietnam-to-global-markets-almac-2026-12964427",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/stattimesstat/media/media_library/vi/lX8D_6g56P0/maxresdefault-842742.jpg"
-    },
-    {
       "category": "Shipping",
       "title": "CDB Leasing puts GasLog LNG carrier up for auction",
       "description": "China Development Bank Financial Leasing is looking to offload an LNG carrier acquired from Peter Livanos-led GasLog nearly five years ago, with the ship heading for auction in January. The 2013-built GasLog Skagen has been put up for sale through the Guangzho",
@@ -684,15 +693,6 @@
       "date": "29 Dec 2026",
       "url": "https://www.itln.in/trade/the-other-chokepoint-cuba-strike-puts-americas-gulf-gateway-on-watch-12961295",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/29/1280-x-720-1-2026-12-29-20-37-55.jpg"
-    },
-    {
-      "category": "Road",
-      "title": "The Great Eastern Shipping Co unit orders two Platform Supply Vessels at L&T Shipyard for over ₹600 crore",
-      "description": "The PSV building order placed by India’s biggest private ocean carrier at the Kattupalli yard near Chennai run by Larsen & Toubro Ltd, demonstrates the rising confidence of fleet owners in the Indian shipbuilding industry.",
-      "source": "ET Infra · Ports & Shipping",
-      "date": "29 Dec 2026",
-      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/the-great-eastern-shipping-co-unit-orders-two-platform-supply-vessels-at-lt-shipyard-for-over-600-crore/137139230",
-      "image": "https://etimg.etb2bimg.com/thumb/img-size-979611/137139230.cms"
     },
     {
       "category": "Supply Chain",
