@@ -1,6 +1,15 @@
 {
-  "updated_at": "2027-01-02T04:54:24.156802+00:00",
+  "updated_at": "2027-01-02T05:50:27.442928+00:00",
   "articles": [
+    {
+      "category": "Road",
+      "title": "From India to the top of global logistics",
+      "description": "Are Indians leading the world? Look at the companies people interact with every day. A Google search, a video on YouTube , a Microsoft application or a parcel delivered by FedEx may not appear to have much in common. Yet each connects to a business led by an e",
+      "source": "Indian Transport & Logistics News",
+      "date": "02 Jan 2027",
+      "url": "https://www.itln.in/latest-news/from-india-to-the-top-of-global-logistics-12969978",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/31/indian_logistics_leaders_with_text-2026-12-31-15-47-50.jpg"
+    },
     {
       "category": "Aviation",
       "title": "The AI that does not wait to be asked",
@@ -711,15 +720,6 @@
       "date": "28 Dec 2026",
       "url": "https://www.itln.in/shipping/hapag-lloyd-and-maersk-update-gemini-network-for-2027-12957730",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/serviceexplorer-2026-12-28-19-03-33.webp"
-    },
-    {
-      "category": "Aviation",
-      "title": "India-US trade deal: The door is opening, can the cargo get through?",
-      "description": "Here is a puzzle for an Indian exporter. New Delhi and Washington have just announced a breakthrough on trade, with a headline tariff of 17%. Yet most Indian goods entering the United States today pay an additional duty of only 10%. So why is a higher number b",
-      "source": "Indian Transport & Logistics News",
-      "date": "28 Dec 2026",
-      "url": "https://www.itln.in/trade/india-us-trade-deal-the-door-is-opening-can-the-cargo-get-through-12956949",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/indiaandusaflagsatsunrise-1797342213218-300kb-2026-12-28-16-48-37.jpg"
     }
   ]
 }
