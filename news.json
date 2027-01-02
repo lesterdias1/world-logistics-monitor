@@ -1,6 +1,24 @@
 {
-  "updated_at": "2027-01-02T11:14:21.475620+00:00",
+  "updated_at": "2027-01-02T11:43:55.183139+00:00",
   "articles": [
+    {
+      "category": "Supply Chain",
+      "title": "India extends cotton import duty exemption until June 2027",
+      "description": "The Government of India has extended the customs duty exemption on cotton imports by six months until 30 June 2027 to meet the raw material requirements of the domestic textile industry. The Department of Revenue, Ministry of Finance, notified the extension th",
+      "source": "Indian Transport & Logistics News",
+      "date": "02 Jan 2027",
+      "url": "https://www.itln.in/trade/india-extends-cotton-import-duty-exemption-until-june-2027-12980002",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2027/01/02/untitled-design-7-2027-01-02-17-03-33.png"
+    },
+    {
+      "category": "Road",
+      "title": "India Post and KSRTC launch two logistics projects in Kerala",
+      "description": "The Department of Posts and the Kerala State Road Transport Corporation (KSRTC) have joined hands to launch two logistics projects aimed at improving transportation and delivery services across Kerala. The initiatives include doorstep delivery of KSRTC's logis",
+      "source": "Indian Transport & Logistics News",
+      "date": "02 Jan 2027",
+      "url": "https://www.itln.in/logistics/india-post-and-ksrtc-launch-two-logistics-projects-in-kerala-12979932",
+      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2027/01/02/untitled-design-6-2027-01-02-16-48-37.png"
+    },
     {
       "category": "Aviation",
       "title": "From resin tables to server halls: What the data centre boom asks of air cargo",
@@ -702,24 +720,6 @@
       "date": "29 Dec 2026",
       "url": "https://www.itln.in/videos/allcargo-logistics-kalamboli-hub-vasai-expansion-plans-express-growth-12960440",
       "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_library/vi/tEhocDtuXss/maxresdefault-455510.jpg"
-    },
-    {
-      "category": "Shipping",
-      "title": "How shipping lines turned global disruption into pricing power",
-      "description": "In the second of our three-part review of the container shipping market in 2026, we examine how carriers translated global disruption into pricing power, following our analysis of individual shipping lines’ pricing strategies in part one. Perhaps one of the mo",
-      "source": "The Loadstar",
-      "date": "29 Dec 2026",
-      "url": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power",
-      "image": ""
-    },
-    {
-      "category": "Shipping",
-      "title": "Hapag-Lloyd and Maersk update Gemini network for 2027",
-      "description": "Hapag-Lloyd and Maersk are updating their shared Gemini shipping network for 2027 to improve schedule reliability and strengthen supply chains, with the partners aiming to achieve reliability levels of above 90%. The changes will cover the Asia-Europe and Indi",
-      "source": "Indian Transport & Logistics News",
-      "date": "28 Dec 2026",
-      "url": "https://www.itln.in/shipping/hapag-lloyd-and-maersk-update-gemini-network-for-2027-12957730",
-      "image": "https://img-cdn.publive.online/fit-in/1280x960/itln/media/media_files/2026/12/28/serviceexplorer-2026-12-28-19-03-33.webp"
     }
   ]
 }
